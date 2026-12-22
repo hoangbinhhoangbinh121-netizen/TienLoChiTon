@@ -8,8 +8,12 @@ python main.py
 
 Yêu cầu: **Python 3.11 trở lên**, cài `requirements.txt`, khoảng 300 MB RAM, ổ đĩa lưu được file (database SQLite).
 
-## Biến môi trường
-Điền trong mục *Variables / Environment / Startup* của hosting (hoặc tạo file `.env` như `.env.example`):
+## Biến môi trường / file .env
+**Bot tự tạo `.env`** ở lần chạy đầu (chép từ `.env.example`, tự sinh `LEGACY_IMPORT_SECRET`):
+- Chạy trong terminal (Termux, VPS): bot **hỏi token** (nhập ẩn) và **ID admin**, lưu vào `.env`, rồi chạy luôn.
+- Chạy trên hosting (console không gõ được): bot tạo `.env` rồi dừng với thông báo *Chưa có DISCORD_TOKEN* →
+  mở **File Manager → `.env`**, điền `DISCORD_TOKEN=` và `ADMIN_IDS=`, bấm Start lại.
+  Hoặc điền ở mục *Variables / Environment / Startup* của hosting (biến ở đây luôn được ưu tiên hơn file `.env`).
 
 | Biến | Bắt buộc | Ghi chú |
 |---|---|---|
@@ -30,8 +34,8 @@ Phổ biến ở các dịch vụ hosting bot giá rẻ / miễn phí.
    - Panel có ô **Git Repo**: điền `https://github.com/hoangbinhhoangbinh121-netizen/TienLoChiTon` (repo riêng tư thì điền thêm username + Personal Access Token).
    - Hoặc **File Manager → Upload** file `thaiso_v1.0.1.zip` → chuột phải **Unarchive** → chuyển nội dung thư mục `thaiso/` ra ngoài thư mục gốc.
 3. **Startup**: file chạy (`App py file` / `BOT PY FILE`) = `main.py`; file thư viện = `requirements.txt`.
-4. Tạo file `.env` trong File Manager (chép từ `.env.example`, điền token), hoặc điền biến ở tab Startup nếu panel có.
-5. Bấm **Start**, xem Console. Database `thaiso.db` nằm trong thư mục server, không mất khi khởi động lại.
+4. Bấm **Start** một lần: bot tự tạo `.env` rồi dừng. Mở `.env` trong File Manager, điền `DISCORD_TOKEN`, `ADMIN_IDS` (hoặc điền ở tab Startup nếu panel có).
+5. Bấm **Start** lại, xem Console. Database `thaiso.db` nằm trong thư mục server, không mất khi khởi động lại.
 
 ## 2. Railway
 1. **New Project → Deploy from GitHub repo** → chọn repo. Railway tự nhận `Dockerfile`.
@@ -47,7 +51,7 @@ Phổ biến ở các dịch vụ hosting bot giá rẻ / miễn phí.
 ## 4. VPS / máy riêng có Docker
 ```bash
 git clone https://github.com/hoangbinhhoangbinh121-netizen/TienLoChiTon.git && cd TienLoChiTon
-cp .env.example .env && nano .env
+python main.py   # lần đầu: tự tạo .env, hỏi token + ID admin, Ctrl+C sau khi bot online
 docker build -t thaiso .
 docker run -d --name thaiso --restart unless-stopped --env-file .env -v thaiso_data:/data thaiso
 docker logs -f thaiso
@@ -64,7 +68,7 @@ Không dùng Docker: xem [VPS.md](VPS.md) (systemd).
 | Console báo | Cách sửa |
 |---|---|
 | `Cần Python 3.11 trở lên` | Đổi phiên bản Python của server sang 3.11/3.12 |
-| `Thiếu DISCORD_TOKEN` | Chưa có `.env` hoặc biến `DISCORD_TOKEN` |
+| `Chưa có DISCORD_TOKEN` | Mở file `.env` bot vừa tạo, điền `DISCORD_TOKEN=`, hoặc đặt biến `DISCORD_TOKEN` trên hosting |
 | `Discord từ chối token (401)` | Token sai / đã reset → Reset Token, dán lại |
 | `Chưa bật Message Content Intent` | Developer Portal → Bot → bật MESSAGE CONTENT INTENT |
 | `ModuleNotFoundError` | Hosting chưa cài thư viện: chạy `pip install -r requirements.txt` hoặc đặt file thư viện = `requirements.txt` |

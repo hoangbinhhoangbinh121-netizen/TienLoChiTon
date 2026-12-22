@@ -11,7 +11,7 @@ Discord RPG Bot tu tiên viết bằng Python 3.11+ / discord.py 2.x / SQLite WA
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env          # điền DISCORD_TOKEN, ADMIN_IDS, LEGACY_IMPORT_SECRET
+# lần chạy đầu bot tự tạo .env và hỏi DISCORD_TOKEN, ADMIN_IDS (hoặc tự chép .env.example → .env)
 python -m bot.main
 ```
 

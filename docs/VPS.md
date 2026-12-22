@@ -6,7 +6,7 @@ cd /opt && sudo mkdir thaiso && sudo chown $USER thaiso && cd thaiso
 # giải nén thaiso_v1.0.1.zip vào đây
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env && nano .env     # DISCORD_TOKEN, ADMIN_IDS, LEGACY_IMPORT_SECRET
+# .env được tự tạo ở lần chạy đầu (bot hỏi token, ID admin)
 python -m tools.sync_emoji --report   # kiểm tra asset
 python -m bot.main                    # chạy thử, Ctrl+C để dừng
 ```

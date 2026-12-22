@@ -12,6 +12,7 @@ import os
 import sys
 import random
 import time
+from pathlib import Path
 
 import discord
 from discord.ext import commands, tasks
@@ -211,6 +212,15 @@ class ThaiSoBot(commands.Bot):
 
 
 def main() -> None:
+    from .core.envsetup import ensure_env
+    env_dir = Path(os.getenv("THAISO_ENV_DIR") or ROOT)  # thư mục chứa .env (mặc định: thư mục bot)
+    if not ensure_env(env_dir):
+        raise SystemExit(1)
+    try:  # nạp lại .env vừa tạo / bổ sung (biến môi trường của hosting vẫn được ưu tiên)
+        from dotenv import load_dotenv
+        load_dotenv(env_dir / ".env")
+    except ImportError:  # pragma: no cover
+        pass
     config = Config.from_env()
     setup_logging(config.log_level, config.log_json)
     if not config.token:

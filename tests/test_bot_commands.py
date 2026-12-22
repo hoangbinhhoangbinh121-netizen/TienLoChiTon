@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import inspect
 import logging
+import re
 
 import discord
 import pytest
@@ -147,6 +148,9 @@ def test_root_main_entrypoint_runs(tmp_path):
     import subprocess
     import sys
     from .conftest import ROOT
-    env = {"PATH": "/usr/bin:/bin", "DISCORD_TOKEN": "", "HOME": str(tmp_path)}
-    r = subprocess.run([sys.executable, str(ROOT / "main.py")], capture_output=True, text=True, env=env, cwd=tmp_path, timeout=60)
-    assert r.returncode != 0 and "DISCORD_TOKEN" in r.stderr
+    env = {"PATH": "/usr/bin:/bin", "HOME": str(tmp_path), "THAISO_ENV_DIR": str(tmp_path)}
+    r = subprocess.run([sys.executable, str(ROOT / "main.py")], capture_output=True, text=True, env=env, cwd=tmp_path, timeout=60,
+                       stdin=subprocess.DEVNULL)
+    assert r.returncode == 1 and "DISCORD_TOKEN" in r.stdout  # hosting (không có bàn phím): tạo .env rồi báo cần điền token
+    created = (tmp_path / ".env").read_text(encoding="utf-8")
+    assert "DISCORD_TOKEN=\n" in created and re.search(r"LEGACY_IMPORT_SECRET=[0-9a-f]{64}", created)

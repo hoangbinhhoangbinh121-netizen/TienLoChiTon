@@ -9,7 +9,7 @@ unzip /sdcard/Download/thaiso_v1.0.1.zip -d .
 python -m venv .venv && . .venv/bin/activate
 pip install --upgrade pip wheel
 pip install -r requirements.txt           # Pillow có thể mất vài phút để build
-cp .env.example .env && nano .env         # DISCORD_TOKEN, ADMIN_IDS, LEGACY_IMPORT_SECRET
+# không cần tạo .env: lần chạy đầu bot tự tạo và hỏi token, ID admin
 python -m bot.main
 ```
 

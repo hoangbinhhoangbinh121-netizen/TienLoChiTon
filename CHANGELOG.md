@@ -8,6 +8,9 @@
 - Đồng bộ emoji tự thay ảnh trên Discord khi icon được vẽ lại (so mã băm file); bot tự đồng bộ khi khởi động nếu có emoji thiếu/đổi.
 
 ### Hosting
+- Tự tạo `.env` khi chạy lần đầu (`bot/core/envsetup.py`): chép từ `.env.example`, quyền 600, tự sinh `LEGACY_IMPORT_SECRET`;
+  trong terminal hỏi `DISCORD_TOKEN` (nhập ẩn, kiểm tra dạng token) và `ADMIN_IDS`; trên hosting báo cần điền rồi dừng.
+  Biến môi trường của hosting luôn được ưu tiên. `THAISO_ENV_DIR` để đặt thư mục chứa `.env`.
 - `main.py` ở thư mục gốc (`python main.py`) cho panel hosting; `Dockerfile` (dữ liệu ở volume `/data`), `Procfile`, `runtime.txt`.
 - Biến `PORT`: mở `/health` cho hosting dạng web service. Hướng dẫn: `docs/HOSTING.md`.
 
