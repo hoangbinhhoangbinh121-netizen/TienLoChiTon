@@ -1,0 +1,240 @@
+{
+ "khai_gioi_gia": {
+  "name": "Khai Giới Giả",
+  "bonus": {
+   "cultivation_pct": 2
+  }
+ },
+ "ky_nguyen_tai_khoi": {
+  "name": "Kỷ Nguyên Tái Khởi",
+  "bonus": {
+   "cultivation_pct": 3
+  }
+ },
+ "bat_diet_chi_nhan": {
+  "name": "Bất Diệt Chi Nhân",
+  "bonus": {
+   "hp": 5
+  }
+ },
+ "so_nhap_dao_mon": {
+  "name": "Sơ Nhập Đạo Môn",
+  "bonus": {}
+ },
+ "tri_ky_khap_noi": {
+  "name": "Tri Kỷ Khắp Nơi",
+  "bonus": {
+   "npc_favor_pct": 10
+  }
+ },
+ "bat_khuat_dao_tam": {
+  "name": "Bất Khuất Đạo Tâm",
+  "bonus": {
+   "breakthrough_pct": 2
+  }
+ },
+ "luan_hoi_giả": {
+  "name": "Luân Hồi Giả",
+  "bonus": {
+   "cultivation_pct": 2
+  }
+ },
+ "pha_han_gia": {
+  "name": "Phá Hạn Giả",
+  "bonus": {
+   "atk": 3
+  }
+ },
+ "dao_van_doc_nhat": {
+  "name": "Đạo Văn Độc Nhất",
+  "bonus": {
+   "dao_luc": 5
+  }
+ },
+ "realm_title_3": {
+  "name": "Huyền Mạch Cảnh Chân Nhân",
+  "bonus": {
+   "cultivation_pct": 1
+  }
+ },
+ "realm_title_6": {
+  "name": "Vạn Tượng Cảnh Chân Nhân",
+  "bonus": {
+   "cultivation_pct": 2
+  }
+ },
+ "realm_title_12": {
+  "name": "Bất Hủ Linh Cảnh Chân Nhân",
+  "bonus": {
+   "cultivation_pct": 3
+  }
+ },
+ "realm_title_18": {
+  "name": "Vô Tướng Đạo Chủ Chân Nhân",
+  "bonus": {
+   "cultivation_pct": 4
+  }
+ },
+ "realm_title_24": {
+  "name": "Thái Sơ Đạo Tổ Chân Nhân",
+  "bonus": {
+   "cultivation_pct": 5
+  }
+ },
+ "realm_title_30": {
+  "name": "Bất Khả Định Cảnh Chân Nhân",
+  "bonus": {
+   "cultivation_pct": 6
+  }
+ },
+ "realm_title_36": {
+  "name": "Nhất Niệm Vĩnh Hằng Chân Nhân",
+  "bonus": {
+   "cultivation_pct": 7
+  }
+ },
+ "luyen_dan_su_tinh_anh": {
+  "name": "Luyện Đan Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "luyen_dan_su_tong_su": {
+  "name": "Luyện Đan Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "luyen_khi_su_tinh_anh": {
+  "name": "Luyện Khí Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "luyen_khi_su_tong_su": {
+  "name": "Luyện Khí Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "tran_phap_su_tinh_anh": {
+  "name": "Trận Pháp Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "tran_phap_su_tong_su": {
+  "name": "Trận Pháp Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "phu_luc_su_tinh_anh": {
+  "name": "Phù Lục Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "phu_luc_su_tong_su": {
+  "name": "Phù Lục Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "linh_thuc_su_tinh_anh": {
+  "name": "Linh Thực Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "linh_thuc_su_tong_su": {
+  "name": "Linh Thực Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "ngu_linh_su_tinh_anh": {
+  "name": "Ngự Linh Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "ngu_linh_su_tong_su": {
+  "name": "Ngự Linh Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "thien_co_su_tinh_anh": {
+  "name": "Thiên Cơ Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "thien_co_su_tong_su": {
+  "name": "Thiên Cơ Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "khoi_loi_su_tinh_anh": {
+  "name": "Khôi Lỗi Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "khoi_loi_su_tong_su": {
+  "name": "Khôi Lỗi Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "giam_bao_su_tinh_anh": {
+  "name": "Giám Bảo Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "giam_bao_su_tong_su": {
+  "name": "Giám Bảo Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "tao_gioi_su_tinh_anh": {
+  "name": "Tạo Giới Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "tao_gioi_su_tong_su": {
+  "name": "Tạo Giới Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "dao_van_su_tinh_anh": {
+  "name": "Đạo Văn Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "dao_van_su_tong_su": {
+  "name": "Đạo Văn Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "cong_phap_dien_hoa_su_tinh_anh": {
+  "name": "Công Pháp Diễn Hóa Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "cong_phap_dien_hoa_su_tong_su": {
+  "name": "Công Pháp Diễn Hóa Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ }
+}

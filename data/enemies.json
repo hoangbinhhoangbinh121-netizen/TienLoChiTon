@@ -1,0 +1,2230 @@
+{
+ "enemies": [
+  {
+   "id": "enemy_00_0",
+   "name": "Yêu Lang Sơ",
+   "tier": 0,
+   "element": "kim",
+   "hp": 220,
+   "atk": 26,
+   "def": 12,
+   "spd": 10,
+   "res": 5,
+   "dao_luc": 5
+  },
+  {
+   "id": "enemy_00_1",
+   "name": "Băng Yêu Sơ",
+   "tier": 0,
+   "element": "moc",
+   "hp": 220,
+   "atk": 26,
+   "def": 12,
+   "spd": 10,
+   "res": 5,
+   "dao_luc": 5
+  },
+  {
+   "id": "enemy_01_0",
+   "name": "Độc Xà Cường",
+   "tier": 1,
+   "element": "thuy",
+   "hp": 312,
+   "atk": 36,
+   "def": 17,
+   "spd": 12,
+   "res": 6,
+   "dao_luc": 7
+  },
+  {
+   "id": "enemy_01_1",
+   "name": "Lôi Thú Cường",
+   "tier": 1,
+   "element": "hoa",
+   "hp": 312,
+   "atk": 36,
+   "def": 17,
+   "spd": 12,
+   "res": 6,
+   "dao_luc": 7
+  },
+  {
+   "id": "enemy_02_0",
+   "name": "Thạch Ma Tinh Anh",
+   "tier": 2,
+   "element": "tho",
+   "hp": 443,
+   "atk": 52,
+   "def": 24,
+   "spd": 14,
+   "res": 7,
+   "dao_luc": 10
+  },
+  {
+   "id": "enemy_02_1",
+   "name": "Tà Tu Tinh Anh",
+   "tier": 2,
+   "element": "phong",
+   "hp": 443,
+   "atk": 52,
+   "def": 24,
+   "spd": 14,
+   "res": 7,
+   "dao_luc": 10
+  },
+  {
+   "id": "enemy_03_0",
+   "name": "Âm Hồn Thống Lĩnh",
+   "tier": 3,
+   "element": "loi",
+   "hp": 629,
+   "atk": 74,
+   "def": 34,
+   "spd": 16,
+   "res": 8,
+   "dao_luc": 14
+  },
+  {
+   "id": "enemy_03_1",
+   "name": "Khôi Lỗi Cổ Thống Lĩnh",
+   "tier": 3,
+   "element": "bang",
+   "hp": 629,
+   "atk": 74,
+   "def": 34,
+   "spd": 16,
+   "res": 8,
+   "dao_luc": 14
+  },
+  {
+   "id": "enemy_04_0",
+   "name": "Hỏa Linh Sơ",
+   "tier": 4,
+   "element": "quang",
+   "hp": 894,
+   "atk": 105,
+   "def": 48,
+   "spd": 18,
+   "res": 9,
+   "dao_luc": 20
+  },
+  {
+   "id": "enemy_04_1",
+   "name": "Hư Không Trùng Sơ",
+   "tier": 4,
+   "element": "am",
+   "hp": 894,
+   "atk": 105,
+   "def": 48,
+   "spd": 18,
+   "res": 9,
+   "dao_luc": 20
+  },
+  {
+   "id": "enemy_05_0",
+   "name": "Băng Yêu Cường",
+   "tier": 5,
+   "element": "khong_gian",
+   "hp": 1270,
+   "atk": 150,
+   "def": 69,
+   "spd": 20,
+   "res": 10,
+   "dao_luc": 28
+  },
+  {
+   "id": "enemy_05_1",
+   "name": "Yêu Lang Cường",
+   "tier": 5,
+   "element": "thoi_gian",
+   "hp": 1270,
+   "atk": 150,
+   "def": 69,
+   "spd": 20,
+   "res": 10,
+   "dao_luc": 28
+  },
+  {
+   "id": "enemy_06_0",
+   "name": "Lôi Thú Tinh Anh",
+   "tier": 6,
+   "element": "sinh_menh",
+   "hp": 1803,
+   "atk": 213,
+   "def": 98,
+   "spd": 22,
+   "res": 11,
+   "dao_luc": 40
+  },
+  {
+   "id": "enemy_06_1",
+   "name": "Độc Xà Tinh Anh",
+   "tier": 6,
+   "element": "hu_vo",
+   "hp": 1803,
+   "atk": 213,
+   "def": 98,
+   "spd": 22,
+   "res": 11,
+   "dao_luc": 40
+  },
+  {
+   "id": "enemy_07_0",
+   "name": "Tà Tu Thống Lĩnh",
+   "tier": 7,
+   "element": "hon_don",
+   "hp": 2561,
+   "atk": 302,
+   "def": 139,
+   "spd": 24,
+   "res": 12,
+   "dao_luc": 58
+  },
+  {
+   "id": "enemy_07_1",
+   "name": "Thạch Ma Thống Lĩnh",
+   "tier": 7,
+   "element": "kim",
+   "hp": 2561,
+   "atk": 302,
+   "def": 139,
+   "spd": 24,
+   "res": 12,
+   "dao_luc": 58
+  },
+  {
+   "id": "enemy_08_0",
+   "name": "Khôi Lỗi Cổ Sơ",
+   "tier": 8,
+   "element": "moc",
+   "hp": 3636,
+   "atk": 429,
+   "def": 198,
+   "spd": 26,
+   "res": 13,
+   "dao_luc": 82
+  },
+  {
+   "id": "enemy_08_1",
+   "name": "Âm Hồn Sơ",
+   "tier": 8,
+   "element": "thuy",
+   "hp": 3636,
+   "atk": 429,
+   "def": 198,
+   "spd": 26,
+   "res": 13,
+   "dao_luc": 82
+  },
+  {
+   "id": "enemy_09_0",
+   "name": "Hư Không Trùng Cường",
+   "tier": 9,
+   "element": "hoa",
+   "hp": 5164,
+   "atk": 610,
+   "def": 281,
+   "spd": 28,
+   "res": 14,
+   "dao_luc": 117
+  },
+  {
+   "id": "enemy_09_1",
+   "name": "Hỏa Linh Cường",
+   "tier": 9,
+   "element": "tho",
+   "hp": 5164,
+   "atk": 610,
+   "def": 281,
+   "spd": 28,
+   "res": 14,
+   "dao_luc": 117
+  },
+  {
+   "id": "enemy_10_0",
+   "name": "Yêu Lang Tinh Anh",
+   "tier": 10,
+   "element": "phong",
+   "hp": 7333,
+   "atk": 866,
+   "def": 400,
+   "spd": 30,
+   "res": 15,
+   "dao_luc": 166
+  },
+  {
+   "id": "enemy_10_1",
+   "name": "Băng Yêu Tinh Anh",
+   "tier": 10,
+   "element": "loi",
+   "hp": 7333,
+   "atk": 866,
+   "def": 400,
+   "spd": 30,
+   "res": 15,
+   "dao_luc": 166
+  },
+  {
+   "id": "enemy_11_0",
+   "name": "Độc Xà Thống Lĩnh",
+   "tier": 11,
+   "element": "bang",
+   "hp": 10413,
+   "atk": 1230,
+   "def": 568,
+   "spd": 32,
+   "res": 16,
+   "dao_luc": 236
+  },
+  {
+   "id": "enemy_11_1",
+   "name": "Lôi Thú Thống Lĩnh",
+   "tier": 11,
+   "element": "quang",
+   "hp": 10413,
+   "atk": 1230,
+   "def": 568,
+   "spd": 32,
+   "res": 16,
+   "dao_luc": 236
+  },
+  {
+   "id": "enemy_12_0",
+   "name": "Thạch Ma Sơ",
+   "tier": 12,
+   "element": "am",
+   "hp": 14787,
+   "atk": 1747,
+   "def": 806,
+   "spd": 34,
+   "res": 17,
+   "dao_luc": 336
+  },
+  {
+   "id": "enemy_12_1",
+   "name": "Tà Tu Sơ",
+   "tier": 12,
+   "element": "khong_gian",
+   "hp": 14787,
+   "atk": 1747,
+   "def": 806,
+   "spd": 34,
+   "res": 17,
+   "dao_luc": 336
+  },
+  {
+   "id": "enemy_13_0",
+   "name": "Âm Hồn Cường",
+   "tier": 13,
+   "element": "thoi_gian",
+   "hp": 20997,
+   "atk": 2481,
+   "def": 1145,
+   "spd": 36,
+   "res": 18,
+   "dao_luc": 477
+  },
+  {
+   "id": "enemy_13_1",
+   "name": "Khôi Lỗi Cổ Cường",
+   "tier": 13,
+   "element": "sinh_menh",
+   "hp": 20997,
+   "atk": 2481,
+   "def": 1145,
+   "spd": 36,
+   "res": 18,
+   "dao_luc": 477
+  },
+  {
+   "id": "enemy_14_0",
+   "name": "Hỏa Linh Tinh Anh",
+   "tier": 14,
+   "element": "hu_vo",
+   "hp": 29816,
+   "atk": 3523,
+   "def": 1626,
+   "spd": 38,
+   "res": 19,
+   "dao_luc": 677
+  },
+  {
+   "id": "enemy_14_1",
+   "name": "Hư Không Trùng Tinh Anh",
+   "tier": 14,
+   "element": "hon_don",
+   "hp": 29816,
+   "atk": 3523,
+   "def": 1626,
+   "spd": 38,
+   "res": 19,
+   "dao_luc": 677
+  },
+  {
+   "id": "enemy_15_0",
+   "name": "Băng Yêu Thống Lĩnh",
+   "tier": 15,
+   "element": "kim",
+   "hp": 42339,
+   "atk": 5003,
+   "def": 2309,
+   "spd": 40,
+   "res": 20,
+   "dao_luc": 962
+  },
+  {
+   "id": "enemy_15_1",
+   "name": "Yêu Lang Thống Lĩnh",
+   "tier": 15,
+   "element": "moc",
+   "hp": 42339,
+   "atk": 5003,
+   "def": 2309,
+   "spd": 40,
+   "res": 20,
+   "dao_luc": 962
+  },
+  {
+   "id": "enemy_16_0",
+   "name": "Lôi Thú Sơ",
+   "tier": 16,
+   "element": "thuy",
+   "hp": 60122,
+   "atk": 7105,
+   "def": 3279,
+   "spd": 42,
+   "res": 21,
+   "dao_luc": 1366
+  },
+  {
+   "id": "enemy_16_1",
+   "name": "Độc Xà Sơ",
+   "tier": 16,
+   "element": "hoa",
+   "hp": 60122,
+   "atk": 7105,
+   "def": 3279,
+   "spd": 42,
+   "res": 21,
+   "dao_luc": 1366
+  },
+  {
+   "id": "enemy_17_0",
+   "name": "Tà Tu Cường",
+   "tier": 17,
+   "element": "tho",
+   "hp": 85373,
+   "atk": 10089,
+   "def": 4656,
+   "spd": 44,
+   "res": 22,
+   "dao_luc": 1940
+  },
+  {
+   "id": "enemy_17_1",
+   "name": "Thạch Ma Cường",
+   "tier": 17,
+   "element": "phong",
+   "hp": 85373,
+   "atk": 10089,
+   "def": 4656,
+   "spd": 44,
+   "res": 22,
+   "dao_luc": 1940
+  },
+  {
+   "id": "enemy_18_0",
+   "name": "Khôi Lỗi Cổ Tinh Anh",
+   "tier": 18,
+   "element": "loi",
+   "hp": 121230,
+   "atk": 14327,
+   "def": 6612,
+   "spd": 46,
+   "res": 23,
+   "dao_luc": 2755
+  },
+  {
+   "id": "enemy_18_1",
+   "name": "Âm Hồn Tinh Anh",
+   "tier": 18,
+   "element": "bang",
+   "hp": 121230,
+   "atk": 14327,
+   "def": 6612,
+   "spd": 46,
+   "res": 23,
+   "dao_luc": 2755
+  },
+  {
+   "id": "enemy_19_0",
+   "name": "Hư Không Trùng Thống Lĩnh",
+   "tier": 19,
+   "element": "quang",
+   "hp": 172147,
+   "atk": 20344,
+   "def": 9389,
+   "spd": 48,
+   "res": 24,
+   "dao_luc": 3912
+  },
+  {
+   "id": "enemy_19_1",
+   "name": "Hỏa Linh Thống Lĩnh",
+   "tier": 19,
+   "element": "am",
+   "hp": 172147,
+   "atk": 20344,
+   "def": 9389,
+   "spd": 48,
+   "res": 24,
+   "dao_luc": 3912
+  },
+  {
+   "id": "enemy_20_0",
+   "name": "Yêu Lang Sơ",
+   "tier": 20,
+   "element": "khong_gian",
+   "hp": 244449,
+   "atk": 28889,
+   "def": 13333,
+   "spd": 50,
+   "res": 25,
+   "dao_luc": 5555
+  },
+  {
+   "id": "enemy_20_1",
+   "name": "Băng Yêu Sơ",
+   "tier": 20,
+   "element": "thoi_gian",
+   "hp": 244449,
+   "atk": 28889,
+   "def": 13333,
+   "spd": 50,
+   "res": 25,
+   "dao_luc": 5555
+  },
+  {
+   "id": "enemy_21_0",
+   "name": "Độc Xà Cường",
+   "tier": 21,
+   "element": "sinh_menh",
+   "hp": 347118,
+   "atk": 41023,
+   "def": 18933,
+   "spd": 52,
+   "res": 26,
+   "dao_luc": 7889
+  },
+  {
+   "id": "enemy_21_1",
+   "name": "Lôi Thú Cường",
+   "tier": 21,
+   "element": "hu_vo",
+   "hp": 347118,
+   "atk": 41023,
+   "def": 18933,
+   "spd": 52,
+   "res": 26,
+   "dao_luc": 7889
+  },
+  {
+   "id": "enemy_22_0",
+   "name": "Thạch Ma Tinh Anh",
+   "tier": 22,
+   "element": "hon_don",
+   "hp": 492908,
+   "atk": 58252,
+   "def": 26885,
+   "spd": 54,
+   "res": 27,
+   "dao_luc": 11202
+  },
+  {
+   "id": "enemy_22_1",
+   "name": "Tà Tu Tinh Anh",
+   "tier": 22,
+   "element": "kim",
+   "hp": 492908,
+   "atk": 58252,
+   "def": 26885,
+   "spd": 54,
+   "res": 27,
+   "dao_luc": 11202
+  },
+  {
+   "id": "enemy_23_0",
+   "name": "Âm Hồn Thống Lĩnh",
+   "tier": 23,
+   "element": "moc",
+   "hp": 699929,
+   "atk": 82718,
+   "def": 38177,
+   "spd": 56,
+   "res": 28,
+   "dao_luc": 15907
+  },
+  {
+   "id": "enemy_23_1",
+   "name": "Khôi Lỗi Cổ Thống Lĩnh",
+   "tier": 23,
+   "element": "thuy",
+   "hp": 699929,
+   "atk": 82718,
+   "def": 38177,
+   "spd": 56,
+   "res": 28,
+   "dao_luc": 15907
+  },
+  {
+   "id": "enemy_24_0",
+   "name": "Hỏa Linh Sơ",
+   "tier": 24,
+   "element": "hoa",
+   "hp": 993900,
+   "atk": 117460,
+   "def": 54212,
+   "spd": 58,
+   "res": 29,
+   "dao_luc": 22588
+  },
+  {
+   "id": "enemy_24_1",
+   "name": "Hư Không Trùng Sơ",
+   "tier": 24,
+   "element": "tho",
+   "hp": 993900,
+   "atk": 117460,
+   "def": 54212,
+   "spd": 58,
+   "res": 29,
+   "dao_luc": 22588
+  },
+  {
+   "id": "enemy_25_0",
+   "name": "Băng Yêu Cường",
+   "tier": 25,
+   "element": "phong",
+   "hp": 1411338,
+   "atk": 166794,
+   "def": 76982,
+   "spd": 60,
+   "res": 30,
+   "dao_luc": 32075
+  },
+  {
+   "id": "enemy_25_1",
+   "name": "Yêu Lang Cường",
+   "tier": 25,
+   "element": "loi",
+   "hp": 1411338,
+   "atk": 166794,
+   "def": 76982,
+   "spd": 60,
+   "res": 30,
+   "dao_luc": 32075
+  },
+  {
+   "id": "enemy_26_0",
+   "name": "Lôi Thú Tinh Anh",
+   "tier": 26,
+   "element": "bang",
+   "hp": 2004101,
+   "atk": 236848,
+   "def": 109314,
+   "spd": 62,
+   "res": 31,
+   "dao_luc": 45547
+  },
+  {
+   "id": "enemy_26_1",
+   "name": "Độc Xà Tinh Anh",
+   "tier": 26,
+   "element": "quang",
+   "hp": 2004101,
+   "atk": 236848,
+   "def": 109314,
+   "spd": 62,
+   "res": 31,
+   "dao_luc": 45547
+  },
+  {
+   "id": "enemy_27_0",
+   "name": "Tà Tu Thống Lĩnh",
+   "tier": 27,
+   "element": "am",
+   "hp": 2845823,
+   "atk": 336324,
+   "def": 155226,
+   "spd": 64,
+   "res": 32,
+   "dao_luc": 64677
+  },
+  {
+   "id": "enemy_27_1",
+   "name": "Thạch Ma Thống Lĩnh",
+   "tier": 27,
+   "element": "khong_gian",
+   "hp": 2845823,
+   "atk": 336324,
+   "def": 155226,
+   "spd": 64,
+   "res": 32,
+   "dao_luc": 64677
+  },
+  {
+   "id": "enemy_28_0",
+   "name": "Khôi Lỗi Cổ Sơ",
+   "tier": 28,
+   "element": "thoi_gian",
+   "hp": 4041069,
+   "atk": 477580,
+   "def": 220421,
+   "spd": 66,
+   "res": 33,
+   "dao_luc": 91842
+  },
+  {
+   "id": "enemy_28_1",
+   "name": "Âm Hồn Sơ",
+   "tier": 28,
+   "element": "sinh_menh",
+   "hp": 4041069,
+   "atk": 477580,
+   "def": 220421,
+   "spd": 66,
+   "res": 33,
+   "dao_luc": 91842
+  },
+  {
+   "id": "enemy_29_0",
+   "name": "Hư Không Trùng Cường",
+   "tier": 29,
+   "element": "hu_vo",
+   "hp": 5738318,
+   "atk": 678164,
+   "def": 312999,
+   "spd": 68,
+   "res": 34,
+   "dao_luc": 130416
+  },
+  {
+   "id": "enemy_29_1",
+   "name": "Hỏa Linh Cường",
+   "tier": 29,
+   "element": "hon_don",
+   "hp": 5738318,
+   "atk": 678164,
+   "def": 312999,
+   "spd": 68,
+   "res": 34,
+   "dao_luc": 130416
+  },
+  {
+   "id": "enemy_30_0",
+   "name": "Yêu Lang Tinh Anh",
+   "tier": 30,
+   "element": "kim",
+   "hp": 8148412,
+   "atk": 962994,
+   "def": 444458,
+   "spd": 70,
+   "res": 35,
+   "dao_luc": 185191
+  },
+  {
+   "id": "enemy_30_1",
+   "name": "Băng Yêu Tinh Anh",
+   "tier": 30,
+   "element": "moc",
+   "hp": 8148412,
+   "atk": 962994,
+   "def": 444458,
+   "spd": 70,
+   "res": 35,
+   "dao_luc": 185191
+  },
+  {
+   "id": "enemy_31_0",
+   "name": "Độc Xà Thống Lĩnh",
+   "tier": 31,
+   "element": "thuy",
+   "hp": 11570745,
+   "atk": 1367451,
+   "def": 631131,
+   "spd": 72,
+   "res": 36,
+   "dao_luc": 262971
+  },
+  {
+   "id": "enemy_31_1",
+   "name": "Lôi Thú Thống Lĩnh",
+   "tier": 31,
+   "element": "hoa",
+   "hp": 11570745,
+   "atk": 1367451,
+   "def": 631131,
+   "spd": 72,
+   "res": 36,
+   "dao_luc": 262971
+  },
+  {
+   "id": "enemy_32_0",
+   "name": "Thạch Ma Sơ",
+   "tier": 32,
+   "element": "tho",
+   "hp": 16430459,
+   "atk": 1941781,
+   "def": 896206,
+   "spd": 74,
+   "res": 37,
+   "dao_luc": 373419
+  },
+  {
+   "id": "enemy_32_1",
+   "name": "Tà Tu Sơ",
+   "tier": 32,
+   "element": "phong",
+   "hp": 16430459,
+   "atk": 1941781,
+   "def": 896206,
+   "spd": 74,
+   "res": 37,
+   "dao_luc": 373419
+  },
+  {
+   "id": "enemy_33_0",
+   "name": "Âm Hồn Cường",
+   "tier": 33,
+   "element": "loi",
+   "hp": 23331252,
+   "atk": 2757329,
+   "def": 1272613,
+   "spd": 76,
+   "res": 38,
+   "dao_luc": 530255
+  },
+  {
+   "id": "enemy_33_1",
+   "name": "Khôi Lỗi Cổ Cường",
+   "tier": 33,
+   "element": "bang",
+   "hp": 23331252,
+   "atk": 2757329,
+   "def": 1272613,
+   "spd": 76,
+   "res": 38,
+   "dao_luc": 530255
+  },
+  {
+   "id": "enemy_34_0",
+   "name": "Hỏa Linh Tinh Anh",
+   "tier": 34,
+   "element": "quang",
+   "hp": 33130377,
+   "atk": 3915408,
+   "def": 1807111,
+   "spd": 78,
+   "res": 39,
+   "dao_luc": 752963
+  },
+  {
+   "id": "enemy_34_1",
+   "name": "Hư Không Trùng Tinh Anh",
+   "tier": 34,
+   "element": "am",
+   "hp": 33130377,
+   "atk": 3915408,
+   "def": 1807111,
+   "spd": 78,
+   "res": 39,
+   "dao_luc": 752963
+  },
+  {
+   "id": "enemy_35_0",
+   "name": "Băng Yêu Thống Lĩnh",
+   "tier": 35,
+   "element": "khong_gian",
+   "hp": 47045136,
+   "atk": 5559879,
+   "def": 2566098,
+   "spd": 80,
+   "res": 40,
+   "dao_luc": 1069207
+  },
+  {
+   "id": "enemy_35_1",
+   "name": "Yêu Lang Thống Lĩnh",
+   "tier": 35,
+   "element": "thoi_gian",
+   "hp": 47045136,
+   "atk": 5559879,
+   "def": 2566098,
+   "spd": 80,
+   "res": 40,
+   "dao_luc": 1069207
+  },
+  {
+   "id": "enemy_36_0",
+   "name": "Lôi Thú Sơ",
+   "tier": 36,
+   "element": "sinh_menh",
+   "hp": 66804094,
+   "atk": 7895029,
+   "def": 3643859,
+   "spd": 82,
+   "res": 41,
+   "dao_luc": 1518274
+  },
+  {
+   "id": "enemy_36_1",
+   "name": "Độc Xà Sơ",
+   "tier": 36,
+   "element": "hu_vo",
+   "hp": 66804094,
+   "atk": 7895029,
+   "def": 3643859,
+   "spd": 82,
+   "res": 41,
+   "dao_luc": 1518274
+  },
+  {
+   "id": "enemy_37_0",
+   "name": "Tà Tu Cường",
+   "tier": 37,
+   "element": "hon_don",
+   "hp": 94861813,
+   "atk": 11210941,
+   "def": 5174280,
+   "spd": 84,
+   "res": 42,
+   "dao_luc": 2155950
+  },
+  {
+   "id": "enemy_37_1",
+   "name": "Thạch Ma Cường",
+   "tier": 37,
+   "element": "kim",
+   "hp": 94861813,
+   "atk": 11210941,
+   "def": 5174280,
+   "spd": 84,
+   "res": 42,
+   "dao_luc": 2155950
+  },
+  {
+   "id": "enemy_38_0",
+   "name": "Khôi Lỗi Cổ Tinh Anh",
+   "tier": 38,
+   "element": "moc",
+   "hp": 134703775,
+   "atk": 15919537,
+   "def": 7347478,
+   "spd": 86,
+   "res": 43,
+   "dao_luc": 3061449
+  },
+  {
+   "id": "enemy_38_1",
+   "name": "Âm Hồn Tinh Anh",
+   "tier": 38,
+   "element": "thuy",
+   "hp": 134703775,
+   "atk": 15919537,
+   "def": 7347478,
+   "spd": 86,
+   "res": 43,
+   "dao_luc": 3061449
+  },
+  {
+   "id": "enemy_39_0",
+   "name": "Hư Không Trùng Thống Lĩnh",
+   "tier": 39,
+   "element": "hoa",
+   "hp": 191279360,
+   "atk": 22605742,
+   "def": 10433419,
+   "spd": 88,
+   "res": 44,
+   "dao_luc": 4347258
+  },
+  {
+   "id": "enemy_39_1",
+   "name": "Hỏa Linh Thống Lĩnh",
+   "tier": 39,
+   "element": "tho",
+   "hp": 191279360,
+   "atk": 22605742,
+   "def": 10433419,
+   "spd": 88,
+   "res": 44,
+   "dao_luc": 4347258
+  }
+ ],
+ "guardians": [
+  {
+   "id": "guardian_00",
+   "name": "Hộ Cảnh Linh · Khai Mệnh Cảnh",
+   "tier": 0,
+   "element": "kim",
+   "phases": 1,
+   "hp": 275,
+   "atk": 32,
+   "def": 15,
+   "spd": 10,
+   "res": 5,
+   "dao_luc": 6
+  },
+  {
+   "id": "guardian_01",
+   "name": "Hộ Cảnh Linh · Tụ Linh Hải",
+   "tier": 1,
+   "element": "moc",
+   "phases": 1,
+   "hp": 390,
+   "atk": 46,
+   "def": 21,
+   "spd": 12,
+   "res": 6,
+   "dao_luc": 8
+  },
+  {
+   "id": "guardian_02",
+   "name": "Hộ Cảnh Linh · Huyền Mạch Cảnh",
+   "tier": 2,
+   "element": "thuy",
+   "phases": 1,
+   "hp": 554,
+   "atk": 65,
+   "def": 30,
+   "spd": 14,
+   "res": 7,
+   "dao_luc": 12
+  },
+  {
+   "id": "guardian_03",
+   "name": "Hộ Cảnh Linh · Chú Đạo Thai",
+   "tier": 3,
+   "element": "hoa",
+   "phases": 1,
+   "hp": 787,
+   "atk": 93,
+   "def": 42,
+   "spd": 16,
+   "res": 8,
+   "dao_luc": 17
+  },
+  {
+   "id": "guardian_04",
+   "name": "Hộ Cảnh Linh · Linh Tướng Cảnh",
+   "tier": 4,
+   "element": "tho",
+   "phases": 1,
+   "hp": 1118,
+   "atk": 132,
+   "def": 60,
+   "spd": 18,
+   "res": 9,
+   "dao_luc": 25
+  },
+  {
+   "id": "guardian_05",
+   "name": "Hộ Cảnh Linh · Vạn Tượng Cảnh",
+   "tier": 5,
+   "element": "phong",
+   "phases": 1,
+   "hp": 1587,
+   "atk": 187,
+   "def": 86,
+   "spd": 20,
+   "res": 10,
+   "dao_luc": 36
+  },
+  {
+   "id": "guardian_06",
+   "name": "Hộ Cảnh Linh · Chiếu Thần Cảnh",
+   "tier": 6,
+   "element": "loi",
+   "phases": 1,
+   "hp": 2254,
+   "atk": 266,
+   "def": 122,
+   "spd": 22,
+   "res": 11,
+   "dao_luc": 51
+  },
+  {
+   "id": "guardian_07",
+   "name": "Hộ Cảnh Linh · Vô Cấu Cảnh",
+   "tier": 7,
+   "element": "bang",
+   "phases": 1,
+   "hp": 3201,
+   "atk": 378,
+   "def": 174,
+   "spd": 24,
+   "res": 12,
+   "dao_luc": 72
+  },
+  {
+   "id": "guardian_08",
+   "name": "Hộ Cảnh Linh · Hư Mệnh Cảnh",
+   "tier": 8,
+   "element": "quang",
+   "phases": 1,
+   "hp": 4546,
+   "atk": 537,
+   "def": 247,
+   "spd": 26,
+   "res": 13,
+   "dao_luc": 103
+  },
+  {
+   "id": "guardian_09",
+   "name": "Hộ Cảnh Linh · Thiên Tâm Cảnh",
+   "tier": 9,
+   "element": "am",
+   "phases": 1,
+   "hp": 6455,
+   "atk": 762,
+   "def": 352,
+   "spd": 28,
+   "res": 14,
+   "dao_luc": 146
+  },
+  {
+   "id": "guardian_10",
+   "name": "Hộ Cảnh Linh · Hóa Giới Cảnh",
+   "tier": 10,
+   "element": "khong_gian",
+   "phases": 1,
+   "hp": 9166,
+   "atk": 1083,
+   "def": 500,
+   "spd": 30,
+   "res": 15,
+   "dao_luc": 208
+  },
+  {
+   "id": "guardian_11",
+   "name": "Hộ Cảnh Linh · Bất Hủ Linh Cảnh",
+   "tier": 11,
+   "element": "thoi_gian",
+   "phases": 1,
+   "hp": 13016,
+   "atk": 1538,
+   "def": 710,
+   "spd": 32,
+   "res": 16,
+   "dao_luc": 295
+  },
+  {
+   "id": "guardian_12",
+   "name": "Hộ Cảnh Linh · Kiến Đạo Cảnh",
+   "tier": 12,
+   "element": "sinh_menh",
+   "phases": 2,
+   "hp": 18483,
+   "atk": 2184,
+   "def": 1008,
+   "spd": 34,
+   "res": 17,
+   "dao_luc": 420
+  },
+  {
+   "id": "guardian_13",
+   "name": "Hộ Cảnh Linh · Khắc Luật Cảnh",
+   "tier": 13,
+   "element": "hu_vo",
+   "phases": 2,
+   "hp": 26247,
+   "atk": 3101,
+   "def": 1431,
+   "spd": 36,
+   "res": 18,
+   "dao_luc": 596
+  },
+  {
+   "id": "guardian_14",
+   "name": "Hộ Cảnh Linh · Ngự Tắc Cảnh",
+   "tier": 14,
+   "element": "hon_don",
+   "phases": 2,
+   "hp": 37270,
+   "atk": 4404,
+   "def": 2032,
+   "spd": 38,
+   "res": 19,
+   "dao_luc": 847
+  },
+  {
+   "id": "guardian_15",
+   "name": "Hộ Cảnh Linh · Đạo Vực Cảnh",
+   "tier": 15,
+   "element": "kim",
+   "phases": 2,
+   "hp": 52924,
+   "atk": 6254,
+   "def": 2886,
+   "spd": 40,
+   "res": 20,
+   "dao_luc": 1202
+  },
+  {
+   "id": "guardian_16",
+   "name": "Hộ Cảnh Linh · Vạn Pháp Quy Nhất",
+   "tier": 16,
+   "element": "moc",
+   "phases": 2,
+   "hp": 75152,
+   "atk": 8881,
+   "def": 4099,
+   "spd": 42,
+   "res": 21,
+   "dao_luc": 1708
+  },
+  {
+   "id": "guardian_17",
+   "name": "Hộ Cảnh Linh · Vô Tướng Đạo Chủ",
+   "tier": 17,
+   "element": "thuy",
+   "phases": 2,
+   "hp": 106717,
+   "atk": 12612,
+   "def": 5820,
+   "spd": 44,
+   "res": 22,
+   "dao_luc": 2425
+  },
+  {
+   "id": "guardian_18",
+   "name": "Hộ Cảnh Linh · Khai Thiên Cảnh",
+   "tier": 18,
+   "element": "hoa",
+   "phases": 2,
+   "hp": 151538,
+   "atk": 17909,
+   "def": 8265,
+   "spd": 46,
+   "res": 23,
+   "dao_luc": 3444
+  },
+  {
+   "id": "guardian_19",
+   "name": "Hộ Cảnh Linh · Diễn Giới Cảnh",
+   "tier": 19,
+   "element": "tho",
+   "phases": 2,
+   "hp": 215184,
+   "atk": 25430,
+   "def": 11737,
+   "spd": 48,
+   "res": 24,
+   "dao_luc": 4890
+  },
+  {
+   "id": "guardian_20",
+   "name": "Hộ Cảnh Linh · Chưởng Mệnh Cảnh",
+   "tier": 20,
+   "element": "phong",
+   "phases": 2,
+   "hp": 305562,
+   "atk": 36111,
+   "def": 16667,
+   "spd": 50,
+   "res": 25,
+   "dao_luc": 6944
+  },
+  {
+   "id": "guardian_21",
+   "name": "Hộ Cảnh Linh · Vạn Giới Chi Chủ",
+   "tier": 21,
+   "element": "loi",
+   "phases": 2,
+   "hp": 433898,
+   "atk": 51278,
+   "def": 23667,
+   "spd": 52,
+   "res": 26,
+   "dao_luc": 9861
+  },
+  {
+   "id": "guardian_22",
+   "name": "Hộ Cảnh Linh · Kỷ Nguyên Cảnh",
+   "tier": 22,
+   "element": "bang",
+   "phases": 2,
+   "hp": 616135,
+   "atk": 72816,
+   "def": 33607,
+   "spd": 54,
+   "res": 27,
+   "dao_luc": 14003
+  },
+  {
+   "id": "guardian_23",
+   "name": "Hộ Cảnh Linh · Thái Sơ Đạo Tổ",
+   "tier": 23,
+   "element": "quang",
+   "phases": 2,
+   "hp": 874912,
+   "atk": 103398,
+   "def": 47722,
+   "spd": 56,
+   "res": 28,
+   "dao_luc": 19884
+  },
+  {
+   "id": "guardian_24",
+   "name": "Hộ Cảnh Linh · Ly Nhân Quả",
+   "tier": 24,
+   "element": "am",
+   "phases": 3,
+   "hp": 1242375,
+   "atk": 146826,
+   "def": 67765,
+   "spd": 58,
+   "res": 29,
+   "dao_luc": 28235
+  },
+  {
+   "id": "guardian_25",
+   "name": "Hộ Cảnh Linh · Tuyệt Thời Không",
+   "tier": 25,
+   "element": "khong_gian",
+   "phases": 3,
+   "hp": 1764173,
+   "atk": 208493,
+   "def": 96227,
+   "spd": 60,
+   "res": 30,
+   "dao_luc": 40094
+  },
+  {
+   "id": "guardian_26",
+   "name": "Hộ Cảnh Linh · Vô Danh Cảnh",
+   "tier": 26,
+   "element": "thoi_gian",
+   "phases": 3,
+   "hp": 2505126,
+   "atk": 296060,
+   "def": 136643,
+   "spd": 62,
+   "res": 31,
+   "dao_luc": 56934
+  },
+  {
+   "id": "guardian_27",
+   "name": "Hộ Cảnh Linh · Bỉ Ngạn Cảnh",
+   "tier": 27,
+   "element": "sinh_menh",
+   "phases": 3,
+   "hp": 3557279,
+   "atk": 420405,
+   "def": 194033,
+   "spd": 64,
+   "res": 32,
+   "dao_luc": 80847
+  },
+  {
+   "id": "guardian_28",
+   "name": "Hộ Cảnh Linh · Siêu Kỷ Nguyên",
+   "tier": 28,
+   "element": "hu_vo",
+   "phases": 3,
+   "hp": 5051336,
+   "atk": 596976,
+   "def": 275527,
+   "spd": 66,
+   "res": 33,
+   "dao_luc": 114803
+  },
+  {
+   "id": "guardian_29",
+   "name": "Hộ Cảnh Linh · Bất Khả Định Cảnh",
+   "tier": 29,
+   "element": "hon_don",
+   "phases": 3,
+   "hp": 7172898,
+   "atk": 847706,
+   "def": 391249,
+   "spd": 68,
+   "res": 34,
+   "dao_luc": 163020
+  },
+  {
+   "id": "guardian_30",
+   "name": "Hộ Cảnh Linh · Ngoại Đạo Cảnh",
+   "tier": 30,
+   "element": "kim",
+   "phases": 3,
+   "hp": 10185515,
+   "atk": 1203742,
+   "def": 555573,
+   "spd": 70,
+   "res": 35,
+   "dao_luc": 231488
+  },
+  {
+   "id": "guardian_31",
+   "name": "Hộ Cảnh Linh · Vô Chung Cảnh",
+   "tier": 31,
+   "element": "moc",
+   "phases": 3,
+   "hp": 14463432,
+   "atk": 1709314,
+   "def": 788914,
+   "spd": 72,
+   "res": 36,
+   "dao_luc": 328714
+  },
+  {
+   "id": "guardian_32",
+   "name": "Hộ Cảnh Linh · Nguyên Sơ Chi Ngoại",
+   "tier": 32,
+   "element": "thuy",
+   "phases": 3,
+   "hp": 20538073,
+   "atk": 2427226,
+   "def": 1120258,
+   "spd": 74,
+   "res": 37,
+   "dao_luc": 466774
+  },
+  {
+   "id": "guardian_33",
+   "name": "Hộ Cảnh Linh · Vạn Hữu Quy Tịch",
+   "tier": 33,
+   "element": "hoa",
+   "phases": 3,
+   "hp": 29164065,
+   "atk": 3446662,
+   "def": 1590767,
+   "spd": 76,
+   "res": 38,
+   "dao_luc": 662819
+  },
+  {
+   "id": "guardian_34",
+   "name": "Hộ Cảnh Linh · Đạo Bất Khả Danh",
+   "tier": 34,
+   "element": "tho",
+   "phases": 3,
+   "hp": 41412972,
+   "atk": 4894260,
+   "def": 2258889,
+   "spd": 78,
+   "res": 39,
+   "dao_luc": 941203
+  },
+  {
+   "id": "guardian_35",
+   "name": "Hộ Cảnh Linh · Nhất Niệm Vĩnh Hằng",
+   "tier": 35,
+   "element": "phong",
+   "phases": 3,
+   "hp": 58806420,
+   "atk": 6949849,
+   "def": 3207622,
+   "spd": 80,
+   "res": 40,
+   "dao_luc": 1336509
+  }
+ ],
+ "bosses": [
+  {
+   "id": "boss_00",
+   "name": "Hắc Phong Yêu Vương",
+   "tier": 2,
+   "element": "kim",
+   "banner": "banners/boss_00.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 0,
+   "region_layer": 0,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 0,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 2,
+     "chance": 60
+    }
+   ],
+   "hp": 1330,
+   "atk": 157,
+   "def": 72,
+   "spd": 14,
+   "res": 7,
+   "dao_luc": 30
+  },
+  {
+   "id": "boss_01",
+   "name": "Huyết Sa Ma Tôn",
+   "tier": 5,
+   "element": "tho",
+   "banner": "banners/boss_01.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 3,
+   "region_layer": 0,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 1,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 5,
+     "chance": 60
+    }
+   ],
+   "hp": 3810,
+   "atk": 450,
+   "def": 207,
+   "spd": 20,
+   "res": 10,
+   "dao_luc": 86
+  },
+  {
+   "id": "boss_02",
+   "name": "Cửu U Minh Xà",
+   "tier": 8,
+   "element": "quang",
+   "banner": "banners/boss_02.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 6,
+   "region_layer": 1,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 2,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 8,
+     "chance": 60
+    }
+   ],
+   "hp": 10910,
+   "atk": 1289,
+   "def": 595,
+   "spd": 26,
+   "res": 13,
+   "dao_luc": 247
+  },
+  {
+   "id": "boss_03",
+   "name": "Vạn Kiếm Tàn Hồn",
+   "tier": 11,
+   "element": "sinh_menh",
+   "banner": "banners/boss_03.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 9,
+   "region_layer": 1,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 3,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 11,
+     "chance": 60
+    }
+   ],
+   "hp": 31240,
+   "atk": 3692,
+   "def": 1704,
+   "spd": 32,
+   "res": 16,
+   "dao_luc": 710
+  },
+  {
+   "id": "boss_04",
+   "name": "Luật Pháp Cự Nhân",
+   "tier": 14,
+   "element": "moc",
+   "banner": "banners/boss_04.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 12,
+   "region_layer": 2,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 4,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 14,
+     "chance": 60
+    }
+   ],
+   "hp": 89450,
+   "atk": 10571,
+   "def": 4879,
+   "spd": 38,
+   "res": 19,
+   "dao_luc": 2032
+  },
+  {
+   "id": "boss_05",
+   "name": "Hỗn Độn Cổ Thú",
+   "tier": 17,
+   "element": "phong",
+   "banner": "banners/boss_05.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 15,
+   "region_layer": 2,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 5,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 17,
+     "chance": 60
+    }
+   ],
+   "hp": 256121,
+   "atk": 30268,
+   "def": 13970,
+   "spd": 44,
+   "res": 22,
+   "dao_luc": 5820
+  },
+  {
+   "id": "boss_06",
+   "name": "Tinh Hà Thôn Phệ Giả",
+   "tier": 20,
+   "element": "am",
+   "banner": "banners/boss_06.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 18,
+   "region_layer": 3,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 6,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 20,
+     "chance": 60
+    }
+   ],
+   "hp": 733349,
+   "atk": 86668,
+   "def": 40000,
+   "spd": 50,
+   "res": 25,
+   "dao_luc": 16667
+  },
+  {
+   "id": "boss_07",
+   "name": "Kỷ Nguyên Tàn Ảnh",
+   "tier": 23,
+   "element": "hu_vo",
+   "banner": "banners/boss_07.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 21,
+   "region_layer": 3,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 7,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 23,
+     "chance": 60
+    }
+   ],
+   "hp": 2099789,
+   "atk": 248156,
+   "def": 114533,
+   "spd": 56,
+   "res": 28,
+   "dao_luc": 47722
+  },
+  {
+   "id": "boss_08",
+   "name": "Bỉ Ngạn Hoa Yêu",
+   "tier": 26,
+   "element": "thuy",
+   "banner": "banners/boss_08.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 24,
+   "region_layer": 4,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 8,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 26,
+     "chance": 60
+    }
+   ],
+   "hp": 6012303,
+   "atk": 710544,
+   "def": 327943,
+   "spd": 62,
+   "res": 31,
+   "dao_luc": 136643
+  },
+  {
+   "id": "boss_09",
+   "name": "Vô Danh Chi Ảnh",
+   "tier": 29,
+   "element": "loi",
+   "banner": "banners/boss_09.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 27,
+   "region_layer": 4,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 9,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 29,
+     "chance": 60
+    }
+   ],
+   "hp": 17214956,
+   "atk": 2034494,
+   "def": 938997,
+   "spd": 68,
+   "res": 34,
+   "dao_luc": 391249
+  },
+  {
+   "id": "boss_10",
+   "name": "Quy Tịch Ma Thần",
+   "tier": 32,
+   "element": "khong_gian",
+   "banner": "banners/boss_10.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 30,
+   "region_layer": 5,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 10,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 32,
+     "chance": 60
+    }
+   ],
+   "hp": 49291377,
+   "atk": 5825344,
+   "def": 2688620,
+   "spd": 74,
+   "res": 37,
+   "dao_luc": 1120258
+  },
+  {
+   "id": "boss_11",
+   "name": "Nhất Niệm Thiên Ma",
+   "tier": 35,
+   "element": "hon_don",
+   "banner": "banners/boss_11.png",
+   "phases": [
+    {
+     "hp_pct": 100,
+     "name": "Giai đoạn I",
+     "atk_mult": 1.0
+    },
+    {
+     "hp_pct": 60,
+     "name": "Giai đoạn II · Cuồng bạo",
+     "atk_mult": 1.35,
+     "status": "burn"
+    },
+    {
+     "hp_pct": 25,
+     "name": "Giai đoạn III · Pháp tướng",
+     "atk_mult": 1.7,
+     "status": "stun"
+    }
+   ],
+   "realm_req": 33,
+   "region_layer": 5,
+   "drops": [
+    {
+     "pool": "artifacts",
+     "grade": 11,
+     "chance": 35
+    },
+    {
+     "pool": "realm_mats",
+     "idx": 35,
+     "chance": 60
+    }
+   ],
+   "hp": 141135409,
+   "atk": 16679639,
+   "def": 7698295,
+   "spd": 80,
+   "res": 40,
+   "dao_luc": 3207622
+  }
+ ],
+ "dungeons": [
+  {
+   "id": "pb_thanh_van_tran",
+   "name": "Phó Bản Thanh Vân Trấn",
+   "region": "thanh_van_tran",
+   "realm_req": 1,
+   "waves": 3,
+   "enemy_tier": 2,
+   "max_party": 4,
+   "boss": "boss_00"
+  },
+  {
+   "id": "pb_thanh_thach_coc",
+   "name": "Phó Bản Thanh Thạch Cốc",
+   "region": "thanh_thach_coc",
+   "realm_req": 1,
+   "waves": 3,
+   "enemy_tier": 3,
+   "max_party": 4,
+   "boss": "boss_01"
+  },
+  {
+   "id": "pb_luu_sa_than",
+   "name": "Phó Bản Lưu Sa Than",
+   "region": "luu_sa_than",
+   "realm_req": 3,
+   "waves": 3,
+   "enemy_tier": 4,
+   "max_party": 4,
+   "boss": "boss_00"
+  },
+  {
+   "id": "pb_doan_kiem_nhai",
+   "name": "Phó Bản Đoạn Kiếm Nhai",
+   "region": "doan_kiem_nhai",
+   "realm_req": 5,
+   "waves": 3,
+   "enemy_tier": 2,
+   "max_party": 4,
+   "boss": "boss_01"
+  },
+  {
+   "id": "pb_hoang_co_thao_nguyen",
+   "name": "Phó Bản Hoang Cổ Thảo Nguyên",
+   "region": "hoang_co_thao_nguyen",
+   "realm_req": 7,
+   "waves": 3,
+   "enemy_tier": 9,
+   "max_party": 4,
+   "boss": "boss_02"
+  },
+  {
+   "id": "pb_loi_minh_son_mach",
+   "name": "Phó Bản Lôi Minh Sơn Mạch",
+   "region": "loi_minh_son_mach",
+   "realm_req": 7,
+   "waves": 3,
+   "enemy_tier": 10,
+   "max_party": 4,
+   "boss": "boss_03"
+  },
+  {
+   "id": "pb_hoa_diem_son",
+   "name": "Phó Bản Hỏa Diệm Sơn",
+   "region": "hoa_diem_son",
+   "realm_req": 9,
+   "waves": 3,
+   "enemy_tier": 8,
+   "max_party": 4,
+   "boss": "boss_02"
+  },
+  {
+   "id": "pb_tu_vong_coc",
+   "name": "Phó Bản Tử Vong Cốc",
+   "region": "tu_vong_coc",
+   "realm_req": 11,
+   "waves": 3,
+   "enemy_tier": 9,
+   "max_party": 4,
+   "boss": "boss_03"
+  },
+  {
+   "id": "pb_huyen_thien_dai",
+   "name": "Phó Bản Huyền Thiên Đài",
+   "region": "huyen_thien_dai",
+   "realm_req": 13,
+   "waves": 3,
+   "enemy_tier": 16,
+   "max_party": 4,
+   "boss": "boss_04"
+  },
+  {
+   "id": "pb_cuu_u_uyen",
+   "name": "Phó Bản Cửu U Uyên",
+   "region": "cuu_u_uyen",
+   "realm_req": 13,
+   "waves": 3,
+   "enemy_tier": 14,
+   "max_party": 4,
+   "boss": "boss_05"
+  },
+  {
+   "id": "pb_van_kiem_trung",
+   "name": "Phó Bản Vạn Kiếm Trủng",
+   "region": "van_kiem_trung",
+   "realm_req": 15,
+   "waves": 3,
+   "enemy_tier": 15,
+   "max_party": 4,
+   "boss": "boss_04"
+  },
+  {
+   "id": "pb_huyen_bang_quat",
+   "name": "Phó Bản Huyền Băng Quật",
+   "region": "huyen_bang_quat",
+   "realm_req": 17,
+   "waves": 3,
+   "enemy_tier": 16,
+   "max_party": 4,
+   "boss": "boss_05"
+  },
+  {
+   "id": "pb_van_dao_bi_lam",
+   "name": "Phó Bản Vạn Đạo Bi Lâm",
+   "region": "van_dao_bi_lam",
+   "realm_req": 19,
+   "waves": 3,
+   "enemy_tier": 20,
+   "max_party": 4,
+   "boss": "boss_06"
+  },
+  {
+   "id": "pb_hu_khong_hanh_lang",
+   "name": "Phó Bản Hư Không Hành Lang",
+   "region": "hu_khong_hanh_lang",
+   "realm_req": 19,
+   "waves": 3,
+   "enemy_tier": 21,
+   "max_party": 4,
+   "boss": "boss_07"
+  },
+  {
+   "id": "pb_van_menh_chi_mon",
+   "name": "Phó Bản Vận Mệnh Chi Môn",
+   "region": "van_menh_chi_mon",
+   "realm_req": 21,
+   "waves": 3,
+   "enemy_tier": 22,
+   "max_party": 4,
+   "boss": "boss_06"
+  },
+  {
+   "id": "pb_am_duong_dao",
+   "name": "Phó Bản Âm Dương Đảo",
+   "region": "am_duong_dao",
+   "realm_req": 23,
+   "waves": 3,
+   "enemy_tier": 20,
+   "max_party": 4,
+   "boss": "boss_07"
+  },
+  {
+   "id": "pb_thai_so_bo_bien",
+   "name": "Phó Bản Thái Sơ Bờ Biển",
+   "region": "thai_so_bo_bien",
+   "realm_req": 25,
+   "waves": 3,
+   "enemy_tier": 27,
+   "max_party": 4,
+   "boss": "boss_08"
+  },
+  {
+   "id": "pb_ky_nguyen_phe_tich",
+   "name": "Phó Bản Kỷ Nguyên Phế Tích",
+   "region": "ky_nguyen_phe_tich",
+   "realm_req": 25,
+   "waves": 3,
+   "enemy_tier": 28,
+   "max_party": 4,
+   "boss": "boss_09"
+  },
+  {
+   "id": "pb_tinh_ha_nguon",
+   "name": "Phó Bản Tinh Hà Nguồn",
+   "region": "tinh_ha_nguon",
+   "realm_req": 27,
+   "waves": 3,
+   "enemy_tier": 26,
+   "max_party": 4,
+   "boss": "boss_08"
+  },
+  {
+   "id": "pb_thai_so_than_thu",
+   "name": "Phó Bản Thái Sơ Thần Thụ",
+   "region": "thai_so_than_thu",
+   "realm_req": 29,
+   "waves": 3,
+   "enemy_tier": 27,
+   "max_party": 4,
+   "boss": "boss_09"
+  },
+  {
+   "id": "pb_bi_ngan_hoa_dien",
+   "name": "Phó Bản Bỉ Ngạn Hoa Điền",
+   "region": "bi_ngan_hoa_dien",
+   "realm_req": 31,
+   "waves": 3,
+   "enemy_tier": 34,
+   "max_party": 4,
+   "boss": "boss_10"
+  },
+  {
+   "id": "pb_nhan_qua_tan_dau",
+   "name": "Phó Bản Nhân Quả Tận Đầu",
+   "region": "nhan_qua_tan_dau",
+   "realm_req": 31,
+   "waves": 3,
+   "enemy_tier": 32,
+   "max_party": 4,
+   "boss": "boss_11"
+  },
+  {
+   "id": "pb_nhat_niem_dai",
+   "name": "Phó Bản Nhất Niệm Đài",
+   "region": "nhat_niem_dai",
+   "realm_req": 33,
+   "waves": 3,
+   "enemy_tier": 33,
+   "max_party": 4,
+   "boss": "boss_10"
+  },
+  {
+   "id": "pb_ngoai_dao_thien_mon",
+   "name": "Phó Bản Ngoại Đạo Thiên Môn",
+   "region": "ngoai_dao_thien_mon",
+   "realm_req": 35,
+   "waves": 3,
+   "enemy_tier": 34,
+   "max_party": 4,
+   "boss": "boss_11"
+  }
+ ]
+}

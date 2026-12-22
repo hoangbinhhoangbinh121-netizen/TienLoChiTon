@@ -1,0 +1,44 @@
+[
+ {
+  "id": "linh_thach",
+  "name": "Linh Thạch",
+  "emoji": "currency.spirit_stone",
+  "tradeable": true
+ },
+ {
+  "id": "linh_tinh",
+  "name": "Linh Tinh",
+  "emoji": "currency.spirit_crystal",
+  "tradeable": true
+ },
+ {
+  "id": "dao_tinh",
+  "name": "Đạo Tinh",
+  "emoji": "currency.dao_crystal",
+  "tradeable": false
+ },
+ {
+  "id": "thien_co",
+  "name": "Thiên Cơ Điểm",
+  "emoji": "currency.heaven_point",
+  "tradeable": false
+ },
+ {
+  "id": "cong_hien",
+  "name": "Cống Hiến",
+  "emoji": "currency.contribution",
+  "tradeable": false
+ },
+ {
+  "id": "danh_vong",
+  "name": "Danh Vọng",
+  "emoji": "currency.reputation",
+  "tradeable": false
+ },
+ {
+  "id": "ky_nguyen_an",
+  "name": "Kỷ Nguyên Ấn",
+  "emoji": "currency.era_seal",
+  "tradeable": false
+ }
+]

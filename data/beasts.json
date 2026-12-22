@@ -1,0 +1,1979 @@
+[
+ {
+  "id": "au_phong_ho",
+  "name": "Ấu Phong Hồ",
+  "element": "phong",
+  "tier": 0,
+  "line": "ho_phong",
+  "stage": 0,
+  "evolve_to": "phong_ho",
+  "evolve_level": 20,
+  "habitat": [
+   "hac_phong_son",
+   "tan_nguyet_thanh"
+  ],
+  "base_stats": {
+   "atk": 8,
+   "def": 6,
+   "hp": 60,
+   "spd": 5
+  },
+  "skill": "Phong Hồ Kích",
+  "bloodline": "Phong Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 45,
+  "emoji": "beast.au_phong_ho"
+ },
+ {
+  "id": "phong_ho",
+  "name": "Phong Hồ",
+  "element": "phong",
+  "tier": 2,
+  "line": "ho_phong",
+  "stage": 1,
+  "evolve_to": "phong_ho_vuong",
+  "evolve_level": 50,
+  "habitat": [
+   "hac_phong_son",
+   "tan_nguyet_thanh"
+  ],
+  "base_stats": {
+   "atk": 16,
+   "def": 12,
+   "hp": 120,
+   "spd": 9
+  },
+  "skill": "Phong Hồ Kích",
+  "bloodline": "Phong Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 39,
+  "emoji": "beast.phong_ho"
+ },
+ {
+  "id": "phong_ho_vuong",
+  "name": "Phong Hồ Vương",
+  "element": "phong",
+  "tier": 4,
+  "line": "ho_phong",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 0,
+  "habitat": [
+   "hac_phong_son",
+   "tan_nguyet_thanh"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Phong Hồ Kích",
+  "bloodline": "Phong Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 33,
+  "emoji": "beast.phong_ho_vuong"
+ },
+ {
+  "id": "au_kim_lang",
+  "name": "Ấu Kim Lang",
+  "element": "kim",
+  "tier": 0,
+  "line": "lang_kim",
+  "stage": 0,
+  "evolve_to": "kim_lang",
+  "evolve_level": 21,
+  "habitat": [
+   "thanh_van_tran"
+  ],
+  "base_stats": {
+   "atk": 8,
+   "def": 6,
+   "hp": 60,
+   "spd": 5
+  },
+  "skill": "Kim Lang Kích",
+  "bloodline": "Kim Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 45,
+  "emoji": "beast.au_kim_lang"
+ },
+ {
+  "id": "kim_lang",
+  "name": "Kim Lang",
+  "element": "kim",
+  "tier": 2,
+  "line": "lang_kim",
+  "stage": 1,
+  "evolve_to": "kim_lang_vuong",
+  "evolve_level": 51,
+  "habitat": [
+   "thanh_van_tran"
+  ],
+  "base_stats": {
+   "atk": 16,
+   "def": 12,
+   "hp": 120,
+   "spd": 9
+  },
+  "skill": "Kim Lang Kích",
+  "bloodline": "Kim Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 39,
+  "emoji": "beast.kim_lang"
+ },
+ {
+  "id": "kim_lang_vuong",
+  "name": "Kim Lang Vương",
+  "element": "kim",
+  "tier": 4,
+  "line": "lang_kim",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 1,
+  "habitat": [
+   "thanh_van_tran"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Kim Lang Kích",
+  "bloodline": "Kim Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 33,
+  "emoji": "beast.kim_lang_vuong"
+ },
+ {
+  "id": "au_quang_hac",
+  "name": "Ấu Quang Hạc",
+  "element": "quang",
+  "tier": 0,
+  "line": "hac_quang",
+  "stage": 0,
+  "evolve_to": "quang_hac",
+  "evolve_level": 22,
+  "habitat": [
+   "bach_thuy_ho",
+   "linh_tuyen_khe"
+  ],
+  "base_stats": {
+   "atk": 8,
+   "def": 6,
+   "hp": 60,
+   "spd": 5
+  },
+  "skill": "Quang Hạc Kích",
+  "bloodline": "Quang Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 45,
+  "emoji": "beast.au_quang_hac"
+ },
+ {
+  "id": "quang_hac",
+  "name": "Quang Hạc",
+  "element": "quang",
+  "tier": 2,
+  "line": "hac_quang",
+  "stage": 1,
+  "evolve_to": "quang_hac_vuong",
+  "evolve_level": 52,
+  "habitat": [
+   "bach_thuy_ho",
+   "linh_tuyen_khe"
+  ],
+  "base_stats": {
+   "atk": 16,
+   "def": 12,
+   "hp": 120,
+   "spd": 9
+  },
+  "skill": "Quang Hạc Kích",
+  "bloodline": "Quang Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 39,
+  "emoji": "beast.quang_hac"
+ },
+ {
+  "id": "quang_hac_vuong",
+  "name": "Quang Hạc Vương",
+  "element": "quang",
+  "tier": 4,
+  "line": "hac_quang",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 2,
+  "habitat": [
+   "bach_thuy_ho",
+   "linh_tuyen_khe"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Quang Hạc Kích",
+  "bloodline": "Quang Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 33,
+  "emoji": "beast.quang_hac_vuong"
+ },
+ {
+  "id": "au_thuy_long",
+  "name": "Ấu Thủy Long",
+  "element": "thuy",
+  "tier": 0,
+  "line": "long_thuy",
+  "stage": 0,
+  "evolve_to": "thuy_long",
+  "evolve_level": 23,
+  "habitat": [
+   "lac_ha_thon",
+   "me_vu_lam"
+  ],
+  "base_stats": {
+   "atk": 8,
+   "def": 6,
+   "hp": 60,
+   "spd": 5
+  },
+  "skill": "Thủy Long Kích",
+  "bloodline": "Thủy Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 45,
+  "emoji": "beast.au_thuy_long"
+ },
+ {
+  "id": "thuy_long",
+  "name": "Thủy Long",
+  "element": "thuy",
+  "tier": 2,
+  "line": "long_thuy",
+  "stage": 1,
+  "evolve_to": "thuy_long_vuong",
+  "evolve_level": 53,
+  "habitat": [
+   "lac_ha_thon",
+   "me_vu_lam"
+  ],
+  "base_stats": {
+   "atk": 16,
+   "def": 12,
+   "hp": 120,
+   "spd": 9
+  },
+  "skill": "Thủy Long Kích",
+  "bloodline": "Thủy Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 39,
+  "emoji": "beast.thuy_long"
+ },
+ {
+  "id": "thuy_long_vuong",
+  "name": "Thủy Long Vương",
+  "element": "thuy",
+  "tier": 4,
+  "line": "long_thuy",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 3,
+  "habitat": [
+   "lac_ha_thon",
+   "me_vu_lam"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Thủy Long Kích",
+  "bloodline": "Thủy Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 33,
+  "emoji": "beast.thuy_long_vuong"
+ },
+ {
+  "id": "au_tho_quy",
+  "name": "Ấu Thổ Quy",
+  "element": "tho",
+  "tier": 0,
+  "line": "quy_tho",
+  "stage": 0,
+  "evolve_to": "tho_quy",
+  "evolve_level": 24,
+  "habitat": [
+   "me_vu_lam",
+   "bach_thuy_ho"
+  ],
+  "base_stats": {
+   "atk": 8,
+   "def": 6,
+   "hp": 60,
+   "spd": 5
+  },
+  "skill": "Thổ Quy Kích",
+  "bloodline": "Thổ Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 45,
+  "emoji": "beast.au_tho_quy"
+ },
+ {
+  "id": "tho_quy",
+  "name": "Thổ Quy",
+  "element": "tho",
+  "tier": 2,
+  "line": "quy_tho",
+  "stage": 1,
+  "evolve_to": "tho_quy_vuong",
+  "evolve_level": 54,
+  "habitat": [
+   "me_vu_lam",
+   "bach_thuy_ho"
+  ],
+  "base_stats": {
+   "atk": 16,
+   "def": 12,
+   "hp": 120,
+   "spd": 9
+  },
+  "skill": "Thổ Quy Kích",
+  "bloodline": "Thổ Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 39,
+  "emoji": "beast.tho_quy"
+ },
+ {
+  "id": "tho_quy_vuong",
+  "name": "Thổ Quy Vương",
+  "element": "tho",
+  "tier": 4,
+  "line": "quy_tho",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 4,
+  "habitat": [
+   "me_vu_lam",
+   "bach_thuy_ho"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Thổ Quy Kích",
+  "bloodline": "Thổ Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 33,
+  "emoji": "beast.tho_quy_vuong"
+ },
+ {
+  "id": "au_am_xa",
+  "name": "Ấu Ám Xà",
+  "element": "am",
+  "tier": 1,
+  "line": "xa_am",
+  "stage": 0,
+  "evolve_to": "am_xa",
+  "evolve_level": 25,
+  "habitat": [
+   "loi_minh_son_mach",
+   "tuyet_vuc_bang_nguyen"
+  ],
+  "base_stats": {
+   "atk": 12,
+   "def": 9,
+   "hp": 90,
+   "spd": 7
+  },
+  "skill": "Ám Xà Kích",
+  "bloodline": "Ám Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 42,
+  "emoji": "beast.au_am_xa"
+ },
+ {
+  "id": "am_xa",
+  "name": "Ám Xà",
+  "element": "am",
+  "tier": 3,
+  "line": "xa_am",
+  "stage": 1,
+  "evolve_to": "am_xa_vuong",
+  "evolve_level": 55,
+  "habitat": [
+   "loi_minh_son_mach",
+   "tuyet_vuc_bang_nguyen"
+  ],
+  "base_stats": {
+   "atk": 20,
+   "def": 15,
+   "hp": 150,
+   "spd": 11
+  },
+  "skill": "Ám Xà Kích",
+  "bloodline": "Ám Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 36,
+  "emoji": "beast.am_xa"
+ },
+ {
+  "id": "am_xa_vuong",
+  "name": "Ám Xà Vương",
+  "element": "am",
+  "tier": 5,
+  "line": "xa_am",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 5,
+  "habitat": [
+   "loi_minh_son_mach",
+   "tuyet_vuc_bang_nguyen"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Ám Xà Kích",
+  "bloodline": "Ám Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 30,
+  "emoji": "beast.am_xa_vuong"
+ },
+ {
+  "id": "au_kim_ho",
+  "name": "Ấu Kim Hổ",
+  "element": "kim",
+  "tier": 1,
+  "line": "ho_kim",
+  "stage": 0,
+  "evolve_to": "kim_ho",
+  "evolve_level": 26,
+  "habitat": [
+   "hoa_diem_son",
+   "long_mach_phong"
+  ],
+  "base_stats": {
+   "atk": 12,
+   "def": 9,
+   "hp": 90,
+   "spd": 7
+  },
+  "skill": "Kim Hổ Kích",
+  "bloodline": "Kim Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 42,
+  "emoji": "beast.au_kim_ho"
+ },
+ {
+  "id": "kim_ho",
+  "name": "Kim Hổ",
+  "element": "kim",
+  "tier": 3,
+  "line": "ho_kim",
+  "stage": 1,
+  "evolve_to": "kim_ho_vuong",
+  "evolve_level": 56,
+  "habitat": [
+   "hoa_diem_son",
+   "long_mach_phong"
+  ],
+  "base_stats": {
+   "atk": 20,
+   "def": 15,
+   "hp": 150,
+   "spd": 11
+  },
+  "skill": "Kim Hổ Kích",
+  "bloodline": "Kim Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 36,
+  "emoji": "beast.kim_ho"
+ },
+ {
+  "id": "kim_ho_vuong",
+  "name": "Kim Hổ Vương",
+  "element": "kim",
+  "tier": 5,
+  "line": "ho_kim",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 6,
+  "habitat": [
+   "hoa_diem_son",
+   "long_mach_phong"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Kim Hổ Kích",
+  "bloodline": "Kim Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 30,
+  "emoji": "beast.kim_ho_vuong"
+ },
+ {
+  "id": "au_phong_ung",
+  "name": "Ấu Phong Ưng",
+  "element": "phong",
+  "tier": 1,
+  "line": "ung_phong",
+  "stage": 0,
+  "evolve_to": "phong_ung",
+  "evolve_level": 27,
+  "habitat": [
+   "hoang_co_thao_nguyen",
+   "huyet_sac_sa_mac"
+  ],
+  "base_stats": {
+   "atk": 12,
+   "def": 9,
+   "hp": 90,
+   "spd": 7
+  },
+  "skill": "Phong Ưng Kích",
+  "bloodline": "Phong Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 42,
+  "emoji": "beast.au_phong_ung"
+ },
+ {
+  "id": "phong_ung",
+  "name": "Phong Ưng",
+  "element": "phong",
+  "tier": 3,
+  "line": "ung_phong",
+  "stage": 1,
+  "evolve_to": "phong_ung_vuong",
+  "evolve_level": 57,
+  "habitat": [
+   "hoang_co_thao_nguyen",
+   "huyet_sac_sa_mac"
+  ],
+  "base_stats": {
+   "atk": 20,
+   "def": 15,
+   "hp": 150,
+   "spd": 11
+  },
+  "skill": "Phong Ưng Kích",
+  "bloodline": "Phong Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 36,
+  "emoji": "beast.phong_ung"
+ },
+ {
+  "id": "phong_ung_vuong",
+  "name": "Phong Ưng Vương",
+  "element": "phong",
+  "tier": 5,
+  "line": "ung_phong",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 7,
+  "habitat": [
+   "hoang_co_thao_nguyen",
+   "huyet_sac_sa_mac"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Phong Ưng Kích",
+  "bloodline": "Phong Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 30,
+  "emoji": "beast.phong_ung_vuong"
+ },
+ {
+  "id": "au_hoa_ky_lan",
+  "name": "Ấu Hỏa Kỳ Lân",
+  "element": "hoa",
+  "tier": 1,
+  "line": "ky_lan_hoa",
+  "stage": 0,
+  "evolve_to": "hoa_ky_lan",
+  "evolve_level": 28,
+  "habitat": [
+   "hoang_co_thao_nguyen"
+  ],
+  "base_stats": {
+   "atk": 12,
+   "def": 9,
+   "hp": 90,
+   "spd": 7
+  },
+  "skill": "Hỏa Kỳ Lân Kích",
+  "bloodline": "Hỏa Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 42,
+  "emoji": "beast.au_hoa_ky_lan"
+ },
+ {
+  "id": "hoa_ky_lan",
+  "name": "Hỏa Kỳ Lân",
+  "element": "hoa",
+  "tier": 3,
+  "line": "ky_lan_hoa",
+  "stage": 1,
+  "evolve_to": "hoa_ky_lan_vuong",
+  "evolve_level": 58,
+  "habitat": [
+   "hoang_co_thao_nguyen"
+  ],
+  "base_stats": {
+   "atk": 20,
+   "def": 15,
+   "hp": 150,
+   "spd": 11
+  },
+  "skill": "Hỏa Kỳ Lân Kích",
+  "bloodline": "Hỏa Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 36,
+  "emoji": "beast.hoa_ky_lan"
+ },
+ {
+  "id": "hoa_ky_lan_vuong",
+  "name": "Hỏa Kỳ Lân Vương",
+  "element": "hoa",
+  "tier": 5,
+  "line": "ky_lan_hoa",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 8,
+  "habitat": [
+   "hoang_co_thao_nguyen"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Hỏa Kỳ Lân Kích",
+  "bloodline": "Hỏa Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 30,
+  "emoji": "beast.hoa_ky_lan_vuong"
+ },
+ {
+  "id": "au_hoa_phuong",
+  "name": "Ấu Hỏa Phượng",
+  "element": "hoa",
+  "tier": 1,
+  "line": "phuong_hoa",
+  "stage": 0,
+  "evolve_to": "hoa_phuong",
+  "evolve_level": 29,
+  "habitat": [
+   "hoang_co_thao_nguyen"
+  ],
+  "base_stats": {
+   "atk": 12,
+   "def": 9,
+   "hp": 90,
+   "spd": 7
+  },
+  "skill": "Hỏa Phượng Kích",
+  "bloodline": "Hỏa Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 42,
+  "emoji": "beast.au_hoa_phuong"
+ },
+ {
+  "id": "hoa_phuong",
+  "name": "Hỏa Phượng",
+  "element": "hoa",
+  "tier": 3,
+  "line": "phuong_hoa",
+  "stage": 1,
+  "evolve_to": "hoa_phuong_vuong",
+  "evolve_level": 59,
+  "habitat": [
+   "hoang_co_thao_nguyen"
+  ],
+  "base_stats": {
+   "atk": 20,
+   "def": 15,
+   "hp": 150,
+   "spd": 11
+  },
+  "skill": "Hỏa Phượng Kích",
+  "bloodline": "Hỏa Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 36,
+  "emoji": "beast.hoa_phuong"
+ },
+ {
+  "id": "hoa_phuong_vuong",
+  "name": "Hỏa Phượng Vương",
+  "element": "hoa",
+  "tier": 5,
+  "line": "phuong_hoa",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 9,
+  "habitat": [
+   "hoang_co_thao_nguyen"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Hỏa Phượng Kích",
+  "bloodline": "Hỏa Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 30,
+  "emoji": "beast.hoa_phuong_vuong"
+ },
+ {
+  "id": "au_loi_bao",
+  "name": "Ấu Lôi Báo",
+  "element": "loi",
+  "tier": 2,
+  "line": "bao_loi",
+  "stage": 0,
+  "evolve_to": "loi_bao",
+  "evolve_level": 30,
+  "habitat": [
+   "huyen_thien_dai",
+   "phi_tien_nhai"
+  ],
+  "base_stats": {
+   "atk": 16,
+   "def": 12,
+   "hp": 120,
+   "spd": 9
+  },
+  "skill": "Lôi Báo Kích",
+  "bloodline": "Lôi Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 39,
+  "emoji": "beast.au_loi_bao"
+ },
+ {
+  "id": "loi_bao",
+  "name": "Lôi Báo",
+  "element": "loi",
+  "tier": 4,
+  "line": "bao_loi",
+  "stage": 1,
+  "evolve_to": "loi_bao_vuong",
+  "evolve_level": 60,
+  "habitat": [
+   "huyen_thien_dai",
+   "phi_tien_nhai"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Lôi Báo Kích",
+  "bloodline": "Lôi Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 33,
+  "emoji": "beast.loi_bao"
+ },
+ {
+  "id": "loi_bao_vuong",
+  "name": "Lôi Báo Vương",
+  "element": "loi",
+  "tier": 6,
+  "line": "bao_loi",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 10,
+  "habitat": [
+   "huyen_thien_dai",
+   "phi_tien_nhai"
+  ],
+  "base_stats": {
+   "atk": 32,
+   "def": 24,
+   "hp": 240,
+   "spd": 17
+  },
+  "skill": "Lôi Báo Kích",
+  "bloodline": "Lôi Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 27,
+  "emoji": "beast.loi_bao_vuong"
+ },
+ {
+  "id": "au_tho_hung",
+  "name": "Ấu Thổ Hùng",
+  "element": "tho",
+  "tier": 2,
+  "line": "hung_tho",
+  "stage": 0,
+  "evolve_to": "tho_hung",
+  "evolve_level": 31,
+  "habitat": [
+   "huyen_bang_quat"
+  ],
+  "base_stats": {
+   "atk": 16,
+   "def": 12,
+   "hp": 120,
+   "spd": 9
+  },
+  "skill": "Thổ Hùng Kích",
+  "bloodline": "Thổ Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 39,
+  "emoji": "beast.au_tho_hung"
+ },
+ {
+  "id": "tho_hung",
+  "name": "Thổ Hùng",
+  "element": "tho",
+  "tier": 4,
+  "line": "hung_tho",
+  "stage": 1,
+  "evolve_to": "tho_hung_vuong",
+  "evolve_level": 61,
+  "habitat": [
+   "huyen_bang_quat"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Thổ Hùng Kích",
+  "bloodline": "Thổ Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 33,
+  "emoji": "beast.tho_hung"
+ },
+ {
+  "id": "tho_hung_vuong",
+  "name": "Thổ Hùng Vương",
+  "element": "tho",
+  "tier": 6,
+  "line": "hung_tho",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 11,
+  "habitat": [
+   "huyen_bang_quat"
+  ],
+  "base_stats": {
+   "atk": 32,
+   "def": 24,
+   "hp": 240,
+   "spd": 17
+  },
+  "skill": "Thổ Hùng Kích",
+  "bloodline": "Thổ Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 27,
+  "emoji": "beast.tho_hung_vuong"
+ },
+ {
+  "id": "au_loi_dieu",
+  "name": "Ấu Lôi Điêu",
+  "element": "loi",
+  "tier": 2,
+  "line": "dieu_loi",
+  "stage": 0,
+  "evolve_to": "loi_dieu",
+  "evolve_level": 32,
+  "habitat": [
+   "huyen_thien_dai",
+   "phi_tien_nhai"
+  ],
+  "base_stats": {
+   "atk": 16,
+   "def": 12,
+   "hp": 120,
+   "spd": 9
+  },
+  "skill": "Lôi Điêu Kích",
+  "bloodline": "Lôi Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 39,
+  "emoji": "beast.au_loi_dieu"
+ },
+ {
+  "id": "loi_dieu",
+  "name": "Lôi Điêu",
+  "element": "loi",
+  "tier": 4,
+  "line": "dieu_loi",
+  "stage": 1,
+  "evolve_to": "loi_dieu_vuong",
+  "evolve_level": 62,
+  "habitat": [
+   "huyen_thien_dai",
+   "phi_tien_nhai"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Lôi Điêu Kích",
+  "bloodline": "Lôi Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 33,
+  "emoji": "beast.loi_dieu"
+ },
+ {
+  "id": "loi_dieu_vuong",
+  "name": "Lôi Điêu Vương",
+  "element": "loi",
+  "tier": 6,
+  "line": "dieu_loi",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 12,
+  "habitat": [
+   "huyen_thien_dai",
+   "phi_tien_nhai"
+  ],
+  "base_stats": {
+   "atk": 32,
+   "def": 24,
+   "hp": 240,
+   "spd": 17
+  },
+  "skill": "Lôi Điêu Kích",
+  "bloodline": "Lôi Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 27,
+  "emoji": "beast.loi_dieu_vuong"
+ },
+ {
+  "id": "au_bang_thiem",
+  "name": "Ấu Băng Thiềm",
+  "element": "bang",
+  "tier": 2,
+  "line": "thiem_bang",
+  "stage": 0,
+  "evolve_to": "bang_thiem",
+  "evolve_level": 33,
+  "habitat": [
+   "bich_lac_ho"
+  ],
+  "base_stats": {
+   "atk": 16,
+   "def": 12,
+   "hp": 120,
+   "spd": 9
+  },
+  "skill": "Băng Thiềm Kích",
+  "bloodline": "Băng Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 39,
+  "emoji": "beast.au_bang_thiem"
+ },
+ {
+  "id": "bang_thiem",
+  "name": "Băng Thiềm",
+  "element": "bang",
+  "tier": 4,
+  "line": "thiem_bang",
+  "stage": 1,
+  "evolve_to": "bang_thiem_vuong",
+  "evolve_level": 63,
+  "habitat": [
+   "bich_lac_ho"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Băng Thiềm Kích",
+  "bloodline": "Băng Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 33,
+  "emoji": "beast.bang_thiem"
+ },
+ {
+  "id": "bang_thiem_vuong",
+  "name": "Băng Thiềm Vương",
+  "element": "bang",
+  "tier": 6,
+  "line": "thiem_bang",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 13,
+  "habitat": [
+   "bich_lac_ho"
+  ],
+  "base_stats": {
+   "atk": 32,
+   "def": 24,
+   "hp": 240,
+   "spd": 17
+  },
+  "skill": "Băng Thiềm Kích",
+  "bloodline": "Băng Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 27,
+  "emoji": "beast.bang_thiem_vuong"
+ },
+ {
+  "id": "au_sinh_menh_huou",
+  "name": "Ấu Sinh Mệnh Hươu",
+  "element": "sinh_menh",
+  "tier": 2,
+  "line": "huou_sinh_menh",
+  "stage": 0,
+  "evolve_to": "sinh_menh_huou",
+  "evolve_level": 34,
+  "habitat": [
+   "van_hai_tien_dao",
+   "cuu_u_uyen"
+  ],
+  "base_stats": {
+   "atk": 16,
+   "def": 12,
+   "hp": 120,
+   "spd": 9
+  },
+  "skill": "Sinh Mệnh Hươu Kích",
+  "bloodline": "Sinh Mệnh Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 39,
+  "emoji": "beast.au_sinh_menh_huou"
+ },
+ {
+  "id": "sinh_menh_huou",
+  "name": "Sinh Mệnh Hươu",
+  "element": "sinh_menh",
+  "tier": 4,
+  "line": "huou_sinh_menh",
+  "stage": 1,
+  "evolve_to": "sinh_menh_huou_vuong",
+  "evolve_level": 64,
+  "habitat": [
+   "van_hai_tien_dao",
+   "cuu_u_uyen"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Sinh Mệnh Hươu Kích",
+  "bloodline": "Sinh Mệnh Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 33,
+  "emoji": "beast.sinh_menh_huou"
+ },
+ {
+  "id": "sinh_menh_huou_vuong",
+  "name": "Sinh Mệnh Hươu Vương",
+  "element": "sinh_menh",
+  "tier": 6,
+  "line": "huou_sinh_menh",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 14,
+  "habitat": [
+   "van_hai_tien_dao",
+   "cuu_u_uyen"
+  ],
+  "base_stats": {
+   "atk": 32,
+   "def": 24,
+   "hp": 240,
+   "spd": 17
+  },
+  "skill": "Sinh Mệnh Hươu Kích",
+  "bloodline": "Sinh Mệnh Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 27,
+  "emoji": "beast.sinh_menh_huou_vuong"
+ },
+ {
+  "id": "au_thuy_ngu",
+  "name": "Ấu Thủy Ngư",
+  "element": "thuy",
+  "tier": 3,
+  "line": "ngu_thuy",
+  "stage": 0,
+  "evolve_to": "thuy_ngu",
+  "evolve_level": 35,
+  "habitat": [
+   "dao_vuc_chien_truong",
+   "thoi_quang_ha"
+  ],
+  "base_stats": {
+   "atk": 20,
+   "def": 15,
+   "hp": 150,
+   "spd": 11
+  },
+  "skill": "Thủy Ngư Kích",
+  "bloodline": "Thủy Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 36,
+  "emoji": "beast.au_thuy_ngu"
+ },
+ {
+  "id": "thuy_ngu",
+  "name": "Thủy Ngư",
+  "element": "thuy",
+  "tier": 5,
+  "line": "ngu_thuy",
+  "stage": 1,
+  "evolve_to": "thuy_ngu_vuong",
+  "evolve_level": 65,
+  "habitat": [
+   "dao_vuc_chien_truong",
+   "thoi_quang_ha"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Thủy Ngư Kích",
+  "bloodline": "Thủy Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 30,
+  "emoji": "beast.thuy_ngu"
+ },
+ {
+  "id": "thuy_ngu_vuong",
+  "name": "Thủy Ngư Vương",
+  "element": "thuy",
+  "tier": 7,
+  "line": "ngu_thuy",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 15,
+  "habitat": [
+   "dao_vuc_chien_truong",
+   "thoi_quang_ha"
+  ],
+  "base_stats": {
+   "atk": 36,
+   "def": 27,
+   "hp": 270,
+   "spd": 19
+  },
+  "skill": "Thủy Ngư Kích",
+  "bloodline": "Thủy Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 24,
+  "emoji": "beast.thuy_ngu_vuong"
+ },
+ {
+  "id": "au_khong_gian_diep",
+  "name": "Ấu Không Gian Điệp",
+  "element": "khong_gian",
+  "tier": 3,
+  "line": "diep_khong_gian",
+  "stage": 0,
+  "evolve_to": "khong_gian_diep",
+  "evolve_level": 36,
+  "habitat": [
+   "huy_diet_ho",
+   "ngu_hanh_son"
+  ],
+  "base_stats": {
+   "atk": 20,
+   "def": 15,
+   "hp": 150,
+   "spd": 11
+  },
+  "skill": "Không Gian Điệp Kích",
+  "bloodline": "Không Gian Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 36,
+  "emoji": "beast.au_khong_gian_diep"
+ },
+ {
+  "id": "khong_gian_diep",
+  "name": "Không Gian Điệp",
+  "element": "khong_gian",
+  "tier": 5,
+  "line": "diep_khong_gian",
+  "stage": 1,
+  "evolve_to": "khong_gian_diep_vuong",
+  "evolve_level": 66,
+  "habitat": [
+   "huy_diet_ho",
+   "ngu_hanh_son"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Không Gian Điệp Kích",
+  "bloodline": "Không Gian Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 30,
+  "emoji": "beast.khong_gian_diep"
+ },
+ {
+  "id": "khong_gian_diep_vuong",
+  "name": "Không Gian Điệp Vương",
+  "element": "khong_gian",
+  "tier": 7,
+  "line": "diep_khong_gian",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 16,
+  "habitat": [
+   "huy_diet_ho",
+   "ngu_hanh_son"
+  ],
+  "base_stats": {
+   "atk": 36,
+   "def": 27,
+   "hp": 270,
+   "spd": 19
+  },
+  "skill": "Không Gian Điệp Kích",
+  "bloodline": "Không Gian Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 24,
+  "emoji": "beast.khong_gian_diep_vuong"
+ },
+ {
+  "id": "au_moc_mang",
+  "name": "Ấu Mộc Mãng",
+  "element": "moc",
+  "tier": 3,
+  "line": "mang_moc",
+  "stage": 0,
+  "evolve_to": "moc_mang",
+  "evolve_level": 37,
+  "habitat": [
+   "luat_phap_thien_dinh",
+   "van_phap_thanh"
+  ],
+  "base_stats": {
+   "atk": 20,
+   "def": 15,
+   "hp": 150,
+   "spd": 11
+  },
+  "skill": "Mộc Mãng Kích",
+  "bloodline": "Mộc Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 36,
+  "emoji": "beast.au_moc_mang"
+ },
+ {
+  "id": "moc_mang",
+  "name": "Mộc Mãng",
+  "element": "moc",
+  "tier": 5,
+  "line": "mang_moc",
+  "stage": 1,
+  "evolve_to": "moc_mang_vuong",
+  "evolve_level": 67,
+  "habitat": [
+   "luat_phap_thien_dinh",
+   "van_phap_thanh"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Mộc Mãng Kích",
+  "bloodline": "Mộc Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 30,
+  "emoji": "beast.moc_mang"
+ },
+ {
+  "id": "moc_mang_vuong",
+  "name": "Mộc Mãng Vương",
+  "element": "moc",
+  "tier": 7,
+  "line": "mang_moc",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 17,
+  "habitat": [
+   "luat_phap_thien_dinh",
+   "van_phap_thanh"
+  ],
+  "base_stats": {
+   "atk": 36,
+   "def": 27,
+   "hp": 270,
+   "spd": 19
+  },
+  "skill": "Mộc Mãng Kích",
+  "bloodline": "Mộc Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 24,
+  "emoji": "beast.moc_mang_vuong"
+ },
+ {
+  "id": "au_thoi_gian_vien",
+  "name": "Ấu Thời Gian Viên",
+  "element": "thoi_gian",
+  "tier": 3,
+  "line": "vien_thoi_gian",
+  "stage": 0,
+  "evolve_to": "thoi_gian_vien",
+  "evolve_level": 38,
+  "habitat": [
+   "luat_phap_thien_dinh",
+   "van_phap_thanh"
+  ],
+  "base_stats": {
+   "atk": 20,
+   "def": 15,
+   "hp": 150,
+   "spd": 11
+  },
+  "skill": "Thời Gian Viên Kích",
+  "bloodline": "Thời Gian Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 36,
+  "emoji": "beast.au_thoi_gian_vien"
+ },
+ {
+  "id": "thoi_gian_vien",
+  "name": "Thời Gian Viên",
+  "element": "thoi_gian",
+  "tier": 5,
+  "line": "vien_thoi_gian",
+  "stage": 1,
+  "evolve_to": "thoi_gian_vien_vuong",
+  "evolve_level": 68,
+  "habitat": [
+   "luat_phap_thien_dinh",
+   "van_phap_thanh"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Thời Gian Viên Kích",
+  "bloodline": "Thời Gian Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 30,
+  "emoji": "beast.thoi_gian_vien"
+ },
+ {
+  "id": "thoi_gian_vien_vuong",
+  "name": "Thời Gian Viên Vương",
+  "element": "thoi_gian",
+  "tier": 7,
+  "line": "vien_thoi_gian",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 18,
+  "habitat": [
+   "luat_phap_thien_dinh",
+   "van_phap_thanh"
+  ],
+  "base_stats": {
+   "atk": 36,
+   "def": 27,
+   "hp": 270,
+   "spd": 19
+  },
+  "skill": "Thời Gian Viên Kích",
+  "bloodline": "Thời Gian Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 24,
+  "emoji": "beast.thoi_gian_vien_vuong"
+ },
+ {
+  "id": "au_hu_vo_bang",
+  "name": "Ấu Hư Vô Bằng",
+  "element": "hu_vo",
+  "tier": 3,
+  "line": "bang_hu_vo",
+  "stage": 0,
+  "evolve_to": "hu_vo_bang",
+  "evolve_level": 39,
+  "habitat": [
+   "dao_vuc_chien_truong"
+  ],
+  "base_stats": {
+   "atk": 20,
+   "def": 15,
+   "hp": 150,
+   "spd": 11
+  },
+  "skill": "Hư Vô Bằng Kích",
+  "bloodline": "Hư Vô Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 36,
+  "emoji": "beast.au_hu_vo_bang"
+ },
+ {
+  "id": "hu_vo_bang",
+  "name": "Hư Vô Bằng",
+  "element": "hu_vo",
+  "tier": 5,
+  "line": "bang_hu_vo",
+  "stage": 1,
+  "evolve_to": "hu_vo_bang_vuong",
+  "evolve_level": 69,
+  "habitat": [
+   "dao_vuc_chien_truong"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Hư Vô Bằng Kích",
+  "bloodline": "Hư Vô Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 30,
+  "emoji": "beast.hu_vo_bang"
+ },
+ {
+  "id": "hu_vo_bang_vuong",
+  "name": "Hư Vô Bằng Vương",
+  "element": "hu_vo",
+  "tier": 7,
+  "line": "bang_hu_vo",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 19,
+  "habitat": [
+   "dao_vuc_chien_truong"
+  ],
+  "base_stats": {
+   "atk": 36,
+   "def": 27,
+   "hp": 270,
+   "spd": 19
+  },
+  "skill": "Hư Vô Bằng Kích",
+  "bloodline": "Hư Vô Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 24,
+  "emoji": "beast.hu_vo_bang_vuong"
+ },
+ {
+  "id": "au_hon_don_te",
+  "name": "Ấu Hỗn Độn Tê",
+  "element": "hon_don",
+  "tier": 4,
+  "line": "te_hon_don",
+  "stage": 0,
+  "evolve_to": "hon_don_te",
+  "evolve_level": 40,
+  "habitat": [
+   "hon_don_hai_nhan",
+   "thai_so_than_thu"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Hỗn Độn Tê Kích",
+  "bloodline": "Hỗn Độn Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 33,
+  "emoji": "beast.au_hon_don_te"
+ },
+ {
+  "id": "hon_don_te",
+  "name": "Hỗn Độn Tê",
+  "element": "hon_don",
+  "tier": 6,
+  "line": "te_hon_don",
+  "stage": 1,
+  "evolve_to": "hon_don_te_vuong",
+  "evolve_level": 70,
+  "habitat": [
+   "hon_don_hai_nhan",
+   "thai_so_than_thu"
+  ],
+  "base_stats": {
+   "atk": 32,
+   "def": 24,
+   "hp": 240,
+   "spd": 17
+  },
+  "skill": "Hỗn Độn Tê Kích",
+  "bloodline": "Hỗn Độn Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 27,
+  "emoji": "beast.hon_don_te"
+ },
+ {
+  "id": "hon_don_te_vuong",
+  "name": "Hỗn Độn Tê Vương",
+  "element": "hon_don",
+  "tier": 8,
+  "line": "te_hon_don",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 20,
+  "habitat": [
+   "hon_don_hai_nhan",
+   "thai_so_than_thu"
+  ],
+  "base_stats": {
+   "atk": 40,
+   "def": 30,
+   "hp": 300,
+   "spd": 21
+  },
+  "skill": "Hỗn Độn Tê Kích",
+  "bloodline": "Hỗn Độn Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 21,
+  "emoji": "beast.hon_don_te_vuong"
+ },
+ {
+  "id": "au_am_thu",
+  "name": "Ấu Ám Thử",
+  "element": "am",
+  "tier": 4,
+  "line": "thu_am",
+  "stage": 0,
+  "evolve_to": "am_thu",
+  "evolve_level": 41,
+  "habitat": [
+   "sang_the_dai",
+   "tinh_ha_nguon"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Ám Thử Kích",
+  "bloodline": "Ám Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 33,
+  "emoji": "beast.au_am_thu"
+ },
+ {
+  "id": "am_thu",
+  "name": "Ám Thử",
+  "element": "am",
+  "tier": 6,
+  "line": "thu_am",
+  "stage": 1,
+  "evolve_to": "am_thu_vuong",
+  "evolve_level": 71,
+  "habitat": [
+   "sang_the_dai",
+   "tinh_ha_nguon"
+  ],
+  "base_stats": {
+   "atk": 32,
+   "def": 24,
+   "hp": 240,
+   "spd": 17
+  },
+  "skill": "Ám Thử Kích",
+  "bloodline": "Ám Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 27,
+  "emoji": "beast.am_thu"
+ },
+ {
+  "id": "am_thu_vuong",
+  "name": "Ám Thử Vương",
+  "element": "am",
+  "tier": 8,
+  "line": "thu_am",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 21,
+  "habitat": [
+   "sang_the_dai",
+   "tinh_ha_nguon"
+  ],
+  "base_stats": {
+   "atk": 40,
+   "def": 30,
+   "hp": 300,
+   "spd": 21
+  },
+  "skill": "Ám Thử Kích",
+  "bloodline": "Ám Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 21,
+  "emoji": "beast.am_thu_vuong"
+ },
+ {
+  "id": "au_moc_loc",
+  "name": "Ấu Mộc Lộc",
+  "element": "moc",
+  "tier": 4,
+  "line": "loc_moc",
+  "stage": 0,
+  "evolve_to": "moc_loc",
+  "evolve_level": 42,
+  "habitat": [
+   "hong_mong_dao",
+   "chuong_menh_dien"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Mộc Lộc Kích",
+  "bloodline": "Mộc Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 33,
+  "emoji": "beast.au_moc_loc"
+ },
+ {
+  "id": "moc_loc",
+  "name": "Mộc Lộc",
+  "element": "moc",
+  "tier": 6,
+  "line": "loc_moc",
+  "stage": 1,
+  "evolve_to": "moc_loc_vuong",
+  "evolve_level": 72,
+  "habitat": [
+   "hong_mong_dao",
+   "chuong_menh_dien"
+  ],
+  "base_stats": {
+   "atk": 32,
+   "def": 24,
+   "hp": 240,
+   "spd": 17
+  },
+  "skill": "Mộc Lộc Kích",
+  "bloodline": "Mộc Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 27,
+  "emoji": "beast.moc_loc"
+ },
+ {
+  "id": "moc_loc_vuong",
+  "name": "Mộc Lộc Vương",
+  "element": "moc",
+  "tier": 8,
+  "line": "loc_moc",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 22,
+  "habitat": [
+   "hong_mong_dao",
+   "chuong_menh_dien"
+  ],
+  "base_stats": {
+   "atk": 40,
+   "def": 30,
+   "hp": 300,
+   "spd": 21
+  },
+  "skill": "Mộc Lộc Kích",
+  "bloodline": "Mộc Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 21,
+  "emoji": "beast.moc_loc_vuong"
+ },
+ {
+  "id": "au_quang_tuoc",
+  "name": "Ấu Quang Tước",
+  "element": "quang",
+  "tier": 4,
+  "line": "tuoc_quang",
+  "stage": 0,
+  "evolve_to": "quang_tuoc",
+  "evolve_level": 43,
+  "habitat": [
+   "ky_nguyen_phe_tich"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Quang Tước Kích",
+  "bloodline": "Quang Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 33,
+  "emoji": "beast.au_quang_tuoc"
+ },
+ {
+  "id": "quang_tuoc",
+  "name": "Quang Tước",
+  "element": "quang",
+  "tier": 6,
+  "line": "tuoc_quang",
+  "stage": 1,
+  "evolve_to": "quang_tuoc_vuong",
+  "evolve_level": 73,
+  "habitat": [
+   "ky_nguyen_phe_tich"
+  ],
+  "base_stats": {
+   "atk": 32,
+   "def": 24,
+   "hp": 240,
+   "spd": 17
+  },
+  "skill": "Quang Tước Kích",
+  "bloodline": "Quang Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 27,
+  "emoji": "beast.quang_tuoc"
+ },
+ {
+  "id": "quang_tuoc_vuong",
+  "name": "Quang Tước Vương",
+  "element": "quang",
+  "tier": 8,
+  "line": "tuoc_quang",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 23,
+  "habitat": [
+   "ky_nguyen_phe_tich"
+  ],
+  "base_stats": {
+   "atk": 40,
+   "def": 30,
+   "hp": 300,
+   "spd": 21
+  },
+  "skill": "Quang Tước Kích",
+  "bloodline": "Quang Huyết Mạch",
+  "support": "inner_world",
+  "catch_rate": 21,
+  "emoji": "beast.quang_tuoc_vuong"
+ },
+ {
+  "id": "au_am_tri_chu",
+  "name": "Ấu Ám Tri Chu",
+  "element": "am",
+  "tier": 4,
+  "line": "tri_chu_am",
+  "stage": 0,
+  "evolve_to": "am_tri_chu",
+  "evolve_level": 44,
+  "habitat": [
+   "sang_the_dai",
+   "tinh_ha_nguon"
+  ],
+  "base_stats": {
+   "atk": 24,
+   "def": 18,
+   "hp": 180,
+   "spd": 13
+  },
+  "skill": "Ám Tri Chu Kích",
+  "bloodline": "Ám Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 33,
+  "emoji": "beast.au_am_tri_chu"
+ },
+ {
+  "id": "am_tri_chu",
+  "name": "Ám Tri Chu",
+  "element": "am",
+  "tier": 6,
+  "line": "tri_chu_am",
+  "stage": 1,
+  "evolve_to": "am_tri_chu_vuong",
+  "evolve_level": 74,
+  "habitat": [
+   "sang_the_dai",
+   "tinh_ha_nguon"
+  ],
+  "base_stats": {
+   "atk": 32,
+   "def": 24,
+   "hp": 240,
+   "spd": 17
+  },
+  "skill": "Ám Tri Chu Kích",
+  "bloodline": "Ám Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 27,
+  "emoji": "beast.am_tri_chu"
+ },
+ {
+  "id": "am_tri_chu_vuong",
+  "name": "Ám Tri Chu Vương",
+  "element": "am",
+  "tier": 8,
+  "line": "tri_chu_am",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 24,
+  "habitat": [
+   "sang_the_dai",
+   "tinh_ha_nguon"
+  ],
+  "base_stats": {
+   "atk": 40,
+   "def": 30,
+   "hp": 300,
+   "spd": 21
+  },
+  "skill": "Ám Tri Chu Kích",
+  "bloodline": "Ám Huyết Mạch",
+  "support": "combat",
+  "catch_rate": 21,
+  "emoji": "beast.am_tri_chu_vuong"
+ },
+ {
+  "id": "au_thuy_giao",
+  "name": "Ấu Thủy Giao",
+  "element": "thuy",
+  "tier": 5,
+  "line": "giao_thuy",
+  "stage": 0,
+  "evolve_to": "thuy_giao",
+  "evolve_level": 45,
+  "habitat": [
+   "vo_danh_hoang_mac",
+   "sieu_ky_mon"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Thủy Giao Kích",
+  "bloodline": "Thủy Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 30,
+  "emoji": "beast.au_thuy_giao"
+ },
+ {
+  "id": "thuy_giao",
+  "name": "Thủy Giao",
+  "element": "thuy",
+  "tier": 7,
+  "line": "giao_thuy",
+  "stage": 1,
+  "evolve_to": "thuy_giao_vuong",
+  "evolve_level": 75,
+  "habitat": [
+   "vo_danh_hoang_mac",
+   "sieu_ky_mon"
+  ],
+  "base_stats": {
+   "atk": 36,
+   "def": 27,
+   "hp": 270,
+   "spd": 19
+  },
+  "skill": "Thủy Giao Kích",
+  "bloodline": "Thủy Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 24,
+  "emoji": "beast.thuy_giao"
+ },
+ {
+  "id": "thuy_giao_vuong",
+  "name": "Thủy Giao Vương",
+  "element": "thuy",
+  "tier": 9,
+  "line": "giao_thuy",
+  "stage": 2,
+  "evolve_to": null,
+  "evolve_level": 25,
+  "habitat": [
+   "vo_danh_hoang_mac",
+   "sieu_ky_mon"
+  ],
+  "base_stats": {
+   "atk": 44,
+   "def": 33,
+   "hp": 330,
+   "spd": 23
+  },
+  "skill": "Thủy Giao Kích",
+  "bloodline": "Thủy Huyết Mạch",
+  "support": "explore",
+  "catch_rate": 18,
+  "emoji": "beast.thuy_giao_vuong"
+ },
+ {
+  "id": "au_bang_ngac",
+  "name": "Ấu Băng Ngạc",
+  "element": "bang",
+  "tier": 5,
+  "line": "ngac_bang",
+  "stage": 0,
+  "evolve_to": "bang_ngac",
+  "evolve_level": 46,
+  "habitat": [
+   "dao_ngoai_chi_dinh"
+  ],
+  "base_stats": {
+   "atk": 28,
+   "def": 21,
+   "hp": 210,
+   "spd": 15
+  },
+  "skill": "Băng Ngạc Kích",
+  "bloodline": "Băng Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 30,
+  "emoji": "beast.au_bang_ngac"
+ },
+ {
+  "id": "bang_ngac",
+  "name": "Băng Ngạc",
+  "element": "bang",
+  "tier": 7,
+  "line": "ngac_bang",
+  "stage": 1,
+  "evolve_to": null,
+  "evolve_level": 76,
+  "habitat": [
+   "dao_ngoai_chi_dinh"
+  ],
+  "base_stats": {
+   "atk": 36,
+   "def": 27,
+   "hp": 270,
+   "spd": 19
+  },
+  "skill": "Băng Ngạc Kích",
+  "bloodline": "Băng Huyết Mạch",
+  "support": "craft",
+  "catch_rate": 24,
+  "emoji": "beast.bang_ngac"
+ }
+]

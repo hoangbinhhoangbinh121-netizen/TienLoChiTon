@@ -1,0 +1,295 @@
+{
+ "version": "1.0.0",
+ "codename": "Kỷ Nguyên Khai Đạo",
+ "grades": [
+  "Phàm",
+  "Linh",
+  "Huyền",
+  "Địa",
+  "Thiên",
+  "Thánh",
+  "Tiên",
+  "Thần",
+  "Đạo",
+  "Hỗn Nguyên",
+  "Thái Sơ",
+  "Đạo Ngoại"
+ ],
+ "grade_colors": [
+  10395294,
+  6732650,
+  4367861,
+  11225020,
+  16754470,
+  15684432,
+  2541274,
+  16766287,
+  14737632,
+  8280002,
+  16740419,
+  2171169
+ ],
+ "elements": [
+  {
+   "id": "kim",
+   "name": "Kim",
+   "emoji": "⚔️"
+  },
+  {
+   "id": "moc",
+   "name": "Mộc",
+   "emoji": "🌿"
+  },
+  {
+   "id": "thuy",
+   "name": "Thủy",
+   "emoji": "💧"
+  },
+  {
+   "id": "hoa",
+   "name": "Hỏa",
+   "emoji": "🔥"
+  },
+  {
+   "id": "tho",
+   "name": "Thổ",
+   "emoji": "⛰️"
+  },
+  {
+   "id": "phong",
+   "name": "Phong",
+   "emoji": "🌪️"
+  },
+  {
+   "id": "loi",
+   "name": "Lôi",
+   "emoji": "⚡"
+  },
+  {
+   "id": "bang",
+   "name": "Băng",
+   "emoji": "❄️"
+  },
+  {
+   "id": "quang",
+   "name": "Quang",
+   "emoji": "☀️"
+  },
+  {
+   "id": "am",
+   "name": "Ám",
+   "emoji": "🌑"
+  },
+  {
+   "id": "khong_gian",
+   "name": "Không Gian",
+   "emoji": "🌀"
+  },
+  {
+   "id": "thoi_gian",
+   "name": "Thời Gian",
+   "emoji": "⏳"
+  },
+  {
+   "id": "sinh_menh",
+   "name": "Sinh Mệnh",
+   "emoji": "💚"
+  },
+  {
+   "id": "hu_vo",
+   "name": "Hư Vô",
+   "emoji": "🕳️"
+  },
+  {
+   "id": "hon_don",
+   "name": "Hỗn Độn",
+   "emoji": "🌌"
+  }
+ ],
+ "counters": {
+  "kim": [
+   "moc"
+  ],
+  "moc": [
+   "tho"
+  ],
+  "tho": [
+   "thuy"
+  ],
+  "thuy": [
+   "hoa"
+  ],
+  "hoa": [
+   "kim",
+   "bang"
+  ],
+  "phong": [
+   "tho"
+  ],
+  "loi": [
+   "thuy",
+   "phong"
+  ],
+  "bang": [
+   "phong",
+   "moc"
+  ],
+  "quang": [
+   "am"
+  ],
+  "am": [
+   "quang",
+   "sinh_menh"
+  ],
+  "khong_gian": [
+   "thoi_gian"
+  ],
+  "thoi_gian": [
+   "sinh_menh"
+  ],
+  "sinh_menh": [
+   "hu_vo"
+  ],
+  "hu_vo": [
+   "khong_gian"
+  ],
+  "hon_don": [
+   "hu_vo",
+   "quang",
+   "am"
+  ]
+ },
+ "generates": {
+  "kim": "thuy",
+  "thuy": "moc",
+  "moc": "hoa",
+  "hoa": "tho",
+  "tho": "kim",
+  "phong": "loi",
+  "loi": "hoa",
+  "bang": "thuy",
+  "quang": "sinh_menh",
+  "am": "hu_vo",
+  "khong_gian": "thoi_gian",
+  "thoi_gian": "khong_gian",
+  "sinh_menh": "moc",
+  "hu_vo": "hon_don",
+  "hon_don": "khong_gian"
+ },
+ "eras": [
+  {
+   "name": "Khai Linh",
+   "desc": "Thức tỉnh linh tính, khai mở thân thể phàm trần."
+  },
+  {
+   "name": "Thoát Phàm",
+   "desc": "Thoát khỏi xiềng xích phàm thai, thần hồn chiếu rọi."
+  },
+  {
+   "name": "Chấp Đạo",
+   "desc": "Nắm giữ quy luật, lấy đạo làm thân."
+  },
+  {
+   "name": "Sáng Thế",
+   "desc": "Khai thiên lập địa, diễn hóa thế giới."
+  },
+  {
+   "name": "Siêu Nhiên",
+   "desc": "Vượt ngoài nhân quả và thời không."
+  },
+  {
+   "name": "Đạo Ngoại",
+   "desc": "Đứng ngoài đại đạo, một niệm thành vĩnh hằng."
+  }
+ ],
+ "mechanics": [
+  {
+   "id": "khai_mach",
+   "desc": "Mỗi kinh mạch khai mở tăng mạnh hiệu suất."
+  },
+  {
+   "id": "tu_linh",
+   "desc": "Hiệu suất phụ thuộc mạnh vào linh khí khu vực."
+  },
+  {
+   "id": "huyen_mach",
+   "desc": "Cấp kinh mạch nhân đôi giá trị."
+  },
+  {
+   "id": "dao_thai",
+   "desc": "Giai đoạn đạo chủng khuếch đại tu luyện."
+  },
+  {
+   "id": "linh_tuong",
+   "desc": "Thuần thục công pháp khuếch đại tu luyện."
+  },
+  {
+   "id": "van_tuong",
+   "desc": "Số đại đạo lĩnh ngộ càng nhiều càng nhanh."
+  },
+  {
+   "id": "chieu_than",
+   "desc": "Thần hồn quyết định hiệu suất."
+  },
+  {
+   "id": "vo_cau",
+   "desc": "Tạp chất càng ít, tu luyện càng nhanh."
+  },
+  {
+   "id": "hu_menh",
+   "desc": "Khí vận tạo dao động lớn."
+  },
+  {
+   "id": "thien_tam",
+   "desc": "Đạo tâm quyết định hiệu suất."
+  },
+  {
+   "id": "hoa_gioi",
+   "desc": "Nội cảnh quyết định hiệu suất."
+  },
+  {
+   "id": "bat_hu",
+   "desc": "Thể chất quyết định hiệu suất."
+  }
+ ],
+ "mastery_names": [
+  "Nhập Môn",
+  "Tiểu Thành",
+  "Đại Thành",
+  "Viên Mãn",
+  "Hóa Cảnh",
+  "Đăng Phong Tạo Cực"
+ ],
+ "dao_levels": [
+  "Sơ Khuy",
+  "Nhập Môn",
+  "Tiểu Thành",
+  "Đại Thành",
+  "Viên Mãn",
+  "Đạo Văn",
+  "Đạo Ý",
+  "Đạo Vực",
+  "Đạo Tâm",
+  "Hợp Đạo"
+ ],
+ "weathers": [
+  "Quang đãng",
+  "Mưa linh",
+  "Sương mù",
+  "Lôi bạo",
+  "Tuyết rơi",
+  "Linh khí triều",
+  "Nhật thực",
+  "Tinh vũ"
+ ],
+ "personalities": [
+  "Hiền hòa",
+  "Kiêu ngạo",
+  "Tinh nghịch",
+  "Trầm tĩnh",
+  "Hung hãn",
+  "Trung thành",
+  "Tham ăn",
+  "Nhút nhát"
+ ]
+}

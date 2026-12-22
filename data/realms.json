@@ -1,0 +1,2737 @@
+[
+ {
+  "id": "khai_menh_canh",
+  "idx": 0,
+  "name": "Khai Mệnh Cảnh",
+  "era": 0,
+  "era_name": "Khai Linh",
+  "emoji": "realm.khai_menh_canh",
+  "banner": "banners/realm_00.png",
+  "color": 9268835,
+  "description": "Mở mệnh môn, dẫn linh khí đầu tiên nhập thể.",
+  "ability": "Cảm ứng linh khí",
+  "mechanic": "khai_mach",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "600",
+  "foundation_req": 10,
+  "dao_tam_req": 5,
+  "cam_ngo_req": 0,
+  "requirements": [
+   {
+    "type": "meridians_open",
+    "value": 2
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_00",
+    "qty": 1
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "500"
+   }
+  ],
+  "base_success": 92,
+  "power_cap": 1.0,
+  "stat_gain": {
+   "linh_luc": 10,
+   "than_hon": 3,
+   "the_chat": 3,
+   "ngo_tinh": 1,
+   "dao_tam": 2,
+   "khi_van": 1
+  },
+  "unlocks": {
+   "layer": 0,
+   "max_techniques": 2,
+   "skill_slots": 2,
+   "features": [
+    "bequan",
+    "ngodao"
+   ]
+  },
+  "compatible_grades": [
+   0,
+   1
+  ],
+  "ascend_effect": "Thiên địa chấn động, cảm ứng linh khí hiển hiện.",
+  "special_resource": "realm_mat_00",
+  "guardian": "guardian_00"
+ },
+ {
+  "id": "tu_linh_hai",
+  "idx": 1,
+  "name": "Tụ Linh Hải",
+  "era": 0,
+  "era_name": "Khai Linh",
+  "emoji": "realm.tu_linh_hai",
+  "banner": "banners/realm_01.png",
+  "color": 9268835,
+  "description": "Linh khí hội tụ thành biển nhỏ nơi đan điền.",
+  "ability": "Linh hải trữ lực",
+  "mechanic": "tu_linh",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "2100",
+  "foundation_req": 18,
+  "dao_tam_req": 11,
+  "cam_ngo_req": 3,
+  "requirements": [
+   {
+    "type": "meridians_open",
+    "value": 4
+   },
+   {
+    "type": "combat_guardian",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_01",
+    "qty": 1
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "1500"
+   }
+  ],
+  "base_success": 90,
+  "power_cap": 1.55,
+  "stat_gain": {
+   "linh_luc": 16,
+   "than_hon": 6,
+   "the_chat": 6,
+   "ngo_tinh": 1,
+   "dao_tam": 2,
+   "khi_van": 1
+  },
+  "unlocks": {
+   "layer": 0,
+   "max_techniques": 2,
+   "skill_slots": 2,
+   "features": []
+  },
+  "compatible_grades": [
+   0,
+   1
+  ],
+  "ascend_effect": "Thiên địa chấn động, linh hải trữ lực hiển hiện.",
+  "special_resource": "realm_mat_01",
+  "guardian": "guardian_01"
+ },
+ {
+  "id": "huyen_mach_canh",
+  "idx": 2,
+  "name": "Huyền Mạch Cảnh",
+  "era": 0,
+  "era_name": "Khai Linh",
+  "emoji": "realm.huyen_mach_canh",
+  "banner": "banners/realm_02.png",
+  "color": 9268835,
+  "description": "Kinh mạch hóa huyền, linh lực vận chuyển như sông.",
+  "ability": "Huyền mạch tuần hoàn",
+  "mechanic": "huyen_mach",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "7350",
+  "foundation_req": 26,
+  "dao_tam_req": 17,
+  "cam_ngo_req": 10,
+  "requirements": [
+   {
+    "type": "meridians_open",
+    "value": 6
+   },
+   {
+    "type": "technique_mastery",
+    "value": 2
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_02",
+    "qty": 1
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "3375"
+   }
+  ],
+  "base_success": 88,
+  "power_cap": 2.1,
+  "stat_gain": {
+   "linh_luc": 22,
+   "than_hon": 9,
+   "the_chat": 9,
+   "ngo_tinh": 1,
+   "dao_tam": 3,
+   "khi_van": 1
+  },
+  "unlocks": {
+   "layer": 0,
+   "max_techniques": 2,
+   "skill_slots": 2,
+   "features": [
+    "phahan"
+   ]
+  },
+  "compatible_grades": [
+   0,
+   1
+  ],
+  "ascend_effect": "Thiên địa chấn động, huyền mạch tuần hoàn hiển hiện.",
+  "special_resource": "realm_mat_02",
+  "guardian": "guardian_02"
+ },
+ {
+  "id": "chu_dao_thai",
+  "idx": 3,
+  "name": "Chú Đạo Thai",
+  "era": 0,
+  "era_name": "Khai Linh",
+  "emoji": "realm.chu_dao_thai",
+  "banner": "banners/realm_03.png",
+  "color": 9268835,
+  "description": "Đúc đạo thai, gieo nền móng cho đại đạo.",
+  "ability": "Đạo thai hộ thể",
+  "mechanic": "dao_thai",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "25725",
+  "foundation_req": 34,
+  "dao_tam_req": 23,
+  "cam_ngo_req": 19,
+  "requirements": [
+   {
+    "type": "dao_seed_stage",
+    "value": 2
+   },
+   {
+    "type": "main_dao_level",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_03",
+    "qty": 1
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "6748"
+   }
+  ],
+  "base_success": 86,
+  "power_cap": 2.65,
+  "stat_gain": {
+   "linh_luc": 28,
+   "than_hon": 12,
+   "the_chat": 12,
+   "ngo_tinh": 2,
+   "dao_tam": 3,
+   "khi_van": 1
+  },
+  "unlocks": {
+   "layer": 0,
+   "max_techniques": 2,
+   "skill_slots": 2,
+   "features": [
+    "noicanh"
+   ]
+  },
+  "compatible_grades": [
+   0,
+   2
+  ],
+  "ascend_effect": "Thiên địa chấn động, đạo thai hộ thể hiển hiện.",
+  "special_resource": "realm_mat_03",
+  "guardian": "guardian_03"
+ },
+ {
+  "id": "linh_tuong_canh",
+  "idx": 4,
+  "name": "Linh Tướng Cảnh",
+  "era": 0,
+  "era_name": "Khai Linh",
+  "emoji": "realm.linh_tuong_canh",
+  "banner": "banners/realm_04.png",
+  "color": 9268835,
+  "description": "Linh lực ngưng thành tướng, hiển hóa ngoại tượng.",
+  "ability": "Linh tướng hiển hóa",
+  "mechanic": "linh_tuong",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "90037",
+  "foundation_req": 42,
+  "dao_tam_req": 29,
+  "cam_ngo_req": 32,
+  "requirements": [
+   {
+    "type": "technique_mastery",
+    "value": 3
+   },
+   {
+    "type": "combat_guardian",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_04",
+    "qty": 1
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "12655"
+   }
+  ],
+  "base_success": 84,
+  "power_cap": 3.2,
+  "stat_gain": {
+   "linh_luc": 34,
+   "than_hon": 15,
+   "the_chat": 15,
+   "ngo_tinh": 2,
+   "dao_tam": 4,
+   "khi_van": 2
+  },
+  "unlocks": {
+   "layer": 0,
+   "max_techniques": 3,
+   "skill_slots": 2,
+   "features": []
+  },
+  "compatible_grades": [
+   0,
+   2
+  ],
+  "ascend_effect": "Thiên địa chấn động, linh tướng hiển hóa hiển hiện.",
+  "special_resource": "realm_mat_04",
+  "guardian": "guardian_04"
+ },
+ {
+  "id": "van_tuong_canh",
+  "idx": 5,
+  "name": "Vạn Tượng Cảnh",
+  "era": 0,
+  "era_name": "Khai Linh",
+  "emoji": "realm.van_tuong_canh",
+  "banner": "banners/realm_05.png",
+  "color": 9268835,
+  "description": "Dung nạp vạn tượng thiên địa vào bản thân.",
+  "ability": "Vạn tượng quy tâm",
+  "mechanic": "van_tuong",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "315131",
+  "foundation_req": 50,
+  "dao_tam_req": 35,
+  "cam_ngo_req": 47,
+  "requirements": [
+   {
+    "type": "daos_count",
+    "value": 3
+   },
+   {
+    "type": "regions_discovered",
+    "value": 6
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_05",
+    "qty": 1
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "22776"
+   }
+  ],
+  "base_success": 82,
+  "power_cap": 3.75,
+  "stat_gain": {
+   "linh_luc": 40,
+   "than_hon": 18,
+   "the_chat": 18,
+   "ngo_tinh": 2,
+   "dao_tam": 4,
+   "khi_van": 2
+  },
+  "unlocks": {
+   "layer": 0,
+   "max_techniques": 3,
+   "skill_slots": 2,
+   "features": []
+  },
+  "compatible_grades": [
+   0,
+   2
+  ],
+  "ascend_effect": "Thiên địa chấn động, vạn tượng quy tâm hiển hiện.",
+  "special_resource": "realm_mat_05",
+  "guardian": "guardian_05"
+ },
+ {
+  "id": "chieu_than_canh",
+  "idx": 6,
+  "name": "Chiếu Thần Cảnh",
+  "era": 1,
+  "era_name": "Thoát Phàm",
+  "emoji": "realm.chieu_than_canh",
+  "banner": "banners/realm_06.png",
+  "color": 5227511,
+  "description": "Thần hồn soi chiếu, nhìn thấu hư thực.",
+  "ability": "Thần chiếu bát phương",
+  "mechanic": "vo_cau",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "1102959",
+  "foundation_req": 73,
+  "dao_tam_req": 41,
+  "cam_ngo_req": 66,
+  "requirements": [
+   {
+    "type": "tribulation",
+    "value": 1
+   },
+   {
+    "type": "stat_than_hon",
+    "value": 60
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_06",
+    "qty": 2
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "39865"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "20"
+   }
+  ],
+  "base_success": 80,
+  "power_cap": 5.8,
+  "stat_gain": {
+   "linh_luc": 46,
+   "than_hon": 21,
+   "the_chat": 21,
+   "ngo_tinh": 3,
+   "dao_tam": 5,
+   "khi_van": 2
+  },
+  "unlocks": {
+   "layer": 1,
+   "max_techniques": 3,
+   "skill_slots": 3,
+   "features": [
+    "tongmon_create"
+   ]
+  },
+  "compatible_grades": [
+   1,
+   3
+  ],
+  "ascend_effect": "Thiên địa chấn động, thần chiếu bát phương hiển hiện.",
+  "special_resource": "realm_mat_06",
+  "guardian": "guardian_06"
+ },
+ {
+  "id": "vo_cau_canh",
+  "idx": 7,
+  "name": "Vô Cấu Cảnh",
+  "era": 1,
+  "era_name": "Thoát Phàm",
+  "emoji": "realm.vo_cau_canh",
+  "banner": "banners/realm_07.png",
+  "color": 5227511,
+  "description": "Gột sạch cấu uế, thân tâm thuần tịnh.",
+  "ability": "Vô cấu bất nhiễm",
+  "mechanic": "hu_menh",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "3860357",
+  "foundation_req": 81,
+  "dao_tam_req": 47,
+  "cam_ngo_req": 87,
+  "requirements": [
+   {
+    "type": "impurity_max",
+    "value": 20
+   },
+   {
+    "type": "dao_seed_stage",
+    "value": 3
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_07",
+    "qty": 2
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "68336"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "80"
+   }
+  ],
+  "base_success": 78,
+  "power_cap": 6.35,
+  "stat_gain": {
+   "linh_luc": 52,
+   "than_hon": 24,
+   "the_chat": 24,
+   "ngo_tinh": 3,
+   "dao_tam": 5,
+   "khi_van": 2
+  },
+  "unlocks": {
+   "layer": 1,
+   "max_techniques": 3,
+   "skill_slots": 3,
+   "features": []
+  },
+  "compatible_grades": [
+   1,
+   3
+  ],
+  "ascend_effect": "Thiên địa chấn động, vô cấu bất nhiễm hiển hiện.",
+  "special_resource": "realm_mat_07",
+  "guardian": "guardian_07"
+ },
+ {
+  "id": "hu_menh_canh",
+  "idx": 8,
+  "name": "Hư Mệnh Cảnh",
+  "era": 1,
+  "era_name": "Thoát Phàm",
+  "emoji": "realm.hu_menh_canh",
+  "banner": "banners/realm_08.png",
+  "color": 5227511,
+  "description": "Mệnh số hóa hư, vận mệnh bắt đầu lay động.",
+  "ability": "Hư mệnh nghịch vận",
+  "mechanic": "thien_tam",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "13511252",
+  "foundation_req": 89,
+  "dao_tam_req": 53,
+  "cam_ngo_req": 112,
+  "requirements": [
+   {
+    "type": "stat_khi_van",
+    "value": 30
+   },
+   {
+    "type": "npc_favor",
+    "value": 30
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_08",
+    "qty": 2
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "115326"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "180"
+   }
+  ],
+  "base_success": 76,
+  "power_cap": 6.9,
+  "stat_gain": {
+   "linh_luc": 58,
+   "than_hon": 27,
+   "the_chat": 27,
+   "ngo_tinh": 3,
+   "dao_tam": 6,
+   "khi_van": 3
+  },
+  "unlocks": {
+   "layer": 1,
+   "max_techniques": 4,
+   "skill_slots": 3,
+   "features": []
+  },
+  "compatible_grades": [
+   1,
+   3
+  ],
+  "ascend_effect": "Thiên địa chấn động, hư mệnh nghịch vận hiển hiện.",
+  "special_resource": "realm_mat_08",
+  "guardian": "guardian_08"
+ },
+ {
+  "id": "thien_tam_canh",
+  "idx": 9,
+  "name": "Thiên Tâm Cảnh",
+  "era": 1,
+  "era_name": "Thoát Phàm",
+  "emoji": "realm.thien_tam_canh",
+  "banner": "banners/realm_09.png",
+  "color": 5227511,
+  "description": "Lấy tâm hợp thiên, tâm động thiên động.",
+  "ability": "Thiên tâm cộng hưởng",
+  "mechanic": "hoa_gioi",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "47289383",
+  "foundation_req": 97,
+  "dao_tam_req": 59,
+  "cam_ngo_req": 139,
+  "requirements": [
+   {
+    "type": "stat_dao_tam",
+    "value": 70
+   },
+   {
+    "type": "fragments_combined",
+    "value": 8
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_09",
+    "qty": 2
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "192210"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "320"
+   }
+  ],
+  "base_success": 74,
+  "power_cap": 7.45,
+  "stat_gain": {
+   "linh_luc": 64,
+   "than_hon": 30,
+   "the_chat": 30,
+   "ngo_tinh": 4,
+   "dao_tam": 6,
+   "khi_van": 3
+  },
+  "unlocks": {
+   "layer": 1,
+   "max_techniques": 4,
+   "skill_slots": 3,
+   "features": [
+    "phap_tuong"
+   ]
+  },
+  "compatible_grades": [
+   2,
+   4
+  ],
+  "ascend_effect": "Thiên địa chấn động, thiên tâm cộng hưởng hiển hiện.",
+  "special_resource": "realm_mat_09",
+  "guardian": "guardian_09"
+ },
+ {
+  "id": "hoa_gioi_canh",
+  "idx": 10,
+  "name": "Hóa Giới Cảnh",
+  "era": 1,
+  "era_name": "Thoát Phàm",
+  "emoji": "realm.hoa_gioi_canh",
+  "banner": "banners/realm_10.png",
+  "color": 5227511,
+  "description": "Hóa thân thành giới, nội cảnh thành hình.",
+  "ability": "Thân hóa tiểu giới",
+  "mechanic": "bat_hu",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "165512841",
+  "foundation_req": 105,
+  "dao_tam_req": 65,
+  "cam_ngo_req": 170,
+  "requirements": [
+   {
+    "type": "inner_world_stage",
+    "value": 2
+   },
+   {
+    "type": "combat_guardian",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_10",
+    "qty": 2
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "317152"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "500"
+   }
+  ],
+  "base_success": 72,
+  "power_cap": 8.0,
+  "stat_gain": {
+   "linh_luc": 70,
+   "than_hon": 33,
+   "the_chat": 33,
+   "ngo_tinh": 4,
+   "dao_tam": 7,
+   "khi_van": 3
+  },
+  "unlocks": {
+   "layer": 1,
+   "max_techniques": 4,
+   "skill_slots": 3,
+   "features": []
+  },
+  "compatible_grades": [
+   2,
+   4
+  ],
+  "ascend_effect": "Thiên địa chấn động, thân hóa tiểu giới hiển hiện.",
+  "special_resource": "realm_mat_10",
+  "guardian": "guardian_10"
+ },
+ {
+  "id": "bat_hu_linh_canh",
+  "idx": 11,
+  "name": "Bất Hủ Linh Cảnh",
+  "era": 1,
+  "era_name": "Thoát Phàm",
+  "emoji": "realm.bat_hu_linh_canh",
+  "banner": "banners/realm_11.png",
+  "color": 5227511,
+  "description": "Linh thể bất hủ, vạn kiếp khó diệt.",
+  "ability": "Bất hủ linh thân",
+  "mechanic": "khai_mach",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "579294944",
+  "foundation_req": 113,
+  "dao_tam_req": 71,
+  "cam_ngo_req": 203,
+  "requirements": [
+   {
+    "type": "tribulation",
+    "value": 1
+   },
+   {
+    "type": "stat_the_chat",
+    "value": 90
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_11",
+    "qty": 2
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "518976"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "720"
+   }
+  ],
+  "base_success": 70,
+  "power_cap": 8.55,
+  "stat_gain": {
+   "linh_luc": 76,
+   "than_hon": 36,
+   "the_chat": 36,
+   "ngo_tinh": 4,
+   "dao_tam": 7,
+   "khi_van": 3
+  },
+  "unlocks": {
+   "layer": 1,
+   "max_techniques": 4,
+   "skill_slots": 3,
+   "features": []
+  },
+  "compatible_grades": [
+   2,
+   4
+  ],
+  "ascend_effect": "Thiên địa chấn động, bất hủ linh thân hiển hiện.",
+  "special_resource": "realm_mat_11",
+  "guardian": "guardian_11"
+ },
+ {
+  "id": "kien_dao_canh",
+  "idx": 12,
+  "name": "Kiến Đạo Cảnh",
+  "era": 2,
+  "era_name": "Chấp Đạo",
+  "emoji": "realm.kien_dao_canh",
+  "banner": "banners/realm_12.png",
+  "color": 16758605,
+  "description": "Tận mắt thấy đạo, quy luật hiện hình.",
+  "ability": "Kiến đạo chân hình",
+  "mechanic": "huyen_mach",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "2027532304",
+  "foundation_req": 136,
+  "dao_tam_req": 77,
+  "cam_ngo_req": 240,
+  "requirements": [
+   {
+    "type": "main_dao_level",
+    "value": 3
+   },
+   {
+    "type": "regions_discovered",
+    "value": 14
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_12",
+    "qty": 3
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "843349"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "980"
+   }
+  ],
+  "base_success": 68,
+  "power_cap": 10.6,
+  "stat_gain": {
+   "linh_luc": 82,
+   "than_hon": 39,
+   "the_chat": 39,
+   "ngo_tinh": 5,
+   "dao_tam": 8,
+   "khi_van": 4
+  },
+  "unlocks": {
+   "layer": 2,
+   "max_techniques": 5,
+   "skill_slots": 4,
+   "features": [
+    "sang_tao_cong_phap"
+   ]
+  },
+  "compatible_grades": [
+   3,
+   5
+  ],
+  "ascend_effect": "Thiên địa chấn động, kiến đạo chân hình hiển hiện.",
+  "special_resource": "realm_mat_12",
+  "guardian": "guardian_12"
+ },
+ {
+  "id": "khac_luat_canh",
+  "idx": 13,
+  "name": "Khắc Luật Cảnh",
+  "era": 2,
+  "era_name": "Chấp Đạo",
+  "emoji": "realm.khac_luat_canh",
+  "banner": "banners/realm_13.png",
+  "color": 16758605,
+  "description": "Khắc quy luật lên thân, tay nắm thiên luật.",
+  "ability": "Khắc luật thành văn",
+  "mechanic": "dao_thai",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "7096363066",
+  "foundation_req": 144,
+  "dao_tam_req": 83,
+  "cam_ngo_req": 279,
+  "requirements": [
+   {
+    "type": "dao_inscriptions",
+    "value": 2
+   },
+   {
+    "type": "profession_level",
+    "value": 8
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_13",
+    "qty": 3
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "1362326"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "1280"
+   }
+  ],
+  "base_success": 66,
+  "power_cap": 11.15,
+  "stat_gain": {
+   "linh_luc": 88,
+   "than_hon": 42,
+   "the_chat": 42,
+   "ngo_tinh": 5,
+   "dao_tam": 8,
+   "khi_van": 4
+  },
+  "unlocks": {
+   "layer": 2,
+   "max_techniques": 5,
+   "skill_slots": 4,
+   "features": []
+  },
+  "compatible_grades": [
+   3,
+   5
+  ],
+  "ascend_effect": "Thiên địa chấn động, khắc luật thành văn hiển hiện.",
+  "special_resource": "realm_mat_13",
+  "guardian": "guardian_13"
+ },
+ {
+  "id": "ngu_tac_canh",
+  "idx": 14,
+  "name": "Ngự Tắc Cảnh",
+  "era": 2,
+  "era_name": "Chấp Đạo",
+  "emoji": "realm.ngu_tac_canh",
+  "banner": "banners/realm_14.png",
+  "color": 16758605,
+  "description": "Ngự sử pháp tắc như tay chân.",
+  "ability": "Ngự tắc tùy tâm",
+  "mechanic": "linh_tuong",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "24837270734",
+  "foundation_req": 152,
+  "dao_tam_req": 89,
+  "cam_ngo_req": 322,
+  "requirements": [
+   {
+    "type": "main_dao_level",
+    "value": 4
+   },
+   {
+    "type": "combat_guardian",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_14",
+    "qty": 3
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "2189460"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "1620"
+   }
+  ],
+  "base_success": 64,
+  "power_cap": 11.7,
+  "stat_gain": {
+   "linh_luc": 94,
+   "than_hon": 45,
+   "the_chat": 45,
+   "ngo_tinh": 5,
+   "dao_tam": 9,
+   "khi_van": 4
+  },
+  "unlocks": {
+   "layer": 2,
+   "max_techniques": 5,
+   "skill_slots": 4,
+   "features": []
+  },
+  "compatible_grades": [
+   3,
+   5
+  ],
+  "ascend_effect": "Thiên địa chấn động, ngự tắc tùy tâm hiển hiện.",
+  "special_resource": "realm_mat_14",
+  "guardian": "guardian_14"
+ },
+ {
+  "id": "dao_vuc_canh",
+  "idx": 15,
+  "name": "Đạo Vực Cảnh",
+  "era": 2,
+  "era_name": "Chấp Đạo",
+  "emoji": "realm.dao_vuc_canh",
+  "banner": "banners/realm_15.png",
+  "color": 16758605,
+  "description": "Đạo vực triển khai, trong vực ta là chủ.",
+  "ability": "Đạo vực giáng lâm",
+  "mechanic": "van_tuong",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "86930447569",
+  "foundation_req": 160,
+  "dao_tam_req": 95,
+  "cam_ngo_req": 367,
+  "requirements": [
+   {
+    "type": "inner_world_stage",
+    "value": 3
+   },
+   {
+    "type": "dao_seed_stage",
+    "value": 4
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_15",
+    "qty": 3
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "3503136"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "2000"
+   }
+  ],
+  "base_success": 62,
+  "power_cap": 12.25,
+  "stat_gain": {
+   "linh_luc": 100,
+   "than_hon": 48,
+   "the_chat": 48,
+   "ngo_tinh": 6,
+   "dao_tam": 9,
+   "khi_van": 4
+  },
+  "unlocks": {
+   "layer": 2,
+   "max_techniques": 5,
+   "skill_slots": 4,
+   "features": [
+    "dao_vuc"
+   ]
+  },
+  "compatible_grades": [
+   4,
+   6
+  ],
+  "ascend_effect": "Thiên địa chấn động, đạo vực giáng lâm hiển hiện.",
+  "special_resource": "realm_mat_15",
+  "guardian": "guardian_15"
+ },
+ {
+  "id": "van_phap_quy_nhat",
+  "idx": 16,
+  "name": "Vạn Pháp Quy Nhất",
+  "era": 2,
+  "era_name": "Chấp Đạo",
+  "emoji": "realm.van_phap_quy_nhat",
+  "banner": "banners/realm_16.png",
+  "color": 16758605,
+  "description": "Vạn pháp quy về một, đạo thể viên dung.",
+  "ability": "Vạn pháp hợp nhất",
+  "mechanic": "chieu_than",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "304256566494",
+  "foundation_req": 168,
+  "dao_tam_req": 101,
+  "cam_ngo_req": 416,
+  "requirements": [
+   {
+    "type": "daos_count",
+    "value": 6
+   },
+   {
+    "type": "technique_mastery",
+    "value": 4
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_16",
+    "qty": 3
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "5583140"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "2420"
+   }
+  ],
+  "base_success": 60,
+  "power_cap": 12.8,
+  "stat_gain": {
+   "linh_luc": 106,
+   "than_hon": 51,
+   "the_chat": 51,
+   "ngo_tinh": 6,
+   "dao_tam": 10,
+   "khi_van": 5
+  },
+  "unlocks": {
+   "layer": 2,
+   "max_techniques": 6,
+   "skill_slots": 4,
+   "features": []
+  },
+  "compatible_grades": [
+   4,
+   6
+  ],
+  "ascend_effect": "Thiên địa chấn động, vạn pháp hợp nhất hiển hiện.",
+  "special_resource": "realm_mat_16",
+  "guardian": "guardian_16"
+ },
+ {
+  "id": "vo_tuong_dao_chu",
+  "idx": 17,
+  "name": "Vô Tướng Đạo Chủ",
+  "era": 2,
+  "era_name": "Chấp Đạo",
+  "emoji": "realm.vo_tuong_dao_chu",
+  "banner": "banners/realm_17.png",
+  "color": 16758605,
+  "description": "Đạo không còn tướng, ta tức là đạo.",
+  "ability": "Vô tướng vô cực",
+  "mechanic": "vo_cau",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "1064897982729",
+  "foundation_req": 176,
+  "dao_tam_req": 107,
+  "cam_ngo_req": 467,
+  "requirements": [
+   {
+    "type": "tribulation",
+    "value": 1
+   },
+   {
+    "type": "main_dao_level",
+    "value": 5
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_17",
+    "qty": 3
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "8867340"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "2880"
+   }
+  ],
+  "base_success": 58,
+  "power_cap": 13.35,
+  "stat_gain": {
+   "linh_luc": 112,
+   "than_hon": 54,
+   "the_chat": 54,
+   "ngo_tinh": 6,
+   "dao_tam": 10,
+   "khi_van": 5
+  },
+  "unlocks": {
+   "layer": 2,
+   "max_techniques": 6,
+   "skill_slots": 4,
+   "features": []
+  },
+  "compatible_grades": [
+   4,
+   6
+  ],
+  "ascend_effect": "Thiên địa chấn động, vô tướng vô cực hiển hiện.",
+  "special_resource": "realm_mat_17",
+  "guardian": "guardian_17"
+ },
+ {
+  "id": "khai_thien_canh",
+  "idx": 18,
+  "name": "Khai Thiên Cảnh",
+  "era": 3,
+  "era_name": "Sáng Thế",
+  "emoji": "realm.khai_thien_canh",
+  "banner": "banners/realm_18.png",
+  "color": 12216520,
+  "description": "Một niệm khai thiên, tách hỗn độn.",
+  "ability": "Khai thiên nhất kích",
+  "mechanic": "thien_tam",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "3727142939553",
+  "foundation_req": 199,
+  "dao_tam_req": 113,
+  "cam_ngo_req": 522,
+  "requirements": [
+   {
+    "type": "inner_world_stage",
+    "value": 4
+   },
+   {
+    "type": "combat_guardian",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_18",
+    "qty": 4
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "14039955"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "3380"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "2"
+   }
+  ],
+  "base_success": 56,
+  "power_cap": 15.4,
+  "stat_gain": {
+   "linh_luc": 118,
+   "than_hon": 57,
+   "the_chat": 57,
+   "ngo_tinh": 7,
+   "dao_tam": 11,
+   "khi_van": 5
+  },
+  "unlocks": {
+   "layer": 3,
+   "max_techniques": 6,
+   "skill_slots": 5,
+   "features": []
+  },
+  "compatible_grades": [
+   5,
+   7
+  ],
+  "ascend_effect": "Thiên địa chấn động, khai thiên nhất kích hiển hiện.",
+  "special_resource": "realm_mat_18",
+  "guardian": "guardian_18"
+ },
+ {
+  "id": "dien_gioi_canh",
+  "idx": 19,
+  "name": "Diễn Giới Cảnh",
+  "era": 3,
+  "era_name": "Sáng Thế",
+  "emoji": "realm.dien_gioi_canh",
+  "banner": "banners/realm_19.png",
+  "color": 12216520,
+  "description": "Diễn hóa thế giới, sinh linh nảy nở.",
+  "ability": "Diễn giới sinh linh",
+  "mechanic": "hoa_gioi",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "13045000288436",
+  "foundation_req": 207,
+  "dao_tam_req": 119,
+  "cam_ngo_req": 579,
+  "requirements": [
+   {
+    "type": "profession_level",
+    "value": 15
+   },
+   {
+    "type": "beast_level",
+    "value": 30
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_19",
+    "qty": 4
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "22168360"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "3920"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "4"
+   }
+  ],
+  "base_success": 54,
+  "power_cap": 15.95,
+  "stat_gain": {
+   "linh_luc": 124,
+   "than_hon": 60,
+   "the_chat": 60,
+   "ngo_tinh": 7,
+   "dao_tam": 11,
+   "khi_van": 5
+  },
+  "unlocks": {
+   "layer": 3,
+   "max_techniques": 6,
+   "skill_slots": 5,
+   "features": []
+  },
+  "compatible_grades": [
+   5,
+   7
+  ],
+  "ascend_effect": "Thiên địa chấn động, diễn giới sinh linh hiển hiện.",
+  "special_resource": "realm_mat_19",
+  "guardian": "guardian_19"
+ },
+ {
+  "id": "chuong_menh_canh",
+  "idx": 20,
+  "name": "Chưởng Mệnh Cảnh",
+  "era": 3,
+  "era_name": "Sáng Thế",
+  "emoji": "realm.chuong_menh_canh",
+  "banner": "banners/realm_20.png",
+  "color": 12216520,
+  "description": "Chưởng khống mệnh vận chúng sinh.",
+  "ability": "Chưởng mệnh thiên hạ",
+  "mechanic": "bat_hu",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "45657501009528",
+  "foundation_req": 215,
+  "dao_tam_req": 125,
+  "cam_ngo_req": 640,
+  "requirements": [
+   {
+    "type": "stat_khi_van",
+    "value": 80
+   },
+   {
+    "type": "npc_favor",
+    "value": 60
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_20",
+    "qty": 4
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "34915188"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "4500"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "6"
+   }
+  ],
+  "base_success": 52,
+  "power_cap": 16.5,
+  "stat_gain": {
+   "linh_luc": 130,
+   "than_hon": 63,
+   "the_chat": 63,
+   "ngo_tinh": 7,
+   "dao_tam": 12,
+   "khi_van": 6
+  },
+  "unlocks": {
+   "layer": 3,
+   "max_techniques": 7,
+   "skill_slots": 5,
+   "features": []
+  },
+  "compatible_grades": [
+   5,
+   7
+  ],
+  "ascend_effect": "Thiên địa chấn động, chưởng mệnh thiên hạ hiển hiện.",
+  "special_resource": "realm_mat_20",
+  "guardian": "guardian_20"
+ },
+ {
+  "id": "van_gioi_chi_chu",
+  "idx": 21,
+  "name": "Vạn Giới Chi Chủ",
+  "era": 3,
+  "era_name": "Sáng Thế",
+  "emoji": "realm.van_gioi_chi_chu",
+  "banner": "banners/realm_21.png",
+  "color": 12216520,
+  "description": "Làm chủ vạn giới, quy tắc tuân lệnh.",
+  "ability": "Vạn giới triều bái",
+  "mechanic": "khai_mach",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "159801253533349",
+  "foundation_req": 223,
+  "dao_tam_req": 131,
+  "cam_ngo_req": 703,
+  "requirements": [
+   {
+    "type": "regions_discovered",
+    "value": 30
+   },
+   {
+    "type": "daos_count",
+    "value": 9
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_21",
+    "qty": 4
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "54866724"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "5120"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "8"
+   }
+  ],
+  "base_success": 50,
+  "power_cap": 17.05,
+  "stat_gain": {
+   "linh_luc": 136,
+   "than_hon": 66,
+   "the_chat": 66,
+   "ngo_tinh": 8,
+   "dao_tam": 12,
+   "khi_van": 6
+  },
+  "unlocks": {
+   "layer": 3,
+   "max_techniques": 7,
+   "skill_slots": 5,
+   "features": []
+  },
+  "compatible_grades": [
+   6,
+   8
+  ],
+  "ascend_effect": "Thiên địa chấn động, vạn giới triều bái hiển hiện.",
+  "special_resource": "realm_mat_21",
+  "guardian": "guardian_21"
+ },
+ {
+  "id": "ky_nguyen_canh",
+  "idx": 22,
+  "name": "Kỷ Nguyên Cảnh",
+  "era": 3,
+  "era_name": "Sáng Thế",
+  "emoji": "realm.ky_nguyen_canh",
+  "banner": "banners/realm_22.png",
+  "color": 12216520,
+  "description": "Một thân gánh một kỷ nguyên.",
+  "ability": "Kỷ nguyên trấn áp",
+  "mechanic": "tu_linh",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "559304387366722",
+  "foundation_req": 231,
+  "dao_tam_req": 137,
+  "cam_ngo_req": 770,
+  "requirements": [
+   {
+    "type": "tribulation",
+    "value": 1
+   },
+   {
+    "type": "inner_world_stage",
+    "value": 5
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_22",
+    "qty": 4
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "86040999"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "5780"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "10"
+   }
+  ],
+  "base_success": 48,
+  "power_cap": 17.6,
+  "stat_gain": {
+   "linh_luc": 142,
+   "than_hon": 69,
+   "the_chat": 69,
+   "ngo_tinh": 8,
+   "dao_tam": 13,
+   "khi_van": 6
+  },
+  "unlocks": {
+   "layer": 3,
+   "max_techniques": 7,
+   "skill_slots": 5,
+   "features": []
+  },
+  "compatible_grades": [
+   6,
+   8
+  ],
+  "ascend_effect": "Thiên địa chấn động, kỷ nguyên trấn áp hiển hiện.",
+  "special_resource": "realm_mat_22",
+  "guardian": "guardian_22"
+ },
+ {
+  "id": "thai_so_dao_to",
+  "idx": 23,
+  "name": "Thái Sơ Đạo Tổ",
+  "era": 3,
+  "era_name": "Sáng Thế",
+  "emoji": "realm.thai_so_dao_to",
+  "banner": "banners/realm_23.png",
+  "color": 12216520,
+  "description": "Trở về thái sơ, làm tổ của đạo.",
+  "ability": "Thái sơ đạo quang",
+  "mechanic": "huyen_mach",
+  "progress_mode": "standard",
+  "substages": [
+   "Sơ Khuyết",
+   "Linh Thành",
+   "Huyền Biến",
+   "Đạo Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "1957565355783528",
+  "foundation_req": 239,
+  "dao_tam_req": 143,
+  "cam_ngo_req": 839,
+  "requirements": [
+   {
+    "type": "dao_seed_stage",
+    "value": 6
+   },
+   {
+    "type": "main_dao_level",
+    "value": 6
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_23",
+    "qty": 4
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "134672880"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "6480"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "12"
+   }
+  ],
+  "base_success": 46,
+  "power_cap": 18.15,
+  "stat_gain": {
+   "linh_luc": 148,
+   "than_hon": 72,
+   "the_chat": 72,
+   "ngo_tinh": 8,
+   "dao_tam": 13,
+   "khi_van": 6
+  },
+  "unlocks": {
+   "layer": 3,
+   "max_techniques": 7,
+   "skill_slots": 5,
+   "features": []
+  },
+  "compatible_grades": [
+   6,
+   8
+  ],
+  "ascend_effect": "Thiên địa chấn động, thái sơ đạo quang hiển hiện.",
+  "special_resource": "realm_mat_23",
+  "guardian": "guardian_23"
+ },
+ {
+  "id": "ly_nhan_qua",
+  "idx": 24,
+  "name": "Ly Nhân Quả",
+  "era": 4,
+  "era_name": "Siêu Nhiên",
+  "emoji": "realm.ly_nhan_qua",
+  "banner": "banners/realm_24.png",
+  "color": 15684432,
+  "description": "Cắt đứt nhân quả, không còn bị ràng buộc.",
+  "ability": "Đoạn nhân quả tuyến",
+  "mechanic": "linh_tuong",
+  "progress_mode": "nhan_qua_tuyen",
+  "substages": [
+   "Đoạn Tuyến I",
+   "Đoạn Tuyến II",
+   "Đoạn Tuyến III",
+   "Đoạn Tuyến Viên Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "6851478745242348",
+  "foundation_req": 262,
+  "dao_tam_req": 149,
+  "cam_ngo_req": 912,
+  "requirements": [
+   {
+    "type": "karma_abs_max",
+    "value": 50
+   },
+   {
+    "type": "fragments_combined",
+    "value": 40
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_24",
+    "qty": 5
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "210426400"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "7220"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "14"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "1"
+   }
+  ],
+  "base_success": 44,
+  "power_cap": 20.2,
+  "stat_gain": {
+   "linh_luc": 154,
+   "than_hon": 75,
+   "the_chat": 75,
+   "ngo_tinh": 9,
+   "dao_tam": 14,
+   "khi_van": 7
+  },
+  "unlocks": {
+   "layer": 4,
+   "max_techniques": 8,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   7,
+   9
+  ],
+  "ascend_effect": "Thiên địa chấn động, đoạn nhân quả tuyến hiển hiện.",
+  "special_resource": "realm_mat_24",
+  "guardian": "guardian_24"
+ },
+ {
+  "id": "tuyet_thoi_khong",
+  "idx": 25,
+  "name": "Tuyệt Thời Không",
+  "era": 4,
+  "era_name": "Siêu Nhiên",
+  "emoji": "realm.tuyet_thoi_khong",
+  "banner": "banners/realm_25.png",
+  "color": 15684432,
+  "description": "Thời không đoạn tuyệt, đứng ngoài dòng chảy.",
+  "ability": "Thời không tĩnh chỉ",
+  "mechanic": "van_tuong",
+  "progress_mode": "nhan_qua_tuyen",
+  "substages": [
+   "Đoạn Tuyến I",
+   "Đoạn Tuyến II",
+   "Đoạn Tuyến III",
+   "Đoạn Tuyến Viên Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "23980175608348218",
+  "foundation_req": 270,
+  "dao_tam_req": 155,
+  "cam_ngo_req": 987,
+  "requirements": [
+   {
+    "type": "combat_guardian",
+    "value": 1
+   },
+   {
+    "type": "stat_than_hon",
+    "value": 400
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_25",
+    "qty": 5
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "328265184"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "8000"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "16"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "2"
+   }
+  ],
+  "base_success": 42,
+  "power_cap": 20.75,
+  "stat_gain": {
+   "linh_luc": 160,
+   "than_hon": 78,
+   "the_chat": 78,
+   "ngo_tinh": 9,
+   "dao_tam": 14,
+   "khi_van": 7
+  },
+  "unlocks": {
+   "layer": 4,
+   "max_techniques": 8,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   7,
+   9
+  ],
+  "ascend_effect": "Thiên địa chấn động, thời không tĩnh chỉ hiển hiện.",
+  "special_resource": "realm_mat_25",
+  "guardian": "guardian_25"
+ },
+ {
+  "id": "vo_danh_canh",
+  "idx": 26,
+  "name": "Vô Danh Cảnh",
+  "era": 4,
+  "era_name": "Siêu Nhiên",
+  "emoji": "realm.vo_danh_canh",
+  "banner": "banners/realm_26.png",
+  "color": 15684432,
+  "description": "Không thể gọi tên, không thể ghi nhớ.",
+  "ability": "Vô danh vô tích",
+  "mechanic": "chieu_than",
+  "progress_mode": "nhan_qua_tuyen",
+  "substages": [
+   "Đoạn Tuyến I",
+   "Đoạn Tuyến II",
+   "Đoạn Tuyến III",
+   "Đoạn Tuyến Viên Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "83930614629218765",
+  "foundation_req": 278,
+  "dao_tam_req": 161,
+  "cam_ngo_req": 1066,
+  "requirements": [
+   {
+    "type": "dao_inscriptions",
+    "value": 6
+   },
+   {
+    "type": "main_dao_level",
+    "value": 7
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_26",
+    "qty": 5
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "511336152"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "8820"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "18"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "3"
+   }
+  ],
+  "base_success": 40,
+  "power_cap": 21.3,
+  "stat_gain": {
+   "linh_luc": 166,
+   "than_hon": 81,
+   "the_chat": 81,
+   "ngo_tinh": 9,
+   "dao_tam": 15,
+   "khi_van": 7
+  },
+  "unlocks": {
+   "layer": 4,
+   "max_techniques": 8,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   7,
+   9
+  ],
+  "ascend_effect": "Thiên địa chấn động, vô danh vô tích hiển hiện.",
+  "special_resource": "realm_mat_26",
+  "guardian": "guardian_26"
+ },
+ {
+  "id": "bi_ngan_canh",
+  "idx": 27,
+  "name": "Bỉ Ngạn Cảnh",
+  "era": 4,
+  "era_name": "Siêu Nhiên",
+  "emoji": "realm.bi_ngan_canh",
+  "banner": "banners/realm_27.png",
+  "color": 15684432,
+  "description": "Đặt chân bờ bên kia của đại đạo.",
+  "ability": "Đăng lâm bỉ ngạn",
+  "mechanic": "vo_cau",
+  "progress_mode": "nhan_qua_tuyen",
+  "substages": [
+   "Đoạn Tuyến I",
+   "Đoạn Tuyến II",
+   "Đoạn Tuyến III",
+   "Đoạn Tuyến Viên Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "293757151202265680",
+  "foundation_req": 286,
+  "dao_tam_req": 167,
+  "cam_ngo_req": 1147,
+  "requirements": [
+   {
+    "type": "inner_world_stage",
+    "value": 6
+   },
+   {
+    "type": "tribulation",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_27",
+    "qty": 5
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "795411792"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "9680"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "20"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "4"
+   }
+  ],
+  "base_success": 38,
+  "power_cap": 21.85,
+  "stat_gain": {
+   "linh_luc": 172,
+   "than_hon": 84,
+   "the_chat": 84,
+   "ngo_tinh": 10,
+   "dao_tam": 15,
+   "khi_van": 7
+  },
+  "unlocks": {
+   "layer": 4,
+   "max_techniques": 8,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   8,
+   10
+  ],
+  "ascend_effect": "Thiên địa chấn động, đăng lâm bỉ ngạn hiển hiện.",
+  "special_resource": "realm_mat_27",
+  "guardian": "guardian_27"
+ },
+ {
+  "id": "sieu_ky_nguyen",
+  "idx": 28,
+  "name": "Siêu Kỷ Nguyên",
+  "era": 4,
+  "era_name": "Siêu Nhiên",
+  "emoji": "realm.sieu_ky_nguyen",
+  "banner": "banners/realm_28.png",
+  "color": 15684432,
+  "description": "Vượt trên mọi kỷ nguyên tuần hoàn.",
+  "ability": "Siêu việt luân hồi",
+  "mechanic": "hu_menh",
+  "progress_mode": "nhan_qua_tuyen",
+  "substages": [
+   "Đoạn Tuyến I",
+   "Đoạn Tuyến II",
+   "Đoạn Tuyến III",
+   "Đoạn Tuyến Viên Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "1028150029207929881",
+  "foundation_req": 294,
+  "dao_tam_req": 173,
+  "cam_ngo_req": 1232,
+  "requirements": [
+   {
+    "type": "dao_seed_stage",
+    "value": 7
+   },
+   {
+    "type": "daos_count",
+    "value": 12
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_28",
+    "qty": 5
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "1235729034"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "10580"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "22"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "5"
+   }
+  ],
+  "base_success": 36,
+  "power_cap": 22.4,
+  "stat_gain": {
+   "linh_luc": 178,
+   "than_hon": 87,
+   "the_chat": 87,
+   "ngo_tinh": 10,
+   "dao_tam": 16,
+   "khi_van": 8
+  },
+  "unlocks": {
+   "layer": 4,
+   "max_techniques": 9,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   8,
+   10
+  ],
+  "ascend_effect": "Thiên địa chấn động, siêu việt luân hồi hiển hiện.",
+  "special_resource": "realm_mat_28",
+  "guardian": "guardian_28"
+ },
+ {
+  "id": "bat_kha_dinh_canh",
+  "idx": 29,
+  "name": "Bất Khả Định Cảnh",
+  "era": 4,
+  "era_name": "Siêu Nhiên",
+  "emoji": "realm.bat_kha_dinh_canh",
+  "banner": "banners/realm_29.png",
+  "color": 15684432,
+  "description": "Không thể định nghĩa, không thể đo lường.",
+  "ability": "Bất khả định tướng",
+  "mechanic": "thien_tam",
+  "progress_mode": "nhan_qua_tuyen",
+  "substages": [
+   "Đoạn Tuyến I",
+   "Đoạn Tuyến II",
+   "Đoạn Tuyến III",
+   "Đoạn Tuyến Viên Mãn",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "3598525102227754585",
+  "foundation_req": 302,
+  "dao_tam_req": 179,
+  "cam_ngo_req": 1319,
+  "requirements": [
+   {
+    "type": "profession_level",
+    "value": 25
+   },
+   {
+    "type": "combat_guardian",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_29",
+    "qty": 5
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "1917510570"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "11520"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "24"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "6"
+   }
+  ],
+  "base_success": 35,
+  "power_cap": 22.95,
+  "stat_gain": {
+   "linh_luc": 184,
+   "than_hon": 90,
+   "the_chat": 90,
+   "ngo_tinh": 10,
+   "dao_tam": 16,
+   "khi_van": 8
+  },
+  "unlocks": {
+   "layer": 4,
+   "max_techniques": 9,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   8,
+   10
+  ],
+  "ascend_effect": "Thiên địa chấn động, bất khả định tướng hiển hiện.",
+  "special_resource": "realm_mat_29",
+  "guardian": "guardian_29"
+ },
+ {
+  "id": "ngoai_dao_canh",
+  "idx": 30,
+  "name": "Ngoại Đạo Cảnh",
+  "era": 5,
+  "era_name": "Đạo Ngoại",
+  "emoji": "realm.ngoai_dao_canh",
+  "banner": "banners/realm_30.png",
+  "color": 3622735,
+  "description": "Bước ra ngoài đại đạo.",
+  "ability": "Ngoại đạo hành tẩu",
+  "mechanic": "bat_hu",
+  "progress_mode": "vo_tuong",
+  "substages": [
+   "Hư Ảnh",
+   "Thực Tướng",
+   "Vô Tướng",
+   "Quy Nhất",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "12594837857797141049",
+  "foundation_req": 325,
+  "dao_tam_req": 185,
+  "cam_ngo_req": 1410,
+  "requirements": [
+   {
+    "type": "main_dao_level",
+    "value": 8
+   },
+   {
+    "type": "tribulation",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_30",
+    "qty": 6
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "2972141399"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "12500"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "26"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "7"
+   }
+  ],
+  "base_success": 35,
+  "power_cap": 25.0,
+  "stat_gain": {
+   "linh_luc": 190,
+   "than_hon": 93,
+   "the_chat": 93,
+   "ngo_tinh": 11,
+   "dao_tam": 17,
+   "khi_van": 8
+  },
+  "unlocks": {
+   "layer": 5,
+   "max_techniques": 9,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   9,
+   11
+  ],
+  "ascend_effect": "Thiên địa chấn động, ngoại đạo hành tẩu hiển hiện.",
+  "special_resource": "realm_mat_30",
+  "guardian": "guardian_30"
+ },
+ {
+  "id": "vo_chung_canh",
+  "idx": 31,
+  "name": "Vô Chung Cảnh",
+  "era": 5,
+  "era_name": "Đạo Ngoại",
+  "emoji": "realm.vo_chung_canh",
+  "banner": "banners/realm_31.png",
+  "color": 3622735,
+  "description": "Không có điểm kết thúc.",
+  "ability": "Vô chung bất tận",
+  "mechanic": "khai_mach",
+  "progress_mode": "vo_tuong",
+  "substages": [
+   "Hư Ảnh",
+   "Thực Tướng",
+   "Vô Tướng",
+   "Quy Nhất",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "44081932502289993674",
+  "foundation_req": 333,
+  "dao_tam_req": 191,
+  "cam_ngo_req": 1503,
+  "requirements": [
+   {
+    "type": "inner_world_stage",
+    "value": 7
+   },
+   {
+    "type": "regions_discovered",
+    "value": 60
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_31",
+    "qty": 6
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "3068016928"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "13520"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "28"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "8"
+   }
+  ],
+  "base_success": 35,
+  "power_cap": 25.55,
+  "stat_gain": {
+   "linh_luc": 196,
+   "than_hon": 96,
+   "the_chat": 96,
+   "ngo_tinh": 11,
+   "dao_tam": 17,
+   "khi_van": 8
+  },
+  "unlocks": {
+   "layer": 5,
+   "max_techniques": 9,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   9,
+   11
+  ],
+  "ascend_effect": "Thiên địa chấn động, vô chung bất tận hiển hiện.",
+  "special_resource": "realm_mat_31",
+  "guardian": "guardian_31"
+ },
+ {
+  "id": "nguyen_so_chi_ngoai",
+  "idx": 32,
+  "name": "Nguyên Sơ Chi Ngoại",
+  "era": 5,
+  "era_name": "Đạo Ngoại",
+  "emoji": "realm.nguyen_so_chi_ngoai",
+  "banner": "banners/realm_32.png",
+  "color": 3622735,
+  "description": "Ngoài cả điểm khởi nguyên.",
+  "ability": "Siêu nguyên sơ",
+  "mechanic": "tu_linh",
+  "progress_mode": "vo_tuong",
+  "substages": [
+   "Hư Ảnh",
+   "Thực Tướng",
+   "Vô Tướng",
+   "Quy Nhất",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "154286763758014977859",
+  "foundation_req": 341,
+  "dao_tam_req": 197,
+  "cam_ngo_req": 1600,
+  "requirements": [
+   {
+    "type": "dao_seed_stage",
+    "value": 8
+   },
+   {
+    "type": "combat_guardian",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_32",
+    "qty": 6
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "3163892457"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "14580"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "30"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "9"
+   }
+  ],
+  "base_success": 35,
+  "power_cap": 26.1,
+  "stat_gain": {
+   "linh_luc": 202,
+   "than_hon": 99,
+   "the_chat": 99,
+   "ngo_tinh": 11,
+   "dao_tam": 18,
+   "khi_van": 9
+  },
+  "unlocks": {
+   "layer": 5,
+   "max_techniques": 10,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   9,
+   11
+  ],
+  "ascend_effect": "Thiên địa chấn động, siêu nguyên sơ hiển hiện.",
+  "special_resource": "realm_mat_32",
+  "guardian": "guardian_32"
+ },
+ {
+  "id": "van_huu_quy_tich",
+  "idx": 33,
+  "name": "Vạn Hữu Quy Tịch",
+  "era": 5,
+  "era_name": "Đạo Ngoại",
+  "emoji": "realm.van_huu_quy_tich",
+  "banner": "banners/realm_33.png",
+  "color": 3622735,
+  "description": "Vạn hữu đều quy về tịch diệt.",
+  "ability": "Quy tịch vạn hữu",
+  "mechanic": "huyen_mach",
+  "progress_mode": "vo_tuong",
+  "substages": [
+   "Hư Ảnh",
+   "Thực Tướng",
+   "Vô Tướng",
+   "Quy Nhất",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "540003673153052422506",
+  "foundation_req": 349,
+  "dao_tam_req": 203,
+  "cam_ngo_req": 1699,
+  "requirements": [
+   {
+    "type": "daos_count",
+    "value": 18
+   },
+   {
+    "type": "stat_dao_tam",
+    "value": 900
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_33",
+    "qty": 6
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "3259767986"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "15680"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "32"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "10"
+   }
+  ],
+  "base_success": 35,
+  "power_cap": 26.65,
+  "stat_gain": {
+   "linh_luc": 208,
+   "than_hon": 102,
+   "the_chat": 102,
+   "ngo_tinh": 12,
+   "dao_tam": 18,
+   "khi_van": 9
+  },
+  "unlocks": {
+   "layer": 5,
+   "max_techniques": 10,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   10,
+   11
+  ],
+  "ascend_effect": "Thiên địa chấn động, quy tịch vạn hữu hiển hiện.",
+  "special_resource": "realm_mat_33",
+  "guardian": "guardian_33"
+ },
+ {
+  "id": "dao_bat_kha_danh",
+  "idx": 34,
+  "name": "Đạo Bất Khả Danh",
+  "era": 5,
+  "era_name": "Đạo Ngoại",
+  "emoji": "realm.dao_bat_kha_danh",
+  "banner": "banners/realm_34.png",
+  "color": 3622735,
+  "description": "Đạo khả đạo phi thường đạo.",
+  "ability": "Bất khả danh trạng",
+  "mechanic": "dao_thai",
+  "progress_mode": "vo_tuong",
+  "substages": [
+   "Hư Ảnh",
+   "Thực Tướng",
+   "Vô Tướng",
+   "Quy Nhất",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "1890012856035683478774",
+  "foundation_req": 357,
+  "dao_tam_req": 209,
+  "cam_ngo_req": 1802,
+  "requirements": [
+   {
+    "type": "main_dao_level",
+    "value": 9
+   },
+   {
+    "type": "tribulation",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_34",
+    "qty": 6
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "3355643515"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "16820"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "34"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "11"
+   }
+  ],
+  "base_success": 35,
+  "power_cap": 27.2,
+  "stat_gain": {
+   "linh_luc": 214,
+   "than_hon": 105,
+   "the_chat": 105,
+   "ngo_tinh": 12,
+   "dao_tam": 19,
+   "khi_van": 9
+  },
+  "unlocks": {
+   "layer": 5,
+   "max_techniques": 10,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   10,
+   11
+  ],
+  "ascend_effect": "Thiên địa chấn động, bất khả danh trạng hiển hiện.",
+  "special_resource": "realm_mat_34",
+  "guardian": "guardian_34"
+ },
+ {
+  "id": "nhat_niem_vinh_hang",
+  "idx": 35,
+  "name": "Nhất Niệm Vĩnh Hằng",
+  "era": 5,
+  "era_name": "Đạo Ngoại",
+  "emoji": "realm.nhat_niem_vinh_hang",
+  "banner": "banners/realm_35.png",
+  "color": 3622735,
+  "description": "Một niệm tức vĩnh hằng.",
+  "ability": "Nhất niệm vĩnh hằng",
+  "mechanic": "linh_tuong",
+  "progress_mode": "vo_tuong",
+  "substages": [
+   "Hư Ảnh",
+   "Thực Tướng",
+   "Vô Tướng",
+   "Quy Nhất",
+   "Cực Cảnh",
+   "Phá Hạn"
+  ],
+  "tu_vi_base": "6615044996124892175710",
+  "foundation_req": 365,
+  "dao_tam_req": 215,
+  "cam_ngo_req": 1907,
+  "requirements": [
+   {
+    "type": "inner_world_stage",
+    "value": 8
+   },
+   {
+    "type": "combat_guardian",
+    "value": 1
+   }
+  ],
+  "resources": [
+   {
+    "item": "realm_mat_35",
+    "qty": 6
+   },
+   {
+    "currency": "linh_thach",
+    "amount": "3451519044"
+   },
+   {
+    "currency": "linh_tinh",
+    "amount": "18000"
+   },
+   {
+    "currency": "dao_tinh",
+    "amount": "36"
+   },
+   {
+    "currency": "ky_nguyen_an",
+    "amount": "12"
+   }
+  ],
+  "base_success": 35,
+  "power_cap": 27.75,
+  "stat_gain": {
+   "linh_luc": 220,
+   "than_hon": 108,
+   "the_chat": 108,
+   "ngo_tinh": 12,
+   "dao_tam": 19,
+   "khi_van": 9
+  },
+  "unlocks": {
+   "layer": 5,
+   "max_techniques": 10,
+   "skill_slots": 6,
+   "features": []
+  },
+  "compatible_grades": [
+   10,
+   11
+  ],
+  "ascend_effect": "Thiên địa chấn động, nhất niệm vĩnh hằng hiển hiện.",
+  "special_resource": "realm_mat_35",
+  "guardian": "guardian_35"
+ }
+]

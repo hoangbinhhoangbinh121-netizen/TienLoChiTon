@@ -1,0 +1,51 @@
+[
+ {
+  "id": "kiem_tu",
+  "name": "Kiếm Tu",
+  "desc": "Công kích sắc bén.",
+  "bonus": {
+   "atk": 8
+  }
+ },
+ {
+  "id": "the_tu",
+  "name": "Thể Tu",
+  "desc": "Rèn thân bất hoại.",
+  "bonus": {
+   "hp": 10,
+   "def": 5
+  }
+ },
+ {
+  "id": "phap_tu",
+  "name": "Pháp Tu",
+  "desc": "Đạo lực hùng hậu.",
+  "bonus": {
+   "dao_luc": 10
+  }
+ },
+ {
+  "id": "dan_tu",
+  "name": "Đan Tu",
+  "desc": "Tinh thông luyện chế.",
+  "bonus": {
+   "craft_pct": 10
+  }
+ },
+ {
+  "id": "hon_tu",
+  "name": "Hồn Tu",
+  "desc": "Thần hồn cường đại.",
+  "bonus": {
+   "res": 8
+  }
+ },
+ {
+  "id": "tieu_dao",
+  "name": "Tiêu Dao Tu",
+  "desc": "Tùy duyên, tốc độ cao.",
+  "bonus": {
+   "spd": 8
+  }
+ }
+]

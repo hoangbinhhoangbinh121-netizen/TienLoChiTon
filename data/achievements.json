@@ -1,0 +1,636 @@
+[
+ {
+  "id": "tu_luyen_1",
+  "name": "Khổ tu 1 lần",
+  "event": "CULTIVATION_COMPLETED",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "30"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "tu_luyen_50",
+  "name": "Khổ tu 50 lần",
+  "event": "CULTIVATION_COMPLETED",
+  "count": 50,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "1500"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "tu_luyen_500",
+  "name": "Khổ tu 500 lần",
+  "event": "CULTIVATION_COMPLETED",
+  "count": 500,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "15000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "tu_luyen_5000",
+  "name": "Khổ tu 5000 lần",
+  "event": "CULTIVATION_COMPLETED",
+  "count": 5000,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "150000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "canh_gioi_3",
+  "name": "Đạt đại cảnh giới thứ 3",
+  "event": "REALM_ADVANCED",
+  "count": 1,
+  "filter": {
+   "realm_gte": 2,
+   "major": true
+  },
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "45000"
+   },
+   {
+    "type": "title",
+    "key": "realm_title_3"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "canh_gioi_6",
+  "name": "Đạt đại cảnh giới thứ 6",
+  "event": "REALM_ADVANCED",
+  "count": 1,
+  "filter": {
+   "realm_gte": 5,
+   "major": true
+  },
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "180000"
+   },
+   {
+    "type": "title",
+    "key": "realm_title_6"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "canh_gioi_12",
+  "name": "Đạt đại cảnh giới thứ 12",
+  "event": "REALM_ADVANCED",
+  "count": 1,
+  "filter": {
+   "realm_gte": 11,
+   "major": true
+  },
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "720000"
+   },
+   {
+    "type": "title",
+    "key": "realm_title_12"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "canh_gioi_18",
+  "name": "Đạt đại cảnh giới thứ 18",
+  "event": "REALM_ADVANCED",
+  "count": 1,
+  "filter": {
+   "realm_gte": 17,
+   "major": true
+  },
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "1620000"
+   },
+   {
+    "type": "title",
+    "key": "realm_title_18"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "canh_gioi_24",
+  "name": "Đạt đại cảnh giới thứ 24",
+  "event": "REALM_ADVANCED",
+  "count": 1,
+  "filter": {
+   "realm_gte": 23,
+   "major": true
+  },
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2880000"
+   },
+   {
+    "type": "title",
+    "key": "realm_title_24"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "canh_gioi_30",
+  "name": "Đạt đại cảnh giới thứ 30",
+  "event": "REALM_ADVANCED",
+  "count": 1,
+  "filter": {
+   "realm_gte": 29,
+   "major": true
+  },
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "4500000"
+   },
+   {
+    "type": "title",
+    "key": "realm_title_30"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "canh_gioi_36",
+  "name": "Đạt đại cảnh giới thứ 36",
+  "event": "REALM_ADVANCED",
+  "count": 1,
+  "filter": {
+   "realm_gte": 35,
+   "major": true
+  },
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "6480000"
+   },
+   {
+    "type": "title",
+    "key": "realm_title_36"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "kham_pha_10",
+  "name": "Lữ khách 10",
+  "event": "EXPLORE_DONE",
+  "count": 10,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "500"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "kham_pha_100",
+  "name": "Lữ khách 100",
+  "event": "EXPLORE_DONE",
+  "count": 100,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "5000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "kham_pha_1000",
+  "name": "Lữ khách 1000",
+  "event": "EXPLORE_DONE",
+  "count": 1000,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "50000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "chien_thang_10",
+  "name": "Chiến thắng 10 trận",
+  "event": "BATTLE_WON",
+  "count": 10,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "800"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "chien_thang_100",
+  "name": "Chiến thắng 100 trận",
+  "event": "BATTLE_WON",
+  "count": 100,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "8000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "chien_thang_500",
+  "name": "Chiến thắng 500 trận",
+  "event": "BATTLE_WON",
+  "count": 500,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "40000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "boss_1",
+  "name": "Diệt 1 boss",
+  "event": "BOSS_DEFEATED",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "1000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "boss_10",
+  "name": "Diệt 10 boss",
+  "event": "BOSS_DEFEATED",
+  "count": 10,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "10000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "boss_50",
+  "name": "Diệt 50 boss",
+  "event": "BOSS_DEFEATED",
+  "count": 50,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "50000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "che_tao_10",
+  "name": "Thợ thủ công 10",
+  "event": "CRAFT_DONE",
+  "count": 10,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "600"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "che_tao_100",
+  "name": "Thợ thủ công 100",
+  "event": "CRAFT_DONE",
+  "count": 100,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "6000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "che_tao_500",
+  "name": "Thợ thủ công 500",
+  "event": "CRAFT_DONE",
+  "count": 500,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "30000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "dao_1",
+  "name": "Lĩnh ngộ 1 đại đạo",
+  "event": "DAO_AWAKENED",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "dao_tinh",
+    "amount": "1"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "dao_5",
+  "name": "Lĩnh ngộ 5 đại đạo",
+  "event": "DAO_AWAKENED",
+  "count": 5,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "dao_tinh",
+    "amount": "5"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "dao_20",
+  "name": "Lĩnh ngộ 20 đại đạo",
+  "event": "DAO_AWAKENED",
+  "count": 20,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "dao_tinh",
+    "amount": "20"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "diem_danh_7",
+  "name": "Điểm danh 7 ngày",
+  "event": "CHECKED_IN",
+  "count": 7,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_tinh",
+    "amount": "35"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "diem_danh_30",
+  "name": "Điểm danh 30 ngày",
+  "event": "CHECKED_IN",
+  "count": 30,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_tinh",
+    "amount": "150"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "diem_danh_100",
+  "name": "Điểm danh 100 ngày",
+  "event": "CHECKED_IN",
+  "count": 100,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_tinh",
+    "amount": "500"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "giftcode_1",
+  "name": "Người săn quà",
+  "event": "GIFTCODE_REDEEMED",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "1000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "den_bu_1",
+  "name": "Bất diệt sau sự cố",
+  "event": "COMPENSATION_CLAIMED",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "1000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "linh_thu_1",
+  "name": "Kết duyên linh thú",
+  "event": "BEAST_BONDED",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "linh_thu_5",
+  "name": "Bách thú chi chủ",
+  "event": "BEAST_BONDED",
+  "count": 5,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "10000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "tong_mon_1",
+  "name": "Nhập tông",
+  "event": "SECT_JOINED",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "luan_hoi_1",
+  "name": "Kiếp sau gặp lại",
+  "event": "REINCARNATED",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "50000"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "that_bai_10",
+  "name": "Bại nhi bất nản",
+  "event": "BREAKTHROUGH_FAILED",
+  "count": 10,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "8000"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "pha_han_1",
+  "name": "Phá Hạn Giả",
+  "event": "LIMIT_BROKEN",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "10000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "giao_dich_10",
+  "name": "Thương nhân",
+  "event": "TRADE_DONE",
+  "count": 10,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "5000"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "noi_canh_8",
+  "name": "Độc lập kỷ nguyên",
+  "event": "INNER_STAGE_UP",
+  "count": 7,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "5000000"
+   }
+  ],
+  "hidden": true
+ }
+]

@@ -1,0 +1,598 @@
+[
+ {
+  "id": "pham_the",
+  "name": "Phàm Thể",
+  "tier": 0,
+  "mult": 1.0,
+  "stat_pct": 0,
+  "stat": "hp",
+  "weight": 100,
+  "evolve": null,
+  "line": "pham"
+ },
+ {
+  "id": "kim_cuong_linh_the",
+  "name": "Kim Cương Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "def",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "kim_cuong_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "kim_cuong_tinh_huyet",
+   "qty": 4
+  },
+  "line": "kim_cuong"
+ },
+ {
+  "id": "kim_cuong_thanh_the",
+  "name": "Kim Cương Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "def",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "kim_cuong_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "kim_cuong_tinh_huyet",
+   "qty": 6
+  },
+  "line": "kim_cuong"
+ },
+ {
+  "id": "kim_cuong_dao_the",
+  "name": "Kim Cương Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "def",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "kim_cuong"
+ },
+ {
+  "id": "thanh_moc_linh_the",
+  "name": "Thanh Mộc Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "hp",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "thanh_moc_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "thanh_moc_tinh_huyet",
+   "qty": 4
+  },
+  "line": "thanh_moc"
+ },
+ {
+  "id": "thanh_moc_thanh_the",
+  "name": "Thanh Mộc Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "hp",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "thanh_moc_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "thanh_moc_tinh_huyet",
+   "qty": 6
+  },
+  "line": "thanh_moc"
+ },
+ {
+  "id": "thanh_moc_dao_the",
+  "name": "Thanh Mộc Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "hp",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "thanh_moc"
+ },
+ {
+  "id": "huyen_thuy_linh_the",
+  "name": "Huyền Thủy Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "res",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "huyen_thuy_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "huyen_thuy_tinh_huyet",
+   "qty": 4
+  },
+  "line": "huyen_thuy"
+ },
+ {
+  "id": "huyen_thuy_thanh_the",
+  "name": "Huyền Thủy Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "res",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "huyen_thuy_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "huyen_thuy_tinh_huyet",
+   "qty": 6
+  },
+  "line": "huyen_thuy"
+ },
+ {
+  "id": "huyen_thuy_dao_the",
+  "name": "Huyền Thủy Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "res",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "huyen_thuy"
+ },
+ {
+  "id": "liet_hoa_linh_the",
+  "name": "Liệt Hỏa Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "atk",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "liet_hoa_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "liet_hoa_tinh_huyet",
+   "qty": 4
+  },
+  "line": "liet_hoa"
+ },
+ {
+  "id": "liet_hoa_thanh_the",
+  "name": "Liệt Hỏa Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "atk",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "liet_hoa_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "liet_hoa_tinh_huyet",
+   "qty": 6
+  },
+  "line": "liet_hoa"
+ },
+ {
+  "id": "liet_hoa_dao_the",
+  "name": "Liệt Hỏa Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "atk",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "liet_hoa"
+ },
+ {
+  "id": "hau_tho_linh_the",
+  "name": "Hậu Thổ Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "def",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "hau_tho_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "hau_tho_tinh_huyet",
+   "qty": 4
+  },
+  "line": "hau_tho"
+ },
+ {
+  "id": "hau_tho_thanh_the",
+  "name": "Hậu Thổ Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "def",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "hau_tho_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "hau_tho_tinh_huyet",
+   "qty": 6
+  },
+  "line": "hau_tho"
+ },
+ {
+  "id": "hau_tho_dao_the",
+  "name": "Hậu Thổ Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "def",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "hau_tho"
+ },
+ {
+  "id": "tat_phong_linh_the",
+  "name": "Tật Phong Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "spd",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "tat_phong_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "tat_phong_tinh_huyet",
+   "qty": 4
+  },
+  "line": "tat_phong"
+ },
+ {
+  "id": "tat_phong_thanh_the",
+  "name": "Tật Phong Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "spd",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "tat_phong_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "tat_phong_tinh_huyet",
+   "qty": 6
+  },
+  "line": "tat_phong"
+ },
+ {
+  "id": "tat_phong_dao_the",
+  "name": "Tật Phong Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "spd",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "tat_phong"
+ },
+ {
+  "id": "loi_linh_linh_the",
+  "name": "Lôi Linh Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "atk",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "loi_linh_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "loi_linh_tinh_huyet",
+   "qty": 4
+  },
+  "line": "loi_linh"
+ },
+ {
+  "id": "loi_linh_thanh_the",
+  "name": "Lôi Linh Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "atk",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "loi_linh_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "loi_linh_tinh_huyet",
+   "qty": 6
+  },
+  "line": "loi_linh"
+ },
+ {
+  "id": "loi_linh_dao_the",
+  "name": "Lôi Linh Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "atk",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "loi_linh"
+ },
+ {
+  "id": "han_bang_linh_the",
+  "name": "Hàn Băng Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "res",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "han_bang_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "han_bang_tinh_huyet",
+   "qty": 4
+  },
+  "line": "han_bang"
+ },
+ {
+  "id": "han_bang_thanh_the",
+  "name": "Hàn Băng Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "res",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "han_bang_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "han_bang_tinh_huyet",
+   "qty": 6
+  },
+  "line": "han_bang"
+ },
+ {
+  "id": "han_bang_dao_the",
+  "name": "Hàn Băng Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "res",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "han_bang"
+ },
+ {
+  "id": "thanh_quang_linh_the",
+  "name": "Thánh Quang Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "dao_luc",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "thanh_quang_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "thanh_quang_tinh_huyet",
+   "qty": 4
+  },
+  "line": "thanh_quang"
+ },
+ {
+  "id": "thanh_quang_thanh_the",
+  "name": "Thánh Quang Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "dao_luc",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "thanh_quang_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "thanh_quang_tinh_huyet",
+   "qty": 6
+  },
+  "line": "thanh_quang"
+ },
+ {
+  "id": "thanh_quang_dao_the",
+  "name": "Thánh Quang Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "dao_luc",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "thanh_quang"
+ },
+ {
+  "id": "u_minh_linh_the",
+  "name": "U Minh Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "atk",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "u_minh_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "u_minh_tinh_huyet",
+   "qty": 4
+  },
+  "line": "u_minh"
+ },
+ {
+  "id": "u_minh_thanh_the",
+  "name": "U Minh Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "atk",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "u_minh_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "u_minh_tinh_huyet",
+   "qty": 6
+  },
+  "line": "u_minh"
+ },
+ {
+  "id": "u_minh_dao_the",
+  "name": "U Minh Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "atk",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "u_minh"
+ },
+ {
+  "id": "hu_khong_linh_the",
+  "name": "Hư Không Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "spd",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "hu_khong_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "hu_khong_tinh_huyet",
+   "qty": 4
+  },
+  "line": "hu_khong"
+ },
+ {
+  "id": "hu_khong_thanh_the",
+  "name": "Hư Không Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "spd",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "hu_khong_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "hu_khong_tinh_huyet",
+   "qty": 6
+  },
+  "line": "hu_khong"
+ },
+ {
+  "id": "hu_khong_dao_the",
+  "name": "Hư Không Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "spd",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "hu_khong"
+ },
+ {
+  "id": "truong_sinh_linh_the",
+  "name": "Trường Sinh Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "hp",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "truong_sinh_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "truong_sinh_tinh_huyet",
+   "qty": 4
+  },
+  "line": "truong_sinh"
+ },
+ {
+  "id": "truong_sinh_thanh_the",
+  "name": "Trường Sinh Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "hp",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "truong_sinh_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "truong_sinh_tinh_huyet",
+   "qty": 6
+  },
+  "line": "truong_sinh"
+ },
+ {
+  "id": "truong_sinh_dao_the",
+  "name": "Trường Sinh Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "hp",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "truong_sinh"
+ },
+ {
+  "id": "hon_don_linh_the",
+  "name": "Hỗn Độn Linh Thể",
+  "tier": 1,
+  "mult": 1.05,
+  "stat": "dao_luc",
+  "stat_pct": 6,
+  "weight": 30,
+  "evolve": {
+   "to": "hon_don_thanh_the",
+   "realm": 9,
+   "stat_the_chat": 240,
+   "item": "hon_don_tinh_huyet",
+   "qty": 4
+  },
+  "line": "hon_don"
+ },
+ {
+  "id": "hon_don_thanh_the",
+  "name": "Hỗn Độn Thánh Thể",
+  "tier": 2,
+  "mult": 1.12,
+  "stat": "dao_luc",
+  "stat_pct": 14,
+  "weight": 6,
+  "evolve": {
+   "to": "hon_don_dao_the",
+   "realm": 15,
+   "stat_the_chat": 540,
+   "item": "hon_don_tinh_huyet",
+   "qty": 6
+  },
+  "line": "hon_don"
+ },
+ {
+  "id": "hon_don_dao_the",
+  "name": "Hỗn Độn Đạo Thể",
+  "tier": 3,
+  "mult": 1.22,
+  "stat": "dao_luc",
+  "stat_pct": 25,
+  "weight": 0,
+  "evolve": null,
+  "line": "hon_don"
+ }
+]

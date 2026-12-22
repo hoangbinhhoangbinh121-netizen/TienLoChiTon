@@ -1,0 +1,5618 @@
+[
+ {
+  "id": "kim_phong_dao",
+  "name": "Kim Phong Đại Đạo",
+  "group": "nguyen_to",
+  "group_name": "Nguyên tố",
+  "element": "kim",
+  "emoji": "dao.kim_phong_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Kim Phong Đạo Ấn",
+   "power": 120,
+   "element": "kim",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Kim Phong",
+  "intent": "Đạo ý Kim Phong",
+  "domain": "Kim Phong Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thien_tuong",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "kim",
+   "thuy"
+  ]
+ },
+ {
+  "id": "moc_sinh_dao",
+  "name": "Mộc Sinh Đại Đạo",
+  "group": "nguyen_to",
+  "group_name": "Nguyên tố",
+  "element": "moc",
+  "emoji": "dao.moc_sinh_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Mộc Sinh Đạo Ấn",
+   "power": 125,
+   "element": "moc",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Mộc Sinh",
+  "intent": "Đạo ý Mộc Sinh",
+  "domain": "Mộc Sinh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thien_tuong",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "moc",
+   "hoa"
+  ]
+ },
+ {
+  "id": "thuy_nhu_dao",
+  "name": "Thủy Nhu Đại Đạo",
+  "group": "nguyen_to",
+  "group_name": "Nguyên tố",
+  "element": "thuy",
+  "emoji": "dao.thuy_nhu_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Thủy Nhu Đạo Ấn",
+   "power": 130,
+   "element": "thuy",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Thủy Nhu",
+  "intent": "Đạo ý Thủy Nhu",
+  "domain": "Thủy Nhu Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thien_tuong",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "thuy",
+   "moc"
+  ]
+ },
+ {
+  "id": "hoa_diem_dao",
+  "name": "Hỏa Diễm Đại Đạo",
+  "group": "nguyen_to",
+  "group_name": "Nguyên tố",
+  "element": "hoa",
+  "emoji": "dao.hoa_diem_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Hỏa Diễm Đạo Ấn",
+   "power": 135,
+   "element": "hoa",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Hỏa Diễm",
+  "intent": "Đạo ý Hỏa Diễm",
+  "domain": "Hỏa Diễm Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thien_tuong",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "hoa",
+   "tho"
+  ]
+ },
+ {
+  "id": "tho_hau_dao",
+  "name": "Thổ Hậu Đại Đạo",
+  "group": "nguyen_to",
+  "group_name": "Nguyên tố",
+  "element": "tho",
+  "emoji": "dao.tho_hau_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Thổ Hậu Đạo Ấn",
+   "power": 140,
+   "element": "tho",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Thổ Hậu",
+  "intent": "Đạo ý Thổ Hậu",
+  "domain": "Thổ Hậu Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thien_tuong",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "tho",
+   "kim"
+  ]
+ },
+ {
+  "id": "phong_hanh_dao",
+  "name": "Phong Hành Đại Đạo",
+  "group": "nguyen_to",
+  "group_name": "Nguyên tố",
+  "element": "phong",
+  "emoji": "dao.phong_hanh_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Phong Hành Đạo Ấn",
+   "power": 145,
+   "element": "phong",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Phong Hành",
+  "intent": "Đạo ý Phong Hành",
+  "domain": "Phong Hành Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thien_tuong",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "phong",
+   "loi"
+  ]
+ },
+ {
+  "id": "loi_dinh_dao",
+  "name": "Lôi Đình Đại Đạo",
+  "group": "nguyen_to",
+  "group_name": "Nguyên tố",
+  "element": "loi",
+  "emoji": "dao.loi_dinh_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Lôi Đình Đạo Ấn",
+   "power": 150,
+   "element": "loi",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Lôi Đình",
+  "intent": "Đạo ý Lôi Đình",
+  "domain": "Lôi Đình Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thien_tuong",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "loi",
+   "hoa"
+  ]
+ },
+ {
+  "id": "bang_phach_dao",
+  "name": "Băng Phách Đại Đạo",
+  "group": "nguyen_to",
+  "group_name": "Nguyên tố",
+  "element": "bang",
+  "emoji": "dao.bang_phach_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Băng Phách Đạo Ấn",
+   "power": 155,
+   "element": "bang",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Băng Phách",
+  "intent": "Đạo ý Băng Phách",
+  "domain": "Băng Phách Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thien_tuong",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "bang",
+   "thuy"
+  ]
+ },
+ {
+  "id": "ngu_hanh_dao",
+  "name": "Ngũ Hành Đại Đạo",
+  "group": "nguyen_to",
+  "group_name": "Nguyên tố",
+  "element": "hon_don",
+  "emoji": "dao.ngu_hanh_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Ngũ Hành Đạo Ấn",
+   "power": 160,
+   "element": "hon_don",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Ngũ Hành",
+  "intent": "Đạo ý Ngũ Hành",
+  "domain": "Ngũ Hành Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thien_tuong",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "hon_don",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "nhat_dieu_dao",
+  "name": "Nhật Diệu Đại Đạo",
+  "group": "thien_tuong",
+  "group_name": "Thiên tượng",
+  "element": "quang",
+  "emoji": "dao.nhat_dieu_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Nhật Diệu Đạo Ấn",
+   "power": 135,
+   "element": "quang",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Nhật Diệu",
+  "intent": "Đạo ý Nhật Diệu",
+  "domain": "Nhật Diệu Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sinh_menh",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "nguyet_hoa_dao",
+  "name": "Nguyệt Hoa Đại Đạo",
+  "group": "thien_tuong",
+  "group_name": "Thiên tượng",
+  "element": "quang",
+  "emoji": "dao.nguyet_hoa_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Nguyệt Hoa Đạo Ấn",
+   "power": 140,
+   "element": "quang",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Nguyệt Hoa",
+  "intent": "Đạo ý Nguyệt Hoa",
+  "domain": "Nguyệt Hoa Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sinh_menh",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "tinh_than_dao",
+  "name": "Tinh Thần Đại Đạo",
+  "group": "thien_tuong",
+  "group_name": "Thiên tượng",
+  "element": "quang",
+  "emoji": "dao.tinh_than_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Tinh Thần Đạo Ấn",
+   "power": 145,
+   "element": "quang",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Tinh Thần",
+  "intent": "Đạo ý Tinh Thần",
+  "domain": "Tinh Thần Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sinh_menh",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "van_vu_dao",
+  "name": "Vân Vũ Đại Đạo",
+  "group": "thien_tuong",
+  "group_name": "Thiên tượng",
+  "element": "quang",
+  "emoji": "dao.van_vu_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Vân Vũ Đạo Ấn",
+   "power": 150,
+   "element": "quang",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Vân Vũ",
+  "intent": "Đạo ý Vân Vũ",
+  "domain": "Vân Vũ Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sinh_menh",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "suong_tuyet_dao",
+  "name": "Sương Tuyết Đại Đạo",
+  "group": "thien_tuong",
+  "group_name": "Thiên tượng",
+  "element": "quang",
+  "emoji": "dao.suong_tuyet_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Sương Tuyết Đạo Ấn",
+   "power": 155,
+   "element": "quang",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Sương Tuyết",
+  "intent": "Đạo ý Sương Tuyết",
+  "domain": "Sương Tuyết Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sinh_menh",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "cuc_quang_dao",
+  "name": "Cực Quang Đại Đạo",
+  "group": "thien_tuong",
+  "group_name": "Thiên tượng",
+  "element": "quang",
+  "emoji": "dao.cuc_quang_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Cực Quang Đạo Ấn",
+   "power": 160,
+   "element": "quang",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Cực Quang",
+  "intent": "Đạo ý Cực Quang",
+  "domain": "Cực Quang Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sinh_menh",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "luu_tinh_dao",
+  "name": "Lưu Tinh Đại Đạo",
+  "group": "thien_tuong",
+  "group_name": "Thiên tượng",
+  "element": "quang",
+  "emoji": "dao.luu_tinh_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Lưu Tinh Đạo Ấn",
+   "power": 165,
+   "element": "quang",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Lưu Tinh",
+  "intent": "Đạo ý Lưu Tinh",
+  "domain": "Lưu Tinh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sinh_menh",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "thien_loi_dao",
+  "name": "Thiên Lôi Đại Đạo",
+  "group": "thien_tuong",
+  "group_name": "Thiên tượng",
+  "element": "quang",
+  "emoji": "dao.thien_loi_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Thiên Lôi Đạo Ấn",
+   "power": 170,
+   "element": "quang",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Thiên Lôi",
+  "intent": "Đạo ý Thiên Lôi",
+  "domain": "Thiên Lôi Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sinh_menh",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "tu_quy_dao",
+  "name": "Tứ Quý Đại Đạo",
+  "group": "thien_tuong",
+  "group_name": "Thiên tượng",
+  "element": "quang",
+  "emoji": "dao.tu_quy_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Tứ Quý Đạo Ấn",
+   "power": 175,
+   "element": "quang",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Tứ Quý",
+  "intent": "Đạo ý Tứ Quý",
+  "domain": "Tứ Quý Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sinh_menh",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "sinh_co_dao",
+  "name": "Sinh Cơ Đại Đạo",
+  "group": "sinh_menh",
+  "group_name": "Sinh mệnh",
+  "element": "sinh_menh",
+  "emoji": "dao.sinh_co_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Sinh Cơ Đạo Ấn",
+   "power": 150,
+   "element": "sinh_menh",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Sinh Cơ",
+  "intent": "Đạo ý Sinh Cơ",
+  "domain": "Sinh Cơ Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "tao_hoa",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "sinh_menh",
+   "moc"
+  ]
+ },
+ {
+  "id": "huyet_mach_dao",
+  "name": "Huyết Mạch Đại Đạo",
+  "group": "sinh_menh",
+  "group_name": "Sinh mệnh",
+  "element": "sinh_menh",
+  "emoji": "dao.huyet_mach_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Huyết Mạch Đạo Ấn",
+   "power": 155,
+   "element": "sinh_menh",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Huyết Mạch",
+  "intent": "Đạo ý Huyết Mạch",
+  "domain": "Huyết Mạch Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "tao_hoa",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "sinh_menh",
+   "moc"
+  ]
+ },
+ {
+  "id": "tai_sinh_dao",
+  "name": "Tái Sinh Đại Đạo",
+  "group": "sinh_menh",
+  "group_name": "Sinh mệnh",
+  "element": "sinh_menh",
+  "emoji": "dao.tai_sinh_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Tái Sinh Đạo Ấn",
+   "power": 160,
+   "element": "sinh_menh",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Tái Sinh",
+  "intent": "Đạo ý Tái Sinh",
+  "domain": "Tái Sinh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "tao_hoa",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "sinh_menh",
+   "moc"
+  ]
+ },
+ {
+  "id": "thao_moc_dao",
+  "name": "Thảo Mộc Đại Đạo",
+  "group": "sinh_menh",
+  "group_name": "Sinh mệnh",
+  "element": "sinh_menh",
+  "emoji": "dao.thao_moc_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Thảo Mộc Đạo Ấn",
+   "power": 165,
+   "element": "sinh_menh",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Thảo Mộc",
+  "intent": "Đạo ý Thảo Mộc",
+  "domain": "Thảo Mộc Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "tao_hoa",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "sinh_menh",
+   "moc"
+  ]
+ },
+ {
+  "id": "thu_linh_dao",
+  "name": "Thú Linh Đại Đạo",
+  "group": "sinh_menh",
+  "group_name": "Sinh mệnh",
+  "element": "sinh_menh",
+  "emoji": "dao.thu_linh_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Thú Linh Đạo Ấn",
+   "power": 170,
+   "element": "sinh_menh",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Thú Linh",
+  "intent": "Đạo ý Thú Linh",
+  "domain": "Thú Linh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "tao_hoa",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "sinh_menh",
+   "moc"
+  ]
+ },
+ {
+  "id": "truong_tho_dao",
+  "name": "Trường Thọ Đại Đạo",
+  "group": "sinh_menh",
+  "group_name": "Sinh mệnh",
+  "element": "sinh_menh",
+  "emoji": "dao.truong_tho_dao",
+  "tier": 1,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Trường Thọ Đạo Ấn",
+   "power": 175,
+   "element": "sinh_menh",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Trường Thọ",
+  "intent": "Đạo ý Trường Thọ",
+  "domain": "Trường Thọ Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "tao_hoa",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "sinh_menh",
+   "moc"
+  ]
+ },
+ {
+  "id": "hoa_sinh_dao",
+  "name": "Hóa Sinh Đại Đạo",
+  "group": "sinh_menh",
+  "group_name": "Sinh mệnh",
+  "element": "sinh_menh",
+  "emoji": "dao.hoa_sinh_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Hóa Sinh Đạo Ấn",
+   "power": 180,
+   "element": "sinh_menh",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Hóa Sinh",
+  "intent": "Đạo ý Hóa Sinh",
+  "domain": "Hóa Sinh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "tao_hoa",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "sinh_menh",
+   "moc"
+  ]
+ },
+ {
+  "id": "cot_nhuc_dao",
+  "name": "Cốt Nhục Đại Đạo",
+  "group": "sinh_menh",
+  "group_name": "Sinh mệnh",
+  "element": "sinh_menh",
+  "emoji": "dao.cot_nhuc_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Cốt Nhục Đạo Ấn",
+   "power": 185,
+   "element": "sinh_menh",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Cốt Nhục",
+  "intent": "Đạo ý Cốt Nhục",
+  "domain": "Cốt Nhục Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "tao_hoa",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "sinh_menh",
+   "moc"
+  ]
+ },
+ {
+  "id": "van_linh_dao",
+  "name": "Vạn Linh Đại Đạo",
+  "group": "sinh_menh",
+  "group_name": "Sinh mệnh",
+  "element": "sinh_menh",
+  "emoji": "dao.van_linh_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Vạn Linh Đạo Ấn",
+   "power": 190,
+   "element": "sinh_menh",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Vạn Linh",
+  "intent": "Đạo ý Vạn Linh",
+  "domain": "Vạn Linh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "tao_hoa",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "sinh_menh",
+   "moc"
+  ]
+ },
+ {
+  "id": "than_niem_dao",
+  "name": "Thần Niệm Đại Đạo",
+  "group": "than_hon",
+  "group_name": "Thần hồn",
+  "element": "am",
+  "emoji": "dao.than_niem_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Thần Niệm Đạo Ấn",
+   "power": 165,
+   "element": "am",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Thần Niệm",
+  "intent": "Đạo ý Thần Niệm",
+  "domain": "Thần Niệm Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "am",
+   "hu_vo"
+  ]
+ },
+ {
+  "id": "mong_canh_dao",
+  "name": "Mộng Cảnh Đại Đạo",
+  "group": "than_hon",
+  "group_name": "Thần hồn",
+  "element": "am",
+  "emoji": "dao.mong_canh_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Mộng Cảnh Đạo Ấn",
+   "power": 170,
+   "element": "am",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Mộng Cảnh",
+  "intent": "Đạo ý Mộng Cảnh",
+  "domain": "Mộng Cảnh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "am",
+   "hu_vo"
+  ]
+ },
+ {
+  "id": "ao_thuat_dao",
+  "name": "Ảo Thuật Đại Đạo",
+  "group": "than_hon",
+  "group_name": "Thần hồn",
+  "element": "am",
+  "emoji": "dao.ao_thuat_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Ảo Thuật Đạo Ấn",
+   "power": 175,
+   "element": "am",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Ảo Thuật",
+  "intent": "Đạo ý Ảo Thuật",
+  "domain": "Ảo Thuật Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "am",
+   "hu_vo"
+  ]
+ },
+ {
+  "id": "tam_kinh_dao",
+  "name": "Tâm Kính Đại Đạo",
+  "group": "than_hon",
+  "group_name": "Thần hồn",
+  "element": "am",
+  "emoji": "dao.tam_kinh_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Tâm Kính Đạo Ấn",
+   "power": 180,
+   "element": "am",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Tâm Kính",
+  "intent": "Đạo ý Tâm Kính",
+  "domain": "Tâm Kính Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "am",
+   "hu_vo"
+  ]
+ },
+ {
+  "id": "hon_luc_dao",
+  "name": "Hồn Lực Đại Đạo",
+  "group": "than_hon",
+  "group_name": "Thần hồn",
+  "element": "am",
+  "emoji": "dao.hon_luc_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Hồn Lực Đạo Ấn",
+   "power": 185,
+   "element": "am",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Hồn Lực",
+  "intent": "Đạo ý Hồn Lực",
+  "domain": "Hồn Lực Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "am",
+   "hu_vo"
+  ]
+ },
+ {
+  "id": "y_chi_dao",
+  "name": "Ý Chí Đại Đạo",
+  "group": "than_hon",
+  "group_name": "Thần hồn",
+  "element": "am",
+  "emoji": "dao.y_chi_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Ý Chí Đạo Ấn",
+   "power": 190,
+   "element": "am",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Ý Chí",
+  "intent": "Đạo ý Ý Chí",
+  "domain": "Ý Chí Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "am",
+   "hu_vo"
+  ]
+ },
+ {
+  "id": "tich_tinh_dao",
+  "name": "Tịch Tĩnh Đại Đạo",
+  "group": "than_hon",
+  "group_name": "Thần hồn",
+  "element": "am",
+  "emoji": "dao.tich_tinh_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Tịch Tĩnh Đạo Ấn",
+   "power": 195,
+   "element": "am",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Tịch Tĩnh",
+  "intent": "Đạo ý Tịch Tĩnh",
+  "domain": "Tịch Tĩnh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "am",
+   "hu_vo"
+  ]
+ },
+ {
+  "id": "that_tinh_dao",
+  "name": "Thất Tình Đại Đạo",
+  "group": "than_hon",
+  "group_name": "Thần hồn",
+  "element": "am",
+  "emoji": "dao.that_tinh_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Thất Tình Đạo Ấn",
+   "power": 200,
+   "element": "am",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Thất Tình",
+  "intent": "Đạo ý Thất Tình",
+  "domain": "Thất Tình Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "am",
+   "hu_vo"
+  ]
+ },
+ {
+  "id": "than_thuc_dao",
+  "name": "Thần Thức Đại Đạo",
+  "group": "than_hon",
+  "group_name": "Thần hồn",
+  "element": "am",
+  "emoji": "dao.than_thuc_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Thần Thức Đạo Ấn",
+   "power": 205,
+   "element": "am",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Thần Thức",
+  "intent": "Đạo ý Thần Thức",
+  "domain": "Thần Thức Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "hon_don",
+  "compatible_elements": [
+   "am",
+   "hu_vo"
+  ]
+ },
+ {
+  "id": "khong_gian_dao",
+  "name": "Không Gian Đại Đạo",
+  "group": "khong_gian",
+  "group_name": "Không gian",
+  "element": "khong_gian",
+  "emoji": "dao.khong_gian_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Không Gian Đạo Ấn",
+   "power": 180,
+   "element": "khong_gian",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Không Gian",
+  "intent": "Đạo ý Không Gian",
+  "domain": "Không Gian Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thoi_gian",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "khong_gian",
+   "thoi_gian"
+  ]
+ },
+ {
+  "id": "thuan_di_dao",
+  "name": "Thuấn Di Đại Đạo",
+  "group": "khong_gian",
+  "group_name": "Không gian",
+  "element": "khong_gian",
+  "emoji": "dao.thuan_di_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Thuấn Di Đạo Ấn",
+   "power": 185,
+   "element": "khong_gian",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Thuấn Di",
+  "intent": "Đạo ý Thuấn Di",
+  "domain": "Thuấn Di Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thoi_gian",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "khong_gian",
+   "thoi_gian"
+  ]
+ },
+ {
+  "id": "phong_an_dao",
+  "name": "Phong Ấn Đại Đạo",
+  "group": "khong_gian",
+  "group_name": "Không gian",
+  "element": "khong_gian",
+  "emoji": "dao.phong_an_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Phong Ấn Đạo Ấn",
+   "power": 190,
+   "element": "khong_gian",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Phong Ấn",
+  "intent": "Đạo ý Phong Ấn",
+  "domain": "Phong Ấn Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thoi_gian",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "khong_gian",
+   "thoi_gian"
+  ]
+ },
+ {
+  "id": "tran_dao_dao",
+  "name": "Trận Đạo Đại Đạo",
+  "group": "khong_gian",
+  "group_name": "Không gian",
+  "element": "khong_gian",
+  "emoji": "dao.tran_dao_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Trận Đạo Đạo Ấn",
+   "power": 195,
+   "element": "khong_gian",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Trận Đạo",
+  "intent": "Đạo ý Trận Đạo",
+  "domain": "Trận Đạo Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thoi_gian",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "khong_gian",
+   "thoi_gian"
+  ]
+ },
+ {
+  "id": "hu_khong_dao",
+  "name": "Hư Không Đại Đạo",
+  "group": "khong_gian",
+  "group_name": "Không gian",
+  "element": "khong_gian",
+  "emoji": "dao.hu_khong_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Hư Không Đạo Ấn",
+   "power": 200,
+   "element": "khong_gian",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Hư Không",
+  "intent": "Đạo ý Hư Không",
+  "domain": "Hư Không Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thoi_gian",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "khong_gian",
+   "thoi_gian"
+  ]
+ },
+ {
+  "id": "gioi_bich_dao",
+  "name": "Giới Bích Đại Đạo",
+  "group": "khong_gian",
+  "group_name": "Không gian",
+  "element": "khong_gian",
+  "emoji": "dao.gioi_bich_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Giới Bích Đạo Ấn",
+   "power": 205,
+   "element": "khong_gian",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Giới Bích",
+  "intent": "Đạo ý Giới Bích",
+  "domain": "Giới Bích Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thoi_gian",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "khong_gian",
+   "thoi_gian"
+  ]
+ },
+ {
+  "id": "thu_nguyen_dao",
+  "name": "Thứ Nguyên Đại Đạo",
+  "group": "khong_gian",
+  "group_name": "Không gian",
+  "element": "khong_gian",
+  "emoji": "dao.thu_nguyen_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Thứ Nguyên Đạo Ấn",
+   "power": 210,
+   "element": "khong_gian",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Thứ Nguyên",
+  "intent": "Đạo ý Thứ Nguyên",
+  "domain": "Thứ Nguyên Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thoi_gian",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "khong_gian",
+   "thoi_gian"
+  ]
+ },
+ {
+  "id": "na_di_dao",
+  "name": "Na Di Đại Đạo",
+  "group": "khong_gian",
+  "group_name": "Không gian",
+  "element": "khong_gian",
+  "emoji": "dao.na_di_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Na Di Đạo Ấn",
+   "power": 215,
+   "element": "khong_gian",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Na Di",
+  "intent": "Đạo ý Na Di",
+  "domain": "Na Di Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thoi_gian",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "khong_gian",
+   "thoi_gian"
+  ]
+ },
+ {
+  "id": "tu_ly_can_khon_dao",
+  "name": "Tụ Lý Càn Khôn Đại Đạo",
+  "group": "khong_gian",
+  "group_name": "Không gian",
+  "element": "khong_gian",
+  "emoji": "dao.tu_ly_can_khon_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Tụ Lý Càn Khôn Đạo Ấn",
+   "power": 220,
+   "element": "khong_gian",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Tụ Lý Càn Khôn",
+  "intent": "Đạo ý Tụ Lý Càn Khôn",
+  "domain": "Tụ Lý Càn Khôn Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "thoi_gian",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "khong_gian",
+   "thoi_gian"
+  ]
+ },
+ {
+  "id": "thoi_gian_dao",
+  "name": "Thời Gian Đại Đạo",
+  "group": "thoi_gian",
+  "group_name": "Thời gian",
+  "element": "thoi_gian",
+  "emoji": "dao.thoi_gian_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Thời Gian Đạo Ấn",
+   "power": 195,
+   "element": "thoi_gian",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Thời Gian",
+  "intent": "Đạo ý Thời Gian",
+  "domain": "Thời Gian Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nhan_qua",
+  "counters": "khong_gian",
+  "compatible_elements": [
+   "thoi_gian",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "qua_khu_dao",
+  "name": "Quá Khứ Đại Đạo",
+  "group": "thoi_gian",
+  "group_name": "Thời gian",
+  "element": "thoi_gian",
+  "emoji": "dao.qua_khu_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Quá Khứ Đạo Ấn",
+   "power": 200,
+   "element": "thoi_gian",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Quá Khứ",
+  "intent": "Đạo ý Quá Khứ",
+  "domain": "Quá Khứ Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nhan_qua",
+  "counters": "khong_gian",
+  "compatible_elements": [
+   "thoi_gian",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "hien_tai_dao",
+  "name": "Hiện Tại Đại Đạo",
+  "group": "thoi_gian",
+  "group_name": "Thời gian",
+  "element": "thoi_gian",
+  "emoji": "dao.hien_tai_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Hiện Tại Đạo Ấn",
+   "power": 205,
+   "element": "thoi_gian",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Hiện Tại",
+  "intent": "Đạo ý Hiện Tại",
+  "domain": "Hiện Tại Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nhan_qua",
+  "counters": "khong_gian",
+  "compatible_elements": [
+   "thoi_gian",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "tuong_lai_dao",
+  "name": "Tương Lai Đại Đạo",
+  "group": "thoi_gian",
+  "group_name": "Thời gian",
+  "element": "thoi_gian",
+  "emoji": "dao.tuong_lai_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Tương Lai Đạo Ấn",
+   "power": 210,
+   "element": "thoi_gian",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Tương Lai",
+  "intent": "Đạo ý Tương Lai",
+  "domain": "Tương Lai Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nhan_qua",
+  "counters": "khong_gian",
+  "compatible_elements": [
+   "thoi_gian",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "tue_nguyet_dao",
+  "name": "Tuế Nguyệt Đại Đạo",
+  "group": "thoi_gian",
+  "group_name": "Thời gian",
+  "element": "thoi_gian",
+  "emoji": "dao.tue_nguyet_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Tuế Nguyệt Đạo Ấn",
+   "power": 215,
+   "element": "thoi_gian",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Tuế Nguyệt",
+  "intent": "Đạo ý Tuế Nguyệt",
+  "domain": "Tuế Nguyệt Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nhan_qua",
+  "counters": "khong_gian",
+  "compatible_elements": [
+   "thoi_gian",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "luan_chuyen_dao",
+  "name": "Luân Chuyển Đại Đạo",
+  "group": "thoi_gian",
+  "group_name": "Thời gian",
+  "element": "thoi_gian",
+  "emoji": "dao.luan_chuyen_dao",
+  "tier": 2,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Luân Chuyển Đạo Ấn",
+   "power": 220,
+   "element": "thoi_gian",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Luân Chuyển",
+  "intent": "Đạo ý Luân Chuyển",
+  "domain": "Luân Chuyển Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nhan_qua",
+  "counters": "khong_gian",
+  "compatible_elements": [
+   "thoi_gian",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "dinh_tre_dao",
+  "name": "Đình Trệ Đại Đạo",
+  "group": "thoi_gian",
+  "group_name": "Thời gian",
+  "element": "thoi_gian",
+  "emoji": "dao.dinh_tre_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Đình Trệ Đạo Ấn",
+   "power": 225,
+   "element": "thoi_gian",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Đình Trệ",
+  "intent": "Đạo ý Đình Trệ",
+  "domain": "Đình Trệ Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nhan_qua",
+  "counters": "khong_gian",
+  "compatible_elements": [
+   "thoi_gian",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "gia_toc_dao",
+  "name": "Gia Tốc Đại Đạo",
+  "group": "thoi_gian",
+  "group_name": "Thời gian",
+  "element": "thoi_gian",
+  "emoji": "dao.gia_toc_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Gia Tốc Đạo Ấn",
+   "power": 230,
+   "element": "thoi_gian",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Gia Tốc",
+  "intent": "Đạo ý Gia Tốc",
+  "domain": "Gia Tốc Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nhan_qua",
+  "counters": "khong_gian",
+  "compatible_elements": [
+   "thoi_gian",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "vinh_hang_dao",
+  "name": "Vĩnh Hằng Đại Đạo",
+  "group": "thoi_gian",
+  "group_name": "Thời gian",
+  "element": "thoi_gian",
+  "emoji": "dao.vinh_hang_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Vĩnh Hằng Đạo Ấn",
+   "power": 235,
+   "element": "thoi_gian",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Vĩnh Hằng",
+  "intent": "Đạo ý Vĩnh Hằng",
+  "domain": "Vĩnh Hằng Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nhan_qua",
+  "counters": "khong_gian",
+  "compatible_elements": [
+   "thoi_gian",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "nhan_qua_dao",
+  "name": "Nhân Quả Đại Đạo",
+  "group": "nhan_qua",
+  "group_name": "Nhân quả",
+  "element": "hu_vo",
+  "emoji": "dao.nhan_qua_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Nhân Quả Đạo Ấn",
+   "power": 210,
+   "element": "hu_vo",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Nhân Quả",
+  "intent": "Đạo ý Nhân Quả",
+  "domain": "Nhân Quả Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "sieu_nhien",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "bao_ung_dao",
+  "name": "Báo Ứng Đại Đạo",
+  "group": "nhan_qua",
+  "group_name": "Nhân quả",
+  "element": "hu_vo",
+  "emoji": "dao.bao_ung_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Báo Ứng Đạo Ấn",
+   "power": 215,
+   "element": "hu_vo",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Báo Ứng",
+  "intent": "Đạo ý Báo Ứng",
+  "domain": "Báo Ứng Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "sieu_nhien",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "nghiep_luc_dao",
+  "name": "Nghiệp Lực Đại Đạo",
+  "group": "nhan_qua",
+  "group_name": "Nhân quả",
+  "element": "hu_vo",
+  "emoji": "dao.nghiep_luc_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Nghiệp Lực Đạo Ấn",
+   "power": 220,
+   "element": "hu_vo",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Nghiệp Lực",
+  "intent": "Đạo ý Nghiệp Lực",
+  "domain": "Nghiệp Lực Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "sieu_nhien",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "duyen_phan_dao",
+  "name": "Duyên Phận Đại Đạo",
+  "group": "nhan_qua",
+  "group_name": "Nhân quả",
+  "element": "hu_vo",
+  "emoji": "dao.duyen_phan_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Duyên Phận Đạo Ấn",
+   "power": 225,
+   "element": "hu_vo",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Duyên Phận",
+  "intent": "Đạo ý Duyên Phận",
+  "domain": "Duyên Phận Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "sieu_nhien",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "the_uoc_dao",
+  "name": "Thệ Ước Đại Đạo",
+  "group": "nhan_qua",
+  "group_name": "Nhân quả",
+  "element": "hu_vo",
+  "emoji": "dao.the_uoc_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Thệ Ước Đạo Ấn",
+   "power": 230,
+   "element": "hu_vo",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Thệ Ước",
+  "intent": "Đạo ý Thệ Ước",
+  "domain": "Thệ Ước Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "sieu_nhien",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "khe_uoc_dao",
+  "name": "Khế Ước Đại Đạo",
+  "group": "nhan_qua",
+  "group_name": "Nhân quả",
+  "element": "hu_vo",
+  "emoji": "dao.khe_uoc_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Khế Ước Đạo Ấn",
+   "power": 235,
+   "element": "hu_vo",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Khế Ước",
+  "intent": "Đạo ý Khế Ước",
+  "domain": "Khế Ước Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "sieu_nhien",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "doan_tuyen_dao",
+  "name": "Đoạn Tuyến Đại Đạo",
+  "group": "nhan_qua",
+  "group_name": "Nhân quả",
+  "element": "hu_vo",
+  "emoji": "dao.doan_tuyen_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Đoạn Tuyến Đạo Ấn",
+   "power": 240,
+   "element": "hu_vo",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Đoạn Tuyến",
+  "intent": "Đạo ý Đoạn Tuyến",
+  "domain": "Đoạn Tuyến Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "sieu_nhien",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "luan_hoi_dao",
+  "name": "Luân Hồi Đại Đạo",
+  "group": "nhan_qua",
+  "group_name": "Nhân quả",
+  "element": "hu_vo",
+  "emoji": "dao.luan_hoi_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Luân Hồi Đạo Ấn",
+   "power": 245,
+   "element": "hu_vo",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Luân Hồi",
+  "intent": "Đạo ý Luân Hồi",
+  "domain": "Luân Hồi Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "sieu_nhien",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "cong_duc_dao",
+  "name": "Công Đức Đại Đạo",
+  "group": "nhan_qua",
+  "group_name": "Nhân quả",
+  "element": "hu_vo",
+  "emoji": "dao.cong_duc_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Công Đức Đạo Ấn",
+   "power": 250,
+   "element": "hu_vo",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Công Đức",
+  "intent": "Đạo ý Công Đức",
+  "domain": "Công Đức Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "van_menh",
+  "counters": "sieu_nhien",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "van_menh_dao",
+  "name": "Vận Mệnh Đại Đạo",
+  "group": "van_menh",
+  "group_name": "Vận mệnh",
+  "element": "quang",
+  "emoji": "dao.van_menh_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Vận Mệnh Đạo Ấn",
+   "power": 225,
+   "element": "quang",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Vận Mệnh",
+  "intent": "Đạo ý Vận Mệnh",
+  "domain": "Vận Mệnh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "than_hon",
+  "counters": "nhan_qua",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "khi_van_dao",
+  "name": "Khí Vận Đại Đạo",
+  "group": "van_menh",
+  "group_name": "Vận mệnh",
+  "element": "quang",
+  "emoji": "dao.khi_van_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Khí Vận Đạo Ấn",
+   "power": 230,
+   "element": "quang",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Khí Vận",
+  "intent": "Đạo ý Khí Vận",
+  "domain": "Khí Vận Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "than_hon",
+  "counters": "nhan_qua",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "thien_co_dao",
+  "name": "Thiên Cơ Đại Đạo",
+  "group": "van_menh",
+  "group_name": "Vận mệnh",
+  "element": "quang",
+  "emoji": "dao.thien_co_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Thiên Cơ Đạo Ấn",
+   "power": 235,
+   "element": "quang",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Thiên Cơ",
+  "intent": "Đạo ý Thiên Cơ",
+  "domain": "Thiên Cơ Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "than_hon",
+  "counters": "nhan_qua",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "boi_toan_dao",
+  "name": "Bói Toán Đại Đạo",
+  "group": "van_menh",
+  "group_name": "Vận mệnh",
+  "element": "quang",
+  "emoji": "dao.boi_toan_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Bói Toán Đạo Ấn",
+   "power": 240,
+   "element": "quang",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Bói Toán",
+  "intent": "Đạo ý Bói Toán",
+  "domain": "Bói Toán Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "than_hon",
+  "counters": "nhan_qua",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "may_rui_dao",
+  "name": "May Rủi Đại Đạo",
+  "group": "van_menh",
+  "group_name": "Vận mệnh",
+  "element": "quang",
+  "emoji": "dao.may_rui_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "May Rủi Đạo Ấn",
+   "power": 245,
+   "element": "quang",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn May Rủi",
+  "intent": "Đạo ý May Rủi",
+  "domain": "May Rủi Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "than_hon",
+  "counters": "nhan_qua",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "thien_menh_dao",
+  "name": "Thiên Mệnh Đại Đạo",
+  "group": "van_menh",
+  "group_name": "Vận mệnh",
+  "element": "quang",
+  "emoji": "dao.thien_menh_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Thiên Mệnh Đạo Ấn",
+   "power": 250,
+   "element": "quang",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Thiên Mệnh",
+  "intent": "Đạo ý Thiên Mệnh",
+  "domain": "Thiên Mệnh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "than_hon",
+  "counters": "nhan_qua",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "nghich_menh_dao",
+  "name": "Nghịch Mệnh Đại Đạo",
+  "group": "van_menh",
+  "group_name": "Vận mệnh",
+  "element": "quang",
+  "emoji": "dao.nghich_menh_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Nghịch Mệnh Đạo Ấn",
+   "power": 255,
+   "element": "quang",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Nghịch Mệnh",
+  "intent": "Đạo ý Nghịch Mệnh",
+  "domain": "Nghịch Mệnh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "than_hon",
+  "counters": "nhan_qua",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "so_kiep_dao",
+  "name": "Số Kiếp Đại Đạo",
+  "group": "van_menh",
+  "group_name": "Vận mệnh",
+  "element": "quang",
+  "emoji": "dao.so_kiep_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Số Kiếp Đạo Ấn",
+   "power": 260,
+   "element": "quang",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Số Kiếp",
+  "intent": "Đạo ý Số Kiếp",
+  "domain": "Số Kiếp Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "than_hon",
+  "counters": "nhan_qua",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "chiem_tinh_dao",
+  "name": "Chiêm Tinh Đại Đạo",
+  "group": "van_menh",
+  "group_name": "Vận mệnh",
+  "element": "quang",
+  "emoji": "dao.chiem_tinh_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Chiêm Tinh Đạo Ấn",
+   "power": 265,
+   "element": "quang",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Chiêm Tinh",
+  "intent": "Đạo ý Chiêm Tinh",
+  "domain": "Chiêm Tinh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "than_hon",
+  "counters": "nhan_qua",
+  "compatible_elements": [
+   "quang",
+   "sinh_menh"
+  ]
+ },
+ {
+  "id": "tao_hoa_dao",
+  "name": "Tạo Hóa Đại Đạo",
+  "group": "tao_hoa",
+  "group_name": "Tạo hóa",
+  "element": "hoa",
+  "emoji": "dao.tao_hoa_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Tạo Hóa Đạo Ấn",
+   "power": 240,
+   "element": "hoa",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Tạo Hóa",
+  "intent": "Đạo ý Tạo Hóa",
+  "domain": "Tạo Hóa Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nguyen_to",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "hoa",
+   "tho"
+  ]
+ },
+ {
+  "id": "luyen_khi_dao",
+  "name": "Luyện Khí Đại Đạo",
+  "group": "tao_hoa",
+  "group_name": "Tạo hóa",
+  "element": "hoa",
+  "emoji": "dao.luyen_khi_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Luyện Khí Đạo Ấn",
+   "power": 245,
+   "element": "hoa",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Luyện Khí",
+  "intent": "Đạo ý Luyện Khí",
+  "domain": "Luyện Khí Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nguyen_to",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "hoa",
+   "tho"
+  ]
+ },
+ {
+  "id": "dan_dao_dao",
+  "name": "Đan Đạo Đại Đạo",
+  "group": "tao_hoa",
+  "group_name": "Tạo hóa",
+  "element": "hoa",
+  "emoji": "dao.dan_dao_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Đan Đạo Đạo Ấn",
+   "power": 250,
+   "element": "hoa",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Đan Đạo",
+  "intent": "Đạo ý Đan Đạo",
+  "domain": "Đan Đạo Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nguyen_to",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "hoa",
+   "tho"
+  ]
+ },
+ {
+  "id": "phu_van_dao",
+  "name": "Phù Văn Đại Đạo",
+  "group": "tao_hoa",
+  "group_name": "Tạo hóa",
+  "element": "hoa",
+  "emoji": "dao.phu_van_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Phù Văn Đạo Ấn",
+   "power": 255,
+   "element": "hoa",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Phù Văn",
+  "intent": "Đạo ý Phù Văn",
+  "domain": "Phù Văn Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nguyen_to",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "hoa",
+   "tho"
+  ]
+ },
+ {
+  "id": "khoi_loi_dao",
+  "name": "Khôi Lỗi Đại Đạo",
+  "group": "tao_hoa",
+  "group_name": "Tạo hóa",
+  "element": "hoa",
+  "emoji": "dao.khoi_loi_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Khôi Lỗi Đạo Ấn",
+   "power": 260,
+   "element": "hoa",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Khôi Lỗi",
+  "intent": "Đạo ý Khôi Lỗi",
+  "domain": "Khôi Lỗi Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nguyen_to",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "hoa",
+   "tho"
+  ]
+ },
+ {
+  "id": "dien_hoa_dao",
+  "name": "Diễn Hóa Đại Đạo",
+  "group": "tao_hoa",
+  "group_name": "Tạo hóa",
+  "element": "hoa",
+  "emoji": "dao.dien_hoa_dao",
+  "tier": 3,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Diễn Hóa Đạo Ấn",
+   "power": 265,
+   "element": "hoa",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Diễn Hóa",
+  "intent": "Đạo ý Diễn Hóa",
+  "domain": "Diễn Hóa Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nguyen_to",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "hoa",
+   "tho"
+  ]
+ },
+ {
+  "id": "sang_tao_dao",
+  "name": "Sáng Tạo Đại Đạo",
+  "group": "tao_hoa",
+  "group_name": "Tạo hóa",
+  "element": "hoa",
+  "emoji": "dao.sang_tao_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Sáng Tạo Đạo Ấn",
+   "power": 270,
+   "element": "hoa",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Sáng Tạo",
+  "intent": "Đạo ý Sáng Tạo",
+  "domain": "Sáng Tạo Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nguyen_to",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "hoa",
+   "tho"
+  ]
+ },
+ {
+  "id": "van_phap_dao",
+  "name": "Vạn Pháp Đại Đạo",
+  "group": "tao_hoa",
+  "group_name": "Tạo hóa",
+  "element": "hoa",
+  "emoji": "dao.van_phap_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Vạn Pháp Đạo Ấn",
+   "power": 275,
+   "element": "hoa",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Vạn Pháp",
+  "intent": "Đạo ý Vạn Pháp",
+  "domain": "Vạn Pháp Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nguyen_to",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "hoa",
+   "tho"
+  ]
+ },
+ {
+  "id": "dao_van_dao",
+  "name": "Đạo Văn Đại Đạo",
+  "group": "tao_hoa",
+  "group_name": "Tạo hóa",
+  "element": "hoa",
+  "emoji": "dao.dao_van_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.0
+  },
+  "active": {
+   "skill_name": "Đạo Văn Đạo Ấn",
+   "power": 280,
+   "element": "hoa",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Đạo Văn",
+  "intent": "Đạo ý Đạo Văn",
+  "domain": "Đạo Văn Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "nguyen_to",
+  "counters": "huy_diet",
+  "compatible_elements": [
+   "hoa",
+   "tho"
+  ]
+ },
+ {
+  "id": "huy_diet_dao",
+  "name": "Hủy Diệt Đại Đạo",
+  "group": "huy_diet",
+  "group_name": "Hủy diệt",
+  "element": "kim",
+  "emoji": "dao.huy_diet_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Hủy Diệt Đạo Ấn",
+   "power": 255,
+   "element": "kim",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Hủy Diệt",
+  "intent": "Đạo ý Hủy Diệt",
+  "domain": "Hủy Diệt Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "sinh_menh",
+  "compatible_elements": [
+   "kim",
+   "thuy"
+  ]
+ },
+ {
+  "id": "sat_luc_dao",
+  "name": "Sát Lục Đại Đạo",
+  "group": "huy_diet",
+  "group_name": "Hủy diệt",
+  "element": "kim",
+  "emoji": "dao.sat_luc_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Sát Lục Đạo Ấn",
+   "power": 260,
+   "element": "kim",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Sát Lục",
+  "intent": "Đạo ý Sát Lục",
+  "domain": "Sát Lục Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "sinh_menh",
+  "compatible_elements": [
+   "kim",
+   "thuy"
+  ]
+ },
+ {
+  "id": "kiem_dao_dao",
+  "name": "Kiếm Đạo Đại Đạo",
+  "group": "huy_diet",
+  "group_name": "Hủy diệt",
+  "element": "kim",
+  "emoji": "dao.kiem_dao_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Kiếm Đạo Đạo Ấn",
+   "power": 265,
+   "element": "kim",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Kiếm Đạo",
+  "intent": "Đạo ý Kiếm Đạo",
+  "domain": "Kiếm Đạo Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "sinh_menh",
+  "compatible_elements": [
+   "kim",
+   "thuy"
+  ]
+ },
+ {
+  "id": "dao_dao_dao",
+  "name": "Đao Đạo Đại Đạo",
+  "group": "huy_diet",
+  "group_name": "Hủy diệt",
+  "element": "kim",
+  "emoji": "dao.dao_dao_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Đao Đạo Đạo Ấn",
+   "power": 270,
+   "element": "kim",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Đao Đạo",
+  "intent": "Đạo ý Đao Đạo",
+  "domain": "Đao Đạo Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "sinh_menh",
+  "compatible_elements": [
+   "kim",
+   "thuy"
+  ]
+ },
+ {
+  "id": "pha_diet_dao",
+  "name": "Phá Diệt Đại Đạo",
+  "group": "huy_diet",
+  "group_name": "Hủy diệt",
+  "element": "kim",
+  "emoji": "dao.pha_diet_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Phá Diệt Đạo Ấn",
+   "power": 275,
+   "element": "kim",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Phá Diệt",
+  "intent": "Đạo ý Phá Diệt",
+  "domain": "Phá Diệt Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "sinh_menh",
+  "compatible_elements": [
+   "kim",
+   "thuy"
+  ]
+ },
+ {
+  "id": "tich_diet_dao",
+  "name": "Tịch Diệt Đại Đạo",
+  "group": "huy_diet",
+  "group_name": "Hủy diệt",
+  "element": "kim",
+  "emoji": "dao.tich_diet_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Tịch Diệt Đạo Ấn",
+   "power": 280,
+   "element": "kim",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Tịch Diệt",
+  "intent": "Đạo ý Tịch Diệt",
+  "domain": "Tịch Diệt Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "sinh_menh",
+  "compatible_elements": [
+   "kim",
+   "thuy"
+  ]
+ },
+ {
+  "id": "bang_hoai_dao",
+  "name": "Băng Hoại Đại Đạo",
+  "group": "huy_diet",
+  "group_name": "Hủy diệt",
+  "element": "kim",
+  "emoji": "dao.bang_hoai_dao",
+  "tier": 5,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Băng Hoại Đạo Ấn",
+   "power": 285,
+   "element": "kim",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Băng Hoại",
+  "intent": "Đạo ý Băng Hoại",
+  "domain": "Băng Hoại Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "sinh_menh",
+  "compatible_elements": [
+   "kim",
+   "thuy"
+  ]
+ },
+ {
+  "id": "tu_vong_dao",
+  "name": "Tử Vong Đại Đạo",
+  "group": "huy_diet",
+  "group_name": "Hủy diệt",
+  "element": "kim",
+  "emoji": "dao.tu_vong_dao",
+  "tier": 5,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Tử Vong Đạo Ấn",
+   "power": 290,
+   "element": "kim",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Tử Vong",
+  "intent": "Đạo ý Tử Vong",
+  "domain": "Tử Vong Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "sinh_menh",
+  "compatible_elements": [
+   "kim",
+   "thuy"
+  ]
+ },
+ {
+  "id": "chien_y_dao",
+  "name": "Chiến Ý Đại Đạo",
+  "group": "huy_diet",
+  "group_name": "Hủy diệt",
+  "element": "kim",
+  "emoji": "dao.chien_y_dao",
+  "tier": 5,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.25
+  },
+  "active": {
+   "skill_name": "Chiến Ý Đạo Ấn",
+   "power": 295,
+   "element": "kim",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Chiến Ý",
+  "intent": "Đạo ý Chiến Ý",
+  "domain": "Chiến Ý Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "sinh_menh",
+  "compatible_elements": [
+   "kim",
+   "thuy"
+  ]
+ },
+ {
+  "id": "hon_don_dao",
+  "name": "Hỗn Độn Đại Đạo",
+  "group": "hon_don",
+  "group_name": "Hỗn độn",
+  "element": "hon_don",
+  "emoji": "dao.hon_don_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Hỗn Độn Đạo Ấn",
+   "power": 270,
+   "element": "hon_don",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Hỗn Độn",
+  "intent": "Đạo ý Hỗn Độn",
+  "domain": "Hỗn Độn Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sieu_nhien",
+  "counters": "tao_hoa",
+  "compatible_elements": [
+   "hon_don",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "hu_vo_dao",
+  "name": "Hư Vô Đại Đạo",
+  "group": "hon_don",
+  "group_name": "Hỗn độn",
+  "element": "hon_don",
+  "emoji": "dao.hu_vo_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Hư Vô Đạo Ấn",
+   "power": 275,
+   "element": "hon_don",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Hư Vô",
+  "intent": "Đạo ý Hư Vô",
+  "domain": "Hư Vô Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sieu_nhien",
+  "counters": "tao_hoa",
+  "compatible_elements": [
+   "hon_don",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "am_duong_dao",
+  "name": "Âm Dương Đại Đạo",
+  "group": "hon_don",
+  "group_name": "Hỗn độn",
+  "element": "hon_don",
+  "emoji": "dao.am_duong_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Âm Dương Đạo Ấn",
+   "power": 280,
+   "element": "hon_don",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Âm Dương",
+  "intent": "Đạo ý Âm Dương",
+  "domain": "Âm Dương Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sieu_nhien",
+  "counters": "tao_hoa",
+  "compatible_elements": [
+   "hon_don",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "thai_cuc_dao",
+  "name": "Thái Cực Đại Đạo",
+  "group": "hon_don",
+  "group_name": "Hỗn độn",
+  "element": "hon_don",
+  "emoji": "dao.thai_cuc_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Thái Cực Đạo Ấn",
+   "power": 285,
+   "element": "hon_don",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Thái Cực",
+  "intent": "Đạo ý Thái Cực",
+  "domain": "Thái Cực Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sieu_nhien",
+  "counters": "tao_hoa",
+  "compatible_elements": [
+   "hon_don",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "nguyen_so_dao",
+  "name": "Nguyên Sơ Đại Đạo",
+  "group": "hon_don",
+  "group_name": "Hỗn độn",
+  "element": "hon_don",
+  "emoji": "dao.nguyen_so_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Nguyên Sơ Đạo Ấn",
+   "power": 290,
+   "element": "hon_don",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Nguyên Sơ",
+  "intent": "Đạo ý Nguyên Sơ",
+  "domain": "Nguyên Sơ Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sieu_nhien",
+  "counters": "tao_hoa",
+  "compatible_elements": [
+   "hon_don",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "hong_mong_dao",
+  "name": "Hồng Mông Đại Đạo",
+  "group": "hon_don",
+  "group_name": "Hỗn độn",
+  "element": "hon_don",
+  "emoji": "dao.hong_mong_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Hồng Mông Đạo Ấn",
+   "power": 295,
+   "element": "hon_don",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Hồng Mông",
+  "intent": "Đạo ý Hồng Mông",
+  "domain": "Hồng Mông Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sieu_nhien",
+  "counters": "tao_hoa",
+  "compatible_elements": [
+   "hon_don",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "vo_cuc_dao",
+  "name": "Vô Cực Đại Đạo",
+  "group": "hon_don",
+  "group_name": "Hỗn độn",
+  "element": "hon_don",
+  "emoji": "dao.vo_cuc_dao",
+  "tier": 5,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Vô Cực Đạo Ấn",
+   "power": 300,
+   "element": "hon_don",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Vô Cực",
+  "intent": "Đạo ý Vô Cực",
+  "domain": "Vô Cực Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sieu_nhien",
+  "counters": "tao_hoa",
+  "compatible_elements": [
+   "hon_don",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "hon_nguyen_dao",
+  "name": "Hỗn Nguyên Đại Đạo",
+  "group": "hon_don",
+  "group_name": "Hỗn độn",
+  "element": "hon_don",
+  "emoji": "dao.hon_nguyen_dao",
+  "tier": 5,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Hỗn Nguyên Đạo Ấn",
+   "power": 305,
+   "element": "hon_don",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Hỗn Nguyên",
+  "intent": "Đạo ý Hỗn Nguyên",
+  "domain": "Hỗn Nguyên Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sieu_nhien",
+  "counters": "tao_hoa",
+  "compatible_elements": [
+   "hon_don",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "thai_so_dao",
+  "name": "Thái Sơ Đại Đạo",
+  "group": "hon_don",
+  "group_name": "Hỗn độn",
+  "element": "hon_don",
+  "emoji": "dao.thai_so_dao",
+  "tier": 5,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.5
+  },
+  "active": {
+   "skill_name": "Thái Sơ Đạo Ấn",
+   "power": 310,
+   "element": "hon_don",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Thái Sơ",
+  "intent": "Đạo ý Thái Sơ",
+  "domain": "Thái Sơ Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "sieu_nhien",
+  "counters": "tao_hoa",
+  "compatible_elements": [
+   "hon_don",
+   "khong_gian"
+  ]
+ },
+ {
+  "id": "sieu_thoat_dao",
+  "name": "Siêu Thoát Đại Đạo",
+  "group": "sieu_nhien",
+  "group_name": "Siêu nhiên",
+  "element": "hu_vo",
+  "emoji": "dao.sieu_thoat_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Siêu Thoát Đạo Ấn",
+   "power": 285,
+   "element": "hu_vo",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Siêu Thoát",
+  "intent": "Đạo ý Siêu Thoát",
+  "domain": "Siêu Thoát Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "thoi_gian",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "bi_ngan_dao",
+  "name": "Bỉ Ngạn Đại Đạo",
+  "group": "sieu_nhien",
+  "group_name": "Siêu nhiên",
+  "element": "hu_vo",
+  "emoji": "dao.bi_ngan_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Bỉ Ngạn Đạo Ấn",
+   "power": 290,
+   "element": "hu_vo",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Bỉ Ngạn",
+  "intent": "Đạo ý Bỉ Ngạn",
+  "domain": "Bỉ Ngạn Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "thoi_gian",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "vo_danh_dao",
+  "name": "Vô Danh Đại Đạo",
+  "group": "sieu_nhien",
+  "group_name": "Siêu nhiên",
+  "element": "hu_vo",
+  "emoji": "dao.vo_danh_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Vô Danh Đạo Ấn",
+   "power": 295,
+   "element": "hu_vo",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Vô Danh",
+  "intent": "Đạo ý Vô Danh",
+  "domain": "Vô Danh Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "thoi_gian",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "bat_kha_tri_dao",
+  "name": "Bất Khả Tri Đại Đạo",
+  "group": "sieu_nhien",
+  "group_name": "Siêu nhiên",
+  "element": "hu_vo",
+  "emoji": "dao.bat_kha_tri_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "hp",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Bất Khả Tri Đạo Ấn",
+   "power": 300,
+   "element": "hu_vo",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Bất Khả Tri",
+  "intent": "Đạo ý Bất Khả Tri",
+  "domain": "Bất Khả Tri Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "thoi_gian",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "ngoai_dao_dao",
+  "name": "Ngoại Đạo Đại Đạo",
+  "group": "sieu_nhien",
+  "group_name": "Siêu nhiên",
+  "element": "hu_vo",
+  "emoji": "dao.ngoai_dao_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "spd",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Ngoại Đạo Đạo Ấn",
+   "power": 305,
+   "element": "hu_vo",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Ngoại Đạo",
+  "intent": "Đạo ý Ngoại Đạo",
+  "domain": "Ngoại Đạo Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "thoi_gian",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "vo_chung_dao",
+  "name": "Vô Chung Đại Đạo",
+  "group": "sieu_nhien",
+  "group_name": "Siêu nhiên",
+  "element": "hu_vo",
+  "emoji": "dao.vo_chung_dao",
+  "tier": 4,
+  "passive": {
+   "stat": "res",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Vô Chung Đạo Ấn",
+   "power": 310,
+   "element": "hu_vo",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Vô Chung",
+  "intent": "Đạo ý Vô Chung",
+  "domain": "Vô Chung Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "thoi_gian",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "quy_tich_dao",
+  "name": "Quy Tịch Đại Đạo",
+  "group": "sieu_nhien",
+  "group_name": "Siêu nhiên",
+  "element": "hu_vo",
+  "emoji": "dao.quy_tich_dao",
+  "tier": 5,
+  "passive": {
+   "stat": "dao_luc",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Quy Tịch Đạo Ấn",
+   "power": 315,
+   "element": "hu_vo",
+   "cooldown": 3
+  },
+  "inscription": "Đạo văn Quy Tịch",
+  "intent": "Đạo ý Quy Tịch",
+  "domain": "Quy Tịch Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "thoi_gian",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "nhat_niem_dao",
+  "name": "Nhất Niệm Đại Đạo",
+  "group": "sieu_nhien",
+  "group_name": "Siêu nhiên",
+  "element": "hu_vo",
+  "emoji": "dao.nhat_niem_dao",
+  "tier": 5,
+  "passive": {
+   "stat": "atk",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Nhất Niệm Đạo Ấn",
+   "power": 320,
+   "element": "hu_vo",
+   "cooldown": 4
+  },
+  "inscription": "Đạo văn Nhất Niệm",
+  "intent": "Đạo ý Nhất Niệm",
+  "domain": "Nhất Niệm Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "thoi_gian",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ },
+ {
+  "id": "vo_thuong_dao",
+  "name": "Vô Thượng Đại Đạo",
+  "group": "sieu_nhien",
+  "group_name": "Siêu nhiên",
+  "element": "hu_vo",
+  "emoji": "dao.vo_thuong_dao",
+  "tier": 5,
+  "passive": {
+   "stat": "def",
+   "pct_per_level": 1.75
+  },
+  "active": {
+   "skill_name": "Vô Thượng Đạo Ấn",
+   "power": 325,
+   "element": "hu_vo",
+   "cooldown": 5
+  },
+  "inscription": "Đạo văn Vô Thượng",
+  "intent": "Đạo ý Vô Thượng",
+  "domain": "Vô Thượng Đạo Vực",
+  "evolve": {
+   "level_req_fragments": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+   ],
+   "level_realm_req": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24
+   ]
+  },
+  "generates": "hon_don",
+  "counters": "thoi_gian",
+  "compatible_elements": [
+   "hu_vo",
+   "hon_don"
+  ]
+ }
+]

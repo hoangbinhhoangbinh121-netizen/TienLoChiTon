@@ -1,0 +1,194 @@
+{
+ "stages": [
+  {
+   "idx": 0,
+   "name": "Đạo Chủng",
+   "growth_req": 0,
+   "skill": "Đạo Chủng Hộ Mệnh",
+   "realm_req": 0
+  },
+  {
+   "idx": 1,
+   "name": "Đạo Nha",
+   "growth_req": 100,
+   "skill": "Đạo Nha Sinh Cơ",
+   "realm_req": 1
+  },
+  {
+   "idx": 2,
+   "name": "Đạo Liên",
+   "growth_req": 350,
+   "skill": "Liên Hoa Tịnh Thể",
+   "realm_req": 3
+  },
+  {
+   "idx": 3,
+   "name": "Đạo Thụ",
+   "growth_req": 900,
+   "skill": "Đạo Thụ Che Trời",
+   "realm_req": 6
+  },
+  {
+   "idx": 4,
+   "name": "Đạo Hoa",
+   "growth_req": 2200,
+   "skill": "Đạo Hoa Khai Ngộ",
+   "realm_req": 10
+  },
+  {
+   "idx": 5,
+   "name": "Đạo Quả",
+   "growth_req": 5000,
+   "skill": "Đạo Quả Quy Nguyên",
+   "realm_req": 15
+  },
+  {
+   "idx": 6,
+   "name": "Đạo Giới",
+   "growth_req": 11000,
+   "skill": "Đạo Giới Trấn Áp",
+   "realm_req": 21
+  },
+  {
+   "idx": 7,
+   "name": "Đạo Nguyên",
+   "growth_req": 24000,
+   "skill": "Đạo Nguyên Vĩnh Hằng",
+   "realm_req": 28
+  }
+ ],
+ "branches": [
+  {
+   "id": "khong_gian",
+   "name": "Không Gian Đạo",
+   "actions": [
+    "explore",
+    "travel"
+   ]
+  },
+  {
+   "id": "sinh_menh",
+   "name": "Sinh Mệnh Đạo",
+   "actions": [
+    "plant",
+    "harvest",
+    "beast_feed"
+   ]
+  },
+  {
+   "id": "tao_hoa",
+   "name": "Tạo Hóa Đạo",
+   "actions": [
+    "craft"
+   ]
+  },
+  {
+   "id": "van_phap",
+   "name": "Vạn Pháp Đạo",
+   "actions": [
+    "study",
+    "technique"
+   ]
+  },
+  {
+   "id": "sat_phat",
+   "name": "Sát Phạt Đạo",
+   "actions": [
+    "combat"
+   ]
+  },
+  {
+   "id": "tam_linh",
+   "name": "Tâm Linh Đạo",
+   "actions": [
+    "ngodao",
+    "npc_talk"
+   ]
+  },
+  {
+   "id": "tu_luyen",
+   "name": "Tu Luyện Đạo",
+   "actions": [
+    "cultivate",
+    "closed"
+   ]
+  },
+  {
+   "id": "van_menh",
+   "name": "Vận Mệnh Đạo",
+   "actions": [
+    "trade",
+    "giftcode"
+   ]
+  }
+ ],
+ "fusion_rules": [
+  {
+   "a": "khong_gian",
+   "b": "tu_luyen",
+   "result": "Hư Không Tu Đạo Chủng",
+   "bonus": {
+    "cultivation_pct": 12
+   }
+  },
+  {
+   "a": "sinh_menh",
+   "b": "tao_hoa",
+   "result": "Tạo Hóa Sinh Linh Chủng",
+   "bonus": {
+    "craft_pct": 15,
+    "hp": 8
+   }
+  },
+  {
+   "a": "sat_phat",
+   "b": "tam_linh",
+   "result": "Sát Tâm Ma Chủng",
+   "bonus": {
+    "atk": 12
+   }
+  },
+  {
+   "a": "van_phap",
+   "b": "tam_linh",
+   "result": "Vạn Pháp Tâm Chủng",
+   "bonus": {
+    "technique_pct": 15
+   }
+  },
+  {
+   "a": "van_menh",
+   "b": "khong_gian",
+   "result": "Thiên Cơ Du Chủng",
+   "bonus": {
+    "drop_pct": 12
+   }
+  },
+  {
+   "a": "sinh_menh",
+   "b": "tu_luyen",
+   "result": "Trường Sinh Đạo Chủng",
+   "bonus": {
+    "hp": 12,
+    "cultivation_pct": 6
+   }
+  },
+  {
+   "a": "sat_phat",
+   "b": "tao_hoa",
+   "result": "Binh Phong Đạo Chủng",
+   "bonus": {
+    "atk": 8,
+    "craft_pct": 8
+   }
+  },
+  {
+   "a": "van_phap",
+   "b": "van_menh",
+   "result": "Thiên Thư Đạo Chủng",
+   "bonus": {
+    "cam_ngo_pct": 15
+   }
+  }
+ ]
+}

@@ -1,0 +1,748 @@
+{
+ "giftcodes": [
+  {
+   "code": "THAISOV1",
+   "name": "Quà Ra Mắt V1",
+   "kind": "ra_mat",
+   "description": "Mừng Thái Sơ Đạo Giới V1.0.0 ra mắt.",
+   "rewards": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "50000"
+    },
+    {
+     "type": "currency",
+     "key": "linh_tinh",
+     "amount": "500"
+    },
+    {
+     "type": "item",
+     "key": "tu_linh_dan",
+     "qty": 30
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 10
+    },
+    {
+     "type": "item",
+     "key": "ngo_dao_thach",
+     "qty": 5
+    },
+    {
+     "type": "item",
+     "key": "scroll_khoi_nguyen_dao_kinh",
+     "qty": 1
+    },
+    {
+     "type": "title",
+     "key": "khai_gioi_gia"
+    }
+   ],
+   "per_user_limit": 1,
+   "total_limit": 0,
+   "min_realm": 0,
+   "version": "1.0.0",
+   "permanent": true
+  },
+  {
+   "code": "KHAIDAOKYNGUYEN",
+   "name": "Khai Đạo Kỷ Nguyên",
+   "kind": "ra_mat",
+   "description": "Quà khai mở kỷ nguyên.",
+   "rewards": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "100000"
+    },
+    {
+     "type": "currency",
+     "key": "linh_tinh",
+     "amount": "1000"
+    },
+    {
+     "type": "item",
+     "key": "ngo_dao_thach",
+     "qty": 20
+    },
+    {
+     "type": "item",
+     "key": "linh_duoc_tinh_hoa",
+     "qty": 10
+    },
+    {
+     "type": "item",
+     "key": "phap_bao_khoi_nguyen",
+     "qty": 1
+    }
+   ],
+   "per_user_limit": 1,
+   "total_limit": 0,
+   "min_realm": 0,
+   "version": "1.0.0",
+   "permanent": true
+  }
+ ],
+ "compensation_templates": [
+  {
+   "id": "bao_tri_lon",
+   "name": "Gói Đền Bù Bảo Trì Lớn",
+   "kind": "bao_tri",
+   "rewards": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "300000"
+    },
+    {
+     "type": "currency",
+     "key": "linh_tinh",
+     "amount": "3000"
+    },
+    {
+     "type": "item",
+     "key": "tu_linh_dan",
+     "qty": 50
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 30
+    },
+    {
+     "type": "item",
+     "key": "ngo_dao_thach",
+     "qty": 30
+    },
+    {
+     "type": "currency",
+     "key": "dao_tinh",
+     "amount": "10"
+    },
+    {
+     "type": "item",
+     "key": "ruong_tu_chon_linh_duoc",
+     "qty": 3
+    },
+    {
+     "type": "title",
+     "key": "ky_nguyen_tai_khoi"
+    },
+    {
+     "type": "buff",
+     "key": "cultivation_speed",
+     "pct": 25,
+     "hours": 72
+    }
+   ]
+  },
+  {
+   "id": "su_co_nghiem_trong",
+   "name": "Gói Đền Bù Sự Cố Nghiêm Trọng",
+   "kind": "loi_database",
+   "rewards": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "1000000"
+    },
+    {
+     "type": "currency",
+     "key": "linh_tinh",
+     "amount": "10000"
+    },
+    {
+     "type": "item",
+     "key": "ngo_dao_thach",
+     "qty": 100
+    },
+    {
+     "type": "currency",
+     "key": "dao_tinh",
+     "amount": "50"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 30
+    },
+    {
+     "type": "item",
+     "key": "ruong_tu_chon_nguyen_lieu",
+     "qty": 10
+    },
+    {
+     "type": "item",
+     "key": "ruong_tu_chon_phap_bao",
+     "qty": 3
+    },
+    {
+     "type": "title",
+     "key": "bat_diet_chi_nhan"
+    },
+    {
+     "type": "buff",
+     "key": "cultivation_speed",
+     "pct": 30,
+     "hours": 168
+    }
+   ]
+  }
+ ],
+ "compensation_kinds": {
+  "bao_tri": "Đền bù bảo trì",
+  "mat_ket_noi": "Đền bù mất kết nối",
+  "loi_database": "Đền bù lỗi database",
+  "loi_gameplay": "Đền bù lỗi gameplay",
+  "cap_nhat": "Đền bù cập nhật",
+  "rollback": "Đền bù rollback",
+  "ca_nhan": "Đền bù cá nhân",
+  "toan_may_chu": "Đền bù toàn máy chủ",
+  "lien_may_chu": "Đền bù liên máy chủ"
+ },
+ "code_kinds": {
+  "tan_thu": "Code tân thủ",
+  "ra_mat": "Code ra mắt",
+  "cap_nhat": "Code cập nhật",
+  "bao_tri": "Code bảo trì",
+  "su_kien": "Code sự kiện",
+  "den_bu": "Code đền bù",
+  "gioi_han": "Code giới hạn",
+  "ca_nhan": "Code cá nhân",
+  "may_chu": "Code dành riêng máy chủ",
+  "vinh_vien": "Code vĩnh viễn"
+ },
+ "welfare": {
+  "starter_kit": [
+   {
+    "type": "item",
+    "key": "tu_linh_dan",
+    "qty": 3
+   },
+   {
+    "type": "item",
+    "key": "co_co_dan",
+    "qty": 1
+   },
+   {
+    "type": "item",
+    "key": "van_tuong_kiem",
+    "qty": 1
+   },
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "1000"
+   }
+  ],
+  "newbie": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "5000"
+   },
+   {
+    "type": "item",
+    "key": "tu_linh_dan",
+    "qty": 5
+   },
+   {
+    "type": "item",
+    "key": "thanh_tam_dan",
+    "qty": 3
+   },
+   {
+    "type": "item",
+    "key": "tool_linh_thuc_su_0",
+    "qty": 1
+   }
+  ],
+  "checkin_base": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "1000"
+   },
+   {
+    "type": "currency",
+    "key": "linh_tinh",
+    "amount": "5"
+   }
+  ],
+  "checkin_streak_bonus": {
+   "7": [
+    {
+     "type": "item",
+     "key": "ngo_dao_thach",
+     "qty": 1
+    }
+   ],
+   "14": [
+    {
+     "type": "item",
+     "key": "ruong_tu_chon_linh_duoc",
+     "qty": 1
+    }
+   ],
+   "30": [
+    {
+     "type": "currency",
+     "key": "dao_tinh",
+     "amount": "3"
+    }
+   ]
+  },
+  "realm_milestones": {
+   "1": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "2000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 2
+    }
+   ],
+   "2": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "8000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 2
+    }
+   ],
+   "3": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "18000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 3
+    }
+   ],
+   "4": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "32000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 3
+    }
+   ],
+   "5": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "50000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 3
+    }
+   ],
+   "6": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "72000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 4
+    }
+   ],
+   "7": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "98000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 4
+    }
+   ],
+   "8": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "128000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 4
+    }
+   ],
+   "9": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "162000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 5
+    }
+   ],
+   "10": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "200000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 5
+    }
+   ],
+   "11": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "242000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 5
+    }
+   ],
+   "12": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "288000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 6
+    }
+   ],
+   "13": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "338000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 6
+    }
+   ],
+   "14": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "392000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 6
+    }
+   ],
+   "15": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "450000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 7
+    }
+   ],
+   "16": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "512000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 7
+    }
+   ],
+   "17": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "578000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 7
+    }
+   ],
+   "18": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "648000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 8
+    }
+   ],
+   "19": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "722000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 8
+    }
+   ],
+   "20": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "800000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 8
+    }
+   ],
+   "21": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "882000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 9
+    }
+   ],
+   "22": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "968000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 9
+    }
+   ],
+   "23": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "1058000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 9
+    }
+   ],
+   "24": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "1152000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 10
+    }
+   ],
+   "25": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "1250000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 10
+    }
+   ],
+   "26": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "1352000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 10
+    }
+   ],
+   "27": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "1458000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 11
+    }
+   ],
+   "28": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "1568000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 11
+    }
+   ],
+   "29": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "1682000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 11
+    }
+   ],
+   "30": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "1800000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 12
+    }
+   ],
+   "31": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "1922000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 12
+    }
+   ],
+   "32": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "2048000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 12
+    }
+   ],
+   "33": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "2178000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 13
+    }
+   ],
+   "34": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "2312000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 13
+    }
+   ],
+   "35": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "2450000"
+    },
+    {
+     "type": "item",
+     "key": "co_co_dan",
+     "qty": 13
+    }
+   ]
+  },
+  "community": {
+   "goal_key": "community_cultivations",
+   "goal": 1000,
+   "rewards": [
+    {
+     "type": "currency",
+     "key": "linh_tinh",
+     "amount": "50"
+    },
+    {
+     "type": "item",
+     "key": "tu_linh_dan",
+     "qty": 5
+    }
+   ]
+  },
+  "event_exchange": {
+   "item": "phao_hoa_khai_gioi",
+   "qty": 10,
+   "rewards": [
+    {
+     "type": "item",
+     "key": "ruong_tu_chon_linh_duoc",
+     "qty": 1
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,147 @@
+[
+ {
+  "id": "pham_nhan",
+  "name": "Phàm Nhân",
+  "desc": "Xuất thân bình thường nhưng đạo tâm kiên định.",
+  "bonus": {
+   "dao_tam": 8,
+   "khi_van": 2
+  },
+  "penalty": {
+   "ngo_tinh": -1
+  },
+  "perk": "Cảm nhận lòng người: +10% hảo cảm NPC.",
+  "perk_effect": {
+   "npc_favor_pct": 10
+  },
+  "questline": "cot_truyen_1",
+  "rarity_weight": 30
+ },
+ {
+  "id": "son_da_tan_tu",
+  "name": "Sơn Dã Tán Tu",
+  "desc": "Lang bạt sơn dã, giỏi sinh tồn.",
+  "bonus": {
+   "the_chat": 4,
+   "khi_van": 3
+  },
+  "penalty": {
+   "dao_tam": -2
+  },
+  "perk": "+15% vật phẩm khi khám phá.",
+  "perk_effect": {
+   "drop_pct": 15
+  },
+  "questline": "cot_truyen_1",
+  "rarity_weight": 20
+ },
+ {
+  "id": "co_toc_hau_due",
+  "name": "Cổ Tộc Hậu Duệ",
+  "desc": "Mang huyết mạch cổ tộc.",
+  "bonus": {
+   "the_chat": 6,
+   "linh_luc": 10
+  },
+  "penalty": {
+   "khi_van": -2
+  },
+  "perk": "Thể chất dễ tiến hóa.",
+  "perk_effect": {
+   "body_evolve_pct": 15
+  },
+  "questline": "cot_truyen_1",
+  "rarity_weight": 12
+ },
+ {
+  "id": "tong_mon_de_tu",
+  "name": "Tông Môn Đệ Tử",
+  "desc": "Được tông môn bồi dưỡng.",
+  "bonus": {
+   "ngo_tinh": 2,
+   "linh_luc": 8
+  },
+  "penalty": {
+   "the_chat": -1
+  },
+  "perk": "+10% cống hiến tông môn.",
+  "perk_effect": {
+   "contribution_pct": 10
+  },
+  "questline": "cot_truyen_1",
+  "rarity_weight": 15
+ },
+ {
+  "id": "linh_gioi_di_dan",
+  "name": "Linh Giới Di Dân",
+  "desc": "Đến từ linh giới xa xôi.",
+  "bonus": {
+   "than_hon": 5,
+   "linh_luc": 6
+  },
+  "penalty": {
+   "dao_tam": -2
+  },
+  "perk": "+8% linh khí hấp thu.",
+  "perk_effect": {
+   "cultivation_pct": 8
+  },
+  "questline": "cot_truyen_1",
+  "rarity_weight": 10
+ },
+ {
+  "id": "thuong_co_di_mach",
+  "name": "Thượng Cổ Di Mạch",
+  "desc": "Hậu nhân thượng cổ, dễ ngộ đạo.",
+  "bonus": {
+   "ngo_tinh": 3,
+   "than_hon": 3
+  },
+  "penalty": {
+   "khi_van": -3,
+   "the_chat": -2
+  },
+  "perk": "+15% cảm ngộ.",
+  "perk_effect": {
+   "cam_ngo_pct": 15
+  },
+  "questline": "cot_truyen_1",
+  "rarity_weight": 6
+ },
+ {
+  "id": "vo_danh_chi_nhan",
+  "name": "Vô Danh Chi Nhân",
+  "desc": "Không ai biết lai lịch.",
+  "bonus": {
+   "khi_van": 6
+  },
+  "penalty": {
+   "linh_luc": -5
+  },
+  "perk": "Nhân quả nhẹ: karma dao động ít hơn.",
+  "perk_effect": {
+   "karma_pct": -30
+  },
+  "questline": "cot_truyen_1",
+  "rarity_weight": 5
+ },
+ {
+  "id": "thien_dia_di_linh",
+  "name": "Thiên Địa Dị Linh",
+  "desc": "Sinh ra từ linh khí thiên địa.",
+  "bonus": {
+   "linh_luc": 12,
+   "than_hon": 4
+  },
+  "penalty": {
+   "dao_tam": -4,
+   "khi_van": -2
+  },
+  "perk": "Mệt mỏi tu luyện hồi nhanh.",
+  "perk_effect": {
+   "fatigue_recovery_pct": 25
+  },
+  "questline": "cot_truyen_1",
+  "rarity_weight": 2
+ }
+]

@@ -1,0 +1,271 @@
+{
+ "stages": [
+  {
+   "idx": 0,
+   "name": "Linh Hải",
+   "banner": "banners/inner_0.png",
+   "realm_req": 0,
+   "area_req": 0,
+   "cost": {
+    "linh_thach": "2000",
+    "linh_tinh": "30"
+   },
+   "cultivation_pct": 5,
+   "max_buildings": 3,
+   "civilization": false
+  },
+  {
+   "idx": 1,
+   "name": "Đạo Thụ",
+   "banner": "banners/inner_1.png",
+   "realm_req": 3,
+   "area_req": 10,
+   "cost": {
+    "linh_thach": "8000",
+    "linh_tinh": "90"
+   },
+   "cultivation_pct": 11,
+   "max_buildings": 5,
+   "civilization": false
+  },
+  {
+   "idx": 2,
+   "name": "Mệnh Tinh",
+   "banner": "banners/inner_2.png",
+   "realm_req": 6,
+   "area_req": 30,
+   "cost": {
+    "linh_thach": "32000",
+    "linh_tinh": "270"
+   },
+   "cultivation_pct": 17,
+   "max_buildings": 7,
+   "civilization": false
+  },
+  {
+   "idx": 3,
+   "name": "Thần Hồn Cung",
+   "banner": "banners/inner_3.png",
+   "realm_req": 9,
+   "area_req": 80,
+   "cost": {
+    "linh_thach": "128000",
+    "linh_tinh": "810"
+   },
+   "cultivation_pct": 23,
+   "max_buildings": 9,
+   "civilization": false
+  },
+  {
+   "idx": 4,
+   "name": "Nội Cảnh Thiên Địa",
+   "banner": "banners/inner_4.png",
+   "realm_req": 12,
+   "area_req": 200,
+   "cost": {
+    "linh_thach": "512000",
+    "linh_tinh": "2430"
+   },
+   "cultivation_pct": 29,
+   "max_buildings": 11,
+   "civilization": false
+  },
+  {
+   "idx": 5,
+   "name": "Tiểu Thế Giới",
+   "banner": "banners/inner_5.png",
+   "realm_req": 16,
+   "area_req": 500,
+   "cost": {
+    "linh_thach": "2048000",
+    "linh_tinh": "7290"
+   },
+   "cultivation_pct": 35,
+   "max_buildings": 13,
+   "civilization": true
+  },
+  {
+   "idx": 6,
+   "name": "Nội Vũ Trụ",
+   "banner": "banners/inner_6.png",
+   "realm_req": 22,
+   "area_req": 1200,
+   "cost": {
+    "linh_thach": "8192000",
+    "linh_tinh": "21870"
+   },
+   "cultivation_pct": 41,
+   "max_buildings": 15,
+   "civilization": true
+  },
+  {
+   "idx": 7,
+   "name": "Độc Lập Kỷ Nguyên",
+   "banner": "banners/inner_7.png",
+   "realm_req": 30,
+   "area_req": 3000,
+   "cost": {
+    "linh_thach": "32768000",
+    "linh_tinh": "65610"
+   },
+   "cultivation_pct": 47,
+   "max_buildings": 17,
+   "civilization": true
+  }
+ ],
+ "terrains": [
+  {
+   "id": "son_mach",
+   "name": "Sơn Mạch",
+   "boost": "the_chat"
+  },
+  {
+   "id": "thuy_vuc",
+   "name": "Thủy Vực",
+   "boost": "linh_luc"
+  },
+  {
+   "id": "thao_nguyen",
+   "name": "Thảo Nguyên",
+   "boost": "herb"
+  },
+  {
+   "id": "hoa_son",
+   "name": "Hỏa Sơn",
+   "boost": "ore"
+  },
+  {
+   "id": "tinh_khong",
+   "name": "Tinh Không",
+   "boost": "than_hon"
+  },
+  {
+   "id": "rung_co",
+   "name": "Rừng Cổ",
+   "boost": "beast"
+  }
+ ],
+ "buildings": [
+  {
+   "id": "linh_mach",
+   "name": "Linh Mạch",
+   "effect": "cultivation_pct",
+   "per_level": 3,
+   "yield": null,
+   "max": 20,
+   "balance": -1
+  },
+  {
+   "id": "duoc_vien",
+   "name": "Dược Viên",
+   "effect": "yield",
+   "per_level": 1,
+   "yield": "herb",
+   "max": 20,
+   "balance": 1
+  },
+  {
+   "id": "thu_lan",
+   "name": "Thú Lan",
+   "effect": "beast_exp_pct",
+   "per_level": 4,
+   "yield": "beast_food",
+   "max": 15,
+   "balance": 1
+  },
+  {
+   "id": "khoang_mach",
+   "name": "Khoáng Mạch",
+   "effect": "yield",
+   "per_level": 1,
+   "yield": "ore",
+   "max": 20,
+   "balance": -2
+  },
+  {
+   "id": "tu_luyen_thap",
+   "name": "Tu Luyện Tháp",
+   "effect": "cultivation_pct",
+   "per_level": 4,
+   "yield": null,
+   "max": 15,
+   "balance": -1
+  },
+  {
+   "id": "dao_dai",
+   "name": "Đạo Đài",
+   "effect": "fragment_chance",
+   "per_level": 2,
+   "yield": "fragment",
+   "max": 10,
+   "balance": 0
+  },
+  {
+   "id": "luyen_dan_phong",
+   "name": "Luyện Đan Phòng",
+   "effect": "craft_pct",
+   "per_level": 3,
+   "yield": null,
+   "max": 10,
+   "balance": 0
+  },
+  {
+   "id": "tang_kinh_cac",
+   "name": "Tàng Kinh Các",
+   "effect": "technique_pct",
+   "per_level": 3,
+   "yield": null,
+   "max": 10,
+   "balance": 0
+  },
+  {
+   "id": "linh_tuyen",
+   "name": "Linh Tuyền",
+   "effect": "fatigue_recovery",
+   "per_level": 5,
+   "yield": null,
+   "max": 10,
+   "balance": 2
+  },
+  {
+   "id": "van_minh_thanh",
+   "name": "Văn Minh Thành",
+   "effect": "yield",
+   "per_level": 1,
+   "yield": "linh_thach",
+   "max": 30,
+   "balance": -1,
+   "civilization": true
+  }
+ ],
+ "laws": [
+  {
+   "id": "luat_sinh_truong",
+   "name": "Luật Sinh Trưởng",
+   "effect": "yield_pct",
+   "value": 20,
+   "stage": 4
+  },
+  {
+   "id": "luat_thoi_gian",
+   "name": "Luật Thời Gian",
+   "effect": "closed_pct",
+   "value": 15,
+   "stage": 5
+  },
+  {
+   "id": "luat_linh_khi",
+   "name": "Luật Linh Khí",
+   "effect": "cultivation_pct",
+   "value": 10,
+   "stage": 4
+  },
+  {
+   "id": "luat_can_bang",
+   "name": "Luật Cân Bằng",
+   "effect": "balance_auto",
+   "value": 1,
+   "stage": 6
+  }
+ ]
+}

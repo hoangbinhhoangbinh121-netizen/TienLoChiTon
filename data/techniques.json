@@ -1,0 +1,8202 @@
+[
+ {
+  "id": "canh_kim_quyet",
+  "name": "Canh Kim Quyết",
+  "grade": 0,
+  "element": "kim",
+  "special": false,
+  "req": {
+   "realm": 0,
+   "element_affinity": false
+  },
+  "efficiency": 1.0,
+  "stats": {
+   "atk": 3,
+   "spd": 2
+  },
+  "max_realm": 8,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_canh_kim_quyet"
+ },
+ {
+  "id": "canh_kim_kinh",
+  "name": "Canh Kim Kinh",
+  "grade": 1,
+  "element": "kim",
+  "special": false,
+  "req": {
+   "realm": 1,
+   "element_affinity": false
+  },
+  "efficiency": 1.18,
+  "stats": {
+   "def": 5,
+   "res": 3
+  },
+  "max_realm": 11,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_canh_kim_kinh"
+ },
+ {
+  "id": "canh_kim_cong",
+  "name": "Canh Kim Công",
+  "grade": 3,
+  "element": "kim",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "hp": 9,
+   "dao_luc": 5
+  },
+  "max_realm": 17,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_canh_kim_cong"
+ },
+ {
+  "id": "canh_kim_dien",
+  "name": "Canh Kim Điển",
+  "grade": 4,
+  "element": "kim",
+  "special": false,
+  "req": {
+   "realm": 10,
+   "element_affinity": true
+  },
+  "efficiency": 1.72,
+  "stats": {
+   "spd": 11,
+   "atk": 6
+  },
+  "max_realm": 20,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_canh_kim_dien"
+ },
+ {
+  "id": "canh_kim_chan_giai",
+  "name": "Canh Kim Chân Giải",
+  "grade": 6,
+  "element": "kim",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "res": 15,
+   "def": 8
+  },
+  "max_realm": 26,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_canh_kim_chan_giai"
+ },
+ {
+  "id": "canh_kim_bi_luc",
+  "name": "Canh Kim Bí Lục",
+  "grade": 7,
+  "element": "kim",
+  "special": false,
+  "req": {
+   "realm": 19,
+   "element_affinity": true
+  },
+  "efficiency": 2.26,
+  "stats": {
+   "dao_luc": 17,
+   "hp": 9
+  },
+  "max_realm": 29,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_canh_kim_bi_luc"
+ },
+ {
+  "id": "canh_kim_tam_phap",
+  "name": "Canh Kim Tâm Pháp",
+  "grade": 9,
+  "element": "kim",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "atk": 21,
+   "spd": 11
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_canh_kim_tam_phap"
+ },
+ {
+  "id": "canh_kim_thien_thu",
+  "name": "Canh Kim Thiên Thư",
+  "grade": 10,
+  "element": "kim",
+  "special": false,
+  "req": {
+   "realm": 28,
+   "element_affinity": true
+  },
+  "efficiency": 2.8,
+  "stats": {
+   "def": 23,
+   "res": 12
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_canh_kim_thien_thu"
+ },
+ {
+  "id": "thanh_moc_quyet",
+  "name": "Thanh Mộc Quyết",
+  "grade": 0,
+  "element": "moc",
+  "special": false,
+  "req": {
+   "realm": 0,
+   "element_affinity": false
+  },
+  "efficiency": 1.0,
+  "stats": {
+   "def": 3,
+   "res": 2
+  },
+  "max_realm": 8,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thanh_moc_quyet"
+ },
+ {
+  "id": "thanh_moc_kinh",
+  "name": "Thanh Mộc Kinh",
+  "grade": 1,
+  "element": "moc",
+  "special": false,
+  "req": {
+   "realm": 1,
+   "element_affinity": false
+  },
+  "efficiency": 1.18,
+  "stats": {
+   "hp": 5,
+   "dao_luc": 3
+  },
+  "max_realm": 11,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thanh_moc_kinh"
+ },
+ {
+  "id": "thanh_moc_cong",
+  "name": "Thanh Mộc Công",
+  "grade": 3,
+  "element": "moc",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "spd": 9,
+   "atk": 5
+  },
+  "max_realm": 17,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thanh_moc_cong"
+ },
+ {
+  "id": "thanh_moc_dien",
+  "name": "Thanh Mộc Điển",
+  "grade": 4,
+  "element": "moc",
+  "special": false,
+  "req": {
+   "realm": 10,
+   "element_affinity": true
+  },
+  "efficiency": 1.72,
+  "stats": {
+   "res": 11,
+   "def": 6
+  },
+  "max_realm": 20,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thanh_moc_dien"
+ },
+ {
+  "id": "thanh_moc_chan_giai",
+  "name": "Thanh Mộc Chân Giải",
+  "grade": 6,
+  "element": "moc",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "dao_luc": 15,
+   "hp": 8
+  },
+  "max_realm": 26,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thanh_moc_chan_giai"
+ },
+ {
+  "id": "thanh_moc_bi_luc",
+  "name": "Thanh Mộc Bí Lục",
+  "grade": 7,
+  "element": "moc",
+  "special": false,
+  "req": {
+   "realm": 19,
+   "element_affinity": true
+  },
+  "efficiency": 2.26,
+  "stats": {
+   "atk": 17,
+   "spd": 9
+  },
+  "max_realm": 29,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thanh_moc_bi_luc"
+ },
+ {
+  "id": "thanh_moc_tam_phap",
+  "name": "Thanh Mộc Tâm Pháp",
+  "grade": 9,
+  "element": "moc",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "def": 21,
+   "res": 11
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thanh_moc_tam_phap"
+ },
+ {
+  "id": "thanh_moc_thien_thu",
+  "name": "Thanh Mộc Thiên Thư",
+  "grade": 10,
+  "element": "moc",
+  "special": false,
+  "req": {
+   "realm": 28,
+   "element_affinity": true
+  },
+  "efficiency": 2.8,
+  "stats": {
+   "hp": 23,
+   "dao_luc": 12
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thanh_moc_thien_thu"
+ },
+ {
+  "id": "huyen_thuy_quyet",
+  "name": "Huyền Thủy Quyết",
+  "grade": 0,
+  "element": "thuy",
+  "special": false,
+  "req": {
+   "realm": 0,
+   "element_affinity": false
+  },
+  "efficiency": 1.0,
+  "stats": {
+   "hp": 3,
+   "dao_luc": 2
+  },
+  "max_realm": 8,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_huyen_thuy_quyet"
+ },
+ {
+  "id": "huyen_thuy_kinh",
+  "name": "Huyền Thủy Kinh",
+  "grade": 1,
+  "element": "thuy",
+  "special": false,
+  "req": {
+   "realm": 1,
+   "element_affinity": false
+  },
+  "efficiency": 1.18,
+  "stats": {
+   "spd": 5,
+   "atk": 3
+  },
+  "max_realm": 11,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_huyen_thuy_kinh"
+ },
+ {
+  "id": "huyen_thuy_cong",
+  "name": "Huyền Thủy Công",
+  "grade": 3,
+  "element": "thuy",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "res": 9,
+   "def": 5
+  },
+  "max_realm": 17,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_huyen_thuy_cong"
+ },
+ {
+  "id": "huyen_thuy_dien",
+  "name": "Huyền Thủy Điển",
+  "grade": 4,
+  "element": "thuy",
+  "special": false,
+  "req": {
+   "realm": 10,
+   "element_affinity": true
+  },
+  "efficiency": 1.72,
+  "stats": {
+   "dao_luc": 11,
+   "hp": 6
+  },
+  "max_realm": 20,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_huyen_thuy_dien"
+ },
+ {
+  "id": "huyen_thuy_chan_giai",
+  "name": "Huyền Thủy Chân Giải",
+  "grade": 6,
+  "element": "thuy",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "atk": 15,
+   "spd": 8
+  },
+  "max_realm": 26,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_huyen_thuy_chan_giai"
+ },
+ {
+  "id": "huyen_thuy_bi_luc",
+  "name": "Huyền Thủy Bí Lục",
+  "grade": 7,
+  "element": "thuy",
+  "special": false,
+  "req": {
+   "realm": 19,
+   "element_affinity": true
+  },
+  "efficiency": 2.26,
+  "stats": {
+   "def": 17,
+   "res": 9
+  },
+  "max_realm": 29,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_huyen_thuy_bi_luc"
+ },
+ {
+  "id": "huyen_thuy_tam_phap",
+  "name": "Huyền Thủy Tâm Pháp",
+  "grade": 9,
+  "element": "thuy",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "hp": 21,
+   "dao_luc": 11
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_huyen_thuy_tam_phap"
+ },
+ {
+  "id": "huyen_thuy_thien_thu",
+  "name": "Huyền Thủy Thiên Thư",
+  "grade": 10,
+  "element": "thuy",
+  "special": false,
+  "req": {
+   "realm": 28,
+   "element_affinity": true
+  },
+  "efficiency": 2.8,
+  "stats": {
+   "spd": 23,
+   "atk": 12
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_huyen_thuy_thien_thu"
+ },
+ {
+  "id": "liet_hoa_quyet",
+  "name": "Liệt Hỏa Quyết",
+  "grade": 0,
+  "element": "hoa",
+  "special": false,
+  "req": {
+   "realm": 0,
+   "element_affinity": false
+  },
+  "efficiency": 1.0,
+  "stats": {
+   "spd": 3,
+   "atk": 2
+  },
+  "max_realm": 8,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_liet_hoa_quyet"
+ },
+ {
+  "id": "liet_hoa_kinh",
+  "name": "Liệt Hỏa Kinh",
+  "grade": 2,
+  "element": "hoa",
+  "special": false,
+  "req": {
+   "realm": 4,
+   "element_affinity": false
+  },
+  "efficiency": 1.36,
+  "stats": {
+   "res": 7,
+   "def": 4
+  },
+  "max_realm": 14,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_liet_hoa_kinh"
+ },
+ {
+  "id": "liet_hoa_cong",
+  "name": "Liệt Hỏa Công",
+  "grade": 3,
+  "element": "hoa",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "dao_luc": 9,
+   "hp": 5
+  },
+  "max_realm": 17,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_liet_hoa_cong"
+ },
+ {
+  "id": "liet_hoa_dien",
+  "name": "Liệt Hỏa Điển",
+  "grade": 5,
+  "element": "hoa",
+  "special": false,
+  "req": {
+   "realm": 13,
+   "element_affinity": true
+  },
+  "efficiency": 1.9,
+  "stats": {
+   "atk": 13,
+   "spd": 7
+  },
+  "max_realm": 23,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_liet_hoa_dien"
+ },
+ {
+  "id": "liet_hoa_chan_giai",
+  "name": "Liệt Hỏa Chân Giải",
+  "grade": 6,
+  "element": "hoa",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "def": 15,
+   "res": 8
+  },
+  "max_realm": 26,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_liet_hoa_chan_giai"
+ },
+ {
+  "id": "liet_hoa_bi_luc",
+  "name": "Liệt Hỏa Bí Lục",
+  "grade": 8,
+  "element": "hoa",
+  "special": false,
+  "req": {
+   "realm": 22,
+   "element_affinity": true
+  },
+  "efficiency": 2.44,
+  "stats": {
+   "hp": 19,
+   "dao_luc": 10
+  },
+  "max_realm": 32,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_liet_hoa_bi_luc"
+ },
+ {
+  "id": "liet_hoa_tam_phap",
+  "name": "Liệt Hỏa Tâm Pháp",
+  "grade": 9,
+  "element": "hoa",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "spd": 21,
+   "atk": 11
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_liet_hoa_tam_phap"
+ },
+ {
+  "id": "liet_hoa_thien_thu",
+  "name": "Liệt Hỏa Thiên Thư",
+  "grade": 11,
+  "element": "hoa",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "res": 25,
+   "def": 13
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_liet_hoa_thien_thu"
+ },
+ {
+  "id": "hau_tho_quyet",
+  "name": "Hậu Thổ Quyết",
+  "grade": 0,
+  "element": "tho",
+  "special": false,
+  "req": {
+   "realm": 0,
+   "element_affinity": false
+  },
+  "efficiency": 1.0,
+  "stats": {
+   "res": 3,
+   "def": 2
+  },
+  "max_realm": 8,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hau_tho_quyet"
+ },
+ {
+  "id": "hau_tho_kinh",
+  "name": "Hậu Thổ Kinh",
+  "grade": 2,
+  "element": "tho",
+  "special": false,
+  "req": {
+   "realm": 4,
+   "element_affinity": false
+  },
+  "efficiency": 1.36,
+  "stats": {
+   "dao_luc": 7,
+   "hp": 4
+  },
+  "max_realm": 14,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hau_tho_kinh"
+ },
+ {
+  "id": "hau_tho_cong",
+  "name": "Hậu Thổ Công",
+  "grade": 3,
+  "element": "tho",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "atk": 9,
+   "spd": 5
+  },
+  "max_realm": 17,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hau_tho_cong"
+ },
+ {
+  "id": "hau_tho_dien",
+  "name": "Hậu Thổ Điển",
+  "grade": 5,
+  "element": "tho",
+  "special": false,
+  "req": {
+   "realm": 13,
+   "element_affinity": true
+  },
+  "efficiency": 1.9,
+  "stats": {
+   "def": 13,
+   "res": 7
+  },
+  "max_realm": 23,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hau_tho_dien"
+ },
+ {
+  "id": "hau_tho_chan_giai",
+  "name": "Hậu Thổ Chân Giải",
+  "grade": 6,
+  "element": "tho",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "hp": 15,
+   "dao_luc": 8
+  },
+  "max_realm": 26,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hau_tho_chan_giai"
+ },
+ {
+  "id": "hau_tho_bi_luc",
+  "name": "Hậu Thổ Bí Lục",
+  "grade": 8,
+  "element": "tho",
+  "special": false,
+  "req": {
+   "realm": 22,
+   "element_affinity": true
+  },
+  "efficiency": 2.44,
+  "stats": {
+   "spd": 19,
+   "atk": 10
+  },
+  "max_realm": 32,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hau_tho_bi_luc"
+ },
+ {
+  "id": "hau_tho_tam_phap",
+  "name": "Hậu Thổ Tâm Pháp",
+  "grade": 9,
+  "element": "tho",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "res": 21,
+   "def": 11
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hau_tho_tam_phap"
+ },
+ {
+  "id": "hau_tho_thien_thu",
+  "name": "Hậu Thổ Thiên Thư",
+  "grade": 11,
+  "element": "tho",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "dao_luc": 25,
+   "hp": 13
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hau_tho_thien_thu"
+ },
+ {
+  "id": "tat_phong_quyet",
+  "name": "Tật Phong Quyết",
+  "grade": 0,
+  "element": "phong",
+  "special": false,
+  "req": {
+   "realm": 0,
+   "element_affinity": false
+  },
+  "efficiency": 1.0,
+  "stats": {
+   "dao_luc": 3,
+   "hp": 2
+  },
+  "max_realm": 8,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tat_phong_quyet"
+ },
+ {
+  "id": "tat_phong_kinh",
+  "name": "Tật Phong Kinh",
+  "grade": 2,
+  "element": "phong",
+  "special": false,
+  "req": {
+   "realm": 4,
+   "element_affinity": false
+  },
+  "efficiency": 1.36,
+  "stats": {
+   "atk": 7,
+   "spd": 4
+  },
+  "max_realm": 14,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tat_phong_kinh"
+ },
+ {
+  "id": "tat_phong_cong",
+  "name": "Tật Phong Công",
+  "grade": 3,
+  "element": "phong",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "def": 9,
+   "res": 5
+  },
+  "max_realm": 17,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tat_phong_cong"
+ },
+ {
+  "id": "tat_phong_dien",
+  "name": "Tật Phong Điển",
+  "grade": 5,
+  "element": "phong",
+  "special": false,
+  "req": {
+   "realm": 13,
+   "element_affinity": true
+  },
+  "efficiency": 1.9,
+  "stats": {
+   "hp": 13,
+   "dao_luc": 7
+  },
+  "max_realm": 23,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tat_phong_dien"
+ },
+ {
+  "id": "tat_phong_chan_giai",
+  "name": "Tật Phong Chân Giải",
+  "grade": 6,
+  "element": "phong",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "spd": 15,
+   "atk": 8
+  },
+  "max_realm": 26,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tat_phong_chan_giai"
+ },
+ {
+  "id": "tat_phong_bi_luc",
+  "name": "Tật Phong Bí Lục",
+  "grade": 8,
+  "element": "phong",
+  "special": false,
+  "req": {
+   "realm": 22,
+   "element_affinity": true
+  },
+  "efficiency": 2.44,
+  "stats": {
+   "res": 19,
+   "def": 10
+  },
+  "max_realm": 32,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tat_phong_bi_luc"
+ },
+ {
+  "id": "tat_phong_tam_phap",
+  "name": "Tật Phong Tâm Pháp",
+  "grade": 9,
+  "element": "phong",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "dao_luc": 21,
+   "hp": 11
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tat_phong_tam_phap"
+ },
+ {
+  "id": "tat_phong_thien_thu",
+  "name": "Tật Phong Thiên Thư",
+  "grade": 11,
+  "element": "phong",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "atk": 25,
+   "spd": 13
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tat_phong_thien_thu"
+ },
+ {
+  "id": "cuu_loi_quyet",
+  "name": "Cửu Lôi Quyết",
+  "grade": 1,
+  "element": "loi",
+  "special": false,
+  "req": {
+   "realm": 1,
+   "element_affinity": false
+  },
+  "efficiency": 1.18,
+  "stats": {
+   "atk": 5,
+   "spd": 3
+  },
+  "max_realm": 11,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_cuu_loi_quyet"
+ },
+ {
+  "id": "cuu_loi_kinh",
+  "name": "Cửu Lôi Kinh",
+  "grade": 2,
+  "element": "loi",
+  "special": false,
+  "req": {
+   "realm": 4,
+   "element_affinity": false
+  },
+  "efficiency": 1.36,
+  "stats": {
+   "def": 7,
+   "res": 4
+  },
+  "max_realm": 14,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_cuu_loi_kinh"
+ },
+ {
+  "id": "cuu_loi_cong",
+  "name": "Cửu Lôi Công",
+  "grade": 4,
+  "element": "loi",
+  "special": false,
+  "req": {
+   "realm": 10,
+   "element_affinity": true
+  },
+  "efficiency": 1.72,
+  "stats": {
+   "hp": 11,
+   "dao_luc": 6
+  },
+  "max_realm": 20,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_cuu_loi_cong"
+ },
+ {
+  "id": "cuu_loi_dien",
+  "name": "Cửu Lôi Điển",
+  "grade": 5,
+  "element": "loi",
+  "special": false,
+  "req": {
+   "realm": 13,
+   "element_affinity": true
+  },
+  "efficiency": 1.9,
+  "stats": {
+   "spd": 13,
+   "atk": 7
+  },
+  "max_realm": 23,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_cuu_loi_dien"
+ },
+ {
+  "id": "cuu_loi_chan_giai",
+  "name": "Cửu Lôi Chân Giải",
+  "grade": 7,
+  "element": "loi",
+  "special": false,
+  "req": {
+   "realm": 19,
+   "element_affinity": true
+  },
+  "efficiency": 2.26,
+  "stats": {
+   "res": 17,
+   "def": 9
+  },
+  "max_realm": 29,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_cuu_loi_chan_giai"
+ },
+ {
+  "id": "cuu_loi_bi_luc",
+  "name": "Cửu Lôi Bí Lục",
+  "grade": 8,
+  "element": "loi",
+  "special": false,
+  "req": {
+   "realm": 22,
+   "element_affinity": true
+  },
+  "efficiency": 2.44,
+  "stats": {
+   "dao_luc": 19,
+   "hp": 10
+  },
+  "max_realm": 32,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_cuu_loi_bi_luc"
+ },
+ {
+  "id": "cuu_loi_tam_phap",
+  "name": "Cửu Lôi Tâm Pháp",
+  "grade": 10,
+  "element": "loi",
+  "special": false,
+  "req": {
+   "realm": 28,
+   "element_affinity": true
+  },
+  "efficiency": 2.8,
+  "stats": {
+   "atk": 23,
+   "spd": 12
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_cuu_loi_tam_phap"
+ },
+ {
+  "id": "cuu_loi_thien_thu",
+  "name": "Cửu Lôi Thiên Thư",
+  "grade": 11,
+  "element": "loi",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "def": 25,
+   "res": 13
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_cuu_loi_thien_thu"
+ },
+ {
+  "id": "han_bang_quyet",
+  "name": "Hàn Băng Quyết",
+  "grade": 1,
+  "element": "bang",
+  "special": false,
+  "req": {
+   "realm": 1,
+   "element_affinity": false
+  },
+  "efficiency": 1.18,
+  "stats": {
+   "def": 5,
+   "res": 3
+  },
+  "max_realm": 11,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_han_bang_quyet"
+ },
+ {
+  "id": "han_bang_kinh",
+  "name": "Hàn Băng Kinh",
+  "grade": 2,
+  "element": "bang",
+  "special": false,
+  "req": {
+   "realm": 4,
+   "element_affinity": false
+  },
+  "efficiency": 1.36,
+  "stats": {
+   "hp": 7,
+   "dao_luc": 4
+  },
+  "max_realm": 14,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_han_bang_kinh"
+ },
+ {
+  "id": "han_bang_cong",
+  "name": "Hàn Băng Công",
+  "grade": 4,
+  "element": "bang",
+  "special": false,
+  "req": {
+   "realm": 10,
+   "element_affinity": true
+  },
+  "efficiency": 1.72,
+  "stats": {
+   "spd": 11,
+   "atk": 6
+  },
+  "max_realm": 20,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_han_bang_cong"
+ },
+ {
+  "id": "han_bang_dien",
+  "name": "Hàn Băng Điển",
+  "grade": 5,
+  "element": "bang",
+  "special": false,
+  "req": {
+   "realm": 13,
+   "element_affinity": true
+  },
+  "efficiency": 1.9,
+  "stats": {
+   "res": 13,
+   "def": 7
+  },
+  "max_realm": 23,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_han_bang_dien"
+ },
+ {
+  "id": "han_bang_chan_giai",
+  "name": "Hàn Băng Chân Giải",
+  "grade": 7,
+  "element": "bang",
+  "special": false,
+  "req": {
+   "realm": 19,
+   "element_affinity": true
+  },
+  "efficiency": 2.26,
+  "stats": {
+   "dao_luc": 17,
+   "hp": 9
+  },
+  "max_realm": 29,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_han_bang_chan_giai"
+ },
+ {
+  "id": "han_bang_bi_luc",
+  "name": "Hàn Băng Bí Lục",
+  "grade": 8,
+  "element": "bang",
+  "special": false,
+  "req": {
+   "realm": 22,
+   "element_affinity": true
+  },
+  "efficiency": 2.44,
+  "stats": {
+   "atk": 19,
+   "spd": 10
+  },
+  "max_realm": 32,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_han_bang_bi_luc"
+ },
+ {
+  "id": "han_bang_tam_phap",
+  "name": "Hàn Băng Tâm Pháp",
+  "grade": 10,
+  "element": "bang",
+  "special": false,
+  "req": {
+   "realm": 28,
+   "element_affinity": true
+  },
+  "efficiency": 2.8,
+  "stats": {
+   "def": 23,
+   "res": 12
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_han_bang_tam_phap"
+ },
+ {
+  "id": "han_bang_thien_thu",
+  "name": "Hàn Băng Thiên Thư",
+  "grade": 11,
+  "element": "bang",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "hp": 25,
+   "dao_luc": 13
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_han_bang_thien_thu"
+ },
+ {
+  "id": "dai_nhat_quyet",
+  "name": "Đại Nhật Quyết",
+  "grade": 1,
+  "element": "quang",
+  "special": false,
+  "req": {
+   "realm": 1,
+   "element_affinity": false
+  },
+  "efficiency": 1.18,
+  "stats": {
+   "hp": 5,
+   "dao_luc": 3
+  },
+  "max_realm": 11,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_dai_nhat_quyet"
+ },
+ {
+  "id": "dai_nhat_kinh",
+  "name": "Đại Nhật Kinh",
+  "grade": 2,
+  "element": "quang",
+  "special": false,
+  "req": {
+   "realm": 4,
+   "element_affinity": false
+  },
+  "efficiency": 1.36,
+  "stats": {
+   "spd": 7,
+   "atk": 4
+  },
+  "max_realm": 14,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_dai_nhat_kinh"
+ },
+ {
+  "id": "dai_nhat_cong",
+  "name": "Đại Nhật Công",
+  "grade": 4,
+  "element": "quang",
+  "special": false,
+  "req": {
+   "realm": 10,
+   "element_affinity": true
+  },
+  "efficiency": 1.72,
+  "stats": {
+   "res": 11,
+   "def": 6
+  },
+  "max_realm": 20,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_dai_nhat_cong"
+ },
+ {
+  "id": "dai_nhat_dien",
+  "name": "Đại Nhật Điển",
+  "grade": 5,
+  "element": "quang",
+  "special": false,
+  "req": {
+   "realm": 13,
+   "element_affinity": true
+  },
+  "efficiency": 1.9,
+  "stats": {
+   "dao_luc": 13,
+   "hp": 7
+  },
+  "max_realm": 23,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_dai_nhat_dien"
+ },
+ {
+  "id": "dai_nhat_chan_giai",
+  "name": "Đại Nhật Chân Giải",
+  "grade": 7,
+  "element": "quang",
+  "special": false,
+  "req": {
+   "realm": 19,
+   "element_affinity": true
+  },
+  "efficiency": 2.26,
+  "stats": {
+   "atk": 17,
+   "spd": 9
+  },
+  "max_realm": 29,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_dai_nhat_chan_giai"
+ },
+ {
+  "id": "dai_nhat_bi_luc",
+  "name": "Đại Nhật Bí Lục",
+  "grade": 8,
+  "element": "quang",
+  "special": false,
+  "req": {
+   "realm": 22,
+   "element_affinity": true
+  },
+  "efficiency": 2.44,
+  "stats": {
+   "def": 19,
+   "res": 10
+  },
+  "max_realm": 32,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_dai_nhat_bi_luc"
+ },
+ {
+  "id": "dai_nhat_tam_phap",
+  "name": "Đại Nhật Tâm Pháp",
+  "grade": 10,
+  "element": "quang",
+  "special": false,
+  "req": {
+   "realm": 28,
+   "element_affinity": true
+  },
+  "efficiency": 2.8,
+  "stats": {
+   "hp": 23,
+   "dao_luc": 12
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_dai_nhat_tam_phap"
+ },
+ {
+  "id": "dai_nhat_thien_thu",
+  "name": "Đại Nhật Thiên Thư",
+  "grade": 11,
+  "element": "quang",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "spd": 25,
+   "atk": 13
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_dai_nhat_thien_thu"
+ },
+ {
+  "id": "u_minh_quyet",
+  "name": "U Minh Quyết",
+  "grade": 1,
+  "element": "am",
+  "special": false,
+  "req": {
+   "realm": 1,
+   "element_affinity": false
+  },
+  "efficiency": 1.18,
+  "stats": {
+   "spd": 5,
+   "atk": 3
+  },
+  "max_realm": 11,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_u_minh_quyet"
+ },
+ {
+  "id": "u_minh_kinh",
+  "name": "U Minh Kinh",
+  "grade": 3,
+  "element": "am",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "res": 9,
+   "def": 5
+  },
+  "max_realm": 17,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_u_minh_kinh"
+ },
+ {
+  "id": "u_minh_cong",
+  "name": "U Minh Công",
+  "grade": 4,
+  "element": "am",
+  "special": false,
+  "req": {
+   "realm": 10,
+   "element_affinity": true
+  },
+  "efficiency": 1.72,
+  "stats": {
+   "dao_luc": 11,
+   "hp": 6
+  },
+  "max_realm": 20,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_u_minh_cong"
+ },
+ {
+  "id": "u_minh_dien",
+  "name": "U Minh Điển",
+  "grade": 6,
+  "element": "am",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "atk": 15,
+   "spd": 8
+  },
+  "max_realm": 26,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_u_minh_dien"
+ },
+ {
+  "id": "u_minh_chan_giai",
+  "name": "U Minh Chân Giải",
+  "grade": 7,
+  "element": "am",
+  "special": false,
+  "req": {
+   "realm": 19,
+   "element_affinity": true
+  },
+  "efficiency": 2.26,
+  "stats": {
+   "def": 17,
+   "res": 9
+  },
+  "max_realm": 29,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_u_minh_chan_giai"
+ },
+ {
+  "id": "u_minh_bi_luc",
+  "name": "U Minh Bí Lục",
+  "grade": 9,
+  "element": "am",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "hp": 21,
+   "dao_luc": 11
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_u_minh_bi_luc"
+ },
+ {
+  "id": "u_minh_tam_phap",
+  "name": "U Minh Tâm Pháp",
+  "grade": 10,
+  "element": "am",
+  "special": false,
+  "req": {
+   "realm": 28,
+   "element_affinity": true
+  },
+  "efficiency": 2.8,
+  "stats": {
+   "spd": 23,
+   "atk": 12
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_u_minh_tam_phap"
+ },
+ {
+  "id": "u_minh_thien_thu",
+  "name": "U Minh Thiên Thư",
+  "grade": 11,
+  "element": "am",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "res": 25,
+   "def": 13
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_u_minh_thien_thu"
+ },
+ {
+  "id": "hu_khong_quyet",
+  "name": "Hư Không Quyết",
+  "grade": 1,
+  "element": "khong_gian",
+  "special": false,
+  "req": {
+   "realm": 1,
+   "element_affinity": false
+  },
+  "efficiency": 1.18,
+  "stats": {
+   "res": 5,
+   "def": 3
+  },
+  "max_realm": 11,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hu_khong_quyet"
+ },
+ {
+  "id": "hu_khong_kinh",
+  "name": "Hư Không Kinh",
+  "grade": 3,
+  "element": "khong_gian",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "dao_luc": 9,
+   "hp": 5
+  },
+  "max_realm": 17,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hu_khong_kinh"
+ },
+ {
+  "id": "hu_khong_cong",
+  "name": "Hư Không Công",
+  "grade": 4,
+  "element": "khong_gian",
+  "special": false,
+  "req": {
+   "realm": 10,
+   "element_affinity": true
+  },
+  "efficiency": 1.72,
+  "stats": {
+   "atk": 11,
+   "spd": 6
+  },
+  "max_realm": 20,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hu_khong_cong"
+ },
+ {
+  "id": "hu_khong_dien",
+  "name": "Hư Không Điển",
+  "grade": 6,
+  "element": "khong_gian",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "def": 15,
+   "res": 8
+  },
+  "max_realm": 26,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hu_khong_dien"
+ },
+ {
+  "id": "hu_khong_chan_giai",
+  "name": "Hư Không Chân Giải",
+  "grade": 7,
+  "element": "khong_gian",
+  "special": false,
+  "req": {
+   "realm": 19,
+   "element_affinity": true
+  },
+  "efficiency": 2.26,
+  "stats": {
+   "hp": 17,
+   "dao_luc": 9
+  },
+  "max_realm": 29,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hu_khong_chan_giai"
+ },
+ {
+  "id": "hu_khong_bi_luc",
+  "name": "Hư Không Bí Lục",
+  "grade": 9,
+  "element": "khong_gian",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "spd": 21,
+   "atk": 11
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hu_khong_bi_luc"
+ },
+ {
+  "id": "hu_khong_tam_phap",
+  "name": "Hư Không Tâm Pháp",
+  "grade": 10,
+  "element": "khong_gian",
+  "special": false,
+  "req": {
+   "realm": 28,
+   "element_affinity": true
+  },
+  "efficiency": 2.8,
+  "stats": {
+   "res": 23,
+   "def": 12
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hu_khong_tam_phap"
+ },
+ {
+  "id": "hu_khong_thien_thu",
+  "name": "Hư Không Thiên Thư",
+  "grade": 11,
+  "element": "khong_gian",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "dao_luc": 25,
+   "hp": 13
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hu_khong_thien_thu"
+ },
+ {
+  "id": "tue_nguyet_quyet",
+  "name": "Tuế Nguyệt Quyết",
+  "grade": 1,
+  "element": "thoi_gian",
+  "special": false,
+  "req": {
+   "realm": 1,
+   "element_affinity": false
+  },
+  "efficiency": 1.18,
+  "stats": {
+   "dao_luc": 5,
+   "hp": 3
+  },
+  "max_realm": 11,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tue_nguyet_quyet"
+ },
+ {
+  "id": "tue_nguyet_kinh",
+  "name": "Tuế Nguyệt Kinh",
+  "grade": 3,
+  "element": "thoi_gian",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "atk": 9,
+   "spd": 5
+  },
+  "max_realm": 17,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tue_nguyet_kinh"
+ },
+ {
+  "id": "tue_nguyet_cong",
+  "name": "Tuế Nguyệt Công",
+  "grade": 4,
+  "element": "thoi_gian",
+  "special": false,
+  "req": {
+   "realm": 10,
+   "element_affinity": true
+  },
+  "efficiency": 1.72,
+  "stats": {
+   "def": 11,
+   "res": 6
+  },
+  "max_realm": 20,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tue_nguyet_cong"
+ },
+ {
+  "id": "tue_nguyet_dien",
+  "name": "Tuế Nguyệt Điển",
+  "grade": 6,
+  "element": "thoi_gian",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "hp": 15,
+   "dao_luc": 8
+  },
+  "max_realm": 26,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tue_nguyet_dien"
+ },
+ {
+  "id": "tue_nguyet_chan_giai",
+  "name": "Tuế Nguyệt Chân Giải",
+  "grade": 7,
+  "element": "thoi_gian",
+  "special": false,
+  "req": {
+   "realm": 19,
+   "element_affinity": true
+  },
+  "efficiency": 2.26,
+  "stats": {
+   "spd": 17,
+   "atk": 9
+  },
+  "max_realm": 29,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tue_nguyet_chan_giai"
+ },
+ {
+  "id": "tue_nguyet_bi_luc",
+  "name": "Tuế Nguyệt Bí Lục",
+  "grade": 9,
+  "element": "thoi_gian",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "res": 21,
+   "def": 11
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tue_nguyet_bi_luc"
+ },
+ {
+  "id": "tue_nguyet_tam_phap",
+  "name": "Tuế Nguyệt Tâm Pháp",
+  "grade": 10,
+  "element": "thoi_gian",
+  "special": false,
+  "req": {
+   "realm": 28,
+   "element_affinity": true
+  },
+  "efficiency": 2.8,
+  "stats": {
+   "dao_luc": 23,
+   "hp": 12
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tue_nguyet_tam_phap"
+ },
+ {
+  "id": "tue_nguyet_thien_thu",
+  "name": "Tuế Nguyệt Thiên Thư",
+  "grade": 11,
+  "element": "thoi_gian",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "atk": 25,
+   "spd": 13
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_tue_nguyet_thien_thu"
+ },
+ {
+  "id": "truong_sinh_quyet",
+  "name": "Trường Sinh Quyết",
+  "grade": 2,
+  "element": "sinh_menh",
+  "special": false,
+  "req": {
+   "realm": 4,
+   "element_affinity": false
+  },
+  "efficiency": 1.36,
+  "stats": {
+   "atk": 7,
+   "spd": 4
+  },
+  "max_realm": 14,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_truong_sinh_quyet"
+ },
+ {
+  "id": "truong_sinh_kinh",
+  "name": "Trường Sinh Kinh",
+  "grade": 3,
+  "element": "sinh_menh",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "def": 9,
+   "res": 5
+  },
+  "max_realm": 17,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_truong_sinh_kinh"
+ },
+ {
+  "id": "truong_sinh_cong",
+  "name": "Trường Sinh Công",
+  "grade": 5,
+  "element": "sinh_menh",
+  "special": false,
+  "req": {
+   "realm": 13,
+   "element_affinity": true
+  },
+  "efficiency": 1.9,
+  "stats": {
+   "hp": 13,
+   "dao_luc": 7
+  },
+  "max_realm": 23,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_truong_sinh_cong"
+ },
+ {
+  "id": "truong_sinh_dien",
+  "name": "Trường Sinh Điển",
+  "grade": 6,
+  "element": "sinh_menh",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "spd": 15,
+   "atk": 8
+  },
+  "max_realm": 26,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_truong_sinh_dien"
+ },
+ {
+  "id": "truong_sinh_chan_giai",
+  "name": "Trường Sinh Chân Giải",
+  "grade": 8,
+  "element": "sinh_menh",
+  "special": false,
+  "req": {
+   "realm": 22,
+   "element_affinity": true
+  },
+  "efficiency": 2.44,
+  "stats": {
+   "res": 19,
+   "def": 10
+  },
+  "max_realm": 32,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_truong_sinh_chan_giai"
+ },
+ {
+  "id": "truong_sinh_bi_luc",
+  "name": "Trường Sinh Bí Lục",
+  "grade": 9,
+  "element": "sinh_menh",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "dao_luc": 21,
+   "hp": 11
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_truong_sinh_bi_luc"
+ },
+ {
+  "id": "truong_sinh_tam_phap",
+  "name": "Trường Sinh Tâm Pháp",
+  "grade": 11,
+  "element": "sinh_menh",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "atk": 25,
+   "spd": 13
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_truong_sinh_tam_phap"
+ },
+ {
+  "id": "truong_sinh_thien_thu",
+  "name": "Trường Sinh Thiên Thư",
+  "grade": 11,
+  "element": "sinh_menh",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "def": 25,
+   "res": 13
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_truong_sinh_thien_thu"
+ },
+ {
+  "id": "thai_hu_quyet",
+  "name": "Thái Hư Quyết",
+  "grade": 2,
+  "element": "hu_vo",
+  "special": false,
+  "req": {
+   "realm": 4,
+   "element_affinity": false
+  },
+  "efficiency": 1.36,
+  "stats": {
+   "def": 7,
+   "res": 4
+  },
+  "max_realm": 14,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thai_hu_quyet"
+ },
+ {
+  "id": "thai_hu_kinh",
+  "name": "Thái Hư Kinh",
+  "grade": 3,
+  "element": "hu_vo",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "hp": 9,
+   "dao_luc": 5
+  },
+  "max_realm": 17,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thai_hu_kinh"
+ },
+ {
+  "id": "thai_hu_cong",
+  "name": "Thái Hư Công",
+  "grade": 5,
+  "element": "hu_vo",
+  "special": false,
+  "req": {
+   "realm": 13,
+   "element_affinity": true
+  },
+  "efficiency": 1.9,
+  "stats": {
+   "spd": 13,
+   "atk": 7
+  },
+  "max_realm": 23,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thai_hu_cong"
+ },
+ {
+  "id": "thai_hu_dien",
+  "name": "Thái Hư Điển",
+  "grade": 6,
+  "element": "hu_vo",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "res": 15,
+   "def": 8
+  },
+  "max_realm": 26,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thai_hu_dien"
+ },
+ {
+  "id": "thai_hu_chan_giai",
+  "name": "Thái Hư Chân Giải",
+  "grade": 8,
+  "element": "hu_vo",
+  "special": false,
+  "req": {
+   "realm": 22,
+   "element_affinity": true
+  },
+  "efficiency": 2.44,
+  "stats": {
+   "dao_luc": 19,
+   "hp": 10
+  },
+  "max_realm": 32,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thai_hu_chan_giai"
+ },
+ {
+  "id": "thai_hu_bi_luc",
+  "name": "Thái Hư Bí Lục",
+  "grade": 9,
+  "element": "hu_vo",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "atk": 21,
+   "spd": 11
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thai_hu_bi_luc"
+ },
+ {
+  "id": "thai_hu_tam_phap",
+  "name": "Thái Hư Tâm Pháp",
+  "grade": 11,
+  "element": "hu_vo",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "def": 25,
+   "res": 13
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thai_hu_tam_phap"
+ },
+ {
+  "id": "thai_hu_thien_thu",
+  "name": "Thái Hư Thiên Thư",
+  "grade": 11,
+  "element": "hu_vo",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "hp": 25,
+   "dao_luc": 13
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_thai_hu_thien_thu"
+ },
+ {
+  "id": "hon_don_quyet",
+  "name": "Hỗn Độn Quyết",
+  "grade": 2,
+  "element": "hon_don",
+  "special": false,
+  "req": {
+   "realm": 4,
+   "element_affinity": false
+  },
+  "efficiency": 1.36,
+  "stats": {
+   "hp": 7,
+   "dao_luc": 4
+  },
+  "max_realm": 14,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 100,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 400,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 900,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1600,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 2500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 3600,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hon_don_quyet"
+ },
+ {
+  "id": "hon_don_kinh",
+  "name": "Hỗn Độn Kinh",
+  "grade": 3,
+  "element": "hon_don",
+  "special": false,
+  "req": {
+   "realm": 7,
+   "element_affinity": false
+  },
+  "efficiency": 1.54,
+  "stats": {
+   "spd": 9,
+   "atk": 5
+  },
+  "max_realm": 17,
+  "flaw": {
+   "id": "met_moi",
+   "desc": "Tăng mệt mỏi khi tu luyện",
+   "fatigue": 5
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hon_don_kinh"
+ },
+ {
+  "id": "hon_don_cong",
+  "name": "Hỗn Độn Công",
+  "grade": 5,
+  "element": "hon_don",
+  "special": false,
+  "req": {
+   "realm": 13,
+   "element_affinity": true
+  },
+  "efficiency": 1.9,
+  "stats": {
+   "res": 13,
+   "def": 7
+  },
+  "max_realm": 23,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 200,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 800,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1800,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3200,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 5000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 7200,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hon_don_cong"
+ },
+ {
+  "id": "hon_don_dien",
+  "name": "Hỗn Độn Điển",
+  "grade": 6,
+  "element": "hon_don",
+  "special": false,
+  "req": {
+   "realm": 16,
+   "element_affinity": true
+  },
+  "efficiency": 2.08,
+  "stats": {
+   "dao_luc": 15,
+   "hp": 8
+  },
+  "max_realm": 26,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hon_don_dien"
+ },
+ {
+  "id": "hon_don_chan_giai",
+  "name": "Hỗn Độn Chân Giải",
+  "grade": 8,
+  "element": "hon_don",
+  "special": false,
+  "req": {
+   "realm": 22,
+   "element_affinity": true
+  },
+  "efficiency": 2.44,
+  "stats": {
+   "atk": 19,
+   "spd": 10
+  },
+  "max_realm": 32,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 300,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1200,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2700,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 4800,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 7500,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 10800,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hon_don_chan_giai"
+ },
+ {
+  "id": "hon_don_bi_luc",
+  "name": "Hỗn Độn Bí Lục",
+  "grade": 9,
+  "element": "hon_don",
+  "special": false,
+  "req": {
+   "realm": 25,
+   "element_affinity": true
+  },
+  "efficiency": 2.62,
+  "stats": {
+   "def": 21,
+   "res": 11
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "tap_chat",
+   "desc": "Tu luyện sinh thêm tạp chất",
+   "impurity": 2
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hon_don_bi_luc"
+ },
+ {
+  "id": "hon_don_tam_phap",
+  "name": "Hỗn Độn Tâm Pháp",
+  "grade": 11,
+  "element": "hon_don",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "hp": 25,
+   "dao_luc": 13
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hon_don_tam_phap"
+ },
+ {
+  "id": "hon_don_thien_thu",
+  "name": "Hỗn Độn Thiên Thư",
+  "grade": 11,
+  "element": "hon_don",
+  "special": false,
+  "req": {
+   "realm": 31,
+   "element_affinity": true
+  },
+  "efficiency": 2.98,
+  "stats": {
+   "spd": 25,
+   "atk": 13
+  },
+  "max_realm": 35,
+  "flaw": {
+   "id": "hao_tam",
+   "desc": "Tiêu hao đạo tâm khi bế quan",
+   "dao_tam": -1
+  },
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 400,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1600,
+    "eff_bonus": 0.08
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3600,
+    "eff_bonus": 0.16
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 6400,
+    "eff_bonus": 0.24
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 10000,
+    "eff_bonus": 0.32
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 14400,
+    "eff_bonus": 0.4
+   }
+  ],
+  "scroll": "scroll_hon_don_thien_thu"
+ },
+ {
+  "id": "khoi_nguyen_dao_kinh",
+  "name": "Khởi Nguyên Đạo Kinh",
+  "grade": 1,
+  "element": "kim",
+  "special": true,
+  "req": {
+   "realm": 0,
+   "element_affinity": false
+  },
+  "efficiency": 1.45,
+  "stats": {
+   "atk": 4,
+   "def": 4,
+   "hp": 4
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 120,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 480,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 1080,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 1920,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 3000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 4320,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_khoi_nguyen_dao_kinh"
+ },
+ {
+  "id": "thai_so_hon_nguyen_cong",
+  "name": "Thái Sơ Hỗn Nguyên Công",
+  "grade": 3,
+  "element": "bang",
+  "special": true,
+  "req": {
+   "realm": 5,
+   "element_affinity": false
+  },
+  "efficiency": 1.85,
+  "stats": {
+   "def": 8,
+   "hp": 8,
+   "spd": 8
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 240,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 960,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2160,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3840,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 6000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 8640,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_thai_so_hon_nguyen_cong"
+ },
+ {
+  "id": "van_dao_quy_tong_quyet",
+  "name": "Vạn Đạo Quy Tông Quyết",
+  "grade": 4,
+  "element": "hon_don",
+  "special": true,
+  "req": {
+   "realm": 8,
+   "element_affinity": false
+  },
+  "efficiency": 2.05,
+  "stats": {
+   "hp": 10,
+   "spd": 10,
+   "res": 10
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 240,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 960,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2160,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3840,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 6000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 8640,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_van_dao_quy_tong_quyet"
+ },
+ {
+  "id": "cuu_chuyen_huyen_cong",
+  "name": "Cửu Chuyển Huyền Công",
+  "grade": 4,
+  "element": "loi",
+  "special": true,
+  "req": {
+   "realm": 8,
+   "element_affinity": false
+  },
+  "efficiency": 2.05,
+  "stats": {
+   "atk": 10,
+   "def": 10,
+   "hp": 10
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 240,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 960,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2160,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3840,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 6000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 8640,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_cuu_chuyen_huyen_cong"
+ },
+ {
+  "id": "bat_diet_kim_than_quyet",
+  "name": "Bất Diệt Kim Thân Quyết",
+  "grade": 5,
+  "element": "hu_vo",
+  "special": true,
+  "req": {
+   "realm": 11,
+   "element_affinity": false
+  },
+  "efficiency": 2.25,
+  "stats": {
+   "def": 12,
+   "hp": 12,
+   "spd": 12
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 240,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 960,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2160,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3840,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 6000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 8640,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_bat_diet_kim_than_quyet"
+ },
+ {
+  "id": "thien_dien_vo_cuc_kinh",
+  "name": "Thiên Diễn Vô Cực Kinh",
+  "grade": 5,
+  "element": "phong",
+  "special": true,
+  "req": {
+   "realm": 11,
+   "element_affinity": false
+  },
+  "efficiency": 2.25,
+  "stats": {
+   "hp": 12,
+   "spd": 12,
+   "res": 12
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 240,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 960,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 2160,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 3840,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 6000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 8640,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_thien_dien_vo_cuc_kinh"
+ },
+ {
+  "id": "luan_hoi_dao_dien",
+  "name": "Luân Hồi Đạo Điển",
+  "grade": 6,
+  "element": "sinh_menh",
+  "special": true,
+  "req": {
+   "realm": 14,
+   "element_affinity": false
+  },
+  "efficiency": 2.45,
+  "stats": {
+   "atk": 14,
+   "def": 14,
+   "hp": 14
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 360,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1440,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3240,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 5760,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 9000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 12960,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_luan_hoi_dao_dien"
+ },
+ {
+  "id": "nhan_qua_thien_thu",
+  "name": "Nhân Quả Thiên Thư",
+  "grade": 6,
+  "element": "tho",
+  "special": true,
+  "req": {
+   "realm": 14,
+   "element_affinity": false
+  },
+  "efficiency": 2.45,
+  "stats": {
+   "def": 14,
+   "hp": 14,
+   "spd": 14
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 360,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1440,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3240,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 5760,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 9000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 12960,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_nhan_qua_thien_thu"
+ },
+ {
+  "id": "tinh_than_bien",
+  "name": "Tinh Thần Biến",
+  "grade": 7,
+  "element": "thoi_gian",
+  "special": true,
+  "req": {
+   "realm": 17,
+   "element_affinity": false
+  },
+  "efficiency": 2.65,
+  "stats": {
+   "hp": 16,
+   "spd": 16,
+   "res": 16
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 360,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1440,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3240,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 5760,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 9000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 12960,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_tinh_than_bien"
+ },
+ {
+  "id": "vo_tuong_than_cong",
+  "name": "Vô Tướng Thần Công",
+  "grade": 7,
+  "element": "hoa",
+  "special": true,
+  "req": {
+   "realm": 17,
+   "element_affinity": false
+  },
+  "efficiency": 2.65,
+  "stats": {
+   "atk": 16,
+   "def": 16,
+   "hp": 16
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 360,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1440,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3240,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 5760,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 9000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 12960,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_vo_tuong_than_cong"
+ },
+ {
+  "id": "dai_dien_thien_co_quyet",
+  "name": "Đại Diễn Thiên Cơ Quyết",
+  "grade": 8,
+  "element": "khong_gian",
+  "special": true,
+  "req": {
+   "realm": 20,
+   "element_affinity": false
+  },
+  "efficiency": 2.85,
+  "stats": {
+   "def": 18,
+   "hp": 18,
+   "spd": 18
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 360,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1440,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3240,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 5760,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 9000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 12960,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_dai_dien_thien_co_quyet"
+ },
+ {
+  "id": "tao_hoa_ngoc_diep",
+  "name": "Tạo Hóa Ngọc Điệp",
+  "grade": 8,
+  "element": "thuy",
+  "special": true,
+  "req": {
+   "realm": 20,
+   "element_affinity": false
+  },
+  "efficiency": 2.85,
+  "stats": {
+   "hp": 18,
+   "spd": 18,
+   "res": 18
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 360,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1440,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 3240,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 5760,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 9000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 12960,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_tao_hoa_ngoc_diep"
+ },
+ {
+  "id": "thoi_khong_dao_kinh",
+  "name": "Thời Không Đạo Kinh",
+  "grade": 9,
+  "element": "am",
+  "special": true,
+  "req": {
+   "realm": 23,
+   "element_affinity": false
+  },
+  "efficiency": 3.05,
+  "stats": {
+   "atk": 20,
+   "def": 20,
+   "hp": 20
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 480,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1920,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 4320,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 7680,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 12000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 17280,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_thoi_khong_dao_kinh"
+ },
+ {
+  "id": "hong_mong_tu_khi_quyet",
+  "name": "Hồng Mông Tử Khí Quyết",
+  "grade": 9,
+  "element": "moc",
+  "special": true,
+  "req": {
+   "realm": 23,
+   "element_affinity": false
+  },
+  "efficiency": 3.05,
+  "stats": {
+   "def": 20,
+   "hp": 20,
+   "spd": 20
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 480,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1920,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 4320,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 7680,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 12000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 17280,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_hong_mong_tu_khi_quyet"
+ },
+ {
+  "id": "thon_thien_ma_cong",
+  "name": "Thôn Thiên Ma Công",
+  "grade": 10,
+  "element": "quang",
+  "special": true,
+  "req": {
+   "realm": 26,
+   "element_affinity": false
+  },
+  "efficiency": 3.25,
+  "stats": {
+   "hp": 22,
+   "spd": 22,
+   "res": 22
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 480,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1920,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 4320,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 7680,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 12000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 17280,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_thon_thien_ma_cong"
+ },
+ {
+  "id": "van_linh_sinh_tu_quyet",
+  "name": "Vạn Linh Sinh Tử Quyết",
+  "grade": 10,
+  "element": "kim",
+  "special": true,
+  "req": {
+   "realm": 26,
+   "element_affinity": false
+  },
+  "efficiency": 3.25,
+  "stats": {
+   "atk": 22,
+   "def": 22,
+   "hp": 22
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 480,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1920,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 4320,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 7680,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 12000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 17280,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_van_linh_sinh_tu_quyet"
+ },
+ {
+  "id": "thai_thuong_vong_tinh_luc",
+  "name": "Thái Thượng Vong Tình Lục",
+  "grade": 11,
+  "element": "bang",
+  "special": true,
+  "req": {
+   "realm": 29,
+   "element_affinity": false
+  },
+  "efficiency": 3.45,
+  "stats": {
+   "def": 24,
+   "hp": 24,
+   "spd": 24
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 480,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1920,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 4320,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 7680,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 12000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 17280,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_thai_thuong_vong_tinh_luc"
+ },
+ {
+  "id": "ngoai_dao_chan_giai",
+  "name": "Ngoại Đạo Chân Giải",
+  "grade": 11,
+  "element": "hon_don",
+  "special": true,
+  "req": {
+   "realm": 29,
+   "element_affinity": false
+  },
+  "efficiency": 3.45,
+  "stats": {
+   "hp": 24,
+   "spd": 24,
+   "res": 24
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 480,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1920,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 4320,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 7680,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 12000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 17280,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_ngoai_dao_chan_giai"
+ },
+ {
+  "id": "nhat_niem_vinh_hang_kinh",
+  "name": "Nhất Niệm Vĩnh Hằng Kinh",
+  "grade": 11,
+  "element": "loi",
+  "special": true,
+  "req": {
+   "realm": 29,
+   "element_affinity": false
+  },
+  "efficiency": 3.45,
+  "stats": {
+   "atk": 24,
+   "def": 24,
+   "hp": 24
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 480,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1920,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 4320,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 7680,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 12000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 17280,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_nhat_niem_vinh_hang_kinh"
+ },
+ {
+  "id": "bi_ngan_do_the_kinh",
+  "name": "Bỉ Ngạn Độ Thế Kinh",
+  "grade": 11,
+  "element": "hu_vo",
+  "special": true,
+  "req": {
+   "realm": 29,
+   "element_affinity": false
+  },
+  "efficiency": 3.45,
+  "stats": {
+   "def": 24,
+   "hp": 24,
+   "spd": 24
+  },
+  "max_realm": 35,
+  "flaw": null,
+  "universal": true,
+  "upgrade": [
+   {
+    "stage": 0,
+    "name": "Nhập Môn",
+    "mastery_req": 480,
+    "eff_bonus": 0.0
+   },
+   {
+    "stage": 1,
+    "name": "Tiểu Thành",
+    "mastery_req": 1920,
+    "eff_bonus": 0.1
+   },
+   {
+    "stage": 2,
+    "name": "Đại Thành",
+    "mastery_req": 4320,
+    "eff_bonus": 0.2
+   },
+   {
+    "stage": 3,
+    "name": "Viên Mãn",
+    "mastery_req": 7680,
+    "eff_bonus": 0.30000000000000004
+   },
+   {
+    "stage": 4,
+    "name": "Hóa Cảnh",
+    "mastery_req": 12000,
+    "eff_bonus": 0.4
+   },
+   {
+    "stage": 5,
+    "name": "Đăng Phong Tạo Cực",
+    "mastery_req": 17280,
+    "eff_bonus": 0.5
+   }
+  ],
+  "scroll": "scroll_bi_ngan_do_the_kinh"
+ }
+]

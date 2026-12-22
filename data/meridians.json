@@ -1,0 +1,74 @@
+[
+ {
+  "idx": 0,
+  "name": "Thủ Thái Âm Kinh",
+  "stat": "atk",
+  "max_level": 9
+ },
+ {
+  "idx": 1,
+  "name": "Thủ Dương Minh Kinh",
+  "stat": "def",
+  "max_level": 9
+ },
+ {
+  "idx": 2,
+  "name": "Túc Dương Minh Kinh",
+  "stat": "hp",
+  "max_level": 9
+ },
+ {
+  "idx": 3,
+  "name": "Túc Thái Âm Kinh",
+  "stat": "spd",
+  "max_level": 9
+ },
+ {
+  "idx": 4,
+  "name": "Thủ Thiếu Âm Kinh",
+  "stat": "res",
+  "max_level": 9
+ },
+ {
+  "idx": 5,
+  "name": "Thủ Thái Dương Kinh",
+  "stat": "dao_luc",
+  "max_level": 9
+ },
+ {
+  "idx": 6,
+  "name": "Túc Thái Dương Kinh",
+  "stat": "atk",
+  "max_level": 9
+ },
+ {
+  "idx": 7,
+  "name": "Túc Thiếu Âm Kinh",
+  "stat": "def",
+  "max_level": 9
+ },
+ {
+  "idx": 8,
+  "name": "Thủ Quyết Âm Kinh",
+  "stat": "hp",
+  "max_level": 9
+ },
+ {
+  "idx": 9,
+  "name": "Thủ Thiếu Dương Kinh",
+  "stat": "spd",
+  "max_level": 9
+ },
+ {
+  "idx": 10,
+  "name": "Túc Thiếu Dương Kinh",
+  "stat": "res",
+  "max_level": 9
+ },
+ {
+  "idx": 11,
+  "name": "Túc Quyết Âm Kinh",
+  "stat": "dao_luc",
+  "max_level": 9
+ }
+]

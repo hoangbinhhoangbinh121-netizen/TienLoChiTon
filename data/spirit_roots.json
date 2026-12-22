@@ -1,0 +1,553 @@
+[
+ {
+  "id": "kim_linh_can",
+  "name": "Kim Linh Căn",
+  "elements": [
+   "kim"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 60,
+  "special": false,
+  "evolve": {
+   "to": "thien_kim_linh_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Kim ≥ cấp 4"
+  }
+ },
+ {
+  "id": "moc_linh_can",
+  "name": "Mộc Linh Căn",
+  "elements": [
+   "moc"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 60,
+  "special": false,
+  "evolve": {
+   "to": "thien_moc_linh_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Mộc ≥ cấp 4"
+  }
+ },
+ {
+  "id": "thuy_linh_can",
+  "name": "Thủy Linh Căn",
+  "elements": [
+   "thuy"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 60,
+  "special": false,
+  "evolve": {
+   "to": "thien_thuy_linh_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Thủy ≥ cấp 4"
+  }
+ },
+ {
+  "id": "hoa_linh_can",
+  "name": "Hỏa Linh Căn",
+  "elements": [
+   "hoa"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 60,
+  "special": false,
+  "evolve": {
+   "to": "thien_hoa_linh_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Hỏa ≥ cấp 4"
+  }
+ },
+ {
+  "id": "tho_linh_can",
+  "name": "Thổ Linh Căn",
+  "elements": [
+   "tho"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 60,
+  "special": false,
+  "evolve": {
+   "to": "thien_tho_linh_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Thổ ≥ cấp 4"
+  }
+ },
+ {
+  "id": "phong_linh_can",
+  "name": "Phong Linh Căn",
+  "elements": [
+   "phong"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 25,
+  "special": false
+ },
+ {
+  "id": "loi_linh_can",
+  "name": "Lôi Linh Căn",
+  "elements": [
+   "loi"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 25,
+  "special": false,
+  "evolve": {
+   "to": "thien_loi_linh_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Lôi ≥ cấp 4"
+  }
+ },
+ {
+  "id": "bang_linh_can",
+  "name": "Băng Linh Căn",
+  "elements": [
+   "bang"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 25,
+  "special": false
+ },
+ {
+  "id": "quang_linh_can",
+  "name": "Quang Linh Căn",
+  "elements": [
+   "quang"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 25,
+  "special": false,
+  "evolve": {
+   "to": "thai_duong_thanh_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Quang ≥ cấp 4"
+  }
+ },
+ {
+  "id": "am_linh_can",
+  "name": "Ám Linh Căn",
+  "elements": [
+   "am"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 25,
+  "special": false,
+  "evolve": {
+   "to": "cuu_u_am_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Ám ≥ cấp 4"
+  }
+ },
+ {
+  "id": "khong_gian_linh_can",
+  "name": "Không Gian Linh Căn",
+  "elements": [
+   "khong_gian"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 25,
+  "special": false
+ },
+ {
+  "id": "thoi_gian_linh_can",
+  "name": "Thời Gian Linh Căn",
+  "elements": [
+   "thoi_gian"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 25,
+  "special": false
+ },
+ {
+  "id": "sinh_menh_linh_can",
+  "name": "Sinh Mệnh Linh Căn",
+  "elements": [
+   "sinh_menh"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 25,
+  "special": false
+ },
+ {
+  "id": "hu_vo_linh_can",
+  "name": "Hư Vô Linh Căn",
+  "elements": [
+   "hu_vo"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 25,
+  "special": false,
+  "evolve": {
+   "to": "vo_tuong_linh_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Hư Vô ≥ cấp 4"
+  }
+ },
+ {
+  "id": "hon_don_linh_can",
+  "name": "Hỗn Độn Linh Căn",
+  "elements": [
+   "hon_don"
+  ],
+  "tier": 2,
+  "mult": 1.15,
+  "weight": 25,
+  "special": false,
+  "evolve": {
+   "to": "hon_don_thien_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Hỗn Độn ≥ cấp 4"
+  }
+ },
+ {
+  "id": "kim_thuy_song_linh_can",
+  "name": "Kim Thủy Song Linh Căn",
+  "elements": [
+   "kim",
+   "thuy"
+  ],
+  "tier": 2,
+  "mult": 1.05,
+  "weight": 40,
+  "special": false
+ },
+ {
+  "id": "thuy_moc_song_linh_can",
+  "name": "Thủy Mộc Song Linh Căn",
+  "elements": [
+   "thuy",
+   "moc"
+  ],
+  "tier": 2,
+  "mult": 1.05,
+  "weight": 40,
+  "special": false
+ },
+ {
+  "id": "moc_hoa_song_linh_can",
+  "name": "Mộc Hỏa Song Linh Căn",
+  "elements": [
+   "moc",
+   "hoa"
+  ],
+  "tier": 2,
+  "mult": 1.05,
+  "weight": 40,
+  "special": false
+ },
+ {
+  "id": "hoa_tho_song_linh_can",
+  "name": "Hỏa Thổ Song Linh Căn",
+  "elements": [
+   "hoa",
+   "tho"
+  ],
+  "tier": 2,
+  "mult": 1.05,
+  "weight": 40,
+  "special": false
+ },
+ {
+  "id": "tho_kim_song_linh_can",
+  "name": "Thổ Kim Song Linh Căn",
+  "elements": [
+   "tho",
+   "kim"
+  ],
+  "tier": 2,
+  "mult": 1.05,
+  "weight": 40,
+  "special": false
+ },
+ {
+  "id": "phong_loi_song_linh_can",
+  "name": "Phong Lôi Song Linh Căn",
+  "elements": [
+   "phong",
+   "loi"
+  ],
+  "tier": 2,
+  "mult": 1.05,
+  "weight": 40,
+  "special": false
+ },
+ {
+  "id": "bang_thuy_song_linh_can",
+  "name": "Băng Thủy Song Linh Căn",
+  "elements": [
+   "bang",
+   "thuy"
+  ],
+  "tier": 2,
+  "mult": 1.05,
+  "weight": 40,
+  "special": false
+ },
+ {
+  "id": "quang_hoa_song_linh_can",
+  "name": "Quang Hỏa Song Linh Căn",
+  "elements": [
+   "quang",
+   "hoa"
+  ],
+  "tier": 2,
+  "mult": 1.05,
+  "weight": 40,
+  "special": false
+ },
+ {
+  "id": "am_bang_song_linh_can",
+  "name": "Ám Băng Song Linh Căn",
+  "elements": [
+   "am",
+   "bang"
+  ],
+  "tier": 2,
+  "mult": 1.05,
+  "weight": 40,
+  "special": false
+ },
+ {
+  "id": "tam_hanh_linh_can",
+  "name": "Tam Hành Linh Căn",
+  "elements": [
+   "kim",
+   "moc",
+   "thuy"
+  ],
+  "tier": 1,
+  "mult": 0.95,
+  "weight": 45,
+  "special": false
+ },
+ {
+  "id": "tu_hanh_linh_can",
+  "name": "Tứ Hành Linh Căn",
+  "elements": [
+   "kim",
+   "moc",
+   "thuy",
+   "hoa"
+  ],
+  "tier": 1,
+  "mult": 0.9,
+  "weight": 45,
+  "special": false
+ },
+ {
+  "id": "ngu_hanh_tap_linh_can",
+  "name": "Ngũ Hành Tạp Linh Căn",
+  "elements": [
+   "kim",
+   "moc",
+   "thuy",
+   "hoa",
+   "tho"
+  ],
+  "tier": 1,
+  "mult": 0.8,
+  "weight": 45,
+  "special": false
+ },
+ {
+  "id": "phong_loi_bang_tam_bien_can",
+  "name": "Phong Lôi Băng Tam Biến Căn",
+  "elements": [
+   "phong",
+   "loi",
+   "bang"
+  ],
+  "tier": 1,
+  "mult": 0.97,
+  "weight": 45,
+  "special": false
+ },
+ {
+  "id": "quang_am_song_sinh_can",
+  "name": "Quang Ám Song Sinh Căn",
+  "elements": [
+   "quang",
+   "am"
+  ],
+  "tier": 1,
+  "mult": 1.0,
+  "weight": 45,
+  "special": false
+ },
+ {
+  "id": "pham_linh_can",
+  "name": "Phàm Linh Căn",
+  "elements": [
+   "tho"
+  ],
+  "tier": 1,
+  "mult": 0.7,
+  "weight": 80,
+  "special": false,
+  "evolve": {
+   "to": "thien_tho_linh_can",
+   "purity": 95,
+   "dao_element_level": 4,
+   "desc": "Tinh thuần ≥95% và đại đạo hệ Thổ ≥ cấp 4"
+  }
+ },
+ {
+  "id": "thien_kim_linh_can",
+  "name": "Thiên Kim Linh Căn",
+  "elements": [
+   "kim"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "thien_moc_linh_can",
+  "name": "Thiên Mộc Linh Căn",
+  "elements": [
+   "moc"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "thien_thuy_linh_can",
+  "name": "Thiên Thủy Linh Căn",
+  "elements": [
+   "thuy"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "thien_hoa_linh_can",
+  "name": "Thiên Hỏa Linh Căn",
+  "elements": [
+   "hoa"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "thien_tho_linh_can",
+  "name": "Thiên Thổ Linh Căn",
+  "elements": [
+   "tho"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "thien_loi_linh_can",
+  "name": "Thiên Lôi Linh Căn",
+  "elements": [
+   "loi"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "hon_don_thien_can",
+  "name": "Hỗn Độn Thiên Căn",
+  "elements": [
+   "hon_don"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "thoi_khong_dao_can",
+  "name": "Thời Không Đạo Căn",
+  "elements": [
+   "thoi_gian",
+   "khong_gian"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "vo_tuong_linh_can",
+  "name": "Vô Tướng Linh Căn",
+  "elements": [
+   "hu_vo"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "sinh_tu_luan_can",
+  "name": "Sinh Tử Luân Căn",
+  "elements": [
+   "sinh_menh",
+   "am"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "cuu_u_am_can",
+  "name": "Cửu U Ám Căn",
+  "elements": [
+   "am"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ },
+ {
+  "id": "thai_duong_thanh_can",
+  "name": "Thái Dương Thánh Căn",
+  "elements": [
+   "quang"
+  ],
+  "tier": 3,
+  "mult": 1.35,
+  "weight": 3,
+  "special": true
+ }
+]

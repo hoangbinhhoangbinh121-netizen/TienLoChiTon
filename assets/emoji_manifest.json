@@ -1,0 +1,5709 @@
+{
+ "version": "1.0.0",
+ "style": "pixel-art 32px ×4 = 128×128, tiên hiệp phương Đông, viền tối 1px",
+ "counts": {
+  "realm": 36,
+  "gif": 36,
+  "substage": 18,
+  "resource": 60,
+  "technique": 80,
+  "artifact": 100,
+  "herb": 80,
+  "beast": 60,
+  "dao": 108,
+  "ui": 40,
+  "btn": 41,
+  "status": 30
+ },
+ "total": 689,
+ "icons": {
+  "realm.khai_menh_canh": {
+   "file": "emoji/realm/khai_menh_canh.png",
+   "name": "tsr_khai_menh_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_00": {
+   "file": "emoji/gif/realm_00.gif",
+   "name": "tsg_realm_00",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.tu_linh_hai": {
+   "file": "emoji/realm/tu_linh_hai.png",
+   "name": "tsr_tu_linh_hai",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_01": {
+   "file": "emoji/gif/realm_01.gif",
+   "name": "tsg_realm_01",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.huyen_mach_canh": {
+   "file": "emoji/realm/huyen_mach_canh.png",
+   "name": "tsr_huyen_mach_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_02": {
+   "file": "emoji/gif/realm_02.gif",
+   "name": "tsg_realm_02",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.chu_dao_thai": {
+   "file": "emoji/realm/chu_dao_thai.png",
+   "name": "tsr_chu_dao_thai",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_03": {
+   "file": "emoji/gif/realm_03.gif",
+   "name": "tsg_realm_03",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.linh_tuong_canh": {
+   "file": "emoji/realm/linh_tuong_canh.png",
+   "name": "tsr_linh_tuong_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_04": {
+   "file": "emoji/gif/realm_04.gif",
+   "name": "tsg_realm_04",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.van_tuong_canh": {
+   "file": "emoji/realm/van_tuong_canh.png",
+   "name": "tsr_van_tuong_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_05": {
+   "file": "emoji/gif/realm_05.gif",
+   "name": "tsg_realm_05",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.chieu_than_canh": {
+   "file": "emoji/realm/chieu_than_canh.png",
+   "name": "tsr_chieu_than_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_06": {
+   "file": "emoji/gif/realm_06.gif",
+   "name": "tsg_realm_06",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.vo_cau_canh": {
+   "file": "emoji/realm/vo_cau_canh.png",
+   "name": "tsr_vo_cau_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_07": {
+   "file": "emoji/gif/realm_07.gif",
+   "name": "tsg_realm_07",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.hu_menh_canh": {
+   "file": "emoji/realm/hu_menh_canh.png",
+   "name": "tsr_hu_menh_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_08": {
+   "file": "emoji/gif/realm_08.gif",
+   "name": "tsg_realm_08",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.thien_tam_canh": {
+   "file": "emoji/realm/thien_tam_canh.png",
+   "name": "tsr_thien_tam_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_09": {
+   "file": "emoji/gif/realm_09.gif",
+   "name": "tsg_realm_09",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.hoa_gioi_canh": {
+   "file": "emoji/realm/hoa_gioi_canh.png",
+   "name": "tsr_hoa_gioi_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_10": {
+   "file": "emoji/gif/realm_10.gif",
+   "name": "tsg_realm_10",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.bat_hu_linh_canh": {
+   "file": "emoji/realm/bat_hu_linh_canh.png",
+   "name": "tsr_bat_hu_linh_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_11": {
+   "file": "emoji/gif/realm_11.gif",
+   "name": "tsg_realm_11",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.kien_dao_canh": {
+   "file": "emoji/realm/kien_dao_canh.png",
+   "name": "tsr_kien_dao_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_12": {
+   "file": "emoji/gif/realm_12.gif",
+   "name": "tsg_realm_12",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.khac_luat_canh": {
+   "file": "emoji/realm/khac_luat_canh.png",
+   "name": "tsr_khac_luat_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_13": {
+   "file": "emoji/gif/realm_13.gif",
+   "name": "tsg_realm_13",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.ngu_tac_canh": {
+   "file": "emoji/realm/ngu_tac_canh.png",
+   "name": "tsr_ngu_tac_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_14": {
+   "file": "emoji/gif/realm_14.gif",
+   "name": "tsg_realm_14",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.dao_vuc_canh": {
+   "file": "emoji/realm/dao_vuc_canh.png",
+   "name": "tsr_dao_vuc_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_15": {
+   "file": "emoji/gif/realm_15.gif",
+   "name": "tsg_realm_15",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.van_phap_quy_nhat": {
+   "file": "emoji/realm/van_phap_quy_nhat.png",
+   "name": "tsr_van_phap_quy_nhat",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_16": {
+   "file": "emoji/gif/realm_16.gif",
+   "name": "tsg_realm_16",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.vo_tuong_dao_chu": {
+   "file": "emoji/realm/vo_tuong_dao_chu.png",
+   "name": "tsr_vo_tuong_dao_chu",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_17": {
+   "file": "emoji/gif/realm_17.gif",
+   "name": "tsg_realm_17",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.khai_thien_canh": {
+   "file": "emoji/realm/khai_thien_canh.png",
+   "name": "tsr_khai_thien_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_18": {
+   "file": "emoji/gif/realm_18.gif",
+   "name": "tsg_realm_18",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.dien_gioi_canh": {
+   "file": "emoji/realm/dien_gioi_canh.png",
+   "name": "tsr_dien_gioi_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_19": {
+   "file": "emoji/gif/realm_19.gif",
+   "name": "tsg_realm_19",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.chuong_menh_canh": {
+   "file": "emoji/realm/chuong_menh_canh.png",
+   "name": "tsr_chuong_menh_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_20": {
+   "file": "emoji/gif/realm_20.gif",
+   "name": "tsg_realm_20",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.van_gioi_chi_chu": {
+   "file": "emoji/realm/van_gioi_chi_chu.png",
+   "name": "tsr_van_gioi_chi_chu",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_21": {
+   "file": "emoji/gif/realm_21.gif",
+   "name": "tsg_realm_21",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.ky_nguyen_canh": {
+   "file": "emoji/realm/ky_nguyen_canh.png",
+   "name": "tsr_ky_nguyen_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_22": {
+   "file": "emoji/gif/realm_22.gif",
+   "name": "tsg_realm_22",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.thai_so_dao_to": {
+   "file": "emoji/realm/thai_so_dao_to.png",
+   "name": "tsr_thai_so_dao_to",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_23": {
+   "file": "emoji/gif/realm_23.gif",
+   "name": "tsg_realm_23",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.ly_nhan_qua": {
+   "file": "emoji/realm/ly_nhan_qua.png",
+   "name": "tsr_ly_nhan_qua",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_24": {
+   "file": "emoji/gif/realm_24.gif",
+   "name": "tsg_realm_24",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.tuyet_thoi_khong": {
+   "file": "emoji/realm/tuyet_thoi_khong.png",
+   "name": "tsr_tuyet_thoi_khong",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_25": {
+   "file": "emoji/gif/realm_25.gif",
+   "name": "tsg_realm_25",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.vo_danh_canh": {
+   "file": "emoji/realm/vo_danh_canh.png",
+   "name": "tsr_vo_danh_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_26": {
+   "file": "emoji/gif/realm_26.gif",
+   "name": "tsg_realm_26",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.bi_ngan_canh": {
+   "file": "emoji/realm/bi_ngan_canh.png",
+   "name": "tsr_bi_ngan_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_27": {
+   "file": "emoji/gif/realm_27.gif",
+   "name": "tsg_realm_27",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.sieu_ky_nguyen": {
+   "file": "emoji/realm/sieu_ky_nguyen.png",
+   "name": "tsr_sieu_ky_nguyen",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_28": {
+   "file": "emoji/gif/realm_28.gif",
+   "name": "tsg_realm_28",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.bat_kha_dinh_canh": {
+   "file": "emoji/realm/bat_kha_dinh_canh.png",
+   "name": "tsr_bat_kha_dinh_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_29": {
+   "file": "emoji/gif/realm_29.gif",
+   "name": "tsg_realm_29",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.ngoai_dao_canh": {
+   "file": "emoji/realm/ngoai_dao_canh.png",
+   "name": "tsr_ngoai_dao_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_30": {
+   "file": "emoji/gif/realm_30.gif",
+   "name": "tsg_realm_30",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.vo_chung_canh": {
+   "file": "emoji/realm/vo_chung_canh.png",
+   "name": "tsr_vo_chung_canh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_31": {
+   "file": "emoji/gif/realm_31.gif",
+   "name": "tsg_realm_31",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.nguyen_so_chi_ngoai": {
+   "file": "emoji/realm/nguyen_so_chi_ngoai.png",
+   "name": "tsr_nguyen_so_chi_ngoai",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_32": {
+   "file": "emoji/gif/realm_32.gif",
+   "name": "tsg_realm_32",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.van_huu_quy_tich": {
+   "file": "emoji/realm/van_huu_quy_tich.png",
+   "name": "tsr_van_huu_quy_tich",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_33": {
+   "file": "emoji/gif/realm_33.gif",
+   "name": "tsg_realm_33",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.dao_bat_kha_danh": {
+   "file": "emoji/realm/dao_bat_kha_danh.png",
+   "name": "tsr_dao_bat_kha_danh",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_34": {
+   "file": "emoji/gif/realm_34.gif",
+   "name": "tsg_realm_34",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "realm.nhat_niem_vinh_hang": {
+   "file": "emoji/realm/nhat_niem_vinh_hang.png",
+   "name": "tsr_nhat_niem_vinh_hang",
+   "unicode": "🏔️",
+   "animated": false,
+   "category": "realm"
+  },
+  "gif.realm_35": {
+   "file": "emoji/gif/realm_35.gif",
+   "name": "tsg_realm_35",
+   "unicode": "🌟",
+   "animated": true,
+   "category": "gif"
+  },
+  "substage.stage_0": {
+   "file": "emoji/substage/stage_0.png",
+   "name": "tss_stage_0",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.limit_0": {
+   "file": "emoji/substage/limit_0.png",
+   "name": "tss_limit_0",
+   "unicode": "🔺",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.progress_0": {
+   "file": "emoji/substage/progress_0.png",
+   "name": "tss_progress_0",
+   "unicode": "🔸",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.stage_1": {
+   "file": "emoji/substage/stage_1.png",
+   "name": "tss_stage_1",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.limit_1": {
+   "file": "emoji/substage/limit_1.png",
+   "name": "tss_limit_1",
+   "unicode": "🔺",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.progress_1": {
+   "file": "emoji/substage/progress_1.png",
+   "name": "tss_progress_1",
+   "unicode": "🔸",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.stage_2": {
+   "file": "emoji/substage/stage_2.png",
+   "name": "tss_stage_2",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.limit_2": {
+   "file": "emoji/substage/limit_2.png",
+   "name": "tss_limit_2",
+   "unicode": "🔺",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.progress_2": {
+   "file": "emoji/substage/progress_2.png",
+   "name": "tss_progress_2",
+   "unicode": "🔸",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.stage_3": {
+   "file": "emoji/substage/stage_3.png",
+   "name": "tss_stage_3",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.limit_3": {
+   "file": "emoji/substage/limit_3.png",
+   "name": "tss_limit_3",
+   "unicode": "🔺",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.progress_3": {
+   "file": "emoji/substage/progress_3.png",
+   "name": "tss_progress_3",
+   "unicode": "🔸",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.stage_4": {
+   "file": "emoji/substage/stage_4.png",
+   "name": "tss_stage_4",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.limit_4": {
+   "file": "emoji/substage/limit_4.png",
+   "name": "tss_limit_4",
+   "unicode": "🔺",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.progress_4": {
+   "file": "emoji/substage/progress_4.png",
+   "name": "tss_progress_4",
+   "unicode": "🔸",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.stage_5": {
+   "file": "emoji/substage/stage_5.png",
+   "name": "tss_stage_5",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.limit_5": {
+   "file": "emoji/substage/limit_5.png",
+   "name": "tss_limit_5",
+   "unicode": "🔺",
+   "animated": false,
+   "category": "substage"
+  },
+  "substage.progress_5": {
+   "file": "emoji/substage/progress_5.png",
+   "name": "tss_progress_5",
+   "unicode": "🔸",
+   "animated": false,
+   "category": "substage"
+  },
+  "resource.linh_thach": {
+   "file": "emoji/resource/linh_thach.png",
+   "name": "tsc_linh_thach",
+   "unicode": "💠",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.linh_tinh": {
+   "file": "emoji/resource/linh_tinh.png",
+   "name": "tsc_linh_tinh",
+   "unicode": "💠",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.dao_tinh": {
+   "file": "emoji/resource/dao_tinh.png",
+   "name": "tsc_dao_tinh",
+   "unicode": "💠",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.thien_co": {
+   "file": "emoji/resource/thien_co.png",
+   "name": "tsc_thien_co",
+   "unicode": "💠",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.cong_hien": {
+   "file": "emoji/resource/cong_hien.png",
+   "name": "tsc_cong_hien",
+   "unicode": "💠",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.danh_vong": {
+   "file": "emoji/resource/danh_vong.png",
+   "name": "tsc_danh_vong",
+   "unicode": "💠",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.ky_nguyen_an": {
+   "file": "emoji/resource/ky_nguyen_an.png",
+   "name": "tsc_ky_nguyen_an",
+   "unicode": "💠",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.tieu_linh_thach_tui": {
+   "file": "emoji/resource/tieu_linh_thach_tui.png",
+   "name": "tsc_tieu_linh_thach_tui",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.trung_linh_thach_tui": {
+   "file": "emoji/resource/trung_linh_thach_tui.png",
+   "name": "tsc_trung_linh_thach_tui",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.dai_linh_thach_tui": {
+   "file": "emoji/resource/dai_linh_thach_tui.png",
+   "name": "tsc_dai_linh_thach_tui",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.linh_tinh_hap": {
+   "file": "emoji/resource/linh_tinh_hap.png",
+   "name": "tsc_linh_tinh_hap",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.dao_tinh_hap": {
+   "file": "emoji/resource/dao_tinh_hap.png",
+   "name": "tsc_dao_tinh_hap",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.thien_co_lenh": {
+   "file": "emoji/resource/thien_co_lenh.png",
+   "name": "tsc_thien_co_lenh",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.hac_thiet": {
+   "file": "emoji/resource/hac_thiet.png",
+   "name": "tsc_hac_thiet",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.xich_thiet": {
+   "file": "emoji/resource/xich_thiet.png",
+   "name": "tsc_xich_thiet",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.thanh_thiet": {
+   "file": "emoji/resource/thanh_thiet.png",
+   "name": "tsc_thanh_thiet",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.tu_thiet": {
+   "file": "emoji/resource/tu_thiet.png",
+   "name": "tsc_tu_thiet",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.bach_thiet": {
+   "file": "emoji/resource/bach_thiet.png",
+   "name": "tsc_bach_thiet",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.kim_thiet": {
+   "file": "emoji/resource/kim_thiet.png",
+   "name": "tsc_kim_thiet",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.huyen_thiet": {
+   "file": "emoji/resource/huyen_thiet.png",
+   "name": "tsc_huyen_thiet",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.luu_thiet": {
+   "file": "emoji/resource/luu_thiet.png",
+   "name": "tsc_luu_thiet",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.tinh_thiet": {
+   "file": "emoji/resource/tinh_thiet.png",
+   "name": "tsc_tinh_thiet",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.ngan_thiet": {
+   "file": "emoji/resource/ngan_thiet.png",
+   "name": "tsc_ngan_thiet",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.hac_dong": {
+   "file": "emoji/resource/hac_dong.png",
+   "name": "tsc_hac_dong",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.xich_dong": {
+   "file": "emoji/resource/xich_dong.png",
+   "name": "tsc_xich_dong",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.thanh_dong": {
+   "file": "emoji/resource/thanh_dong.png",
+   "name": "tsc_thanh_dong",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.tu_dong": {
+   "file": "emoji/resource/tu_dong.png",
+   "name": "tsc_tu_dong",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.bach_dong": {
+   "file": "emoji/resource/bach_dong.png",
+   "name": "tsc_bach_dong",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.kim_dong": {
+   "file": "emoji/resource/kim_dong.png",
+   "name": "tsc_kim_dong",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.huyen_dong": {
+   "file": "emoji/resource/huyen_dong.png",
+   "name": "tsc_huyen_dong",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.luu_dong": {
+   "file": "emoji/resource/luu_dong.png",
+   "name": "tsc_luu_dong",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.tinh_dong": {
+   "file": "emoji/resource/tinh_dong.png",
+   "name": "tsc_tinh_dong",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.ngan_dong": {
+   "file": "emoji/resource/ngan_dong.png",
+   "name": "tsc_ngan_dong",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.hac_tinh_kim": {
+   "file": "emoji/resource/hac_tinh_kim.png",
+   "name": "tsc_hac_tinh_kim",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.xich_tinh_kim": {
+   "file": "emoji/resource/xich_tinh_kim.png",
+   "name": "tsc_xich_tinh_kim",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.thanh_tinh_kim": {
+   "file": "emoji/resource/thanh_tinh_kim.png",
+   "name": "tsc_thanh_tinh_kim",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.tu_tinh_kim": {
+   "file": "emoji/resource/tu_tinh_kim.png",
+   "name": "tsc_tu_tinh_kim",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.bach_tinh_kim": {
+   "file": "emoji/resource/bach_tinh_kim.png",
+   "name": "tsc_bach_tinh_kim",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.kim_tinh_kim": {
+   "file": "emoji/resource/kim_tinh_kim.png",
+   "name": "tsc_kim_tinh_kim",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.huyen_tinh_kim": {
+   "file": "emoji/resource/huyen_tinh_kim.png",
+   "name": "tsc_huyen_tinh_kim",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.luu_tinh_kim": {
+   "file": "emoji/resource/luu_tinh_kim.png",
+   "name": "tsc_luu_tinh_kim",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.tinh_tinh_kim": {
+   "file": "emoji/resource/tinh_tinh_kim.png",
+   "name": "tsc_tinh_tinh_kim",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.ngan_tinh_kim": {
+   "file": "emoji/resource/ngan_tinh_kim.png",
+   "name": "tsc_ngan_tinh_kim",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.hac_ngoc_thach": {
+   "file": "emoji/resource/hac_ngoc_thach.png",
+   "name": "tsc_hac_ngoc_thach",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.xich_ngoc_thach": {
+   "file": "emoji/resource/xich_ngoc_thach.png",
+   "name": "tsc_xich_ngoc_thach",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.thanh_ngoc_thach": {
+   "file": "emoji/resource/thanh_ngoc_thach.png",
+   "name": "tsc_thanh_ngoc_thach",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.tu_ngoc_thach": {
+   "file": "emoji/resource/tu_ngoc_thach.png",
+   "name": "tsc_tu_ngoc_thach",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.bach_ngoc_thach": {
+   "file": "emoji/resource/bach_ngoc_thach.png",
+   "name": "tsc_bach_ngoc_thach",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.kim_ngoc_thach": {
+   "file": "emoji/resource/kim_ngoc_thach.png",
+   "name": "tsc_kim_ngoc_thach",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.huyen_ngoc_thach": {
+   "file": "emoji/resource/huyen_ngoc_thach.png",
+   "name": "tsc_huyen_ngoc_thach",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.luu_ngoc_thach": {
+   "file": "emoji/resource/luu_ngoc_thach.png",
+   "name": "tsc_luu_ngoc_thach",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.tinh_ngoc_thach": {
+   "file": "emoji/resource/tinh_ngoc_thach.png",
+   "name": "tsc_tinh_ngoc_thach",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.ngan_ngoc_thach": {
+   "file": "emoji/resource/ngan_ngoc_thach.png",
+   "name": "tsc_ngan_ngoc_thach",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.hac_thuy_tinh": {
+   "file": "emoji/resource/hac_thuy_tinh.png",
+   "name": "tsc_hac_thuy_tinh",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.xich_thuy_tinh": {
+   "file": "emoji/resource/xich_thuy_tinh.png",
+   "name": "tsc_xich_thuy_tinh",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.thanh_thuy_tinh": {
+   "file": "emoji/resource/thanh_thuy_tinh.png",
+   "name": "tsc_thanh_thuy_tinh",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.tu_thuy_tinh": {
+   "file": "emoji/resource/tu_thuy_tinh.png",
+   "name": "tsc_tu_thuy_tinh",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.bach_thuy_tinh": {
+   "file": "emoji/resource/bach_thuy_tinh.png",
+   "name": "tsc_bach_thuy_tinh",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.kim_thuy_tinh": {
+   "file": "emoji/resource/kim_thuy_tinh.png",
+   "name": "tsc_kim_thuy_tinh",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "resource.huyen_thuy_tinh": {
+   "file": "emoji/resource/huyen_thuy_tinh.png",
+   "name": "tsc_huyen_thuy_tinh",
+   "unicode": "🪨",
+   "animated": false,
+   "category": "resource"
+  },
+  "technique.t00": {
+   "file": "emoji/technique/t00.png",
+   "name": "tst_t00",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t01": {
+   "file": "emoji/technique/t01.png",
+   "name": "tst_t01",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t02": {
+   "file": "emoji/technique/t02.png",
+   "name": "tst_t02",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t03": {
+   "file": "emoji/technique/t03.png",
+   "name": "tst_t03",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t04": {
+   "file": "emoji/technique/t04.png",
+   "name": "tst_t04",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t05": {
+   "file": "emoji/technique/t05.png",
+   "name": "tst_t05",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t06": {
+   "file": "emoji/technique/t06.png",
+   "name": "tst_t06",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t07": {
+   "file": "emoji/technique/t07.png",
+   "name": "tst_t07",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t08": {
+   "file": "emoji/technique/t08.png",
+   "name": "tst_t08",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t09": {
+   "file": "emoji/technique/t09.png",
+   "name": "tst_t09",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t10": {
+   "file": "emoji/technique/t10.png",
+   "name": "tst_t10",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t11": {
+   "file": "emoji/technique/t11.png",
+   "name": "tst_t11",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t12": {
+   "file": "emoji/technique/t12.png",
+   "name": "tst_t12",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t13": {
+   "file": "emoji/technique/t13.png",
+   "name": "tst_t13",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t14": {
+   "file": "emoji/technique/t14.png",
+   "name": "tst_t14",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t15": {
+   "file": "emoji/technique/t15.png",
+   "name": "tst_t15",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t16": {
+   "file": "emoji/technique/t16.png",
+   "name": "tst_t16",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t17": {
+   "file": "emoji/technique/t17.png",
+   "name": "tst_t17",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t18": {
+   "file": "emoji/technique/t18.png",
+   "name": "tst_t18",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t19": {
+   "file": "emoji/technique/t19.png",
+   "name": "tst_t19",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t20": {
+   "file": "emoji/technique/t20.png",
+   "name": "tst_t20",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t21": {
+   "file": "emoji/technique/t21.png",
+   "name": "tst_t21",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t22": {
+   "file": "emoji/technique/t22.png",
+   "name": "tst_t22",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t23": {
+   "file": "emoji/technique/t23.png",
+   "name": "tst_t23",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t24": {
+   "file": "emoji/technique/t24.png",
+   "name": "tst_t24",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t25": {
+   "file": "emoji/technique/t25.png",
+   "name": "tst_t25",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t26": {
+   "file": "emoji/technique/t26.png",
+   "name": "tst_t26",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t27": {
+   "file": "emoji/technique/t27.png",
+   "name": "tst_t27",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t28": {
+   "file": "emoji/technique/t28.png",
+   "name": "tst_t28",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t29": {
+   "file": "emoji/technique/t29.png",
+   "name": "tst_t29",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t30": {
+   "file": "emoji/technique/t30.png",
+   "name": "tst_t30",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t31": {
+   "file": "emoji/technique/t31.png",
+   "name": "tst_t31",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t32": {
+   "file": "emoji/technique/t32.png",
+   "name": "tst_t32",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t33": {
+   "file": "emoji/technique/t33.png",
+   "name": "tst_t33",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t34": {
+   "file": "emoji/technique/t34.png",
+   "name": "tst_t34",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t35": {
+   "file": "emoji/technique/t35.png",
+   "name": "tst_t35",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t36": {
+   "file": "emoji/technique/t36.png",
+   "name": "tst_t36",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t37": {
+   "file": "emoji/technique/t37.png",
+   "name": "tst_t37",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t38": {
+   "file": "emoji/technique/t38.png",
+   "name": "tst_t38",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t39": {
+   "file": "emoji/technique/t39.png",
+   "name": "tst_t39",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t40": {
+   "file": "emoji/technique/t40.png",
+   "name": "tst_t40",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t41": {
+   "file": "emoji/technique/t41.png",
+   "name": "tst_t41",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t42": {
+   "file": "emoji/technique/t42.png",
+   "name": "tst_t42",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t43": {
+   "file": "emoji/technique/t43.png",
+   "name": "tst_t43",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t44": {
+   "file": "emoji/technique/t44.png",
+   "name": "tst_t44",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t45": {
+   "file": "emoji/technique/t45.png",
+   "name": "tst_t45",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t46": {
+   "file": "emoji/technique/t46.png",
+   "name": "tst_t46",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t47": {
+   "file": "emoji/technique/t47.png",
+   "name": "tst_t47",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t48": {
+   "file": "emoji/technique/t48.png",
+   "name": "tst_t48",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t49": {
+   "file": "emoji/technique/t49.png",
+   "name": "tst_t49",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t50": {
+   "file": "emoji/technique/t50.png",
+   "name": "tst_t50",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t51": {
+   "file": "emoji/technique/t51.png",
+   "name": "tst_t51",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t52": {
+   "file": "emoji/technique/t52.png",
+   "name": "tst_t52",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t53": {
+   "file": "emoji/technique/t53.png",
+   "name": "tst_t53",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t54": {
+   "file": "emoji/technique/t54.png",
+   "name": "tst_t54",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t55": {
+   "file": "emoji/technique/t55.png",
+   "name": "tst_t55",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t56": {
+   "file": "emoji/technique/t56.png",
+   "name": "tst_t56",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t57": {
+   "file": "emoji/technique/t57.png",
+   "name": "tst_t57",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t58": {
+   "file": "emoji/technique/t58.png",
+   "name": "tst_t58",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t59": {
+   "file": "emoji/technique/t59.png",
+   "name": "tst_t59",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t60": {
+   "file": "emoji/technique/t60.png",
+   "name": "tst_t60",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t61": {
+   "file": "emoji/technique/t61.png",
+   "name": "tst_t61",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t62": {
+   "file": "emoji/technique/t62.png",
+   "name": "tst_t62",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t63": {
+   "file": "emoji/technique/t63.png",
+   "name": "tst_t63",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t64": {
+   "file": "emoji/technique/t64.png",
+   "name": "tst_t64",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t65": {
+   "file": "emoji/technique/t65.png",
+   "name": "tst_t65",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t66": {
+   "file": "emoji/technique/t66.png",
+   "name": "tst_t66",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t67": {
+   "file": "emoji/technique/t67.png",
+   "name": "tst_t67",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t68": {
+   "file": "emoji/technique/t68.png",
+   "name": "tst_t68",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t69": {
+   "file": "emoji/technique/t69.png",
+   "name": "tst_t69",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t70": {
+   "file": "emoji/technique/t70.png",
+   "name": "tst_t70",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t71": {
+   "file": "emoji/technique/t71.png",
+   "name": "tst_t71",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t72": {
+   "file": "emoji/technique/t72.png",
+   "name": "tst_t72",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t73": {
+   "file": "emoji/technique/t73.png",
+   "name": "tst_t73",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t74": {
+   "file": "emoji/technique/t74.png",
+   "name": "tst_t74",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t75": {
+   "file": "emoji/technique/t75.png",
+   "name": "tst_t75",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t76": {
+   "file": "emoji/technique/t76.png",
+   "name": "tst_t76",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t77": {
+   "file": "emoji/technique/t77.png",
+   "name": "tst_t77",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t78": {
+   "file": "emoji/technique/t78.png",
+   "name": "tst_t78",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "technique.t79": {
+   "file": "emoji/technique/t79.png",
+   "name": "tst_t79",
+   "unicode": "📜",
+   "animated": false,
+   "category": "technique"
+  },
+  "artifact.tinh_ha_ho_lo": {
+   "file": "emoji/artifact/tinh_ha_ho_lo.png",
+   "name": "tsa_tinh_ha_ho_lo",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.vo_luong_an": {
+   "file": "emoji/artifact/vo_luong_an.png",
+   "name": "tsa_vo_luong_an",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.van_tuong_kiem": {
+   "file": "emoji/artifact/van_tuong_kiem.png",
+   "name": "tsa_van_tuong_kiem",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.hon_nguyen_chau": {
+   "file": "emoji/artifact/hon_nguyen_chau.png",
+   "name": "tsa_hon_nguyen_chau",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.loi_dinh_thuan": {
+   "file": "emoji/artifact/loi_dinh_thuan.png",
+   "name": "tsa_loi_dinh_thuan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_cuc_hoan": {
+   "file": "emoji/artifact/thai_cuc_hoan.png",
+   "name": "tsa_thai_cuc_hoan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tinh_ha_boi": {
+   "file": "emoji/artifact/tinh_ha_boi.png",
+   "name": "tsa_tinh_ha_boi",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.cuu_u_an": {
+   "file": "emoji/artifact/cuu_u_an.png",
+   "name": "tsa_cuu_u_an",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thanh_phong_chung": {
+   "file": "emoji/artifact/thanh_phong_chung.png",
+   "name": "tsa_thanh_phong_chung",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tran_hai_thap": {
+   "file": "emoji/artifact/tran_hai_thap.png",
+   "name": "tsa_tran_hai_thap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_hu_tram": {
+   "file": "emoji/artifact/thai_hu_tram.png",
+   "name": "tsa_thai_hu_tram",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.bich_lac_tram": {
+   "file": "emoji/artifact/bich_lac_tram.png",
+   "name": "tsa_bich_lac_tram",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.xich_diem_chau": {
+   "file": "emoji/artifact/xich_diem_chau.png",
+   "name": "tsa_xich_diem_chau",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tran_hai_thuan": {
+   "file": "emoji/artifact/tran_hai_thuan.png",
+   "name": "tsa_tran_hai_thuan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.cuu_u_dao": {
+   "file": "emoji/artifact/cuu_u_dao.png",
+   "name": "tsa_cuu_u_dao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.huyen_bang_tram": {
+   "file": "emoji/artifact/huyen_bang_tram.png",
+   "name": "tsa_huyen_bang_tram",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.vo_luong_boi": {
+   "file": "emoji/artifact/vo_luong_boi.png",
+   "name": "tsa_vo_luong_boi",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.liet_duong_thap": {
+   "file": "emoji/artifact/liet_duong_thap.png",
+   "name": "tsa_liet_duong_thap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.hon_nguyen_hoan": {
+   "file": "emoji/artifact/hon_nguyen_hoan.png",
+   "name": "tsa_hon_nguyen_hoan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.phuong_vu_boi": {
+   "file": "emoji/artifact/phuong_vu_boi.png",
+   "name": "tsa_phuong_vu_boi",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.long_lan_dao": {
+   "file": "emoji/artifact/long_lan_dao.png",
+   "name": "tsa_long_lan_dao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tran_hai_kiem": {
+   "file": "emoji/artifact/tran_hai_kiem.png",
+   "name": "tsa_tran_hai_kiem",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.han_nguyet_chung": {
+   "file": "emoji/artifact/han_nguyet_chung.png",
+   "name": "tsa_han_nguyet_chung",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_cuc_giap": {
+   "file": "emoji/artifact/thai_cuc_giap.png",
+   "name": "tsa_thai_cuc_giap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tran_hai_tram": {
+   "file": "emoji/artifact/tran_hai_tram.png",
+   "name": "tsa_tran_hai_tram",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tu_dien_ho_lo": {
+   "file": "emoji/artifact/tu_dien_ho_lo.png",
+   "name": "tsa_tu_dien_ho_lo",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.bich_lac_chau": {
+   "file": "emoji/artifact/bich_lac_chau.png",
+   "name": "tsa_bich_lac_chau",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tinh_ha_hoan": {
+   "file": "emoji/artifact/tinh_ha_hoan.png",
+   "name": "tsa_tinh_ha_hoan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.long_lan_thap": {
+   "file": "emoji/artifact/long_lan_thap.png",
+   "name": "tsa_long_lan_thap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.pha_quan_an": {
+   "file": "emoji/artifact/pha_quan_an.png",
+   "name": "tsa_pha_quan_an",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_cuc_ho_lo": {
+   "file": "emoji/artifact/thai_cuc_ho_lo.png",
+   "name": "tsa_thai_cuc_ho_lo",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.han_nguyet_tram": {
+   "file": "emoji/artifact/han_nguyet_tram.png",
+   "name": "tsa_han_nguyet_tram",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.han_nguyet_dao": {
+   "file": "emoji/artifact/han_nguyet_dao.png",
+   "name": "tsa_han_nguyet_dao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.pha_quan_ho_lo": {
+   "file": "emoji/artifact/pha_quan_ho_lo.png",
+   "name": "tsa_pha_quan_ho_lo",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.huyen_bang_thuan": {
+   "file": "emoji/artifact/huyen_bang_thuan.png",
+   "name": "tsa_huyen_bang_thuan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thanh_phong_thap": {
+   "file": "emoji/artifact/thanh_phong_thap.png",
+   "name": "tsa_thanh_phong_thap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.pha_quan_dao": {
+   "file": "emoji/artifact/pha_quan_dao.png",
+   "name": "tsa_pha_quan_dao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.phuong_vu_hoan": {
+   "file": "emoji/artifact/phuong_vu_hoan.png",
+   "name": "tsa_phuong_vu_hoan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thanh_phong_an": {
+   "file": "emoji/artifact/thanh_phong_an.png",
+   "name": "tsa_thanh_phong_an",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.pha_quan_bao": {
+   "file": "emoji/artifact/pha_quan_bao.png",
+   "name": "tsa_pha_quan_bao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tinh_ha_thuong": {
+   "file": "emoji/artifact/tinh_ha_thuong.png",
+   "name": "tsa_tinh_ha_thuong",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tinh_ha_kiem": {
+   "file": "emoji/artifact/tinh_ha_kiem.png",
+   "name": "tsa_tinh_ha_kiem",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.huyen_bang_chung": {
+   "file": "emoji/artifact/huyen_bang_chung.png",
+   "name": "tsa_huyen_bang_chung",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.bich_lac_ho_lo": {
+   "file": "emoji/artifact/bich_lac_ho_lo.png",
+   "name": "tsa_bich_lac_ho_lo",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.van_tuong_an": {
+   "file": "emoji/artifact/van_tuong_an.png",
+   "name": "tsa_van_tuong_an",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.hon_nguyen_tram": {
+   "file": "emoji/artifact/hon_nguyen_tram.png",
+   "name": "tsa_hon_nguyen_tram",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.vo_luong_giap": {
+   "file": "emoji/artifact/vo_luong_giap.png",
+   "name": "tsa_vo_luong_giap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.vo_luong_dao": {
+   "file": "emoji/artifact/vo_luong_dao.png",
+   "name": "tsa_vo_luong_dao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tu_dien_boi": {
+   "file": "emoji/artifact/tu_dien_boi.png",
+   "name": "tsa_tu_dien_boi",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.van_tuong_thap": {
+   "file": "emoji/artifact/van_tuong_thap.png",
+   "name": "tsa_van_tuong_thap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.xich_diem_hoan": {
+   "file": "emoji/artifact/xich_diem_hoan.png",
+   "name": "tsa_xich_diem_hoan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.van_tuong_ho_lo": {
+   "file": "emoji/artifact/van_tuong_ho_lo.png",
+   "name": "tsa_van_tuong_ho_lo",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tran_hai_chau": {
+   "file": "emoji/artifact/tran_hai_chau.png",
+   "name": "tsa_tran_hai_chau",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thanh_phong_boi": {
+   "file": "emoji/artifact/thanh_phong_boi.png",
+   "name": "tsa_thanh_phong_boi",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.huyen_bang_thuong": {
+   "file": "emoji/artifact/huyen_bang_thuong.png",
+   "name": "tsa_huyen_bang_thuong",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.loi_dinh_ho_lo": {
+   "file": "emoji/artifact/loi_dinh_ho_lo.png",
+   "name": "tsa_loi_dinh_ho_lo",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.vo_luong_hoan": {
+   "file": "emoji/artifact/vo_luong_hoan.png",
+   "name": "tsa_vo_luong_hoan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tu_dien_phien": {
+   "file": "emoji/artifact/tu_dien_phien.png",
+   "name": "tsa_tu_dien_phien",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.huyen_bang_kiem": {
+   "file": "emoji/artifact/huyen_bang_kiem.png",
+   "name": "tsa_huyen_bang_kiem",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.xich_diem_thuong": {
+   "file": "emoji/artifact/xich_diem_thuong.png",
+   "name": "tsa_xich_diem_thuong",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.vo_luong_bao": {
+   "file": "emoji/artifact/vo_luong_bao.png",
+   "name": "tsa_vo_luong_bao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.han_nguyet_thuan": {
+   "file": "emoji/artifact/han_nguyet_thuan.png",
+   "name": "tsa_han_nguyet_thuan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tran_hai_phien": {
+   "file": "emoji/artifact/tran_hai_phien.png",
+   "name": "tsa_tran_hai_phien",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.liet_duong_giap": {
+   "file": "emoji/artifact/liet_duong_giap.png",
+   "name": "tsa_liet_duong_giap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_hu_thap": {
+   "file": "emoji/artifact/thai_hu_thap.png",
+   "name": "tsa_thai_hu_thap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.vo_luong_chau": {
+   "file": "emoji/artifact/vo_luong_chau.png",
+   "name": "tsa_vo_luong_chau",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_cuc_bao": {
+   "file": "emoji/artifact/thai_cuc_bao.png",
+   "name": "tsa_thai_cuc_bao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.huyen_bang_giap": {
+   "file": "emoji/artifact/huyen_bang_giap.png",
+   "name": "tsa_huyen_bang_giap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.long_lan_giap": {
+   "file": "emoji/artifact/long_lan_giap.png",
+   "name": "tsa_long_lan_giap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.liet_duong_tram": {
+   "file": "emoji/artifact/liet_duong_tram.png",
+   "name": "tsa_liet_duong_tram",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_hu_hoan": {
+   "file": "emoji/artifact/thai_hu_hoan.png",
+   "name": "tsa_thai_hu_hoan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_cuc_thuan": {
+   "file": "emoji/artifact/thai_cuc_thuan.png",
+   "name": "tsa_thai_cuc_thuan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tu_dien_chau": {
+   "file": "emoji/artifact/tu_dien_chau.png",
+   "name": "tsa_tu_dien_chau",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thien_co_ho_lo": {
+   "file": "emoji/artifact/thien_co_ho_lo.png",
+   "name": "tsa_thien_co_ho_lo",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.van_tuong_phien": {
+   "file": "emoji/artifact/van_tuong_phien.png",
+   "name": "tsa_van_tuong_phien",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tinh_ha_phien": {
+   "file": "emoji/artifact/tinh_ha_phien.png",
+   "name": "tsa_tinh_ha_phien",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tran_hai_bao": {
+   "file": "emoji/artifact/tran_hai_bao.png",
+   "name": "tsa_tran_hai_bao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thanh_phong_bao": {
+   "file": "emoji/artifact/thanh_phong_bao.png",
+   "name": "tsa_thanh_phong_bao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_hu_boi": {
+   "file": "emoji/artifact/thai_hu_boi.png",
+   "name": "tsa_thai_hu_boi",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thanh_phong_ho_lo": {
+   "file": "emoji/artifact/thanh_phong_ho_lo.png",
+   "name": "tsa_thanh_phong_ho_lo",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.huyen_bang_an": {
+   "file": "emoji/artifact/huyen_bang_an.png",
+   "name": "tsa_huyen_bang_an",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.tran_hai_giap": {
+   "file": "emoji/artifact/tran_hai_giap.png",
+   "name": "tsa_tran_hai_giap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.liet_duong_dao": {
+   "file": "emoji/artifact/liet_duong_dao.png",
+   "name": "tsa_liet_duong_dao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_hu_thuong": {
+   "file": "emoji/artifact/thai_hu_thuong.png",
+   "name": "tsa_thai_hu_thuong",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.cuu_u_giap": {
+   "file": "emoji/artifact/cuu_u_giap.png",
+   "name": "tsa_cuu_u_giap",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.bich_lac_thuan": {
+   "file": "emoji/artifact/bich_lac_thuan.png",
+   "name": "tsa_bich_lac_thuan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_hu_kinh": {
+   "file": "emoji/artifact/thai_hu_kinh.png",
+   "name": "tsa_thai_hu_kinh",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.bich_lac_kinh": {
+   "file": "emoji/artifact/bich_lac_kinh.png",
+   "name": "tsa_bich_lac_kinh",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.liet_duong_thuong": {
+   "file": "emoji/artifact/liet_duong_thuong.png",
+   "name": "tsa_liet_duong_thuong",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.van_tuong_hoan": {
+   "file": "emoji/artifact/van_tuong_hoan.png",
+   "name": "tsa_van_tuong_hoan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.hon_nguyen_kiem": {
+   "file": "emoji/artifact/hon_nguyen_kiem.png",
+   "name": "tsa_hon_nguyen_kiem",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.van_tuong_chung": {
+   "file": "emoji/artifact/van_tuong_chung.png",
+   "name": "tsa_van_tuong_chung",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.huyen_bang_bao": {
+   "file": "emoji/artifact/huyen_bang_bao.png",
+   "name": "tsa_huyen_bang_bao",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.vo_luong_kiem": {
+   "file": "emoji/artifact/vo_luong_kiem.png",
+   "name": "tsa_vo_luong_kiem",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thien_co_kinh": {
+   "file": "emoji/artifact/thien_co_kinh.png",
+   "name": "tsa_thien_co_kinh",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thai_hu_kiem": {
+   "file": "emoji/artifact/thai_hu_kiem.png",
+   "name": "tsa_thai_hu_kiem",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.thien_co_an": {
+   "file": "emoji/artifact/thien_co_an.png",
+   "name": "tsa_thien_co_an",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.phuong_vu_thuan": {
+   "file": "emoji/artifact/phuong_vu_thuan.png",
+   "name": "tsa_phuong_vu_thuan",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.phuong_vu_chau": {
+   "file": "emoji/artifact/phuong_vu_chau.png",
+   "name": "tsa_phuong_vu_chau",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "artifact.phap_bao_khoi_nguyen": {
+   "file": "emoji/artifact/phap_bao_khoi_nguyen.png",
+   "name": "tsa_phap_bao_khoi_nguyen",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "artifact"
+  },
+  "herb.hoa_qua": {
+   "file": "emoji/herb/hoa_qua.png",
+   "name": "tsh_hoa_qua",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.bang_hoa": {
+   "file": "emoji/herb/bang_hoa.png",
+   "name": "tsh_bang_hoa",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.phuong_sam": {
+   "file": "emoji/herb/phuong_sam.png",
+   "name": "tsh_phuong_sam",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.van_diep": {
+   "file": "emoji/herb/van_diep.png",
+   "name": "tsh_van_diep",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.tinh_truc": {
+   "file": "emoji/herb/tinh_truc.png",
+   "name": "tsh_tinh_truc",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thanh_hoa": {
+   "file": "emoji/herb/thanh_hoa.png",
+   "name": "tsh_thanh_hoa",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.ngoc_qua": {
+   "file": "emoji/herb/ngoc_qua.png",
+   "name": "tsh_ngoc_qua",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.tu_sam": {
+   "file": "emoji/herb/tu_sam.png",
+   "name": "tsh_tu_sam",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.bang_can": {
+   "file": "emoji/herb/bang_can.png",
+   "name": "tsh_bang_can",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.linh_truc": {
+   "file": "emoji/herb/linh_truc.png",
+   "name": "tsh_linh_truc",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.tinh_diep": {
+   "file": "emoji/herb/tinh_diep.png",
+   "name": "tsh_tinh_diep",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thien_lien": {
+   "file": "emoji/herb/thien_lien.png",
+   "name": "tsh_thien_lien",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.van_chi": {
+   "file": "emoji/herb/van_chi.png",
+   "name": "tsh_van_chi",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.nguyet_lan": {
+   "file": "emoji/herb/nguyet_lan.png",
+   "name": "tsh_nguyet_lan",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hac_sam": {
+   "file": "emoji/herb/hac_sam.png",
+   "name": "tsh_hac_sam",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.bach_cuc": {
+   "file": "emoji/herb/bach_cuc.png",
+   "name": "tsh_bach_cuc",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.bang_diep": {
+   "file": "emoji/herb/bang_diep.png",
+   "name": "tsh_bang_diep",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hoa_sam": {
+   "file": "emoji/herb/hoa_sam.png",
+   "name": "tsh_hoa_sam",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thanh_chi": {
+   "file": "emoji/herb/thanh_chi.png",
+   "name": "tsh_thanh_chi",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.huyet_truc": {
+   "file": "emoji/herb/huyet_truc.png",
+   "name": "tsh_huyet_truc",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.nguyet_cuc": {
+   "file": "emoji/herb/nguyet_cuc.png",
+   "name": "tsh_nguyet_cuc",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.huyet_lan": {
+   "file": "emoji/herb/huyet_lan.png",
+   "name": "tsh_huyet_lan",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.kim_qua": {
+   "file": "emoji/herb/kim_qua.png",
+   "name": "tsh_kim_qua",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.tu_lien": {
+   "file": "emoji/herb/tu_lien.png",
+   "name": "tsh_tu_lien",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hoa_linh_thao": {
+   "file": "emoji/herb/hoa_linh_thao.png",
+   "name": "tsh_hoa_linh_thao",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.cuu_qua": {
+   "file": "emoji/herb/cuu_qua.png",
+   "name": "tsh_cuu_qua",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.nhat_dang": {
+   "file": "emoji/herb/nhat_dang.png",
+   "name": "tsh_nhat_dang",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.nhat_qua": {
+   "file": "emoji/herb/nhat_qua.png",
+   "name": "tsh_nhat_qua",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thien_dang": {
+   "file": "emoji/herb/thien_dang.png",
+   "name": "tsh_thien_dang",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thien_truc": {
+   "file": "emoji/herb/thien_truc.png",
+   "name": "tsh_thien_truc",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.cuu_chi": {
+   "file": "emoji/herb/cuu_chi.png",
+   "name": "tsh_cuu_chi",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hu_dang": {
+   "file": "emoji/herb/hu_dang.png",
+   "name": "tsh_hu_dang",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thanh_cuc": {
+   "file": "emoji/herb/thanh_cuc.png",
+   "name": "tsh_thanh_cuc",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.linh_cuc": {
+   "file": "emoji/herb/linh_cuc.png",
+   "name": "tsh_linh_cuc",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hac_diep": {
+   "file": "emoji/herb/hac_diep.png",
+   "name": "tsh_hac_diep",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hu_sam": {
+   "file": "emoji/herb/hu_sam.png",
+   "name": "tsh_hu_sam",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hoa_can": {
+   "file": "emoji/herb/hoa_can.png",
+   "name": "tsh_hoa_can",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.tinh_can": {
+   "file": "emoji/herb/tinh_can.png",
+   "name": "tsh_tinh_can",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hoa_dang": {
+   "file": "emoji/herb/hoa_dang.png",
+   "name": "tsh_hoa_dang",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.kim_diep": {
+   "file": "emoji/herb/kim_diep.png",
+   "name": "tsh_kim_diep",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.bach_dang": {
+   "file": "emoji/herb/bach_dang.png",
+   "name": "tsh_bach_dang",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.ngoc_can": {
+   "file": "emoji/herb/ngoc_can.png",
+   "name": "tsh_ngoc_can",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.bach_sam": {
+   "file": "emoji/herb/bach_sam.png",
+   "name": "tsh_bach_sam",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.kim_can": {
+   "file": "emoji/herb/kim_can.png",
+   "name": "tsh_kim_can",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.cuu_cuc": {
+   "file": "emoji/herb/cuu_cuc.png",
+   "name": "tsh_cuu_cuc",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.van_qua": {
+   "file": "emoji/herb/van_qua.png",
+   "name": "tsh_van_qua",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hu_chi": {
+   "file": "emoji/herb/hu_chi.png",
+   "name": "tsh_hu_chi",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.nhat_can": {
+   "file": "emoji/herb/nhat_can.png",
+   "name": "tsh_nhat_can",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.bach_lien": {
+   "file": "emoji/herb/bach_lien.png",
+   "name": "tsh_bach_lien",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hac_truc": {
+   "file": "emoji/herb/hac_truc.png",
+   "name": "tsh_hac_truc",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.cuu_dang": {
+   "file": "emoji/herb/cuu_dang.png",
+   "name": "tsh_cuu_dang",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.u_can": {
+   "file": "emoji/herb/u_can.png",
+   "name": "tsh_u_can",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.bach_lan": {
+   "file": "emoji/herb/bach_lan.png",
+   "name": "tsh_bach_lan",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hu_lien": {
+   "file": "emoji/herb/hu_lien.png",
+   "name": "tsh_hu_lien",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.phuong_linh_thao": {
+   "file": "emoji/herb/phuong_linh_thao.png",
+   "name": "tsh_phuong_linh_thao",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thien_lan": {
+   "file": "emoji/herb/thien_lan.png",
+   "name": "tsh_thien_lan",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hoa_diep": {
+   "file": "emoji/herb/hoa_diep.png",
+   "name": "tsh_hoa_diep",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thanh_lien": {
+   "file": "emoji/herb/thanh_lien.png",
+   "name": "tsh_thanh_lien",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hoa_lien": {
+   "file": "emoji/herb/hoa_lien.png",
+   "name": "tsh_hoa_lien",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.cuu_sam": {
+   "file": "emoji/herb/cuu_sam.png",
+   "name": "tsh_cuu_sam",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.tu_linh_dan": {
+   "file": "emoji/herb/tu_linh_dan.png",
+   "name": "tsh_tu_linh_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.co_co_dan": {
+   "file": "emoji/herb/co_co_dan.png",
+   "name": "tsh_co_co_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.tay_tuy_dan": {
+   "file": "emoji/herb/tay_tuy_dan.png",
+   "name": "tsh_tay_tuy_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thanh_tam_dan": {
+   "file": "emoji/herb/thanh_tam_dan.png",
+   "name": "tsh_thanh_tam_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.dinh_tam_dan": {
+   "file": "emoji/herb/dinh_tam_dan.png",
+   "name": "tsh_dinh_tam_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.hoi_xuan_dan": {
+   "file": "emoji/herb/hoi_xuan_dan.png",
+   "name": "tsh_hoi_xuan_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.duong_hon_dan": {
+   "file": "emoji/herb/duong_hon_dan.png",
+   "name": "tsh_duong_hon_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.khai_tri_dan": {
+   "file": "emoji/herb/khai_tri_dan.png",
+   "name": "tsh_khai_tri_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.pha_canh_dan": {
+   "file": "emoji/herb/pha_canh_dan.png",
+   "name": "tsh_pha_canh_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.tu_khi_dan": {
+   "file": "emoji/herb/tu_khi_dan.png",
+   "name": "tsh_tu_khi_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thuong_pham_tu_linh_dan": {
+   "file": "emoji/herb/thuong_pham_tu_linh_dan.png",
+   "name": "tsh_thuong_pham_tu_linh_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thuong_pham_co_co_dan": {
+   "file": "emoji/herb/thuong_pham_co_co_dan.png",
+   "name": "tsh_thuong_pham_co_co_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thuong_pham_tay_tuy_dan": {
+   "file": "emoji/herb/thuong_pham_tay_tuy_dan.png",
+   "name": "tsh_thuong_pham_tay_tuy_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thuong_pham_thanh_tam_dan": {
+   "file": "emoji/herb/thuong_pham_thanh_tam_dan.png",
+   "name": "tsh_thuong_pham_thanh_tam_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thuong_pham_dinh_tam_dan": {
+   "file": "emoji/herb/thuong_pham_dinh_tam_dan.png",
+   "name": "tsh_thuong_pham_dinh_tam_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thuong_pham_hoi_xuan_dan": {
+   "file": "emoji/herb/thuong_pham_hoi_xuan_dan.png",
+   "name": "tsh_thuong_pham_hoi_xuan_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thuong_pham_duong_hon_dan": {
+   "file": "emoji/herb/thuong_pham_duong_hon_dan.png",
+   "name": "tsh_thuong_pham_duong_hon_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thuong_pham_khai_tri_dan": {
+   "file": "emoji/herb/thuong_pham_khai_tri_dan.png",
+   "name": "tsh_thuong_pham_khai_tri_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thuong_pham_pha_canh_dan": {
+   "file": "emoji/herb/thuong_pham_pha_canh_dan.png",
+   "name": "tsh_thuong_pham_pha_canh_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "herb.thuong_pham_tu_khi_dan": {
+   "file": "emoji/herb/thuong_pham_tu_khi_dan.png",
+   "name": "tsh_thuong_pham_tu_khi_dan",
+   "unicode": "💊",
+   "animated": false,
+   "category": "herb"
+  },
+  "beast.au_phong_ho": {
+   "file": "emoji/beast/au_phong_ho.png",
+   "name": "tsb_au_phong_ho",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.phong_ho": {
+   "file": "emoji/beast/phong_ho.png",
+   "name": "tsb_phong_ho",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.phong_ho_vuong": {
+   "file": "emoji/beast/phong_ho_vuong.png",
+   "name": "tsb_phong_ho_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_kim_lang": {
+   "file": "emoji/beast/au_kim_lang.png",
+   "name": "tsb_au_kim_lang",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.kim_lang": {
+   "file": "emoji/beast/kim_lang.png",
+   "name": "tsb_kim_lang",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.kim_lang_vuong": {
+   "file": "emoji/beast/kim_lang_vuong.png",
+   "name": "tsb_kim_lang_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_quang_hac": {
+   "file": "emoji/beast/au_quang_hac.png",
+   "name": "tsb_au_quang_hac",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.quang_hac": {
+   "file": "emoji/beast/quang_hac.png",
+   "name": "tsb_quang_hac",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.quang_hac_vuong": {
+   "file": "emoji/beast/quang_hac_vuong.png",
+   "name": "tsb_quang_hac_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_thuy_long": {
+   "file": "emoji/beast/au_thuy_long.png",
+   "name": "tsb_au_thuy_long",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.thuy_long": {
+   "file": "emoji/beast/thuy_long.png",
+   "name": "tsb_thuy_long",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.thuy_long_vuong": {
+   "file": "emoji/beast/thuy_long_vuong.png",
+   "name": "tsb_thuy_long_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_tho_quy": {
+   "file": "emoji/beast/au_tho_quy.png",
+   "name": "tsb_au_tho_quy",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.tho_quy": {
+   "file": "emoji/beast/tho_quy.png",
+   "name": "tsb_tho_quy",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.tho_quy_vuong": {
+   "file": "emoji/beast/tho_quy_vuong.png",
+   "name": "tsb_tho_quy_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_am_xa": {
+   "file": "emoji/beast/au_am_xa.png",
+   "name": "tsb_au_am_xa",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.am_xa": {
+   "file": "emoji/beast/am_xa.png",
+   "name": "tsb_am_xa",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.am_xa_vuong": {
+   "file": "emoji/beast/am_xa_vuong.png",
+   "name": "tsb_am_xa_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_kim_ho": {
+   "file": "emoji/beast/au_kim_ho.png",
+   "name": "tsb_au_kim_ho",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.kim_ho": {
+   "file": "emoji/beast/kim_ho.png",
+   "name": "tsb_kim_ho",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.kim_ho_vuong": {
+   "file": "emoji/beast/kim_ho_vuong.png",
+   "name": "tsb_kim_ho_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_phong_ung": {
+   "file": "emoji/beast/au_phong_ung.png",
+   "name": "tsb_au_phong_ung",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.phong_ung": {
+   "file": "emoji/beast/phong_ung.png",
+   "name": "tsb_phong_ung",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.phong_ung_vuong": {
+   "file": "emoji/beast/phong_ung_vuong.png",
+   "name": "tsb_phong_ung_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_hoa_ky_lan": {
+   "file": "emoji/beast/au_hoa_ky_lan.png",
+   "name": "tsb_au_hoa_ky_lan",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.hoa_ky_lan": {
+   "file": "emoji/beast/hoa_ky_lan.png",
+   "name": "tsb_hoa_ky_lan",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.hoa_ky_lan_vuong": {
+   "file": "emoji/beast/hoa_ky_lan_vuong.png",
+   "name": "tsb_hoa_ky_lan_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_hoa_phuong": {
+   "file": "emoji/beast/au_hoa_phuong.png",
+   "name": "tsb_au_hoa_phuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.hoa_phuong": {
+   "file": "emoji/beast/hoa_phuong.png",
+   "name": "tsb_hoa_phuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.hoa_phuong_vuong": {
+   "file": "emoji/beast/hoa_phuong_vuong.png",
+   "name": "tsb_hoa_phuong_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_loi_bao": {
+   "file": "emoji/beast/au_loi_bao.png",
+   "name": "tsb_au_loi_bao",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.loi_bao": {
+   "file": "emoji/beast/loi_bao.png",
+   "name": "tsb_loi_bao",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.loi_bao_vuong": {
+   "file": "emoji/beast/loi_bao_vuong.png",
+   "name": "tsb_loi_bao_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_tho_hung": {
+   "file": "emoji/beast/au_tho_hung.png",
+   "name": "tsb_au_tho_hung",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.tho_hung": {
+   "file": "emoji/beast/tho_hung.png",
+   "name": "tsb_tho_hung",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.tho_hung_vuong": {
+   "file": "emoji/beast/tho_hung_vuong.png",
+   "name": "tsb_tho_hung_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_loi_dieu": {
+   "file": "emoji/beast/au_loi_dieu.png",
+   "name": "tsb_au_loi_dieu",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.loi_dieu": {
+   "file": "emoji/beast/loi_dieu.png",
+   "name": "tsb_loi_dieu",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.loi_dieu_vuong": {
+   "file": "emoji/beast/loi_dieu_vuong.png",
+   "name": "tsb_loi_dieu_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_bang_thiem": {
+   "file": "emoji/beast/au_bang_thiem.png",
+   "name": "tsb_au_bang_thiem",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.bang_thiem": {
+   "file": "emoji/beast/bang_thiem.png",
+   "name": "tsb_bang_thiem",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.bang_thiem_vuong": {
+   "file": "emoji/beast/bang_thiem_vuong.png",
+   "name": "tsb_bang_thiem_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_sinh_menh_huou": {
+   "file": "emoji/beast/au_sinh_menh_huou.png",
+   "name": "tsb_au_sinh_menh_huou",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.sinh_menh_huou": {
+   "file": "emoji/beast/sinh_menh_huou.png",
+   "name": "tsb_sinh_menh_huou",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.sinh_menh_huou_vuong": {
+   "file": "emoji/beast/sinh_menh_huou_vuong.png",
+   "name": "tsb_sinh_menh_huou_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_thuy_ngu": {
+   "file": "emoji/beast/au_thuy_ngu.png",
+   "name": "tsb_au_thuy_ngu",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.thuy_ngu": {
+   "file": "emoji/beast/thuy_ngu.png",
+   "name": "tsb_thuy_ngu",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.thuy_ngu_vuong": {
+   "file": "emoji/beast/thuy_ngu_vuong.png",
+   "name": "tsb_thuy_ngu_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_khong_gian_diep": {
+   "file": "emoji/beast/au_khong_gian_diep.png",
+   "name": "tsb_au_khong_gian_diep",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.khong_gian_diep": {
+   "file": "emoji/beast/khong_gian_diep.png",
+   "name": "tsb_khong_gian_diep",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.khong_gian_diep_vuong": {
+   "file": "emoji/beast/khong_gian_diep_vuong.png",
+   "name": "tsb_khong_gian_diep_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_moc_mang": {
+   "file": "emoji/beast/au_moc_mang.png",
+   "name": "tsb_au_moc_mang",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.moc_mang": {
+   "file": "emoji/beast/moc_mang.png",
+   "name": "tsb_moc_mang",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.moc_mang_vuong": {
+   "file": "emoji/beast/moc_mang_vuong.png",
+   "name": "tsb_moc_mang_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_thoi_gian_vien": {
+   "file": "emoji/beast/au_thoi_gian_vien.png",
+   "name": "tsb_au_thoi_gian_vien",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.thoi_gian_vien": {
+   "file": "emoji/beast/thoi_gian_vien.png",
+   "name": "tsb_thoi_gian_vien",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.thoi_gian_vien_vuong": {
+   "file": "emoji/beast/thoi_gian_vien_vuong.png",
+   "name": "tsb_thoi_gian_vien_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.au_hu_vo_bang": {
+   "file": "emoji/beast/au_hu_vo_bang.png",
+   "name": "tsb_au_hu_vo_bang",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.hu_vo_bang": {
+   "file": "emoji/beast/hu_vo_bang.png",
+   "name": "tsb_hu_vo_bang",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "beast.hu_vo_bang_vuong": {
+   "file": "emoji/beast/hu_vo_bang_vuong.png",
+   "name": "tsb_hu_vo_bang_vuong",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "beast"
+  },
+  "dao.kim_phong_dao": {
+   "file": "emoji/dao/kim_phong_dao.png",
+   "name": "tsd_kim_phong_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.moc_sinh_dao": {
+   "file": "emoji/dao/moc_sinh_dao.png",
+   "name": "tsd_moc_sinh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thuy_nhu_dao": {
+   "file": "emoji/dao/thuy_nhu_dao.png",
+   "name": "tsd_thuy_nhu_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.hoa_diem_dao": {
+   "file": "emoji/dao/hoa_diem_dao.png",
+   "name": "tsd_hoa_diem_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tho_hau_dao": {
+   "file": "emoji/dao/tho_hau_dao.png",
+   "name": "tsd_tho_hau_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.phong_hanh_dao": {
+   "file": "emoji/dao/phong_hanh_dao.png",
+   "name": "tsd_phong_hanh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.loi_dinh_dao": {
+   "file": "emoji/dao/loi_dinh_dao.png",
+   "name": "tsd_loi_dinh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.bang_phach_dao": {
+   "file": "emoji/dao/bang_phach_dao.png",
+   "name": "tsd_bang_phach_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.ngu_hanh_dao": {
+   "file": "emoji/dao/ngu_hanh_dao.png",
+   "name": "tsd_ngu_hanh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.nhat_dieu_dao": {
+   "file": "emoji/dao/nhat_dieu_dao.png",
+   "name": "tsd_nhat_dieu_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.nguyet_hoa_dao": {
+   "file": "emoji/dao/nguyet_hoa_dao.png",
+   "name": "tsd_nguyet_hoa_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tinh_than_dao": {
+   "file": "emoji/dao/tinh_than_dao.png",
+   "name": "tsd_tinh_than_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.van_vu_dao": {
+   "file": "emoji/dao/van_vu_dao.png",
+   "name": "tsd_van_vu_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.suong_tuyet_dao": {
+   "file": "emoji/dao/suong_tuyet_dao.png",
+   "name": "tsd_suong_tuyet_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.cuc_quang_dao": {
+   "file": "emoji/dao/cuc_quang_dao.png",
+   "name": "tsd_cuc_quang_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.luu_tinh_dao": {
+   "file": "emoji/dao/luu_tinh_dao.png",
+   "name": "tsd_luu_tinh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thien_loi_dao": {
+   "file": "emoji/dao/thien_loi_dao.png",
+   "name": "tsd_thien_loi_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tu_quy_dao": {
+   "file": "emoji/dao/tu_quy_dao.png",
+   "name": "tsd_tu_quy_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.sinh_co_dao": {
+   "file": "emoji/dao/sinh_co_dao.png",
+   "name": "tsd_sinh_co_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.huyet_mach_dao": {
+   "file": "emoji/dao/huyet_mach_dao.png",
+   "name": "tsd_huyet_mach_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tai_sinh_dao": {
+   "file": "emoji/dao/tai_sinh_dao.png",
+   "name": "tsd_tai_sinh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thao_moc_dao": {
+   "file": "emoji/dao/thao_moc_dao.png",
+   "name": "tsd_thao_moc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thu_linh_dao": {
+   "file": "emoji/dao/thu_linh_dao.png",
+   "name": "tsd_thu_linh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.truong_tho_dao": {
+   "file": "emoji/dao/truong_tho_dao.png",
+   "name": "tsd_truong_tho_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.hoa_sinh_dao": {
+   "file": "emoji/dao/hoa_sinh_dao.png",
+   "name": "tsd_hoa_sinh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.cot_nhuc_dao": {
+   "file": "emoji/dao/cot_nhuc_dao.png",
+   "name": "tsd_cot_nhuc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.van_linh_dao": {
+   "file": "emoji/dao/van_linh_dao.png",
+   "name": "tsd_van_linh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.than_niem_dao": {
+   "file": "emoji/dao/than_niem_dao.png",
+   "name": "tsd_than_niem_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.mong_canh_dao": {
+   "file": "emoji/dao/mong_canh_dao.png",
+   "name": "tsd_mong_canh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.ao_thuat_dao": {
+   "file": "emoji/dao/ao_thuat_dao.png",
+   "name": "tsd_ao_thuat_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tam_kinh_dao": {
+   "file": "emoji/dao/tam_kinh_dao.png",
+   "name": "tsd_tam_kinh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.hon_luc_dao": {
+   "file": "emoji/dao/hon_luc_dao.png",
+   "name": "tsd_hon_luc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.y_chi_dao": {
+   "file": "emoji/dao/y_chi_dao.png",
+   "name": "tsd_y_chi_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tich_tinh_dao": {
+   "file": "emoji/dao/tich_tinh_dao.png",
+   "name": "tsd_tich_tinh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.that_tinh_dao": {
+   "file": "emoji/dao/that_tinh_dao.png",
+   "name": "tsd_that_tinh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.than_thuc_dao": {
+   "file": "emoji/dao/than_thuc_dao.png",
+   "name": "tsd_than_thuc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.khong_gian_dao": {
+   "file": "emoji/dao/khong_gian_dao.png",
+   "name": "tsd_khong_gian_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thuan_di_dao": {
+   "file": "emoji/dao/thuan_di_dao.png",
+   "name": "tsd_thuan_di_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.phong_an_dao": {
+   "file": "emoji/dao/phong_an_dao.png",
+   "name": "tsd_phong_an_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tran_dao_dao": {
+   "file": "emoji/dao/tran_dao_dao.png",
+   "name": "tsd_tran_dao_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.hu_khong_dao": {
+   "file": "emoji/dao/hu_khong_dao.png",
+   "name": "tsd_hu_khong_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.gioi_bich_dao": {
+   "file": "emoji/dao/gioi_bich_dao.png",
+   "name": "tsd_gioi_bich_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thu_nguyen_dao": {
+   "file": "emoji/dao/thu_nguyen_dao.png",
+   "name": "tsd_thu_nguyen_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.na_di_dao": {
+   "file": "emoji/dao/na_di_dao.png",
+   "name": "tsd_na_di_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tu_ly_can_khon_dao": {
+   "file": "emoji/dao/tu_ly_can_khon_dao.png",
+   "name": "tsd_tu_ly_can_khon_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thoi_gian_dao": {
+   "file": "emoji/dao/thoi_gian_dao.png",
+   "name": "tsd_thoi_gian_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.qua_khu_dao": {
+   "file": "emoji/dao/qua_khu_dao.png",
+   "name": "tsd_qua_khu_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.hien_tai_dao": {
+   "file": "emoji/dao/hien_tai_dao.png",
+   "name": "tsd_hien_tai_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tuong_lai_dao": {
+   "file": "emoji/dao/tuong_lai_dao.png",
+   "name": "tsd_tuong_lai_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tue_nguyet_dao": {
+   "file": "emoji/dao/tue_nguyet_dao.png",
+   "name": "tsd_tue_nguyet_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.luan_chuyen_dao": {
+   "file": "emoji/dao/luan_chuyen_dao.png",
+   "name": "tsd_luan_chuyen_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.dinh_tre_dao": {
+   "file": "emoji/dao/dinh_tre_dao.png",
+   "name": "tsd_dinh_tre_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.gia_toc_dao": {
+   "file": "emoji/dao/gia_toc_dao.png",
+   "name": "tsd_gia_toc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.vinh_hang_dao": {
+   "file": "emoji/dao/vinh_hang_dao.png",
+   "name": "tsd_vinh_hang_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.nhan_qua_dao": {
+   "file": "emoji/dao/nhan_qua_dao.png",
+   "name": "tsd_nhan_qua_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.bao_ung_dao": {
+   "file": "emoji/dao/bao_ung_dao.png",
+   "name": "tsd_bao_ung_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.nghiep_luc_dao": {
+   "file": "emoji/dao/nghiep_luc_dao.png",
+   "name": "tsd_nghiep_luc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.duyen_phan_dao": {
+   "file": "emoji/dao/duyen_phan_dao.png",
+   "name": "tsd_duyen_phan_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.the_uoc_dao": {
+   "file": "emoji/dao/the_uoc_dao.png",
+   "name": "tsd_the_uoc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.khe_uoc_dao": {
+   "file": "emoji/dao/khe_uoc_dao.png",
+   "name": "tsd_khe_uoc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.doan_tuyen_dao": {
+   "file": "emoji/dao/doan_tuyen_dao.png",
+   "name": "tsd_doan_tuyen_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.luan_hoi_dao": {
+   "file": "emoji/dao/luan_hoi_dao.png",
+   "name": "tsd_luan_hoi_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.cong_duc_dao": {
+   "file": "emoji/dao/cong_duc_dao.png",
+   "name": "tsd_cong_duc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.van_menh_dao": {
+   "file": "emoji/dao/van_menh_dao.png",
+   "name": "tsd_van_menh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.khi_van_dao": {
+   "file": "emoji/dao/khi_van_dao.png",
+   "name": "tsd_khi_van_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thien_co_dao": {
+   "file": "emoji/dao/thien_co_dao.png",
+   "name": "tsd_thien_co_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.boi_toan_dao": {
+   "file": "emoji/dao/boi_toan_dao.png",
+   "name": "tsd_boi_toan_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.may_rui_dao": {
+   "file": "emoji/dao/may_rui_dao.png",
+   "name": "tsd_may_rui_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thien_menh_dao": {
+   "file": "emoji/dao/thien_menh_dao.png",
+   "name": "tsd_thien_menh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.nghich_menh_dao": {
+   "file": "emoji/dao/nghich_menh_dao.png",
+   "name": "tsd_nghich_menh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.so_kiep_dao": {
+   "file": "emoji/dao/so_kiep_dao.png",
+   "name": "tsd_so_kiep_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.chiem_tinh_dao": {
+   "file": "emoji/dao/chiem_tinh_dao.png",
+   "name": "tsd_chiem_tinh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tao_hoa_dao": {
+   "file": "emoji/dao/tao_hoa_dao.png",
+   "name": "tsd_tao_hoa_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.luyen_khi_dao": {
+   "file": "emoji/dao/luyen_khi_dao.png",
+   "name": "tsd_luyen_khi_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.dan_dao_dao": {
+   "file": "emoji/dao/dan_dao_dao.png",
+   "name": "tsd_dan_dao_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.phu_van_dao": {
+   "file": "emoji/dao/phu_van_dao.png",
+   "name": "tsd_phu_van_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.khoi_loi_dao": {
+   "file": "emoji/dao/khoi_loi_dao.png",
+   "name": "tsd_khoi_loi_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.dien_hoa_dao": {
+   "file": "emoji/dao/dien_hoa_dao.png",
+   "name": "tsd_dien_hoa_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.sang_tao_dao": {
+   "file": "emoji/dao/sang_tao_dao.png",
+   "name": "tsd_sang_tao_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.van_phap_dao": {
+   "file": "emoji/dao/van_phap_dao.png",
+   "name": "tsd_van_phap_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.dao_van_dao": {
+   "file": "emoji/dao/dao_van_dao.png",
+   "name": "tsd_dao_van_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.huy_diet_dao": {
+   "file": "emoji/dao/huy_diet_dao.png",
+   "name": "tsd_huy_diet_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.sat_luc_dao": {
+   "file": "emoji/dao/sat_luc_dao.png",
+   "name": "tsd_sat_luc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.kiem_dao_dao": {
+   "file": "emoji/dao/kiem_dao_dao.png",
+   "name": "tsd_kiem_dao_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.dao_dao_dao": {
+   "file": "emoji/dao/dao_dao_dao.png",
+   "name": "tsd_dao_dao_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.pha_diet_dao": {
+   "file": "emoji/dao/pha_diet_dao.png",
+   "name": "tsd_pha_diet_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tich_diet_dao": {
+   "file": "emoji/dao/tich_diet_dao.png",
+   "name": "tsd_tich_diet_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.bang_hoai_dao": {
+   "file": "emoji/dao/bang_hoai_dao.png",
+   "name": "tsd_bang_hoai_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.tu_vong_dao": {
+   "file": "emoji/dao/tu_vong_dao.png",
+   "name": "tsd_tu_vong_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.chien_y_dao": {
+   "file": "emoji/dao/chien_y_dao.png",
+   "name": "tsd_chien_y_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.hon_don_dao": {
+   "file": "emoji/dao/hon_don_dao.png",
+   "name": "tsd_hon_don_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.hu_vo_dao": {
+   "file": "emoji/dao/hu_vo_dao.png",
+   "name": "tsd_hu_vo_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.am_duong_dao": {
+   "file": "emoji/dao/am_duong_dao.png",
+   "name": "tsd_am_duong_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thai_cuc_dao": {
+   "file": "emoji/dao/thai_cuc_dao.png",
+   "name": "tsd_thai_cuc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.nguyen_so_dao": {
+   "file": "emoji/dao/nguyen_so_dao.png",
+   "name": "tsd_nguyen_so_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.hong_mong_dao": {
+   "file": "emoji/dao/hong_mong_dao.png",
+   "name": "tsd_hong_mong_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.vo_cuc_dao": {
+   "file": "emoji/dao/vo_cuc_dao.png",
+   "name": "tsd_vo_cuc_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.hon_nguyen_dao": {
+   "file": "emoji/dao/hon_nguyen_dao.png",
+   "name": "tsd_hon_nguyen_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.thai_so_dao": {
+   "file": "emoji/dao/thai_so_dao.png",
+   "name": "tsd_thai_so_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.sieu_thoat_dao": {
+   "file": "emoji/dao/sieu_thoat_dao.png",
+   "name": "tsd_sieu_thoat_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.bi_ngan_dao": {
+   "file": "emoji/dao/bi_ngan_dao.png",
+   "name": "tsd_bi_ngan_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.vo_danh_dao": {
+   "file": "emoji/dao/vo_danh_dao.png",
+   "name": "tsd_vo_danh_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.bat_kha_tri_dao": {
+   "file": "emoji/dao/bat_kha_tri_dao.png",
+   "name": "tsd_bat_kha_tri_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.ngoai_dao_dao": {
+   "file": "emoji/dao/ngoai_dao_dao.png",
+   "name": "tsd_ngoai_dao_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.vo_chung_dao": {
+   "file": "emoji/dao/vo_chung_dao.png",
+   "name": "tsd_vo_chung_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.quy_tich_dao": {
+   "file": "emoji/dao/quy_tich_dao.png",
+   "name": "tsd_quy_tich_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.nhat_niem_dao": {
+   "file": "emoji/dao/nhat_niem_dao.png",
+   "name": "tsd_nhat_niem_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "dao.vo_thuong_dao": {
+   "file": "emoji/dao/vo_thuong_dao.png",
+   "name": "tsd_vo_thuong_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "dao"
+  },
+  "ui.menu": {
+   "file": "emoji/ui/menu.png",
+   "name": "tsu_menu",
+   "unicode": "🏯",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.profile": {
+   "file": "emoji/ui/profile.png",
+   "name": "tsu_profile",
+   "unicode": "📋",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.stats": {
+   "file": "emoji/ui/stats.png",
+   "name": "tsu_stats",
+   "unicode": "📊",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.title": {
+   "file": "emoji/ui/title.png",
+   "name": "tsu_title",
+   "unicode": "🏷️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.cultivate": {
+   "file": "emoji/ui/cultivate.png",
+   "name": "tsu_cultivate",
+   "unicode": "🧘",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.closed_door": {
+   "file": "emoji/ui/closed_door.png",
+   "name": "tsu_closed_door",
+   "unicode": "🚪",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.breakthrough": {
+   "file": "emoji/ui/breakthrough.png",
+   "name": "tsu_breakthrough",
+   "unicode": "⚡",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.limit_break": {
+   "file": "emoji/ui/limit_break.png",
+   "name": "tsu_limit_break",
+   "unicode": "💥",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.enlighten": {
+   "file": "emoji/ui/enlighten.png",
+   "name": "tsu_enlighten",
+   "unicode": "👁️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.dao": {
+   "file": "emoji/ui/dao.png",
+   "name": "tsu_dao",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.dao_seed": {
+   "file": "emoji/ui/dao_seed.png",
+   "name": "tsu_dao_seed",
+   "unicode": "🌱",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.inner_world": {
+   "file": "emoji/ui/inner_world.png",
+   "name": "tsu_inner_world",
+   "unicode": "🌌",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.technique": {
+   "file": "emoji/ui/technique.png",
+   "name": "tsu_technique",
+   "unicode": "📖",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.skill": {
+   "file": "emoji/ui/skill.png",
+   "name": "tsu_skill",
+   "unicode": "✴️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.artifact": {
+   "file": "emoji/ui/artifact.png",
+   "name": "tsu_artifact",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.beast": {
+   "file": "emoji/ui/beast.png",
+   "name": "tsu_beast",
+   "unicode": "🐾",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.profession": {
+   "file": "emoji/ui/profession.png",
+   "name": "tsu_profession",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.world": {
+   "file": "emoji/ui/world.png",
+   "name": "tsu_world",
+   "unicode": "🌏",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.map": {
+   "file": "emoji/ui/map.png",
+   "name": "tsu_map",
+   "unicode": "🗺️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.explore": {
+   "file": "emoji/ui/explore.png",
+   "name": "tsu_explore",
+   "unicode": "🧭",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.sect": {
+   "file": "emoji/ui/sect.png",
+   "name": "tsu_sect",
+   "unicode": "🏯",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.inventory": {
+   "file": "emoji/ui/inventory.png",
+   "name": "tsu_inventory",
+   "unicode": "🎒",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.quest": {
+   "file": "emoji/ui/quest.png",
+   "name": "tsu_quest",
+   "unicode": "📜",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.achievement": {
+   "file": "emoji/ui/achievement.png",
+   "name": "tsu_achievement",
+   "unicode": "🏆",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.welfare": {
+   "file": "emoji/ui/welfare.png",
+   "name": "tsu_welfare",
+   "unicode": "🎊",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.mail": {
+   "file": "emoji/ui/mail.png",
+   "name": "tsu_mail",
+   "unicode": "✉️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.giftcode": {
+   "file": "emoji/ui/giftcode.png",
+   "name": "tsu_giftcode",
+   "unicode": "🎁",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.compensation": {
+   "file": "emoji/ui/compensation.png",
+   "name": "tsu_compensation",
+   "unicode": "🛡️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.legacy_reward": {
+   "file": "emoji/ui/legacy_reward.png",
+   "name": "tsu_legacy_reward",
+   "unicode": "📦",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.shop": {
+   "file": "emoji/ui/shop.png",
+   "name": "tsu_shop",
+   "unicode": "🏪",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.market": {
+   "file": "emoji/ui/market.png",
+   "name": "tsu_market",
+   "unicode": "⚖️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.trade": {
+   "file": "emoji/ui/trade.png",
+   "name": "tsu_trade",
+   "unicode": "🤝",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.battle": {
+   "file": "emoji/ui/battle.png",
+   "name": "tsu_battle",
+   "unicode": "⚔️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.boss": {
+   "file": "emoji/ui/boss.png",
+   "name": "tsu_boss",
+   "unicode": "👹",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.dungeon": {
+   "file": "emoji/ui/dungeon.png",
+   "name": "tsu_dungeon",
+   "unicode": "🏰",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.npc": {
+   "file": "emoji/ui/npc.png",
+   "name": "tsu_npc",
+   "unicode": "🧙",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.reincarnation": {
+   "file": "emoji/ui/reincarnation.png",
+   "name": "tsu_reincarnation",
+   "unicode": "♻️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.settings": {
+   "file": "emoji/ui/settings.png",
+   "name": "tsu_settings",
+   "unicode": "⚙️",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.spirit_root": {
+   "file": "emoji/ui/spirit_root.png",
+   "name": "tsu_spirit_root",
+   "unicode": "🌿",
+   "animated": false,
+   "category": "ui"
+  },
+  "ui.body": {
+   "file": "emoji/ui/body.png",
+   "name": "tsu_body",
+   "unicode": "💪",
+   "animated": false,
+   "category": "ui"
+  },
+  "btn.prev": {
+   "file": "emoji/btn/prev.png",
+   "name": "tsn_prev",
+   "unicode": "◀️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.next": {
+   "file": "emoji/btn/next.png",
+   "name": "tsn_next",
+   "unicode": "▶️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.close": {
+   "file": "emoji/btn/close.png",
+   "name": "tsn_close",
+   "unicode": "✖️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.refresh": {
+   "file": "emoji/btn/refresh.png",
+   "name": "tsn_refresh",
+   "unicode": "🔄",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.home": {
+   "file": "emoji/btn/home.png",
+   "name": "tsn_home",
+   "unicode": "🏠",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.search": {
+   "file": "emoji/btn/search.png",
+   "name": "tsn_search",
+   "unicode": "🔍",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.plus": {
+   "file": "emoji/btn/plus.png",
+   "name": "tsn_plus",
+   "unicode": "➕",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.minus": {
+   "file": "emoji/btn/minus.png",
+   "name": "tsn_minus",
+   "unicode": "➖",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.check": {
+   "file": "emoji/btn/check.png",
+   "name": "tsn_check",
+   "unicode": "✅",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.star": {
+   "file": "emoji/btn/star.png",
+   "name": "tsn_star",
+   "unicode": "⭐",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.edit": {
+   "file": "emoji/btn/edit.png",
+   "name": "tsn_edit",
+   "unicode": "✏️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.ban": {
+   "file": "emoji/btn/ban.png",
+   "name": "tsn_ban",
+   "unicode": "🚫",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.stop": {
+   "file": "emoji/btn/stop.png",
+   "name": "tsn_stop",
+   "unicode": "⛔",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.lock": {
+   "file": "emoji/btn/lock.png",
+   "name": "tsn_lock",
+   "unicode": "🔒",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.hourglass": {
+   "file": "emoji/btn/hourglass.png",
+   "name": "tsn_hourglass",
+   "unicode": "⏳",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.infinity": {
+   "file": "emoji/btn/infinity.png",
+   "name": "tsn_infinity",
+   "unicode": "♾️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.martial": {
+   "file": "emoji/btn/martial.png",
+   "name": "tsn_martial",
+   "unicode": "🥋",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.graduate": {
+   "file": "emoji/btn/graduate.png",
+   "name": "tsn_graduate",
+   "unicode": "🎓",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.dna": {
+   "file": "emoji/btn/dna.png",
+   "name": "tsn_dna",
+   "unicode": "🧬",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.books": {
+   "file": "emoji/btn/books.png",
+   "name": "tsn_books",
+   "unicode": "📚",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.scroll": {
+   "file": "emoji/btn/scroll.png",
+   "name": "tsn_scroll",
+   "unicode": "📜",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.note": {
+   "file": "emoji/btn/note.png",
+   "name": "tsn_note",
+   "unicode": "📝",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.calendar": {
+   "file": "emoji/btn/calendar.png",
+   "name": "tsn_calendar",
+   "unicode": "📅",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.chat": {
+   "file": "emoji/btn/chat.png",
+   "name": "tsn_chat",
+   "unicode": "💬",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.horn": {
+   "file": "emoji/btn/horn.png",
+   "name": "tsn_horn",
+   "unicode": "📯",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.cabinet": {
+   "file": "emoji/btn/cabinet.png",
+   "name": "tsn_cabinet",
+   "unicode": "🗄️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.shield": {
+   "file": "emoji/btn/shield.png",
+   "name": "tsn_shield",
+   "unicode": "🛡️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.blood": {
+   "file": "emoji/btn/blood.png",
+   "name": "tsn_blood",
+   "unicode": "🩸",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.storm": {
+   "file": "emoji/btn/storm.png",
+   "name": "tsn_storm",
+   "unicode": "🌩️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.inbox": {
+   "file": "emoji/btn/inbox.png",
+   "name": "tsn_inbox",
+   "unicode": "📥",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.save": {
+   "file": "emoji/btn/save.png",
+   "name": "tsn_save",
+   "unicode": "💾",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.cloud": {
+   "file": "emoji/btn/cloud.png",
+   "name": "tsn_cloud",
+   "unicode": "☁️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.gem": {
+   "file": "emoji/btn/gem.png",
+   "name": "tsn_gem",
+   "unicode": "💎",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.medal": {
+   "file": "emoji/btn/medal.png",
+   "name": "tsn_medal",
+   "unicode": "🎖️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.event": {
+   "file": "emoji/btn/event.png",
+   "name": "tsn_event",
+   "unicode": "🎆",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.bank": {
+   "file": "emoji/btn/bank.png",
+   "name": "tsn_bank",
+   "unicode": "🏦",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.landscape": {
+   "file": "emoji/btn/landscape.png",
+   "name": "tsn_landscape",
+   "unicode": "🏞️",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.tree": {
+   "file": "emoji/btn/tree.png",
+   "name": "tsn_tree",
+   "unicode": "🌳",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.grain": {
+   "file": "emoji/btn/grain.png",
+   "name": "tsn_grain",
+   "unicode": "🌾",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.vortex": {
+   "file": "emoji/btn/vortex.png",
+   "name": "tsn_vortex",
+   "unicode": "🌀",
+   "animated": false,
+   "category": "btn"
+  },
+  "btn.spark": {
+   "file": "emoji/btn/spark.png",
+   "name": "tsn_spark",
+   "unicode": "✨",
+   "animated": false,
+   "category": "btn"
+  },
+  "status.success": {
+   "file": "emoji/status/success.png",
+   "name": "tsx_success",
+   "unicode": "✅",
+   "animated": false,
+   "category": "status"
+  },
+  "status.failed": {
+   "file": "emoji/status/failed.png",
+   "name": "tsx_failed",
+   "unicode": "❌",
+   "animated": false,
+   "category": "status"
+  },
+  "status.buff": {
+   "file": "emoji/status/buff.png",
+   "name": "tsx_buff",
+   "unicode": "🔺",
+   "animated": false,
+   "category": "status"
+  },
+  "status.debuff": {
+   "file": "emoji/status/debuff.png",
+   "name": "tsx_debuff",
+   "unicode": "🔻",
+   "animated": false,
+   "category": "status"
+  },
+  "status.meridian": {
+   "file": "emoji/status/meridian.png",
+   "name": "tsx_meridian",
+   "unicode": "🫀",
+   "animated": false,
+   "category": "status"
+  },
+  "status.burn": {
+   "file": "emoji/status/burn.png",
+   "name": "tsx_burn",
+   "unicode": "🔥",
+   "animated": false,
+   "category": "status"
+  },
+  "status.poison": {
+   "file": "emoji/status/poison.png",
+   "name": "tsx_poison",
+   "unicode": "☠️",
+   "animated": false,
+   "category": "status"
+  },
+  "status.bleed": {
+   "file": "emoji/status/bleed.png",
+   "name": "tsx_bleed",
+   "unicode": "🩸",
+   "animated": false,
+   "category": "status"
+  },
+  "status.freeze": {
+   "file": "emoji/status/freeze.png",
+   "name": "tsx_freeze",
+   "unicode": "❄️",
+   "animated": false,
+   "category": "status"
+  },
+  "status.stun": {
+   "file": "emoji/status/stun.png",
+   "name": "tsx_stun",
+   "unicode": "💫",
+   "animated": false,
+   "category": "status"
+  },
+  "status.slow": {
+   "file": "emoji/status/slow.png",
+   "name": "tsx_slow",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.armor_break": {
+   "file": "emoji/status/armor_break.png",
+   "name": "tsx_armor_break",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.blind": {
+   "file": "emoji/status/blind.png",
+   "name": "tsx_blind",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.silence": {
+   "file": "emoji/status/silence.png",
+   "name": "tsx_silence",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.regen": {
+   "file": "emoji/status/regen.png",
+   "name": "tsx_regen",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.shield": {
+   "file": "emoji/status/shield.png",
+   "name": "tsx_shield",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.domain": {
+   "file": "emoji/status/domain.png",
+   "name": "tsx_domain",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.phap_tuong": {
+   "file": "emoji/status/phap_tuong.png",
+   "name": "tsx_phap_tuong",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.fatigue": {
+   "file": "emoji/status/fatigue.png",
+   "name": "tsx_fatigue",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.impurity": {
+   "file": "emoji/status/impurity.png",
+   "name": "tsx_impurity",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.locked": {
+   "file": "emoji/status/locked.png",
+   "name": "tsx_locked",
+   "unicode": "🔒",
+   "animated": false,
+   "category": "status"
+  },
+  "status.unlocked": {
+   "file": "emoji/status/unlocked.png",
+   "name": "tsx_unlocked",
+   "unicode": "🔓",
+   "animated": false,
+   "category": "status"
+  },
+  "status.sentient": {
+   "file": "emoji/status/sentient.png",
+   "name": "tsx_sentient",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.new": {
+   "file": "emoji/status/new.png",
+   "name": "tsx_new",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.hot": {
+   "file": "emoji/status/hot.png",
+   "name": "tsx_hot",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.cooldown": {
+   "file": "emoji/status/cooldown.png",
+   "name": "tsx_cooldown",
+   "unicode": "⏳",
+   "animated": false,
+   "category": "status"
+  },
+  "status.ready": {
+   "file": "emoji/status/ready.png",
+   "name": "tsx_ready",
+   "unicode": "✨",
+   "animated": false,
+   "category": "status"
+  },
+  "status.warning": {
+   "file": "emoji/status/warning.png",
+   "name": "tsx_warning",
+   "unicode": "⚠️",
+   "animated": false,
+   "category": "status"
+  },
+  "status.info": {
+   "file": "emoji/status/info.png",
+   "name": "tsx_info",
+   "unicode": "ℹ️",
+   "animated": false,
+   "category": "status"
+  },
+  "status.event": {
+   "file": "emoji/status/event.png",
+   "name": "tsx_event",
+   "unicode": "🎆",
+   "animated": false,
+   "category": "status"
+  }
+ },
+ "aliases": {
+  "currency.spirit_stone": "resource.linh_thach",
+  "currency.spirit_crystal": "resource.linh_tinh",
+  "currency.dao_crystal": "resource.dao_tinh",
+  "currency.heaven_point": "resource.thien_co",
+  "currency.contribution": "resource.cong_hien",
+  "currency.reputation": "resource.danh_vong",
+  "currency.era_seal": "resource.ky_nguyen_an",
+  "ui.enter": "ui.menu",
+  "ui.prof_luyen_dan_su": "ui.profession",
+  "ui.prof_luyen_khi_su": "ui.profession",
+  "ui.prof_tran_phap_su": "ui.profession",
+  "ui.prof_phu_luc_su": "ui.profession",
+  "ui.prof_linh_thuc_su": "ui.profession",
+  "ui.prof_ngu_linh_su": "ui.profession",
+  "ui.prof_thien_co_su": "ui.profession",
+  "ui.prof_khoi_loi_su": "ui.profession",
+  "ui.prof_giam_bao_su": "ui.profession",
+  "ui.prof_tao_gioi_su": "ui.profession",
+  "ui.prof_dao_van_su": "ui.profession",
+  "ui.prof_cong_phap_dien_hoa_su": "ui.profession",
+  "item.tieu_linh_thach_tui": "resource.tieu_linh_thach_tui",
+  "item.trung_linh_thach_tui": "resource.trung_linh_thach_tui",
+  "item.dai_linh_thach_tui": "resource.dai_linh_thach_tui",
+  "item.linh_tinh_hap": "resource.linh_tinh_hap",
+  "item.dao_tinh_hap": "resource.dao_tinh_hap",
+  "item.thien_co_lenh": "resource.thien_co_lenh",
+  "item.hoa_qua": "herb.hoa_qua",
+  "item.bang_hoa": "herb.bang_hoa",
+  "item.phuong_sam": "herb.phuong_sam",
+  "item.van_diep": "herb.van_diep",
+  "item.tinh_truc": "herb.tinh_truc",
+  "item.thanh_hoa": "herb.thanh_hoa",
+  "item.ngoc_qua": "herb.ngoc_qua",
+  "item.tu_sam": "herb.tu_sam",
+  "item.bang_can": "herb.bang_can",
+  "item.linh_truc": "herb.linh_truc",
+  "item.tinh_diep": "herb.tinh_diep",
+  "item.thien_lien": "herb.thien_lien",
+  "item.van_chi": "herb.van_chi",
+  "item.nguyet_lan": "herb.nguyet_lan",
+  "item.hac_sam": "herb.hac_sam",
+  "item.bach_cuc": "herb.bach_cuc",
+  "item.bang_diep": "herb.bang_diep",
+  "item.hoa_sam": "herb.hoa_sam",
+  "item.thanh_chi": "herb.thanh_chi",
+  "item.huyet_truc": "herb.huyet_truc",
+  "item.nguyet_cuc": "herb.nguyet_cuc",
+  "item.huyet_lan": "herb.huyet_lan",
+  "item.kim_qua": "herb.kim_qua",
+  "item.tu_lien": "herb.tu_lien",
+  "item.hoa_linh_thao": "herb.hoa_linh_thao",
+  "item.cuu_qua": "herb.cuu_qua",
+  "item.nhat_dang": "herb.nhat_dang",
+  "item.nhat_qua": "herb.nhat_qua",
+  "item.thien_dang": "herb.thien_dang",
+  "item.thien_truc": "herb.thien_truc",
+  "item.cuu_chi": "herb.cuu_chi",
+  "item.hu_dang": "herb.hu_dang",
+  "item.thanh_cuc": "herb.thanh_cuc",
+  "item.linh_cuc": "herb.linh_cuc",
+  "item.hac_diep": "herb.hac_diep",
+  "item.hu_sam": "herb.hu_sam",
+  "item.hoa_can": "herb.hoa_can",
+  "item.tinh_can": "herb.tinh_can",
+  "item.hoa_dang": "herb.hoa_dang",
+  "item.kim_diep": "herb.kim_diep",
+  "item.bach_dang": "herb.bach_dang",
+  "item.ngoc_can": "herb.ngoc_can",
+  "item.bach_sam": "herb.bach_sam",
+  "item.kim_can": "herb.kim_can",
+  "item.cuu_cuc": "herb.cuu_cuc",
+  "item.van_qua": "herb.van_qua",
+  "item.hu_chi": "herb.hu_chi",
+  "item.nhat_can": "herb.nhat_can",
+  "item.bach_lien": "herb.bach_lien",
+  "item.hac_truc": "herb.hac_truc",
+  "item.cuu_dang": "herb.cuu_dang",
+  "item.u_can": "herb.u_can",
+  "item.bach_lan": "herb.bach_lan",
+  "item.hu_lien": "herb.hu_lien",
+  "item.phuong_linh_thao": "herb.phuong_linh_thao",
+  "item.thien_lan": "herb.thien_lan",
+  "item.hoa_diep": "herb.hoa_diep",
+  "item.thanh_lien": "herb.thanh_lien",
+  "item.hoa_lien": "herb.hoa_lien",
+  "item.cuu_sam": "herb.cuu_sam",
+  "item.thanh_sam": "herb.nhat_can",
+  "item.tu_diep": "herb.nhat_dang",
+  "item.bang_truc": "herb.hac_truc",
+  "item.u_hoa": "herb.cuu_cuc",
+  "item.ngoc_diep": "herb.hoa_can",
+  "item.u_diep": "herb.cuu_chi",
+  "item.thanh_diep": "herb.hoa_linh_thao",
+  "item.bang_chi": "herb.hu_dang",
+  "item.long_hoa": "herb.cuu_sam",
+  "item.hac_hoa": "herb.nhat_can",
+  "item.nhat_linh_thao": "herb.thanh_cuc",
+  "item.hoa_lan": "herb.phuong_sam",
+  "item.cuu_can": "herb.hac_sam",
+  "item.u_cuc": "herb.nhat_can",
+  "item.hac_cuc": "herb.cuu_dang",
+  "item.bach_hoa": "herb.cuu_qua",
+  "item.ngoc_hoa": "herb.cuu_dang",
+  "item.tinh_cuc": "herb.thanh_hoa",
+  "item.kim_truc": "herb.kim_qua",
+  "item.u_lien": "herb.hoa_can",
+  "item.linh_duoc_tinh_hoa": "herb.nhat_dang",
+  "item.tu_linh_dan": "herb.tu_linh_dan",
+  "item.co_co_dan": "herb.co_co_dan",
+  "item.tay_tuy_dan": "herb.tay_tuy_dan",
+  "item.thanh_tam_dan": "herb.thanh_tam_dan",
+  "item.dinh_tam_dan": "herb.dinh_tam_dan",
+  "item.hoi_xuan_dan": "herb.hoi_xuan_dan",
+  "item.duong_hon_dan": "herb.duong_hon_dan",
+  "item.khai_tri_dan": "herb.khai_tri_dan",
+  "item.pha_canh_dan": "herb.pha_canh_dan",
+  "item.tu_khi_dan": "herb.tu_khi_dan",
+  "item.thuong_pham_tu_linh_dan": "herb.thuong_pham_tu_linh_dan",
+  "item.thuong_pham_co_co_dan": "herb.thuong_pham_co_co_dan",
+  "item.thuong_pham_tay_tuy_dan": "herb.thuong_pham_tay_tuy_dan",
+  "item.thuong_pham_thanh_tam_dan": "herb.thuong_pham_thanh_tam_dan",
+  "item.thuong_pham_dinh_tam_dan": "herb.thuong_pham_dinh_tam_dan",
+  "item.thuong_pham_hoi_xuan_dan": "herb.thuong_pham_hoi_xuan_dan",
+  "item.thuong_pham_duong_hon_dan": "herb.thuong_pham_duong_hon_dan",
+  "item.thuong_pham_khai_tri_dan": "herb.thuong_pham_khai_tri_dan",
+  "item.thuong_pham_pha_canh_dan": "herb.thuong_pham_pha_canh_dan",
+  "item.thuong_pham_tu_khi_dan": "herb.thuong_pham_tu_khi_dan",
+  "item.huyen_pham_tu_linh_dan": "herb.pha_canh_dan",
+  "item.huyen_pham_co_co_dan": "herb.pha_canh_dan",
+  "item.huyen_pham_tay_tuy_dan": "herb.thuong_pham_duong_hon_dan",
+  "item.huyen_pham_thanh_tam_dan": "herb.co_co_dan",
+  "item.huyen_pham_dinh_tam_dan": "herb.tu_khi_dan",
+  "item.huyen_pham_hoi_xuan_dan": "herb.thuong_pham_tay_tuy_dan",
+  "item.huyen_pham_duong_hon_dan": "herb.thuong_pham_dinh_tam_dan",
+  "item.huyen_pham_khai_tri_dan": "herb.thuong_pham_duong_hon_dan",
+  "item.huyen_pham_pha_canh_dan": "herb.thuong_pham_co_co_dan",
+  "item.huyen_pham_tu_khi_dan": "herb.thuong_pham_khai_tri_dan",
+  "item.dia_pham_tu_linh_dan": "herb.tu_linh_dan",
+  "item.dia_pham_co_co_dan": "herb.tu_linh_dan",
+  "item.dia_pham_tay_tuy_dan": "herb.pha_canh_dan",
+  "item.dia_pham_thanh_tam_dan": "herb.thuong_pham_thanh_tam_dan",
+  "item.dia_pham_dinh_tam_dan": "herb.co_co_dan",
+  "item.dia_pham_hoi_xuan_dan": "herb.dinh_tam_dan",
+  "item.dia_pham_duong_hon_dan": "herb.duong_hon_dan",
+  "item.dia_pham_khai_tri_dan": "herb.pha_canh_dan",
+  "item.dia_pham_pha_canh_dan": "herb.thanh_tam_dan",
+  "item.dia_pham_tu_khi_dan": "herb.tu_khi_dan",
+  "item.thien_pham_tu_linh_dan": "herb.thuong_pham_khai_tri_dan",
+  "item.thien_pham_co_co_dan": "herb.thuong_pham_khai_tri_dan",
+  "item.thien_pham_tay_tuy_dan": "herb.hoi_xuan_dan",
+  "item.thien_pham_thanh_tam_dan": "herb.thuong_pham_tu_linh_dan",
+  "item.thien_pham_dinh_tam_dan": "herb.thuong_pham_pha_canh_dan",
+  "item.thien_pham_hoi_xuan_dan": "herb.co_co_dan",
+  "item.thien_pham_duong_hon_dan": "herb.thanh_tam_dan",
+  "item.thien_pham_khai_tri_dan": "herb.hoi_xuan_dan",
+  "item.thien_pham_pha_canh_dan": "herb.tu_linh_dan",
+  "item.thien_pham_tu_khi_dan": "herb.duong_hon_dan",
+  "item.thanh_pham_tu_linh_dan": "herb.thuong_pham_hoi_xuan_dan",
+  "item.thanh_pham_co_co_dan": "herb.thuong_pham_hoi_xuan_dan",
+  "item.thanh_pham_tay_tuy_dan": "herb.thanh_tam_dan",
+  "item.thanh_pham_thanh_tam_dan": "herb.pha_canh_dan",
+  "item.thanh_pham_dinh_tam_dan": "herb.thuong_pham_duong_hon_dan",
+  "item.thanh_pham_hoi_xuan_dan": "herb.thuong_pham_tu_khi_dan",
+  "item.thanh_pham_duong_hon_dan": "herb.co_co_dan",
+  "item.thanh_pham_khai_tri_dan": "herb.thanh_tam_dan",
+  "item.thanh_pham_pha_canh_dan": "herb.thuong_pham_pha_canh_dan",
+  "item.thanh_pham_tu_khi_dan": "herb.dinh_tam_dan",
+  "item.tien_pham_tu_linh_dan": "herb.thuong_pham_tu_khi_dan",
+  "item.tien_pham_co_co_dan": "herb.thuong_pham_tu_khi_dan",
+  "item.tien_pham_tay_tuy_dan": "herb.khai_tri_dan",
+  "item.tien_pham_thanh_tam_dan": "herb.thuong_pham_tay_tuy_dan",
+  "item.tien_pham_dinh_tam_dan": "herb.tu_linh_dan",
+  "item.tien_pham_hoi_xuan_dan": "herb.thanh_tam_dan",
+  "item.tien_pham_duong_hon_dan": "herb.hoi_xuan_dan",
+  "item.tien_pham_khai_tri_dan": "herb.khai_tri_dan",
+  "item.tien_pham_pha_canh_dan": "herb.tay_tuy_dan",
+  "item.tien_pham_tu_khi_dan": "herb.pha_canh_dan",
+  "item.than_pham_tu_linh_dan": "herb.thuong_pham_khai_tri_dan",
+  "item.than_pham_co_co_dan": "herb.thuong_pham_khai_tri_dan",
+  "item.than_pham_tay_tuy_dan": "herb.hoi_xuan_dan",
+  "item.than_pham_thanh_tam_dan": "herb.thuong_pham_tu_linh_dan",
+  "item.than_pham_dinh_tam_dan": "herb.thuong_pham_pha_canh_dan",
+  "item.than_pham_hoi_xuan_dan": "herb.co_co_dan",
+  "item.than_pham_duong_hon_dan": "herb.thanh_tam_dan",
+  "item.than_pham_khai_tri_dan": "herb.hoi_xuan_dan",
+  "item.than_pham_pha_canh_dan": "herb.tu_linh_dan",
+  "item.than_pham_tu_khi_dan": "herb.duong_hon_dan",
+  "item.hac_thiet": "resource.hac_thiet",
+  "item.xich_thiet": "resource.xich_thiet",
+  "item.thanh_thiet": "resource.thanh_thiet",
+  "item.tu_thiet": "resource.tu_thiet",
+  "item.bach_thiet": "resource.bach_thiet",
+  "item.kim_thiet": "resource.kim_thiet",
+  "item.huyen_thiet": "resource.huyen_thiet",
+  "item.luu_thiet": "resource.luu_thiet",
+  "item.tinh_thiet": "resource.tinh_thiet",
+  "item.ngan_thiet": "resource.ngan_thiet",
+  "item.hac_dong": "resource.hac_dong",
+  "item.xich_dong": "resource.xich_dong",
+  "item.thanh_dong": "resource.thanh_dong",
+  "item.tu_dong": "resource.tu_dong",
+  "item.bach_dong": "resource.bach_dong",
+  "item.kim_dong": "resource.kim_dong",
+  "item.huyen_dong": "resource.huyen_dong",
+  "item.luu_dong": "resource.luu_dong",
+  "item.tinh_dong": "resource.tinh_dong",
+  "item.ngan_dong": "resource.ngan_dong",
+  "item.hac_tinh_kim": "resource.hac_tinh_kim",
+  "item.xich_tinh_kim": "resource.xich_tinh_kim",
+  "item.thanh_tinh_kim": "resource.thanh_tinh_kim",
+  "item.tu_tinh_kim": "resource.tu_tinh_kim",
+  "item.bach_tinh_kim": "resource.bach_tinh_kim",
+  "item.kim_tinh_kim": "resource.kim_tinh_kim",
+  "item.huyen_tinh_kim": "resource.huyen_tinh_kim",
+  "item.luu_tinh_kim": "resource.luu_tinh_kim",
+  "item.tinh_tinh_kim": "resource.tinh_tinh_kim",
+  "item.ngan_tinh_kim": "resource.ngan_tinh_kim",
+  "item.hac_ngoc_thach": "resource.hac_ngoc_thach",
+  "item.xich_ngoc_thach": "resource.xich_ngoc_thach",
+  "item.thanh_ngoc_thach": "resource.thanh_ngoc_thach",
+  "item.tu_ngoc_thach": "resource.tu_ngoc_thach",
+  "item.bach_ngoc_thach": "resource.bach_ngoc_thach",
+  "item.kim_ngoc_thach": "resource.kim_ngoc_thach",
+  "item.huyen_ngoc_thach": "resource.huyen_ngoc_thach",
+  "item.luu_ngoc_thach": "resource.luu_ngoc_thach",
+  "item.tinh_ngoc_thach": "resource.tinh_ngoc_thach",
+  "item.ngan_ngoc_thach": "resource.ngan_ngoc_thach",
+  "item.hac_thuy_tinh": "resource.hac_thuy_tinh",
+  "item.xich_thuy_tinh": "resource.xich_thuy_tinh",
+  "item.thanh_thuy_tinh": "resource.thanh_thuy_tinh",
+  "item.tu_thuy_tinh": "resource.tu_thuy_tinh",
+  "item.bach_thuy_tinh": "resource.bach_thuy_tinh",
+  "item.kim_thuy_tinh": "resource.kim_thuy_tinh",
+  "item.huyen_thuy_tinh": "resource.huyen_thuy_tinh",
+  "item.luu_thuy_tinh": "resource.thanh_ngoc_thach",
+  "item.tinh_thuy_tinh": "resource.kim_thiet",
+  "item.ngan_thuy_tinh": "resource.thien_co",
+  "item.ngo_dao_thach": "resource.ngan_thiet",
+  "item.pham_pham_yeu_dan": "resource.thanh_tinh_kim",
+  "item.dia_pham_yeu_dan": "resource.thanh_tinh_kim",
+  "item.tien_pham_yeu_dan": "resource.thanh_ngoc_thach",
+  "item.pham_pham_linh_cot": "resource.ngan_thiet",
+  "item.dia_pham_linh_cot": "resource.ngan_thiet",
+  "item.tien_pham_linh_cot": "resource.ngan_dong",
+  "item.linh_pham_thu_bi": "resource.xich_thuy_tinh",
+  "item.thien_pham_thu_bi": "resource.hac_ngoc_thach",
+  "item.than_pham_thu_bi": "resource.xich_thuy_tinh",
+  "item.linh_pham_linh_vu": "resource.tu_thuy_tinh",
+  "item.thien_pham_linh_vu": "resource.thanh_ngoc_thach",
+  "item.than_pham_linh_vu": "resource.tu_thuy_tinh",
+  "item.huyen_pham_tinh_huyet_thu": "resource.tu_ngoc_thach",
+  "item.thanh_pham_tinh_huyet_thu": "resource.xich_dong",
+  "item.dao_pham_tinh_huyet_thu": "resource.tinh_tinh_kim",
+  "item.huyen_pham_long_lan": "resource.bach_dong",
+  "item.thanh_pham_long_lan": "resource.danh_vong",
+  "item.dao_pham_long_lan": "resource.ngan_thiet",
+  "item.dia_pham_phuong_vu": "resource.tinh_tinh_kim",
+  "item.tien_pham_phuong_vu": "resource.tinh_ngoc_thach",
+  "item.hon_nguyen_pham_phuong_vu": "resource.tinh_tinh_kim",
+  "item.dia_pham_quy_giap": "resource.bach_tinh_kim",
+  "item.tien_pham_quy_giap": "resource.bach_ngoc_thach",
+  "item.hon_nguyen_pham_quy_giap": "resource.bach_tinh_kim",
+  "item.linh_moc": "resource.linh_tinh",
+  "item.huyen_ti": "resource.huyen_dong",
+  "item.van_mau": "resource.hac_dong",
+  "item.tinh_sa": "resource.ngan_thiet",
+  "item.linh_dich": "resource.luu_dong",
+  "item.hu_khong_thach": "resource.tu_dong",
+  "item.thoi_gian_sa": "resource.hac_thuy_tinh",
+  "item.hon_don_khi": "resource.thien_co_lenh",
+  "item.dao_van_tinh": "resource.kim_thuy_tinh",
+  "item.phu_chi": "resource.tu_thiet",
+  "item.linh_mac": "resource.bach_ngoc_thach",
+  "item.tran_ky": "resource.luu_tinh_kim",
+  "item.khoi_loi_hach": "resource.thanh_dong",
+  "item.thien_co_ti": "resource.bach_thiet",
+  "item.gioi_thach": "resource.huyen_thiet",
+  "item.menh_ti": "resource.luu_thiet",
+  "item.kim_cuong_tinh_huyet": "resource.luu_tinh_kim",
+  "item.thanh_moc_tinh_huyet": "resource.huyen_dong",
+  "item.huyen_thuy_tinh_huyet": "resource.linh_tinh_hap",
+  "item.liet_hoa_tinh_huyet": "resource.tinh_tinh_kim",
+  "item.hau_tho_tinh_huyet": "resource.trung_linh_thach_tui",
+  "item.tat_phong_tinh_huyet": "resource.kim_ngoc_thach",
+  "item.loi_linh_tinh_huyet": "resource.luu_ngoc_thach",
+  "item.han_bang_tinh_huyet": "resource.kim_thiet",
+  "item.thanh_quang_tinh_huyet": "resource.linh_tinh_hap",
+  "item.u_minh_tinh_huyet": "resource.xich_dong",
+  "item.hu_khong_tinh_huyet": "resource.thanh_thuy_tinh",
+  "item.truong_sinh_tinh_huyet": "resource.xich_ngoc_thach",
+  "item.hon_don_tinh_huyet": "resource.danh_vong",
+  "item.realm_mat_00": "resource.bach_thuy_tinh",
+  "item.realm_mat_01": "resource.kim_thuy_tinh",
+  "item.realm_mat_02": "resource.huyen_thuy_tinh",
+  "item.realm_mat_03": "resource.linh_thach",
+  "item.realm_mat_04": "resource.linh_tinh",
+  "item.realm_mat_05": "resource.dao_tinh",
+  "item.realm_mat_06": "resource.thien_co",
+  "item.realm_mat_07": "resource.cong_hien",
+  "item.realm_mat_08": "resource.danh_vong",
+  "item.realm_mat_09": "resource.ky_nguyen_an",
+  "item.realm_mat_10": "resource.kim_thuy_tinh",
+  "item.realm_mat_11": "resource.huyen_thuy_tinh",
+  "item.realm_mat_12": "resource.linh_thach",
+  "item.realm_mat_13": "resource.linh_tinh",
+  "item.realm_mat_14": "resource.dao_tinh",
+  "item.realm_mat_15": "resource.thien_co",
+  "item.realm_mat_16": "resource.cong_hien",
+  "item.realm_mat_17": "resource.danh_vong",
+  "item.realm_mat_18": "resource.ky_nguyen_an",
+  "item.realm_mat_19": "resource.tieu_linh_thach_tui",
+  "item.realm_mat_20": "resource.huyen_thuy_tinh",
+  "item.realm_mat_21": "resource.linh_thach",
+  "item.realm_mat_22": "resource.linh_tinh",
+  "item.realm_mat_23": "resource.dao_tinh",
+  "item.realm_mat_24": "resource.thien_co",
+  "item.realm_mat_25": "resource.cong_hien",
+  "item.realm_mat_26": "resource.danh_vong",
+  "item.realm_mat_27": "resource.ky_nguyen_an",
+  "item.realm_mat_28": "resource.tieu_linh_thach_tui",
+  "item.realm_mat_29": "resource.trung_linh_thach_tui",
+  "item.realm_mat_30": "resource.linh_thach",
+  "item.realm_mat_31": "resource.linh_tinh",
+  "item.realm_mat_32": "resource.dao_tinh",
+  "item.realm_mat_33": "resource.thien_co",
+  "item.realm_mat_34": "resource.cong_hien",
+  "item.realm_mat_35": "resource.danh_vong",
+  "item.linh_coc": "resource.tinh_ngoc_thach",
+  "item.huyet_nhuc_linh_thu": "resource.kim_thuy_tinh",
+  "item.linh_qua_tap": "resource.dai_linh_thach_tui",
+  "item.long_huyet_thao_banh": "resource.hac_thiet",
+  "item.phuong_hoang_mat": "resource.xich_thiet",
+  "item.scroll_canh_kim_quyet": "technique.t79",
+  "item.scroll_canh_kim_kinh": "technique.t17",
+  "item.scroll_canh_kim_cong": "technique.t14",
+  "item.scroll_canh_kim_dien": "technique.t07",
+  "item.scroll_canh_kim_chan_giai": "technique.t26",
+  "item.scroll_canh_kim_bi_luc": "technique.t53",
+  "item.scroll_canh_kim_tam_phap": "technique.t33",
+  "item.scroll_canh_kim_thien_thu": "technique.t79",
+  "item.scroll_thanh_moc_quyet": "technique.t38",
+  "item.scroll_thanh_moc_kinh": "technique.t56",
+  "item.scroll_thanh_moc_cong": "technique.t53",
+  "item.scroll_thanh_moc_dien": "technique.t46",
+  "item.scroll_thanh_moc_chan_giai": "technique.t65",
+  "item.scroll_thanh_moc_bi_luc": "technique.t12",
+  "item.scroll_thanh_moc_tam_phap": "technique.t72",
+  "item.scroll_thanh_moc_thien_thu": "technique.t38",
+  "item.scroll_huyen_thuy_quyet": "technique.t39",
+  "item.scroll_huyen_thuy_kinh": "technique.t57",
+  "item.scroll_huyen_thuy_cong": "technique.t54",
+  "item.scroll_huyen_thuy_dien": "technique.t47",
+  "item.scroll_huyen_thuy_chan_giai": "technique.t66",
+  "item.scroll_huyen_thuy_bi_luc": "technique.t13",
+  "item.scroll_huyen_thuy_tam_phap": "technique.t73",
+  "item.scroll_huyen_thuy_thien_thu": "technique.t39",
+  "item.scroll_liet_hoa_quyet": "technique.t10",
+  "item.scroll_liet_hoa_kinh": "technique.t28",
+  "item.scroll_liet_hoa_cong": "technique.t25",
+  "item.scroll_liet_hoa_dien": "technique.t18",
+  "item.scroll_liet_hoa_chan_giai": "technique.t37",
+  "item.scroll_liet_hoa_bi_luc": "technique.t64",
+  "item.scroll_liet_hoa_tam_phap": "technique.t44",
+  "item.scroll_liet_hoa_thien_thu": "technique.t10",
+  "item.scroll_hau_tho_quyet": "technique.t77",
+  "item.scroll_hau_tho_kinh": "technique.t15",
+  "item.scroll_hau_tho_cong": "technique.t12",
+  "item.scroll_hau_tho_dien": "technique.t05",
+  "item.scroll_hau_tho_chan_giai": "technique.t24",
+  "item.scroll_hau_tho_bi_luc": "technique.t51",
+  "item.scroll_hau_tho_tam_phap": "technique.t31",
+  "item.scroll_hau_tho_thien_thu": "technique.t77",
+  "item.scroll_tat_phong_quyet": "technique.t57",
+  "item.scroll_tat_phong_kinh": "technique.t75",
+  "item.scroll_tat_phong_cong": "technique.t72",
+  "item.scroll_tat_phong_dien": "technique.t65",
+  "item.scroll_tat_phong_chan_giai": "technique.t04",
+  "item.scroll_tat_phong_bi_luc": "technique.t31",
+  "item.scroll_tat_phong_tam_phap": "technique.t11",
+  "item.scroll_tat_phong_thien_thu": "technique.t57",
+  "item.scroll_cuu_loi_quyet": "technique.t05",
+  "item.scroll_cuu_loi_kinh": "technique.t23",
+  "item.scroll_cuu_loi_cong": "technique.t20",
+  "item.scroll_cuu_loi_dien": "technique.t13",
+  "item.scroll_cuu_loi_chan_giai": "technique.t32",
+  "item.scroll_cuu_loi_bi_luc": "technique.t59",
+  "item.scroll_cuu_loi_tam_phap": "technique.t39",
+  "item.scroll_cuu_loi_thien_thu": "technique.t05",
+  "item.scroll_han_bang_quyet": "technique.t67",
+  "item.scroll_han_bang_kinh": "technique.t05",
+  "item.scroll_han_bang_cong": "technique.t02",
+  "item.scroll_han_bang_dien": "technique.t75",
+  "item.scroll_han_bang_chan_giai": "technique.t14",
+  "item.scroll_han_bang_bi_luc": "technique.t41",
+  "item.scroll_han_bang_tam_phap": "technique.t21",
+  "item.scroll_han_bang_thien_thu": "technique.t67",
+  "item.scroll_dai_nhat_quyet": "technique.t77",
+  "item.scroll_dai_nhat_kinh": "technique.t15",
+  "item.scroll_dai_nhat_cong": "technique.t12",
+  "item.scroll_dai_nhat_dien": "technique.t05",
+  "item.scroll_dai_nhat_chan_giai": "technique.t24",
+  "item.scroll_dai_nhat_bi_luc": "technique.t51",
+  "item.scroll_dai_nhat_tam_phap": "technique.t31",
+  "item.scroll_dai_nhat_thien_thu": "technique.t77",
+  "item.scroll_u_minh_quyet": "technique.t53",
+  "item.scroll_u_minh_kinh": "technique.t71",
+  "item.scroll_u_minh_cong": "technique.t68",
+  "item.scroll_u_minh_dien": "technique.t61",
+  "item.scroll_u_minh_chan_giai": "technique.t00",
+  "item.scroll_u_minh_bi_luc": "technique.t27",
+  "item.scroll_u_minh_tam_phap": "technique.t07",
+  "item.scroll_u_minh_thien_thu": "technique.t53",
+  "item.scroll_hu_khong_quyet": "technique.t24",
+  "item.scroll_hu_khong_kinh": "technique.t42",
+  "item.scroll_hu_khong_cong": "technique.t39",
+  "item.scroll_hu_khong_dien": "technique.t32",
+  "item.scroll_hu_khong_chan_giai": "technique.t51",
+  "item.scroll_hu_khong_bi_luc": "technique.t78",
+  "item.scroll_hu_khong_tam_phap": "technique.t58",
+  "item.scroll_hu_khong_thien_thu": "technique.t24",
+  "item.scroll_tue_nguyet_quyet": "technique.t30",
+  "item.scroll_tue_nguyet_kinh": "technique.t48",
+  "item.scroll_tue_nguyet_cong": "technique.t45",
+  "item.scroll_tue_nguyet_dien": "technique.t38",
+  "item.scroll_tue_nguyet_chan_giai": "technique.t57",
+  "item.scroll_tue_nguyet_bi_luc": "technique.t04",
+  "item.scroll_tue_nguyet_tam_phap": "technique.t64",
+  "item.scroll_tue_nguyet_thien_thu": "technique.t30",
+  "item.scroll_truong_sinh_quyet": "technique.t53",
+  "item.scroll_truong_sinh_kinh": "technique.t71",
+  "item.scroll_truong_sinh_cong": "technique.t68",
+  "item.scroll_truong_sinh_dien": "technique.t61",
+  "item.scroll_truong_sinh_chan_giai": "technique.t00",
+  "item.scroll_truong_sinh_bi_luc": "technique.t27",
+  "item.scroll_truong_sinh_tam_phap": "technique.t07",
+  "item.scroll_truong_sinh_thien_thu": "technique.t53",
+  "item.scroll_thai_hu_quyet": "technique.t71",
+  "item.scroll_thai_hu_kinh": "technique.t09",
+  "item.scroll_thai_hu_cong": "technique.t06",
+  "item.scroll_thai_hu_dien": "technique.t79",
+  "item.scroll_thai_hu_chan_giai": "technique.t18",
+  "item.scroll_thai_hu_bi_luc": "technique.t45",
+  "item.scroll_thai_hu_tam_phap": "technique.t25",
+  "item.scroll_thai_hu_thien_thu": "technique.t71",
+  "item.scroll_hon_don_quyet": "technique.t74",
+  "item.scroll_hon_don_kinh": "technique.t12",
+  "item.scroll_hon_don_cong": "technique.t09",
+  "item.scroll_hon_don_dien": "technique.t02",
+  "item.scroll_hon_don_chan_giai": "technique.t21",
+  "item.scroll_hon_don_bi_luc": "technique.t48",
+  "item.scroll_hon_don_tam_phap": "technique.t28",
+  "item.scroll_hon_don_thien_thu": "technique.t74",
+  "item.scroll_khoi_nguyen_dao_kinh": "technique.t58",
+  "item.scroll_thai_so_hon_nguyen_cong": "technique.t68",
+  "item.scroll_van_dao_quy_tong_quyet": "technique.t02",
+  "item.scroll_cuu_chuyen_huyen_cong": "technique.t36",
+  "item.scroll_bat_diet_kim_than_quyet": "technique.t59",
+  "item.scroll_thien_dien_vo_cuc_kinh": "technique.t12",
+  "item.scroll_luan_hoi_dao_dien": "technique.t31",
+  "item.scroll_nhan_qua_thien_thu": "technique.t16",
+  "item.scroll_tinh_than_bien": "technique.t56",
+  "item.scroll_vo_tuong_than_cong": "technique.t31",
+  "item.scroll_dai_dien_thien_co_quyet": "technique.t42",
+  "item.scroll_tao_hoa_ngoc_diep": "technique.t32",
+  "item.scroll_thoi_khong_dao_kinh": "technique.t20",
+  "item.scroll_hong_mong_tu_khi_quyet": "technique.t68",
+  "item.scroll_thon_thien_ma_cong": "technique.t01",
+  "item.scroll_van_linh_sinh_tu_quyet": "technique.t77",
+  "item.scroll_thai_thuong_vong_tinh_luc": "technique.t54",
+  "item.scroll_ngoai_dao_chan_giai": "technique.t49",
+  "item.scroll_nhat_niem_vinh_hang_kinh": "technique.t59",
+  "item.scroll_bi_ngan_do_the_kinh": "technique.t71",
+  "item.jade_canh_kim_chuong": "technique.t64",
+  "item.jade_canh_kim_kiem": "technique.t02",
+  "item.jade_canh_kim_an": "technique.t27",
+  "item.jade_canh_kim_thuan": "technique.t44",
+  "item.jade_canh_kim_vuc": "technique.t74",
+  "item.jade_canh_kim_hoi_xuan": "technique.t39",
+  "item.jade_canh_kim_diet": "technique.t02",
+  "item.jade_thanh_moc_chuong": "technique.t23",
+  "item.jade_thanh_moc_kiem": "technique.t41",
+  "item.jade_thanh_moc_an": "technique.t66",
+  "item.jade_thanh_moc_thuan": "technique.t03",
+  "item.jade_thanh_moc_vuc": "technique.t33",
+  "item.jade_thanh_moc_hoi_xuan": "technique.t78",
+  "item.jade_thanh_moc_diet": "technique.t41",
+  "item.jade_huyen_thuy_chuong": "technique.t24",
+  "item.jade_huyen_thuy_kiem": "technique.t42",
+  "item.jade_huyen_thuy_an": "technique.t67",
+  "item.jade_huyen_thuy_thuan": "technique.t04",
+  "item.jade_huyen_thuy_vuc": "technique.t34",
+  "item.jade_huyen_thuy_hoi_xuan": "technique.t79",
+  "item.jade_huyen_thuy_diet": "technique.t42",
+  "item.jade_liet_hoa_chuong": "technique.t75",
+  "item.jade_liet_hoa_kiem": "technique.t13",
+  "item.jade_liet_hoa_an": "technique.t38",
+  "item.jade_liet_hoa_thuan": "technique.t55",
+  "item.jade_liet_hoa_vuc": "technique.t05",
+  "item.jade_liet_hoa_hoi_xuan": "technique.t50",
+  "item.jade_liet_hoa_diet": "technique.t13",
+  "item.jade_hau_tho_chuong": "technique.t62",
+  "item.jade_hau_tho_kiem": "technique.t00",
+  "item.jade_hau_tho_an": "technique.t25",
+  "item.jade_hau_tho_thuan": "technique.t42",
+  "item.jade_hau_tho_vuc": "technique.t72",
+  "item.jade_hau_tho_hoi_xuan": "technique.t37",
+  "item.jade_hau_tho_diet": "technique.t00",
+  "item.jade_tat_phong_chuong": "technique.t42",
+  "item.jade_tat_phong_kiem": "technique.t60",
+  "item.jade_tat_phong_an": "technique.t05",
+  "item.jade_tat_phong_thuan": "technique.t22",
+  "item.jade_tat_phong_vuc": "technique.t52",
+  "item.jade_tat_phong_hoi_xuan": "technique.t17",
+  "item.jade_tat_phong_diet": "technique.t60",
+  "item.jade_cuu_loi_chuong": "technique.t70",
+  "item.jade_cuu_loi_kiem": "technique.t08",
+  "item.jade_cuu_loi_an": "technique.t33",
+  "item.jade_cuu_loi_thuan": "technique.t50",
+  "item.jade_cuu_loi_vuc": "technique.t00",
+  "item.jade_cuu_loi_hoi_xuan": "technique.t45",
+  "item.jade_cuu_loi_diet": "technique.t08",
+  "item.jade_han_bang_chuong": "technique.t52",
+  "item.jade_han_bang_kiem": "technique.t70",
+  "item.jade_han_bang_an": "technique.t15",
+  "item.jade_han_bang_thuan": "technique.t32",
+  "item.jade_han_bang_vuc": "technique.t62",
+  "item.jade_han_bang_hoi_xuan": "technique.t27",
+  "item.jade_han_bang_diet": "technique.t70",
+  "item.jade_dai_nhat_chuong": "technique.t62",
+  "item.jade_dai_nhat_kiem": "technique.t00",
+  "item.jade_dai_nhat_an": "technique.t25",
+  "item.jade_dai_nhat_thuan": "technique.t42",
+  "item.jade_dai_nhat_vuc": "technique.t72",
+  "item.jade_dai_nhat_hoi_xuan": "technique.t37",
+  "item.jade_dai_nhat_diet": "technique.t00",
+  "item.jade_u_minh_chuong": "technique.t38",
+  "item.jade_u_minh_kiem": "technique.t56",
+  "item.jade_u_minh_an": "technique.t01",
+  "item.jade_u_minh_thuan": "technique.t18",
+  "item.jade_u_minh_vuc": "technique.t48",
+  "item.jade_u_minh_hoi_xuan": "technique.t13",
+  "item.jade_u_minh_diet": "technique.t56",
+  "item.jade_hu_khong_chuong": "technique.t09",
+  "item.jade_hu_khong_kiem": "technique.t27",
+  "item.jade_hu_khong_an": "technique.t52",
+  "item.jade_hu_khong_thuan": "technique.t69",
+  "item.jade_hu_khong_vuc": "technique.t19",
+  "item.jade_hu_khong_hoi_xuan": "technique.t64",
+  "item.jade_hu_khong_diet": "technique.t27",
+  "item.jade_tue_nguyet_chuong": "technique.t15",
+  "item.jade_tue_nguyet_kiem": "technique.t33",
+  "item.jade_tue_nguyet_an": "technique.t58",
+  "item.jade_tue_nguyet_thuan": "technique.t75",
+  "item.jade_tue_nguyet_vuc": "technique.t25",
+  "item.jade_tue_nguyet_hoi_xuan": "technique.t70",
+  "item.jade_tue_nguyet_diet": "technique.t33",
+  "item.jade_truong_sinh_chuong": "technique.t38",
+  "item.jade_truong_sinh_kiem": "technique.t56",
+  "item.jade_truong_sinh_an": "technique.t01",
+  "item.jade_truong_sinh_thuan": "technique.t18",
+  "item.jade_truong_sinh_vuc": "technique.t48",
+  "item.jade_truong_sinh_hoi_xuan": "technique.t13",
+  "item.jade_truong_sinh_diet": "technique.t56",
+  "item.jade_thai_hu_chuong": "technique.t56",
+  "item.jade_thai_hu_kiem": "technique.t74",
+  "item.jade_thai_hu_an": "technique.t19",
+  "item.jade_thai_hu_thuan": "technique.t36",
+  "item.jade_thai_hu_vuc": "technique.t66",
+  "item.jade_thai_hu_hoi_xuan": "technique.t31",
+  "item.jade_thai_hu_diet": "technique.t74",
+  "item.jade_hon_don_chuong": "technique.t59",
+  "item.jade_hon_don_kiem": "technique.t77",
+  "item.tinh_ha_ho_lo": "artifact.tinh_ha_ho_lo",
+  "item.vo_luong_an": "artifact.vo_luong_an",
+  "item.van_tuong_kiem": "artifact.van_tuong_kiem",
+  "item.hon_nguyen_chau": "artifact.hon_nguyen_chau",
+  "item.loi_dinh_thuan": "artifact.loi_dinh_thuan",
+  "item.thai_cuc_hoan": "artifact.thai_cuc_hoan",
+  "item.tinh_ha_boi": "artifact.tinh_ha_boi",
+  "item.cuu_u_an": "artifact.cuu_u_an",
+  "item.thanh_phong_chung": "artifact.thanh_phong_chung",
+  "item.tran_hai_thap": "artifact.tran_hai_thap",
+  "item.thai_hu_tram": "artifact.thai_hu_tram",
+  "item.bich_lac_tram": "artifact.bich_lac_tram",
+  "item.xich_diem_chau": "artifact.xich_diem_chau",
+  "item.tran_hai_thuan": "artifact.tran_hai_thuan",
+  "item.cuu_u_dao": "artifact.cuu_u_dao",
+  "item.huyen_bang_tram": "artifact.huyen_bang_tram",
+  "item.vo_luong_boi": "artifact.vo_luong_boi",
+  "item.liet_duong_thap": "artifact.liet_duong_thap",
+  "item.hon_nguyen_hoan": "artifact.hon_nguyen_hoan",
+  "item.phuong_vu_boi": "artifact.phuong_vu_boi",
+  "item.long_lan_dao": "artifact.long_lan_dao",
+  "item.tran_hai_kiem": "artifact.tran_hai_kiem",
+  "item.han_nguyet_chung": "artifact.han_nguyet_chung",
+  "item.thai_cuc_giap": "artifact.thai_cuc_giap",
+  "item.tran_hai_tram": "artifact.tran_hai_tram",
+  "item.tu_dien_ho_lo": "artifact.tu_dien_ho_lo",
+  "item.bich_lac_chau": "artifact.bich_lac_chau",
+  "item.tinh_ha_hoan": "artifact.tinh_ha_hoan",
+  "item.long_lan_thap": "artifact.long_lan_thap",
+  "item.pha_quan_an": "artifact.pha_quan_an",
+  "item.thai_cuc_ho_lo": "artifact.thai_cuc_ho_lo",
+  "item.han_nguyet_tram": "artifact.han_nguyet_tram",
+  "item.han_nguyet_dao": "artifact.han_nguyet_dao",
+  "item.pha_quan_ho_lo": "artifact.pha_quan_ho_lo",
+  "item.huyen_bang_thuan": "artifact.huyen_bang_thuan",
+  "item.thanh_phong_thap": "artifact.thanh_phong_thap",
+  "item.pha_quan_dao": "artifact.pha_quan_dao",
+  "item.phuong_vu_hoan": "artifact.phuong_vu_hoan",
+  "item.thanh_phong_an": "artifact.thanh_phong_an",
+  "item.pha_quan_bao": "artifact.pha_quan_bao",
+  "item.tinh_ha_thuong": "artifact.tinh_ha_thuong",
+  "item.tinh_ha_kiem": "artifact.tinh_ha_kiem",
+  "item.huyen_bang_chung": "artifact.huyen_bang_chung",
+  "item.bich_lac_ho_lo": "artifact.bich_lac_ho_lo",
+  "item.van_tuong_an": "artifact.van_tuong_an",
+  "item.hon_nguyen_tram": "artifact.hon_nguyen_tram",
+  "item.vo_luong_giap": "artifact.vo_luong_giap",
+  "item.vo_luong_dao": "artifact.vo_luong_dao",
+  "item.tu_dien_boi": "artifact.tu_dien_boi",
+  "item.van_tuong_thap": "artifact.van_tuong_thap",
+  "item.xich_diem_hoan": "artifact.xich_diem_hoan",
+  "item.van_tuong_ho_lo": "artifact.van_tuong_ho_lo",
+  "item.tran_hai_chau": "artifact.tran_hai_chau",
+  "item.thanh_phong_boi": "artifact.thanh_phong_boi",
+  "item.huyen_bang_thuong": "artifact.huyen_bang_thuong",
+  "item.loi_dinh_ho_lo": "artifact.loi_dinh_ho_lo",
+  "item.vo_luong_hoan": "artifact.vo_luong_hoan",
+  "item.tu_dien_phien": "artifact.tu_dien_phien",
+  "item.huyen_bang_kiem": "artifact.huyen_bang_kiem",
+  "item.xich_diem_thuong": "artifact.xich_diem_thuong",
+  "item.vo_luong_bao": "artifact.vo_luong_bao",
+  "item.han_nguyet_thuan": "artifact.han_nguyet_thuan",
+  "item.tran_hai_phien": "artifact.tran_hai_phien",
+  "item.liet_duong_giap": "artifact.liet_duong_giap",
+  "item.thai_hu_thap": "artifact.thai_hu_thap",
+  "item.vo_luong_chau": "artifact.vo_luong_chau",
+  "item.thai_cuc_bao": "artifact.thai_cuc_bao",
+  "item.huyen_bang_giap": "artifact.huyen_bang_giap",
+  "item.long_lan_giap": "artifact.long_lan_giap",
+  "item.liet_duong_tram": "artifact.liet_duong_tram",
+  "item.thai_hu_hoan": "artifact.thai_hu_hoan",
+  "item.thai_cuc_thuan": "artifact.thai_cuc_thuan",
+  "item.tu_dien_chau": "artifact.tu_dien_chau",
+  "item.thien_co_ho_lo": "artifact.thien_co_ho_lo",
+  "item.van_tuong_phien": "artifact.van_tuong_phien",
+  "item.tinh_ha_phien": "artifact.tinh_ha_phien",
+  "item.tran_hai_bao": "artifact.tran_hai_bao",
+  "item.thanh_phong_bao": "artifact.thanh_phong_bao",
+  "item.thai_hu_boi": "artifact.thai_hu_boi",
+  "item.thanh_phong_ho_lo": "artifact.thanh_phong_ho_lo",
+  "item.huyen_bang_an": "artifact.huyen_bang_an",
+  "item.tran_hai_giap": "artifact.tran_hai_giap",
+  "item.liet_duong_dao": "artifact.liet_duong_dao",
+  "item.thai_hu_thuong": "artifact.thai_hu_thuong",
+  "item.cuu_u_giap": "artifact.cuu_u_giap",
+  "item.bich_lac_thuan": "artifact.bich_lac_thuan",
+  "item.thai_hu_kinh": "artifact.thai_hu_kinh",
+  "item.bich_lac_kinh": "artifact.bich_lac_kinh",
+  "item.liet_duong_thuong": "artifact.liet_duong_thuong",
+  "item.van_tuong_hoan": "artifact.van_tuong_hoan",
+  "item.hon_nguyen_kiem": "artifact.hon_nguyen_kiem",
+  "item.van_tuong_chung": "artifact.van_tuong_chung",
+  "item.huyen_bang_bao": "artifact.huyen_bang_bao",
+  "item.vo_luong_kiem": "artifact.vo_luong_kiem",
+  "item.thien_co_kinh": "artifact.thien_co_kinh",
+  "item.thai_hu_kiem": "artifact.thai_hu_kiem",
+  "item.thien_co_an": "artifact.thien_co_an",
+  "item.phuong_vu_thuan": "artifact.phuong_vu_thuan",
+  "item.phuong_vu_chau": "artifact.phuong_vu_chau",
+  "item.phap_bao_khoi_nguyen": "artifact.phap_bao_khoi_nguyen",
+  "item.kim_so_dao_van": "dao.luan_hoi_dao",
+  "item.moc_so_dao_van": "dao.khe_uoc_dao",
+  "item.thuy_so_dao_van": "dao.hon_don_dao",
+  "item.hoa_so_dao_van": "dao.gia_toc_dao",
+  "item.tho_so_dao_van": "dao.chiem_tinh_dao",
+  "item.phong_so_dao_van": "dao.khi_van_dao",
+  "item.loi_so_dao_van": "dao.khi_van_dao",
+  "item.bang_so_dao_van": "dao.hu_khong_dao",
+  "item.quang_so_dao_van": "dao.khi_van_dao",
+  "item.am_so_dao_van": "dao.nhan_qua_dao",
+  "item.khong_gian_so_dao_van": "dao.ao_thuat_dao",
+  "item.thoi_gian_so_dao_van": "dao.phong_an_dao",
+  "item.sinh_menh_so_dao_van": "dao.thoi_gian_dao",
+  "item.hu_vo_so_dao_van": "dao.nghich_menh_dao",
+  "item.hon_don_so_dao_van": "dao.tue_nguyet_dao",
+  "item.kim_trung_dao_van_dia": "dao.khong_gian_dao",
+  "item.moc_trung_dao_van_thien": "dao.gia_toc_dao",
+  "item.thuy_trung_dao_van_thien": "dao.kiem_dao_dao",
+  "item.hoa_trung_dao_van_thien": "dao.thoi_gian_dao",
+  "item.tho_trung_dao_van_thien": "dao.khi_van_dao",
+  "item.phong_trung_dao_van_thanh": "dao.gia_toc_dao",
+  "item.loi_trung_dao_van_thanh": "dao.gia_toc_dao",
+  "item.bang_trung_dao_van_thanh": "dao.mong_canh_dao",
+  "item.quang_trung_dao_van_thanh": "dao.gia_toc_dao",
+  "item.am_trung_dao_van_tien": "dao.dinh_tre_dao",
+  "item.khong_gian_trung_dao_van_tien": "dao.van_linh_dao",
+  "item.thoi_gian_trung_dao_van_tien": "dao.than_thuc_dao",
+  "item.sinh_menh_trung_dao_van_tien": "dao.thu_nguyen_dao",
+  "item.hu_vo_trung_dao_van_than": "dao.luan_hoi_dao",
+  "item.hon_don_trung_dao_van_than": "dao.gioi_bich_dao",
+  "item.kim_cao_dao_van_than": "dao.thien_loi_dao",
+  "item.moc_cao_dao_van_than": "dao.cuc_quang_dao",
+  "item.thuy_cao_dao_van_dao": "dao.that_tinh_dao",
+  "item.hoa_cao_dao_van_dao": "dao.vo_chung_dao",
+  "item.tho_cao_dao_van_dao": "dao.luu_tinh_dao",
+  "item.phong_cao_dao_van_dao": "dao.ngu_hanh_dao",
+  "item.loi_cao_dao_van_hon_nguyen": "dao.van_linh_dao",
+  "item.bang_cao_dao_van_hon_nguyen": "dao.thuy_nhu_dao",
+  "item.quang_cao_dao_van_hon_nguyen": "dao.van_linh_dao",
+  "item.am_cao_dao_van_hon_nguyen": "dao.thien_loi_dao",
+  "item.truyen_thua_thanh_phong_tong": "technique.t44",
+  "item.truyen_thua_xich_diem_mon": "technique.t26",
+  "item.truyen_thua_huyen_bang_phai": "technique.t72",
+  "item.truyen_thua_loi_dinh_tong": "technique.t36",
+  "item.truyen_thua_thai_hu_mon": "technique.t66",
+  "item.truyen_thua_cuu_u_phai": "technique.t41",
+  "item.truyen_thua_tinh_ha_tong": "technique.t09",
+  "item.truyen_thua_van_tuong_mon": "technique.t65",
+  "item.truyen_thua_hon_nguyen_phai": "technique.t18",
+  "item.truyen_thua_tu_dien_tong": "technique.t22",
+  "item.truyen_thua_long_lan_mon": "technique.t10",
+  "item.truyen_thua_phuong_vu_phai": "technique.t03",
+  "item.truyen_thua_thai_cuc_tong": "technique.t30",
+  "item.truyen_thua_pha_quan_mon": "technique.t13",
+  "item.truyen_thua_tran_hai_phai": "technique.t14",
+  "item.truyen_thua_liet_duong_tong": "technique.t24",
+  "item.truyen_thua_han_nguyet_mon": "technique.t02",
+  "item.truyen_thua_bich_lac_phai": "technique.t61",
+  "item.truyen_thua_thien_co_tong": "technique.t39",
+  "item.truyen_thua_vo_luong_mon": "technique.t41",
+  "item.truyen_thua_thanh_phong_phai": "technique.t22",
+  "item.truyen_thua_xich_diem_tong": "technique.t56",
+  "item.truyen_thua_huyen_bang_mon": "technique.t64",
+  "item.truyen_thua_loi_dinh_phai": "technique.t14",
+  "item.truyen_thua_thai_hu_tong": "technique.t16",
+  "item.truyen_thua_cuu_u_mon": "technique.t33",
+  "item.truyen_thua_tinh_ha_phai": "technique.t67",
+  "item.truyen_thua_van_tuong_tong": "technique.t15",
+  "item.truyen_thua_hon_nguyen_mon": "technique.t10",
+  "item.truyen_thua_tu_dien_phai": "technique.t00",
+  "item.thu_tien_cu": "ui.quest",
+  "item.lenh_bai_tong_mon": "ui.quest",
+  "item.ban_do_co": "ui.quest",
+  "item.manh_bia_da": "ui.quest",
+  "item.thu_nha": "ui.quest",
+  "item.huong_an_co": "ui.quest",
+  "item.chia_khoa_bi_canh": "ui.quest",
+  "item.an_tin_truong_lao": "ui.quest",
+  "item.ngoc_boi_that_lac": "ui.quest",
+  "item.co_thu_rach": "ui.quest",
+  "item.linh_dang": "ui.quest",
+  "item.hon_thach": "ui.quest",
+  "item.lenh_truy_na": "ui.quest",
+  "item.huyet_thu": "ui.quest",
+  "item.tin_vat_ket_giao": "ui.quest",
+  "item.phao_hoa_khai_gioi": "status.event",
+  "item.long_den_trung_thu": "status.event",
+  "item.banh_chung_tien": "status.event",
+  "item.hong_bao_ky_nguyen": "status.event",
+  "item.hoa_dao_linh": "status.event",
+  "item.nguyet_binh": "status.event",
+  "item.tuyet_linh_chau": "status.event",
+  "item.huy_chuong_luan_dao": "status.event",
+  "item.den_hoa_dang": "status.event",
+  "item.ky_niem_bai": "status.event",
+  "item.ruong_tu_chon_linh_duoc": "status.event",
+  "item.ruong_tu_chon_nguyen_lieu": "status.event",
+  "item.ruong_tu_chon_phap_bao": "status.event",
+  "item.tool_luyen_dan_su_0": "ui.profession",
+  "item.tool_luyen_dan_su_1": "ui.profession",
+  "item.tool_luyen_dan_su_2": "ui.profession",
+  "item.tool_luyen_khi_su_0": "ui.profession",
+  "item.tool_luyen_khi_su_1": "ui.profession",
+  "item.tool_luyen_khi_su_2": "ui.profession",
+  "item.tool_tran_phap_su_0": "ui.profession",
+  "item.tool_tran_phap_su_1": "ui.profession",
+  "item.tool_tran_phap_su_2": "ui.profession",
+  "item.tool_phu_luc_su_0": "ui.profession",
+  "item.tool_phu_luc_su_1": "ui.profession",
+  "item.tool_phu_luc_su_2": "ui.profession",
+  "item.tool_linh_thuc_su_0": "ui.profession",
+  "item.tool_linh_thuc_su_1": "ui.profession",
+  "item.tool_linh_thuc_su_2": "ui.profession",
+  "item.tool_ngu_linh_su_0": "ui.profession",
+  "item.tool_ngu_linh_su_1": "ui.profession",
+  "item.tool_ngu_linh_su_2": "ui.profession",
+  "item.tool_thien_co_su_0": "ui.profession",
+  "item.tool_thien_co_su_1": "ui.profession",
+  "item.tool_thien_co_su_2": "ui.profession",
+  "item.tool_khoi_loi_su_0": "ui.profession",
+  "item.tool_khoi_loi_su_1": "ui.profession",
+  "item.tool_khoi_loi_su_2": "ui.profession",
+  "item.tool_giam_bao_su_0": "ui.profession",
+  "item.tool_giam_bao_su_1": "ui.profession",
+  "item.tool_giam_bao_su_2": "ui.profession",
+  "item.tool_tao_gioi_su_0": "ui.profession",
+  "item.tool_tao_gioi_su_1": "ui.profession",
+  "item.tool_tao_gioi_su_2": "ui.profession",
+  "item.tool_dao_van_su_0": "ui.profession",
+  "item.tool_dao_van_su_1": "ui.profession",
+  "item.tool_dao_van_su_2": "ui.profession",
+  "item.tool_cong_phap_dien_hoa_su_0": "ui.profession",
+  "item.tool_cong_phap_dien_hoa_su_1": "ui.profession",
+  "item.tool_cong_phap_dien_hoa_su_2": "ui.profession",
+  "item.tu_linh_tran_ky": "resource.luu_ngoc_thach",
+  "item.huyen_linh_tran_ky": "resource.linh_tinh_hap",
+  "item.thien_linh_tran_ky": "resource.hac_thuy_tinh",
+  "item.khai_mach_dan": "herb.thuong_pham_tu_khi_dan",
+  "item.thong_mach_dan": "herb.thuong_pham_tu_khi_dan",
+  "item.huyen_mach_dan": "herb.thuong_pham_khai_tri_dan",
+  "item.tay_can_lenh": "status.event",
+  "beast.au_hon_don_te": "beast.au_sinh_menh_huou",
+  "beast.hon_don_te": "beast.au_tho_hung",
+  "beast.hon_don_te_vuong": "beast.au_hoa_phuong",
+  "beast.au_am_thu": "beast.thuy_ngu_vuong",
+  "beast.am_thu": "beast.loi_dieu_vuong",
+  "beast.am_thu_vuong": "beast.loi_bao_vuong",
+  "beast.au_moc_loc": "beast.au_phong_ung",
+  "beast.moc_loc": "beast.au_tho_quy",
+  "beast.moc_loc_vuong": "beast.au_quang_hac",
+  "beast.au_quang_tuoc": "beast.quang_hac",
+  "beast.quang_tuoc": "beast.hu_vo_bang",
+  "beast.quang_tuoc_vuong": "beast.moc_mang",
+  "beast.au_am_tri_chu": "beast.bang_thiem",
+  "beast.am_tri_chu": "beast.loi_bao",
+  "beast.am_tri_chu_vuong": "beast.hoa_ky_lan",
+  "beast.au_thuy_giao": "beast.au_kim_ho",
+  "beast.thuy_giao": "beast.au_thuy_long",
+  "beast.thuy_giao_vuong": "beast.au_kim_lang",
+  "beast.au_bang_ngac": "beast.au_phong_ung",
+  "beast.bang_ngac": "beast.au_tho_quy",
+  "substage.0": "substage.stage_0",
+  "substage.1": "substage.stage_1",
+  "substage.2": "substage.stage_2",
+  "substage.3": "substage.stage_3",
+  "substage.4": "substage.stage_4",
+  "substage.5": "substage.stage_5",
+  "ui.refresh": "status.ready",
+  "realm.khai_menh": "realm.khai_menh_canh",
+  "realm.huyen_mach": "realm.huyen_mach_canh",
+  "realm.linh_tuong": "realm.linh_tuong_canh",
+  "realm.van_tuong": "realm.van_tuong_canh",
+  "realm.chieu_than": "realm.chieu_than_canh",
+  "realm.vo_cau": "realm.vo_cau_canh",
+  "realm.hu_menh": "realm.hu_menh_canh",
+  "realm.thien_tam": "realm.thien_tam_canh",
+  "realm.hoa_gioi": "realm.hoa_gioi_canh",
+  "realm.bat_hu_linh": "realm.bat_hu_linh_canh",
+  "realm.kien_dao": "realm.kien_dao_canh",
+  "realm.khac_luat": "realm.khac_luat_canh",
+  "realm.ngu_tac": "realm.ngu_tac_canh",
+  "realm.dao_vuc": "realm.dao_vuc_canh",
+  "realm.khai_thien": "realm.khai_thien_canh",
+  "realm.dien_gioi": "realm.dien_gioi_canh",
+  "realm.chuong_menh": "realm.chuong_menh_canh",
+  "realm.ky_nguyen": "realm.ky_nguyen_canh",
+  "realm.vo_danh": "realm.vo_danh_canh",
+  "realm.bi_ngan": "realm.bi_ngan_canh",
+  "realm.bat_kha_dinh": "realm.bat_kha_dinh_canh",
+  "realm.ngoai_dao": "realm.ngoai_dao_canh",
+  "realm.vo_chung": "realm.vo_chung_canh"
+ }
+}

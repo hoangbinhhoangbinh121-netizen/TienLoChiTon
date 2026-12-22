@@ -1,0 +1,69 @@
+# CHANGELOG
+
+## [1.0.1] — 2026-12-21
+
+### Giao diện
+- Icon nút pixel dạng huy hiệu tròn (`tools/button_art.py`): vẽ lại 40 icon giao diện `ui.*` và thêm 39 icon nút `btn.*`
+  (687 emoji). Mọi nút Discord dùng emoji Unicode được tự đổi sang icon pixel tương ứng khi đã đồng bộ (`EmojiManager.button`).
+- Đồng bộ emoji tự thay ảnh trên Discord khi icon được vẽ lại (so mã băm file); bot tự đồng bộ khi khởi động nếu có emoji thiếu/đổi.
+
+### Sao lưu & cài file
+- `?backupdb` / `/backupdb`: sao lưu ngay, gửi file `.zip` riêng cho admin (slash: chỉ mình thấy; prefix: tin nhắn riêng).
+- `?saoluu`: quản lý sao lưu (tạo, tải về, khôi phục). `?khoiphuc`: khôi phục khi bot đang chạy, tự sao lưu bản hiện tại trước.
+- `?caifile <db|assets|data|update> <link>`: tải từ Google Drive (tự đổi link chia sẻ, vượt trang xác nhận), Dropbox, GitHub,
+  link trực tiếp hoặc file đính kèm; xem trước, kiểm tra từng file, nén file cũ vào `backups/` rồi mới ghi đè. Chống zip-slip.
+- `?khoidonglai`: khởi động lại bot để áp dụng code / dữ liệu mới. Icon nút mới: sao lưu, tải về (689 emoji).
+
+### Đền bù & hết hạn
+- `?hethan` / `?hh` / `/hethan`: gói đền bù và thư có quà sắp hết hạn (7 ngày), đã hết hạn, hiệu ứng tăng ích còn lại.
+  Nút **Hết hạn** trong `?denbu`/`?denbucu`, mục **Hết hạn** trong menu chính.
+- Admin: `/admin compensation expire goi gio`, `/admin code expire ma gio` (0 = hết hạn ngay; không xóa dữ liệu, giữ lịch sử).
+- `docs/DENBU.md`: hướng dẫn tạo, phát hành, lưu trữ vào kho đền bù cũ, nhập từ bot cũ.
+- Thẻ ảnh 960×400 phong cách tiên hiệp pixel (`bot/ui/cards.py`) gắn vào màn Tu luyện, Hồ sơ, Đột phá:
+  biểu tượng cảnh giới, đạo hiệu, thanh tu vi ngọc, chuỗi 6 bước linh tức, hệ số hiệu suất, thanh mệt mỏi,
+  thuộc tính & chỉ số chiến đấu, điều kiện đột phá kèm dấu đạt/thiếu, ấn triện kết quả. Vẽ ở luồng phụ, không chặn bot.
+  Tắt bằng cài đặt "banner" của người chơi. Font DejaVu đi kèm `assets/fonts/` (chạy giống nhau trên Termux/VPS).
+- Tự đồng bộ 648 emoji pixel lên Discord (Application Emoji) khi bot khởi động lần đầu (`AUTO_SYNC_EMOJI=1`),
+  nút và embed chuyển từ emoji Unicode sang emoji pixel.
+- Token: tự bỏ dấu ngoặc/khoảng trắng/tiền tố `Bot `; báo lỗi tiếng Việt khi token sai hoặc thiếu Message Content Intent.
+
+### Đồ họa
+- Vẽ lại toàn bộ 648 emoji theo phong cách Donghua pixel bằng engine mới `tools/pixel_engine.py`:
+  lưới 64×64 (phóng 2×) thay cho 32×32, đổ bóng 7 tông có lệch sắc, chất liệu cầu/ngọc/kim loại/phát sáng,
+  viền chọn lọc theo màu, hào quang linh khí, vệt khí xoắn, tinh quang 4 cánh, tường vân.
+- Thiết kế lại: cảnh giới (pháp châu trên đài sen, vòng phù văn, linh hỏa, nhật thực hư vô), đại đạo (thái cực, bát quái, tinh trận),
+  đan dược (đan hỏa), pháp bảo (kiếm khí, chuông, hồ lô, ngọc tỷ), linh thú (thanh long cuộn mình), bí kíp (cuộn trục ngọc, cổ thư đóng gáy),
+  phù lục nhiều mẫu chu sa.
+- GIF động dùng bảng màu chung và chỉ số trong suốt chuẩn.
+
+## [1.0.0] — Kỷ Nguyên Khai Đạo — 2026-12-21
+
+Phát hành đầu tiên (bot mới hoàn toàn).
+
+### Nền tảng
+- SQLite WAL + aiosqlite, Transaction Manager (một kết nối ghi, `BEGIN IMMEDIATE`, retry khi khóa, rollback toàn phần).
+- Event Bus bền vững (transactional outbox + `event_handled` idempotent), 18 event chuẩn của đặc tả và các event mở rộng.
+- Migration runner (`schema_migrations`), Data Registry JSON có `validate()`, số lớn lưu TEXT, structured JSON logging.
+- Tiền tố `?` và `.` (VD `.tuluyen`), slash, button, select, modal; chống spam lệnh (1,5 giây) và chống spam button (khóa theo người).
+
+### Gameplay
+- 36 đại cảnh giới / 6 kỷ nguyên, 6 tiểu cảnh giới, điều kiện đột phá riêng từng cảnh giới, thử thách Hộ Cảnh Linh & Thiên Kiếp, phá hạn tùy chọn.
+- Nhập đạo (8 xuất thân, khu vực khởi đầu, thiên hướng, linh căn, đạo chủng, hành trang nhập đạo một lần/tài khoản).
+- Tu luyện linh tức tuần hoàn 6 bước có mệt mỏi; bế quan 7 chế độ tính theo timestamp; ngộ đạo & mảnh đạo lý.
+- Linh căn/thể chất/biến dị tiến hóa, đạo chủng 8 giai đoạn + dung hợp, 108 đại đạo, nội cảnh 8 giai đoạn.
+- Công pháp/thần thông/truyền thừa, sáng tạo công pháp theo quy tắc cân bằng, truyền thụ đệ tử.
+- Chiến đấu theo lượt (trạng thái, hồi chiêu, tương khắc, đạo vực, linh thú hỗ trợ, boss nhiều giai đoạn, phó bản tổ đội, PvP tự nguyện, battle log).
+- 12 nghề nghiệp, 793 vật phẩm/12 phẩm cấp với instance ID, pháp bảo có linh trí, 80 linh thú, 72 khu vực/6 tầng, 100 NPC sống.
+- Tông môn (phân quyền, bảo khố có nhật ký, tàng kinh các, ngoại giao, đại hội luận đạo), luân hồi có xem trước & giữ lịch sử.
+- Kinh tế 7 tiền tệ ảo: cửa hàng NPC có giới hạn nguồn cung, chợ người chơi có phí, giao dịch trực tiếp, chỉ số giá điều tiết lạm phát.
+- Nhiệm vụ 12 loại tự cập nhật qua Event Bus, thành tựu (kể cả ẩn), phúc lợi, điểm danh, thư tín.
+
+### Giftcode & đền bù
+- Giftcode 10 loại, quy trình nhận nguyên tử 10 bước, chống nhận trùng/vượt lượt/spam; code ra mắt THAISOV1, KHAIDAOKYNGUYEN.
+- Đền bù 9 loại, phát hành thủ công bởi admin; mẫu "Bảo trì lớn" và "Sự cố nghiêm trọng".
+- Kho đền bù cũ (5 tab, nhận từng gói / nhận tất cả / lịch sử / phân trang), import dữ liệu cũ có chữ ký HMAC, bảng ánh xạ vật phẩm, danh sách đối soát.
+- `/admin code ...`, `/admin compensation ...` có modal, bản nháp, xem trước, thống kê, xuất CSV, audit log.
+
+### Đồ họa
+- 648 emoji pixel 128×128 nền trong suốt (gồm 36 GIF ≤ 256 KB) và 128 banner 16:9, vẽ bằng `tools/gen_assets.py`.
+- Emoji Manager: manifest + alias, cache, đồng bộ Application Emoji/emoji máy chủ, tải lại emoji bị xóa, fallback Unicode, báo cáo thiếu.

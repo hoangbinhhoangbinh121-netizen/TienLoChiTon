@@ -1,0 +1,182 @@
+[
+ {
+  "id": "huyet_sat_bien_di",
+  "name": "Huyết Sát Biến Dị",
+  "stat": "atk",
+  "pct": 6,
+  "cultivation_pct": 0,
+  "drawback": "hp",
+  "drawback_pct": 3
+ },
+ {
+  "id": "bang_tam_bien_di",
+  "name": "Băng Tâm Biến Dị",
+  "stat": "def",
+  "pct": 8,
+  "cultivation_pct": 3,
+  "drawback": "spd",
+  "drawback_pct": 4
+ },
+ {
+  "id": "loi_cot_bien_di",
+  "name": "Lôi Cốt Biến Dị",
+  "stat": "hp",
+  "pct": 10,
+  "cultivation_pct": 6,
+  "drawback": "res",
+  "drawback_pct": 5
+ },
+ {
+  "id": "am_duong_bien_di",
+  "name": "Âm Dương Biến Dị",
+  "stat": "spd",
+  "pct": 12,
+  "cultivation_pct": 9,
+  "drawback": "dao_luc",
+  "drawback_pct": 3
+ },
+ {
+  "id": "tinh_than_bien_di",
+  "name": "Tinh Thần Biến Dị",
+  "stat": "res",
+  "pct": 14,
+  "cultivation_pct": 0,
+  "drawback": "atk",
+  "drawback_pct": 4
+ },
+ {
+  "id": "hu_khong_bien_di",
+  "name": "Hư Không Biến Dị",
+  "stat": "dao_luc",
+  "pct": 6,
+  "cultivation_pct": 3,
+  "drawback": "def",
+  "drawback_pct": 5
+ },
+ {
+  "id": "thon_phe_bien_di",
+  "name": "Thôn Phệ Biến Dị",
+  "stat": "atk",
+  "pct": 8,
+  "cultivation_pct": 6,
+  "drawback": "hp",
+  "drawback_pct": 3
+ },
+ {
+  "id": "bat_diet_bien_di",
+  "name": "Bất Diệt Biến Dị",
+  "stat": "def",
+  "pct": 10,
+  "cultivation_pct": 9,
+  "drawback": "spd",
+  "drawback_pct": 4
+ },
+ {
+  "id": "thien_nhan_bien_di",
+  "name": "Thiên Nhãn Biến Dị",
+  "stat": "hp",
+  "pct": 12,
+  "cultivation_pct": 0,
+  "drawback": "res",
+  "drawback_pct": 5
+ },
+ {
+  "id": "cuu_chuyen_bien_di",
+  "name": "Cửu Chuyển Biến Dị",
+  "stat": "spd",
+  "pct": 14,
+  "cultivation_pct": 3,
+  "drawback": "dao_luc",
+  "drawback_pct": 3
+ },
+ {
+  "id": "linh_lung_bien_di",
+  "name": "Linh Lung Biến Dị",
+  "stat": "res",
+  "pct": 6,
+  "cultivation_pct": 6,
+  "drawback": "atk",
+  "drawback_pct": 4
+ },
+ {
+  "id": "hon_nguyen_bien_di",
+  "name": "Hỗn Nguyên Biến Dị",
+  "stat": "dao_luc",
+  "pct": 8,
+  "cultivation_pct": 9,
+  "drawback": "def",
+  "drawback_pct": 5
+ },
+ {
+  "id": "ta_tam_bien_di",
+  "name": "Tà Tâm Biến Dị",
+  "stat": "atk",
+  "pct": 10,
+  "cultivation_pct": 0,
+  "drawback": "hp",
+  "drawback_pct": 3
+ },
+ {
+  "id": "thanh_quang_bien_di",
+  "name": "Thánh Quang Biến Dị",
+  "stat": "def",
+  "pct": 12,
+  "cultivation_pct": 3,
+  "drawback": "spd",
+  "drawback_pct": 4
+ },
+ {
+  "id": "van_doc_bien_di",
+  "name": "Vạn Độc Biến Dị",
+  "stat": "hp",
+  "pct": 14,
+  "cultivation_pct": 6,
+  "drawback": "res",
+  "drawback_pct": 5
+ },
+ {
+  "id": "phong_bao_bien_di",
+  "name": "Phong Bạo Biến Dị",
+  "stat": "spd",
+  "pct": 6,
+  "cultivation_pct": 9,
+  "drawback": "dao_luc",
+  "drawback_pct": 3
+ },
+ {
+  "id": "kim_cuong_bien_di",
+  "name": "Kim Cương Biến Dị",
+  "stat": "res",
+  "pct": 8,
+  "cultivation_pct": 0,
+  "drawback": "atk",
+  "drawback_pct": 4
+ },
+ {
+  "id": "mong_huyen_bien_di",
+  "name": "Mộng Huyễn Biến Dị",
+  "stat": "dao_luc",
+  "pct": 10,
+  "cultivation_pct": 3,
+  "drawback": "def",
+  "drawback_pct": 5
+ },
+ {
+  "id": "thoi_luu_bien_di",
+  "name": "Thời Lưu Biến Dị",
+  "stat": "atk",
+  "pct": 12,
+  "cultivation_pct": 6,
+  "drawback": "hp",
+  "drawback_pct": 3
+ },
+ {
+  "id": "ngu_sac_bien_di",
+  "name": "Ngũ Sắc Biến Dị",
+  "stat": "def",
+  "pct": 14,
+  "cultivation_pct": 9,
+  "drawback": "spd",
+  "drawback_pct": 4
+ }
+]

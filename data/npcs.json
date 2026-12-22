@@ -1,0 +1,4602 @@
+[
+ {
+  "id": "npc_000",
+  "name": "Tô Ngộ Không",
+  "personality": "Chính trực",
+  "traits": {
+   "aggression": 18,
+   "greed": 10,
+   "sociability": 8,
+   "diligence": 44
+  },
+  "realm": 3,
+  "origin": "pham_nhan",
+  "profession": "luyen_dan_su",
+  "sect": null,
+  "home": "thanh_van_tran",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   23,
+   16,
+   23
+  ],
+  "dialogue": {
+   "greet": "Tô Ngộ Không khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tô Ngộ Không mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tô Ngộ Không lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nguyen_to"
+ },
+ {
+  "id": "npc_001",
+  "name": "Cố Lạc Trần",
+  "personality": "Gian xảo",
+  "traits": {
+   "aggression": 67,
+   "greed": 29,
+   "sociability": 46,
+   "diligence": 85
+  },
+  "realm": 5,
+  "origin": "son_da_tan_tu",
+  "profession": "luyen_khi_su",
+  "sect": null,
+  "home": "lac_ha_thon",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   16,
+   15,
+   61
+  ],
+  "dialogue": {
+   "greet": "Cố Lạc Trần khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Cố Lạc Trần mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Cố Lạc Trần lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thien_tuong"
+ },
+ {
+  "id": "npc_002",
+  "name": "Vân Thu Thủy",
+  "personality": "Hiếu chiến",
+  "traits": {
+   "aggression": 84,
+   "greed": 72,
+   "sociability": 65,
+   "diligence": 51
+  },
+  "realm": 0,
+  "origin": "co_toc_hau_due",
+  "profession": "tran_phap_su",
+  "sect": null,
+  "home": "me_vu_lam",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   67,
+   75,
+   58
+  ],
+  "dialogue": {
+   "greet": "Vân Thu Thủy khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Vân Thu Thủy mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Vân Thu Thủy lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sinh_menh"
+ },
+ {
+  "id": "npc_003",
+  "name": "Tiêu Ngộ Không",
+  "personality": "Ôn hòa",
+  "traits": {
+   "aggression": 52,
+   "greed": 28,
+   "sociability": 5,
+   "diligence": 63
+  },
+  "realm": 5,
+  "origin": "tong_mon_de_tu",
+  "profession": "phu_luc_su",
+  "sect": null,
+  "home": "thanh_thach_coc",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   24,
+   25,
+   3
+  ],
+  "dialogue": {
+   "greet": "Tiêu Ngộ Không khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tiêu Ngộ Không mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tiêu Ngộ Không lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "than_hon"
+ },
+ {
+  "id": "npc_004",
+  "name": "Diệp Phi Vũ",
+  "personality": "Cô độc",
+  "traits": {
+   "aggression": 30,
+   "greed": 9,
+   "sociability": 95,
+   "diligence": 81
+  },
+  "realm": 0,
+  "origin": "linh_gioi_di_dan",
+  "profession": "linh_thuc_su",
+  "sect": null,
+  "home": "bach_thuy_ho",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   15,
+   50,
+   7
+  ],
+  "dialogue": {
+   "greet": "Diệp Phi Vũ khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Diệp Phi Vũ mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Diệp Phi Vũ lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "khong_gian"
+ },
+ {
+  "id": "npc_005",
+  "name": "Lục Tử Yên",
+  "personality": "Tham lam",
+  "traits": {
+   "aggression": 38,
+   "greed": 2,
+   "sociability": 18,
+   "diligence": 38
+  },
+  "realm": 0,
+  "origin": "thuong_co_di_mach",
+  "profession": "ngu_linh_su",
+  "sect": null,
+  "home": "hac_phong_son",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   10,
+   48,
+   36
+  ],
+  "dialogue": {
+   "greet": "Lục Tử Yên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lục Tử Yên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lục Tử Yên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thoi_gian"
+ },
+ {
+  "id": "npc_006",
+  "name": "Lục Huyền Cơ",
+  "personality": "Hào sảng",
+  "traits": {
+   "aggression": 89,
+   "greed": 92,
+   "sociability": 92,
+   "diligence": 58
+  },
+  "realm": 4,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "thien_co_su",
+  "sect": null,
+  "home": "luu_sa_than",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   63,
+   0,
+   45
+  ],
+  "dialogue": {
+   "greet": "Lục Huyền Cơ khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lục Huyền Cơ mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lục Huyền Cơ lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nhan_qua"
+ },
+ {
+  "id": "npc_007",
+  "name": "Thượng Quan Thanh Phong",
+  "personality": "Cẩn trọng",
+  "traits": {
+   "aggression": 27,
+   "greed": 51,
+   "sociability": 2,
+   "diligence": 86
+  },
+  "realm": 1,
+  "origin": "thien_dia_di_linh",
+  "profession": "khoi_loi_su",
+  "sect": null,
+  "home": "co_dao_dich_tram",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   68,
+   78,
+   45
+  ],
+  "dialogue": {
+   "greet": "Thượng Quan Thanh Phong khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Thượng Quan Thanh Phong mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Thượng Quan Thanh Phong lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "van_menh"
+ },
+ {
+  "id": "npc_008",
+  "name": "Đoan Mộc Thiên Hành",
+  "personality": "Kiêu ngạo",
+  "traits": {
+   "aggression": 2,
+   "greed": 14,
+   "sociability": 71,
+   "diligence": 75
+  },
+  "realm": 5,
+  "origin": "pham_nhan",
+  "profession": "giam_bao_su",
+  "sect": null,
+  "home": "linh_tuyen_khe",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   49,
+   29,
+   15
+  ],
+  "dialogue": {
+   "greet": "Đoan Mộc Thiên Hành khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Đoan Mộc Thiên Hành mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Đoan Mộc Thiên Hành lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "tao_hoa"
+ },
+ {
+  "id": "npc_009",
+  "name": "Lăng Thiên Hành",
+  "personality": "Từ bi",
+  "traits": {
+   "aggression": 85,
+   "greed": 79,
+   "sociability": 5,
+   "diligence": 88
+  },
+  "realm": 4,
+  "origin": "son_da_tan_tu",
+  "profession": "tao_gioi_su",
+  "sect": null,
+  "home": "doan_kiem_nhai",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   45,
+   67,
+   7
+  ],
+  "dialogue": {
+   "greet": "Lăng Thiên Hành khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lăng Thiên Hành mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lăng Thiên Hành lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "huy_diet"
+ },
+ {
+  "id": "npc_010",
+  "name": "Nam Cung Thiên Hành",
+  "personality": "Chính trực",
+  "traits": {
+   "aggression": 74,
+   "greed": 43,
+   "sociability": 64,
+   "diligence": 77
+  },
+  "realm": 5,
+  "origin": "co_toc_hau_due",
+  "profession": "dao_van_su",
+  "sect": null,
+  "home": "tan_nguyet_thanh",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   66,
+   11,
+   0
+  ],
+  "dialogue": {
+   "greet": "Nam Cung Thiên Hành khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Nam Cung Thiên Hành mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Nam Cung Thiên Hành lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "hon_don"
+ },
+ {
+  "id": "npc_011",
+  "name": "Lăng Tử Yên",
+  "personality": "Gian xảo",
+  "traits": {
+   "aggression": 1,
+   "greed": 42,
+   "sociability": 12,
+   "diligence": 49
+  },
+  "realm": 5,
+  "origin": "tong_mon_de_tu",
+  "profession": "cong_phap_dien_hoa_su",
+  "sect": null,
+  "home": "van_thu_linh",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   3,
+   32,
+   32
+  ],
+  "dialogue": {
+   "greet": "Lăng Tử Yên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lăng Tử Yên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lăng Tử Yên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sieu_nhien"
+ },
+ {
+  "id": "npc_012",
+  "name": "Hoa Tịch Dương",
+  "personality": "Hiếu chiến",
+  "traits": {
+   "aggression": 26,
+   "greed": 80,
+   "sociability": 71,
+   "diligence": 54
+  },
+  "realm": 1,
+  "origin": "linh_gioi_di_dan",
+  "profession": "luyen_dan_su",
+  "sect": null,
+  "home": "thanh_van_tran",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   12,
+   38,
+   16
+  ],
+  "dialogue": {
+   "greet": "Hoa Tịch Dương khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Hoa Tịch Dương mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Hoa Tịch Dương lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nguyen_to"
+ },
+ {
+  "id": "npc_013",
+  "name": "Tô Linh Lung",
+  "personality": "Ôn hòa",
+  "traits": {
+   "aggression": 6,
+   "greed": 42,
+   "sociability": 62,
+   "diligence": 87
+  },
+  "realm": 0,
+  "origin": "thuong_co_di_mach",
+  "profession": "luyen_khi_su",
+  "sect": null,
+  "home": "lac_ha_thon",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   38,
+   42,
+   69
+  ],
+  "dialogue": {
+   "greet": "Tô Linh Lung khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tô Linh Lung mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tô Linh Lung lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thien_tuong"
+ },
+ {
+  "id": "npc_014",
+  "name": "Mộ Dung Ngộ Không",
+  "personality": "Cô độc",
+  "traits": {
+   "aggression": 94,
+   "greed": 95,
+   "sociability": 88,
+   "diligence": 71
+  },
+  "realm": 3,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "tran_phap_su",
+  "sect": null,
+  "home": "me_vu_lam",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   23,
+   41,
+   7
+  ],
+  "dialogue": {
+   "greet": "Mộ Dung Ngộ Không khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Mộ Dung Ngộ Không mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Mộ Dung Ngộ Không lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sinh_menh"
+ },
+ {
+  "id": "npc_015",
+  "name": "Hoa Hàn Sương",
+  "personality": "Tham lam",
+  "traits": {
+   "aggression": 91,
+   "greed": 69,
+   "sociability": 32,
+   "diligence": 20
+  },
+  "realm": 4,
+  "origin": "thien_dia_di_linh",
+  "profession": "phu_luc_su",
+  "sect": null,
+  "home": "thanh_thach_coc",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   37,
+   41,
+   36
+  ],
+  "dialogue": {
+   "greet": "Hoa Hàn Sương khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Hoa Hàn Sương mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Hoa Hàn Sương lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "than_hon"
+ },
+ {
+  "id": "npc_016",
+  "name": "Tần Thiên Hành",
+  "personality": "Hào sảng",
+  "traits": {
+   "aggression": 55,
+   "greed": 33,
+   "sociability": 18,
+   "diligence": 32
+  },
+  "realm": 3,
+  "origin": "pham_nhan",
+  "profession": "linh_thuc_su",
+  "sect": null,
+  "home": "bach_thuy_ho",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   35,
+   61,
+   2
+  ],
+  "dialogue": {
+   "greet": "Tần Thiên Hành khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tần Thiên Hành mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tần Thiên Hành lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "khong_gian"
+ },
+ {
+  "id": "npc_017",
+  "name": "Sở Linh Lung",
+  "personality": "Cẩn trọng",
+  "traits": {
+   "aggression": 2,
+   "greed": 57,
+   "sociability": 59,
+   "diligence": 81
+  },
+  "realm": 3,
+  "origin": "son_da_tan_tu",
+  "profession": "ngu_linh_su",
+  "sect": null,
+  "home": "hac_phong_son",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   13,
+   20,
+   46
+  ],
+  "dialogue": {
+   "greet": "Sở Linh Lung khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Sở Linh Lung mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Sở Linh Lung lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thoi_gian"
+ },
+ {
+  "id": "npc_018",
+  "name": "Hoa Trường Ca",
+  "personality": "Kiêu ngạo",
+  "traits": {
+   "aggression": 36,
+   "greed": 19,
+   "sociability": 9,
+   "diligence": 21
+  },
+  "realm": 4,
+  "origin": "co_toc_hau_due",
+  "profession": "thien_co_su",
+  "sect": null,
+  "home": "luu_sa_than",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   38,
+   32,
+   63
+  ],
+  "dialogue": {
+   "greet": "Hoa Trường Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Hoa Trường Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Hoa Trường Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nhan_qua"
+ },
+ {
+  "id": "npc_019",
+  "name": "Liễu Tử Yên",
+  "personality": "Từ bi",
+  "traits": {
+   "aggression": 63,
+   "greed": 78,
+   "sociability": 72,
+   "diligence": 77
+  },
+  "realm": 0,
+  "origin": "tong_mon_de_tu",
+  "profession": "khoi_loi_su",
+  "sect": null,
+  "home": "co_dao_dich_tram",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   43,
+   36,
+   14
+  ],
+  "dialogue": {
+   "greet": "Liễu Tử Yên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Liễu Tử Yên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Liễu Tử Yên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "van_menh"
+ },
+ {
+  "id": "npc_020",
+  "name": "Lục Thanh Phong",
+  "personality": "Chính trực",
+  "traits": {
+   "aggression": 79,
+   "greed": 88,
+   "sociability": 67,
+   "diligence": 45
+  },
+  "realm": 2,
+  "origin": "linh_gioi_di_dan",
+  "profession": "giam_bao_su",
+  "sect": null,
+  "home": "linh_tuyen_khe",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   29,
+   33,
+   77
+  ],
+  "dialogue": {
+   "greet": "Lục Thanh Phong khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lục Thanh Phong mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lục Thanh Phong lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "tao_hoa"
+ },
+ {
+  "id": "npc_021",
+  "name": "Lâm Vân Hi",
+  "personality": "Gian xảo",
+  "traits": {
+   "aggression": 0,
+   "greed": 14,
+   "sociability": 73,
+   "diligence": 47
+  },
+  "realm": 0,
+  "origin": "thuong_co_di_mach",
+  "profession": "tao_gioi_su",
+  "sect": null,
+  "home": "doan_kiem_nhai",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   41,
+   21,
+   27
+  ],
+  "dialogue": {
+   "greet": "Lâm Vân Hi khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lâm Vân Hi mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lâm Vân Hi lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "huy_diet"
+ },
+ {
+  "id": "npc_022",
+  "name": "Tô Hạo Nhiên",
+  "personality": "Hiếu chiến",
+  "traits": {
+   "aggression": 22,
+   "greed": 80,
+   "sociability": 42,
+   "diligence": 87
+  },
+  "realm": 1,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "dao_van_su",
+  "sect": null,
+  "home": "tan_nguyet_thanh",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   25,
+   25,
+   65
+  ],
+  "dialogue": {
+   "greet": "Tô Hạo Nhiên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tô Hạo Nhiên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tô Hạo Nhiên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "hon_don"
+ },
+ {
+  "id": "npc_023",
+  "name": "Đoan Mộc Cửu Ca",
+  "personality": "Ôn hòa",
+  "traits": {
+   "aggression": 35,
+   "greed": 61,
+   "sociability": 15,
+   "diligence": 25
+  },
+  "realm": 5,
+  "origin": "thien_dia_di_linh",
+  "profession": "cong_phap_dien_hoa_su",
+  "sect": null,
+  "home": "van_thu_linh",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   39,
+   31,
+   27
+  ],
+  "dialogue": {
+   "greet": "Đoan Mộc Cửu Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Đoan Mộc Cửu Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Đoan Mộc Cửu Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sieu_nhien"
+ },
+ {
+  "id": "npc_024",
+  "name": "Hoa Ngộ Không",
+  "personality": "Cô độc",
+  "traits": {
+   "aggression": 55,
+   "greed": 45,
+   "sociability": 75,
+   "diligence": 61
+  },
+  "realm": 14,
+  "origin": "pham_nhan",
+  "profession": "luyen_dan_su",
+  "sect": null,
+  "home": "huyen_thien_dai",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   22,
+   76,
+   65
+  ],
+  "dialogue": {
+   "greet": "Hoa Ngộ Không khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Hoa Ngộ Không mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Hoa Ngộ Không lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nguyen_to"
+ },
+ {
+  "id": "npc_025",
+  "name": "Liễu Linh Lung",
+  "personality": "Tham lam",
+  "traits": {
+   "aggression": 5,
+   "greed": 47,
+   "sociability": 6,
+   "diligence": 60
+  },
+  "realm": 15,
+  "origin": "son_da_tan_tu",
+  "profession": "luyen_khi_su",
+  "sect": null,
+  "home": "thien_co_cac",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   44,
+   16,
+   71
+  ],
+  "dialogue": {
+   "greet": "Liễu Linh Lung khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Liễu Linh Lung mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Liễu Linh Lung lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thien_tuong"
+ },
+ {
+  "id": "npc_026",
+  "name": "Sở Tinh Hà",
+  "personality": "Hào sảng",
+  "traits": {
+   "aggression": 35,
+   "greed": 12,
+   "sociability": 36,
+   "diligence": 91
+  },
+  "realm": 20,
+  "origin": "co_toc_hau_due",
+  "profession": "tran_phap_su",
+  "sect": null,
+  "home": "dao_vuc_chien_truong",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   61,
+   14,
+   32
+  ],
+  "dialogue": {
+   "greet": "Sở Tinh Hà khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Sở Tinh Hà mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Sở Tinh Hà lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sinh_menh"
+ },
+ {
+  "id": "npc_027",
+  "name": "Lăng Tịch Dương",
+  "personality": "Cẩn trọng",
+  "traits": {
+   "aggression": 11,
+   "greed": 16,
+   "sociability": 84,
+   "diligence": 54
+  },
+  "realm": 21,
+  "origin": "tong_mon_de_tu",
+  "profession": "phu_luc_su",
+  "sect": null,
+  "home": "am_duong_dao",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   46,
+   48,
+   35
+  ],
+  "dialogue": {
+   "greet": "Lăng Tịch Dương khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lăng Tịch Dương mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lăng Tịch Dương lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "than_hon"
+ },
+ {
+  "id": "npc_028",
+  "name": "Vân Lạc Trần",
+  "personality": "Kiêu ngạo",
+  "traits": {
+   "aggression": 19,
+   "greed": 90,
+   "sociability": 100,
+   "diligence": 85
+  },
+  "realm": 24,
+  "origin": "linh_gioi_di_dan",
+  "profession": "linh_thuc_su",
+  "sect": null,
+  "home": "sang_the_dai",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   27,
+   35,
+   71
+  ],
+  "dialogue": {
+   "greet": "Vân Lạc Trần khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Vân Lạc Trần mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Vân Lạc Trần lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "khong_gian"
+ },
+ {
+  "id": "npc_029",
+  "name": "Thượng Quan Lạc Trần",
+  "personality": "Từ bi",
+  "traits": {
+   "aggression": 32,
+   "greed": 13,
+   "sociability": 94,
+   "diligence": 24
+  },
+  "realm": 24,
+  "origin": "thuong_co_di_mach",
+  "profession": "ngu_linh_su",
+  "sect": null,
+  "home": "chuong_menh_dien",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   39,
+   79,
+   61
+  ],
+  "dialogue": {
+   "greet": "Thượng Quan Lạc Trần khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Thượng Quan Lạc Trần mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Thượng Quan Lạc Trần lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thoi_gian"
+ },
+ {
+  "id": "npc_030",
+  "name": "Bạch Lăng Tiêu",
+  "personality": "Chính trực",
+  "traits": {
+   "aggression": 51,
+   "greed": 82,
+   "sociability": 89,
+   "diligence": 23
+  },
+  "realm": 33,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "thien_co_su",
+  "sect": null,
+  "home": "nhat_niem_dai",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   34,
+   22,
+   67
+  ],
+  "dialogue": {
+   "greet": "Bạch Lăng Tiêu khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Bạch Lăng Tiêu mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Bạch Lăng Tiêu lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nhan_qua"
+ },
+ {
+  "id": "npc_031",
+  "name": "Liễu Tịch Dương",
+  "personality": "Gian xảo",
+  "traits": {
+   "aggression": 12,
+   "greed": 38,
+   "sociability": 73,
+   "diligence": 56
+  },
+  "realm": 2,
+  "origin": "thien_dia_di_linh",
+  "profession": "khoi_loi_su",
+  "sect": null,
+  "home": "lac_ha_thon",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   45,
+   7,
+   18
+  ],
+  "dialogue": {
+   "greet": "Liễu Tịch Dương khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Liễu Tịch Dương mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Liễu Tịch Dương lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "van_menh"
+ },
+ {
+  "id": "npc_032",
+  "name": "Nam Cung Vô Ưu",
+  "personality": "Hiếu chiến",
+  "traits": {
+   "aggression": 69,
+   "greed": 82,
+   "sociability": 91,
+   "diligence": 33
+  },
+  "realm": 3,
+  "origin": "pham_nhan",
+  "profession": "giam_bao_su",
+  "sect": null,
+  "home": "linh_tuyen_khe",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   44,
+   34,
+   25
+  ],
+  "dialogue": {
+   "greet": "Nam Cung Vô Ưu khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Nam Cung Vô Ưu mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Nam Cung Vô Ưu lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "tao_hoa"
+ },
+ {
+  "id": "npc_033",
+  "name": "Tư Mã Phi Vũ",
+  "personality": "Ôn hòa",
+  "traits": {
+   "aggression": 80,
+   "greed": 50,
+   "sociability": 74,
+   "diligence": 41
+  },
+  "realm": 9,
+  "origin": "son_da_tan_tu",
+  "profession": "tao_gioi_su",
+  "sect": null,
+  "home": "loi_minh_son_mach",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   65,
+   46,
+   57
+  ],
+  "dialogue": {
+   "greet": "Tư Mã Phi Vũ khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tư Mã Phi Vũ mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tư Mã Phi Vũ lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "huy_diet"
+ },
+ {
+  "id": "npc_034",
+  "name": "Lâm Cửu Ca",
+  "personality": "Cô độc",
+  "traits": {
+   "aggression": 90,
+   "greed": 85,
+   "sociability": 69,
+   "diligence": 47
+  },
+  "realm": 10,
+  "origin": "co_toc_hau_due",
+  "profession": "dao_van_su",
+  "sect": null,
+  "home": "long_mach_phong",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   67,
+   35,
+   63
+  ],
+  "dialogue": {
+   "greet": "Lâm Cửu Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lâm Cửu Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lâm Cửu Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "hon_don"
+ },
+ {
+  "id": "npc_035",
+  "name": "Đoan Mộc Tử Yên",
+  "personality": "Tham lam",
+  "traits": {
+   "aggression": 22,
+   "greed": 12,
+   "sociability": 71,
+   "diligence": 69
+  },
+  "realm": 16,
+  "origin": "tong_mon_de_tu",
+  "profession": "cong_phap_dien_hoa_su",
+  "sect": null,
+  "home": "liet_duong_cung",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   16,
+   65,
+   50
+  ],
+  "dialogue": {
+   "greet": "Đoan Mộc Tử Yên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Đoan Mộc Tử Yên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Đoan Mộc Tử Yên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sieu_nhien"
+ },
+ {
+  "id": "npc_036",
+  "name": "Đoan Mộc Tinh Hà",
+  "personality": "Hào sảng",
+  "traits": {
+   "aggression": 97,
+   "greed": 33,
+   "sociability": 35,
+   "diligence": 47
+  },
+  "realm": 23,
+  "origin": "linh_gioi_di_dan",
+  "profession": "luyen_dan_su",
+  "sect": null,
+  "home": "van_dao_bi_lam",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   55,
+   77,
+   72
+  ],
+  "dialogue": {
+   "greet": "Đoan Mộc Tinh Hà khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Đoan Mộc Tinh Hà mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Đoan Mộc Tinh Hà lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nguyen_to"
+ },
+ {
+  "id": "npc_037",
+  "name": "Đoan Mộc Vân Hi",
+  "personality": "Cẩn trọng",
+  "traits": {
+   "aggression": 11,
+   "greed": 63,
+   "sociability": 88,
+   "diligence": 48
+  },
+  "realm": 19,
+  "origin": "thuong_co_di_mach",
+  "profession": "luyen_khi_su",
+  "sect": null,
+  "home": "tao_hoa_lo",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   17,
+   10,
+   17
+  ],
+  "dialogue": {
+   "greet": "Đoan Mộc Vân Hi khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Đoan Mộc Vân Hi mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Đoan Mộc Vân Hi lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thien_tuong"
+ },
+ {
+  "id": "npc_038",
+  "name": "Đoan Mộc Lăng Tiêu",
+  "personality": "Kiêu ngạo",
+  "traits": {
+   "aggression": 44,
+   "greed": 100,
+   "sociability": 95,
+   "diligence": 74
+  },
+  "realm": 25,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "tran_phap_su",
+  "sect": null,
+  "home": "hong_mong_dao",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   79,
+   75,
+   54
+  ],
+  "dialogue": {
+   "greet": "Đoan Mộc Lăng Tiêu khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Đoan Mộc Lăng Tiêu mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Đoan Mộc Lăng Tiêu lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sinh_menh"
+ },
+ {
+  "id": "npc_039",
+  "name": "Tô Vân Hi",
+  "personality": "Từ bi",
+  "traits": {
+   "aggression": 75,
+   "greed": 1,
+   "sociability": 24,
+   "diligence": 38
+  },
+  "realm": 29,
+  "origin": "thien_dia_di_linh",
+  "profession": "phu_luc_su",
+  "sect": null,
+  "home": "thai_so_than_thu",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   69,
+   62,
+   49
+  ],
+  "dialogue": {
+   "greet": "Tô Vân Hi khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tô Vân Hi mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tô Vân Hi lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "than_hon"
+ },
+ {
+  "id": "npc_040",
+  "name": "Phương Lạc Trần",
+  "personality": "Chính trực",
+  "traits": {
+   "aggression": 31,
+   "greed": 52,
+   "sociability": 53,
+   "diligence": 98
+  },
+  "realm": 31,
+  "origin": "pham_nhan",
+  "profession": "linh_thuc_su",
+  "sect": null,
+  "home": "vo_chung_ha",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   71,
+   68,
+   78
+  ],
+  "dialogue": {
+   "greet": "Phương Lạc Trần khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Phương Lạc Trần mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Phương Lạc Trần lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "khong_gian"
+ },
+ {
+  "id": "npc_041",
+  "name": "Lục Hạo Nhiên",
+  "personality": "Gian xảo",
+  "traits": {
+   "aggression": 10,
+   "greed": 37,
+   "sociability": 25,
+   "diligence": 72
+  },
+  "realm": 32,
+  "origin": "son_da_tan_tu",
+  "profession": "ngu_linh_su",
+  "sect": null,
+  "home": "dao_ngoai_chi_dinh",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   0,
+   44,
+   1
+  ],
+  "dialogue": {
+   "greet": "Lục Hạo Nhiên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lục Hạo Nhiên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lục Hạo Nhiên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thoi_gian"
+ },
+ {
+  "id": "npc_042",
+  "name": "Phương Tịch Dương",
+  "personality": "Hiếu chiến",
+  "traits": {
+   "aggression": 48,
+   "greed": 13,
+   "sociability": 72,
+   "diligence": 71
+  },
+  "realm": 2,
+  "origin": "co_toc_hau_due",
+  "profession": "thien_co_su",
+  "sect": null,
+  "home": "luu_sa_than",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   4,
+   65,
+   14
+  ],
+  "dialogue": {
+   "greet": "Phương Tịch Dương khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Phương Tịch Dương mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Phương Tịch Dương lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nhan_qua"
+ },
+ {
+  "id": "npc_043",
+  "name": "Tần Tử Yên",
+  "personality": "Ôn hòa",
+  "traits": {
+   "aggression": 77,
+   "greed": 95,
+   "sociability": 43,
+   "diligence": 50
+  },
+  "realm": 8,
+  "origin": "tong_mon_de_tu",
+  "profession": "khoi_loi_su",
+  "sect": null,
+  "home": "huyet_sac_sa_mac",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   50,
+   72,
+   14
+  ],
+  "dialogue": {
+   "greet": "Tần Tử Yên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tần Tử Yên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tần Tử Yên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "van_menh"
+ },
+ {
+  "id": "npc_044",
+  "name": "Tần Vấn Đạo",
+  "personality": "Cô độc",
+  "traits": {
+   "aggression": 64,
+   "greed": 56,
+   "sociability": 17,
+   "diligence": 54
+  },
+  "realm": 8,
+  "origin": "linh_gioi_di_dan",
+  "profession": "giam_bao_su",
+  "sect": null,
+  "home": "phong_bao_hiep",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   13,
+   79,
+   43
+  ],
+  "dialogue": {
+   "greet": "Tần Vấn Đạo khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tần Vấn Đạo mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tần Vấn Đạo lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "tao_hoa"
+ },
+ {
+  "id": "npc_045",
+  "name": "Tư Mã Minh Nguyệt",
+  "personality": "Tham lam",
+  "traits": {
+   "aggression": 46,
+   "greed": 81,
+   "sociability": 52,
+   "diligence": 82
+  },
+  "realm": 16,
+  "origin": "thuong_co_di_mach",
+  "profession": "tao_gioi_su",
+  "sect": null,
+  "home": "cuu_u_uyen",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   56,
+   57,
+   38
+  ],
+  "dialogue": {
+   "greet": "Tư Mã Minh Nguyệt khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tư Mã Minh Nguyệt mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tư Mã Minh Nguyệt lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "huy_diet"
+ },
+ {
+  "id": "npc_046",
+  "name": "Tiêu Hàn Sương",
+  "personality": "Hào sảng",
+  "traits": {
+   "aggression": 90,
+   "greed": 62,
+   "sociability": 20,
+   "diligence": 48
+  },
+  "realm": 16,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "dao_van_su",
+  "sect": null,
+  "home": "than_moc_lam",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   31,
+   59,
+   42
+  ],
+  "dialogue": {
+   "greet": "Tiêu Hàn Sương khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tiêu Hàn Sương mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tiêu Hàn Sương lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "hon_don"
+ },
+ {
+  "id": "npc_047",
+  "name": "Cố Ngộ Không",
+  "personality": "Cẩn trọng",
+  "traits": {
+   "aggression": 52,
+   "greed": 4,
+   "sociability": 8,
+   "diligence": 69
+  },
+  "realm": 20,
+  "origin": "thien_dia_di_linh",
+  "profession": "cong_phap_dien_hoa_su",
+  "sect": null,
+  "home": "nhan_qua_thu",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   69,
+   78,
+   25
+  ],
+  "dialogue": {
+   "greet": "Cố Ngộ Không khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Cố Ngộ Không mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Cố Ngộ Không lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sieu_nhien"
+ },
+ {
+  "id": "npc_048",
+  "name": "Nam Cung Huyền Cơ",
+  "personality": "Kiêu ngạo",
+  "traits": {
+   "aggression": 68,
+   "greed": 89,
+   "sociability": 3,
+   "diligence": 47
+  },
+  "realm": 25,
+  "origin": "pham_nhan",
+  "profession": "luyen_dan_su",
+  "sect": null,
+  "home": "thai_so_bo_bien",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   61,
+   20,
+   1
+  ],
+  "dialogue": {
+   "greet": "Nam Cung Huyền Cơ khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Nam Cung Huyền Cơ mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Nam Cung Huyền Cơ lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nguyen_to"
+ },
+ {
+  "id": "npc_049",
+  "name": "Bạch Linh Lung",
+  "personality": "Từ bi",
+  "traits": {
+   "aggression": 44,
+   "greed": 96,
+   "sociability": 26,
+   "diligence": 33
+  },
+  "realm": 28,
+  "origin": "son_da_tan_tu",
+  "profession": "luyen_khi_su",
+  "sect": null,
+  "home": "dao_to_di_tich",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   65,
+   22,
+   15
+  ],
+  "dialogue": {
+   "greet": "Bạch Linh Lung khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Bạch Linh Lung mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Bạch Linh Lung lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thien_tuong"
+ },
+ {
+  "id": "npc_050",
+  "name": "Cố Thu Thủy",
+  "personality": "Chính trực",
+  "traits": {
+   "aggression": 61,
+   "greed": 53,
+   "sociability": 6,
+   "diligence": 64
+  },
+  "realm": 34,
+  "origin": "co_toc_hau_due",
+  "profession": "tran_phap_su",
+  "sect": null,
+  "home": "tuyet_khong_chi_dia",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   30,
+   0,
+   1
+  ],
+  "dialogue": {
+   "greet": "Cố Thu Thủy khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Cố Thu Thủy mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Cố Thu Thủy lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sinh_menh"
+ },
+ {
+  "id": "npc_051",
+  "name": "Lâm Tinh Hà",
+  "personality": "Gian xảo",
+  "traits": {
+   "aggression": 45,
+   "greed": 29,
+   "sociability": 13,
+   "diligence": 31
+  },
+  "realm": 32,
+  "origin": "tong_mon_de_tu",
+  "profession": "phu_luc_su",
+  "sect": null,
+  "home": "ngoai_dao_thien_mon",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   17,
+   64,
+   42
+  ],
+  "dialogue": {
+   "greet": "Lâm Tinh Hà khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lâm Tinh Hà mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lâm Tinh Hà lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "than_hon"
+ },
+ {
+  "id": "npc_052",
+  "name": "Vân Hạo Nhiên",
+  "personality": "Hiếu chiến",
+  "traits": {
+   "aggression": 59,
+   "greed": 61,
+   "sociability": 7,
+   "diligence": 55
+  },
+  "realm": 4,
+  "origin": "linh_gioi_di_dan",
+  "profession": "linh_thuc_su",
+  "sect": null,
+  "home": "bach_thuy_ho",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   65,
+   46,
+   0
+  ],
+  "dialogue": {
+   "greet": "Vân Hạo Nhiên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Vân Hạo Nhiên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Vân Hạo Nhiên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "khong_gian"
+ },
+ {
+  "id": "npc_053",
+  "name": "Phương Thiên Hành",
+  "personality": "Ôn hòa",
+  "traits": {
+   "aggression": 2,
+   "greed": 4,
+   "sociability": 88,
+   "diligence": 35
+  },
+  "realm": 4,
+  "origin": "thuong_co_di_mach",
+  "profession": "ngu_linh_su",
+  "sect": null,
+  "home": "van_thu_linh",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   51,
+   56,
+   77
+  ],
+  "dialogue": {
+   "greet": "Phương Thiên Hành khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Phương Thiên Hành mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Phương Thiên Hành lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thoi_gian"
+ },
+ {
+  "id": "npc_054",
+  "name": "Tô Phi Vũ",
+  "personality": "Cô độc",
+  "traits": {
+   "aggression": 50,
+   "greed": 72,
+   "sociability": 34,
+   "diligence": 85
+  },
+  "realm": 11,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "thien_co_su",
+  "sect": null,
+  "home": "hoa_diem_son",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   78,
+   0,
+   15
+  ],
+  "dialogue": {
+   "greet": "Tô Phi Vũ khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tô Phi Vũ mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tô Phi Vũ lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nhan_qua"
+ },
+ {
+  "id": "npc_055",
+  "name": "Lâm Phi Vũ",
+  "personality": "Tham lam",
+  "traits": {
+   "aggression": 37,
+   "greed": 0,
+   "sociability": 95,
+   "diligence": 29
+  },
+  "realm": 13,
+  "origin": "thien_dia_di_linh",
+  "profession": "khoi_loi_su",
+  "sect": null,
+  "home": "tinh_lac_hai",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   31,
+   36,
+   67
+  ],
+  "dialogue": {
+   "greet": "Lâm Phi Vũ khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lâm Phi Vũ mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lâm Phi Vũ lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "van_menh"
+ },
+ {
+  "id": "npc_056",
+  "name": "Phương Phi Vũ",
+  "personality": "Hào sảng",
+  "traits": {
+   "aggression": 93,
+   "greed": 54,
+   "sociability": 59,
+   "diligence": 74
+  },
+  "realm": 17,
+  "origin": "pham_nhan",
+  "profession": "giam_bao_su",
+  "sect": null,
+  "home": "bich_lac_ho",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   9,
+   12,
+   49
+  ],
+  "dialogue": {
+   "greet": "Phương Phi Vũ khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Phương Phi Vũ mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Phương Phi Vũ lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "tao_hoa"
+ },
+ {
+  "id": "npc_057",
+  "name": "Hoa Tinh Hà",
+  "personality": "Cẩn trọng",
+  "traits": {
+   "aggression": 72,
+   "greed": 81,
+   "sociability": 8,
+   "diligence": 24
+  },
+  "realm": 21,
+  "origin": "son_da_tan_tu",
+  "profession": "tao_gioi_su",
+  "sect": null,
+  "home": "hu_khong_hanh_lang",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   56,
+   10,
+   34
+  ],
+  "dialogue": {
+   "greet": "Hoa Tinh Hà khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Hoa Tinh Hà mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Hoa Tinh Hà lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "huy_diet"
+ },
+ {
+  "id": "npc_058",
+  "name": "Liễu Trường Ca",
+  "personality": "Kiêu ngạo",
+  "traits": {
+   "aggression": 33,
+   "greed": 36,
+   "sociability": 64,
+   "diligence": 67
+  },
+  "realm": 18,
+  "origin": "co_toc_hau_due",
+  "profession": "dao_van_su",
+  "sect": null,
+  "home": "ngu_hanh_son",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   61,
+   33,
+   42
+  ],
+  "dialogue": {
+   "greet": "Liễu Trường Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Liễu Trường Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Liễu Trường Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "hon_don"
+ },
+ {
+  "id": "npc_059",
+  "name": "Nam Cung Linh Lung",
+  "personality": "Từ bi",
+  "traits": {
+   "aggression": 96,
+   "greed": 70,
+   "sociability": 13,
+   "diligence": 86
+  },
+  "realm": 26,
+  "origin": "tong_mon_de_tu",
+  "profession": "cong_phap_dien_hoa_su",
+  "sect": null,
+  "home": "vo_luong_hai",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   69,
+   50,
+   0
+  ],
+  "dialogue": {
+   "greet": "Nam Cung Linh Lung khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Nam Cung Linh Lung mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Nam Cung Linh Lung lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sieu_nhien"
+ },
+ {
+  "id": "npc_060",
+  "name": "Nam Cung Minh Nguyệt",
+  "personality": "Chính trực",
+  "traits": {
+   "aggression": 28,
+   "greed": 39,
+   "sociability": 89,
+   "diligence": 36
+  },
+  "realm": 32,
+  "origin": "linh_gioi_di_dan",
+  "profession": "luyen_dan_su",
+  "sect": null,
+  "home": "bi_ngan_hoa_dien",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   23,
+   58,
+   23
+  ],
+  "dialogue": {
+   "greet": "Nam Cung Minh Nguyệt khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Nam Cung Minh Nguyệt mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Nam Cung Minh Nguyệt lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nguyen_to"
+ },
+ {
+  "id": "npc_061",
+  "name": "Lục Trường Ca",
+  "personality": "Gian xảo",
+  "traits": {
+   "aggression": 62,
+   "greed": 23,
+   "sociability": 47,
+   "diligence": 88
+  },
+  "realm": 33,
+  "origin": "thuong_co_di_mach",
+  "profession": "luyen_khi_su",
+  "sect": null,
+  "home": "sieu_ky_mon",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   10,
+   60,
+   67
+  ],
+  "dialogue": {
+   "greet": "Lục Trường Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lục Trường Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lục Trường Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thien_tuong"
+ },
+ {
+  "id": "npc_062",
+  "name": "Lăng Nguyệt Dao",
+  "personality": "Hiếu chiến",
+  "traits": {
+   "aggression": 79,
+   "greed": 74,
+   "sociability": 99,
+   "diligence": 43
+  },
+  "realm": 1,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "tran_phap_su",
+  "sect": null,
+  "home": "me_vu_lam",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   25,
+   6,
+   16
+  ],
+  "dialogue": {
+   "greet": "Lăng Nguyệt Dao khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lăng Nguyệt Dao mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lăng Nguyệt Dao lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sinh_menh"
+ },
+ {
+  "id": "npc_063",
+  "name": "Đoan Mộc Nguyệt Dao",
+  "personality": "Ôn hòa",
+  "traits": {
+   "aggression": 6,
+   "greed": 87,
+   "sociability": 34,
+   "diligence": 35
+  },
+  "realm": 1,
+  "origin": "thien_dia_di_linh",
+  "profession": "phu_luc_su",
+  "sect": null,
+  "home": "doan_kiem_nhai",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   74,
+   78,
+   66
+  ],
+  "dialogue": {
+   "greet": "Đoan Mộc Nguyệt Dao khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Đoan Mộc Nguyệt Dao mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Đoan Mộc Nguyệt Dao lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "than_hon"
+ },
+ {
+  "id": "npc_064",
+  "name": "Phương Tử Yên",
+  "personality": "Cô độc",
+  "traits": {
+   "aggression": 11,
+   "greed": 13,
+   "sociability": 92,
+   "diligence": 97
+  },
+  "realm": 11,
+  "origin": "pham_nhan",
+  "profession": "linh_thuc_su",
+  "sect": null,
+  "home": "tuyet_vuc_bang_nguyen",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   19,
+   65,
+   48
+  ],
+  "dialogue": {
+   "greet": "Phương Tử Yên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Phương Tử Yên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Phương Tử Yên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "khong_gian"
+ },
+ {
+  "id": "npc_065",
+  "name": "Hàn Băng Nhi",
+  "personality": "Tham lam",
+  "traits": {
+   "aggression": 44,
+   "greed": 25,
+   "sociability": 64,
+   "diligence": 38
+  },
+  "realm": 7,
+  "origin": "son_da_tan_tu",
+  "profession": "ngu_linh_su",
+  "sect": null,
+  "home": "linh_hoang_co_thanh",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   63,
+   68,
+   21
+  ],
+  "dialogue": {
+   "greet": "Hàn Băng Nhi khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Hàn Băng Nhi mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Hàn Băng Nhi lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thoi_gian"
+ },
+ {
+  "id": "npc_066",
+  "name": "Vân Băng Nhi",
+  "personality": "Hào sảng",
+  "traits": {
+   "aggression": 45,
+   "greed": 64,
+   "sociability": 26,
+   "diligence": 51
+  },
+  "realm": 14,
+  "origin": "co_toc_hau_due",
+  "profession": "thien_co_su",
+  "sect": null,
+  "home": "van_kiem_trung",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   10,
+   9,
+   65
+  ],
+  "dialogue": {
+   "greet": "Vân Băng Nhi khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Vân Băng Nhi mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Vân Băng Nhi lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nhan_qua"
+ },
+ {
+  "id": "npc_067",
+  "name": "Bạch Minh Nguyệt",
+  "personality": "Cẩn trọng",
+  "traits": {
+   "aggression": 69,
+   "greed": 48,
+   "sociability": 37,
+   "diligence": 36
+  },
+  "realm": 22,
+  "origin": "tong_mon_de_tu",
+  "profession": "khoi_loi_su",
+  "sect": null,
+  "home": "luat_phap_thien_dinh",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   32,
+   52,
+   26
+  ],
+  "dialogue": {
+   "greet": "Bạch Minh Nguyệt khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Bạch Minh Nguyệt mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Bạch Minh Nguyệt lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "van_menh"
+ },
+ {
+  "id": "npc_068",
+  "name": "Cố Nguyệt Dao",
+  "personality": "Kiêu ngạo",
+  "traits": {
+   "aggression": 16,
+   "greed": 53,
+   "sociability": 4,
+   "diligence": 90
+  },
+  "realm": 22,
+  "origin": "linh_gioi_di_dan",
+  "profession": "giam_bao_su",
+  "sect": null,
+  "home": "huy_diet_ho",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   42,
+   16,
+   52
+  ],
+  "dialogue": {
+   "greet": "Cố Nguyệt Dao khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Cố Nguyệt Dao mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Cố Nguyệt Dao lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "tao_hoa"
+ },
+ {
+  "id": "npc_069",
+  "name": "Cố Vấn Đạo",
+  "personality": "Từ bi",
+  "traits": {
+   "aggression": 19,
+   "greed": 97,
+   "sociability": 46,
+   "diligence": 49
+  },
+  "realm": 25,
+  "origin": "thuong_co_di_mach",
+  "profession": "tao_gioi_su",
+  "sect": null,
+  "home": "ky_nguyen_phe_tich",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   21,
+   47,
+   62
+  ],
+  "dialogue": {
+   "greet": "Cố Vấn Đạo khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Cố Vấn Đạo mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Cố Vấn Đạo lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "huy_diet"
+ },
+ {
+  "id": "npc_070",
+  "name": "Tiêu Trường Ca",
+  "personality": "Chính trực",
+  "traits": {
+   "aggression": 40,
+   "greed": 24,
+   "sociability": 89,
+   "diligence": 80
+  },
+  "realm": 29,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "dao_van_su",
+  "sect": null,
+  "home": "van_gioi_mon",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   34,
+   0,
+   19
+  ],
+  "dialogue": {
+   "greet": "Tiêu Trường Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tiêu Trường Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tiêu Trường Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "hon_don"
+ },
+ {
+  "id": "npc_071",
+  "name": "Diệp Cửu Ca",
+  "personality": "Gian xảo",
+  "traits": {
+   "aggression": 52,
+   "greed": 45,
+   "sociability": 31,
+   "diligence": 67
+  },
+  "realm": 33,
+  "origin": "thien_dia_di_linh",
+  "profession": "cong_phap_dien_hoa_su",
+  "sect": null,
+  "home": "quy_tich_tham_uyen",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   27,
+   15,
+   45
+  ],
+  "dialogue": {
+   "greet": "Diệp Cửu Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Diệp Cửu Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Diệp Cửu Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sieu_nhien"
+ },
+ {
+  "id": "npc_072",
+  "name": "Lục Hàn Sương",
+  "personality": "Hiếu chiến",
+  "traits": {
+   "aggression": 2,
+   "greed": 48,
+   "sociability": 26,
+   "diligence": 54
+  },
+  "realm": 4,
+  "origin": "pham_nhan",
+  "profession": "luyen_dan_su",
+  "sect": null,
+  "home": "thanh_van_tran",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   32,
+   34,
+   50
+  ],
+  "dialogue": {
+   "greet": "Lục Hàn Sương khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lục Hàn Sương mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lục Hàn Sương lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nguyen_to"
+ },
+ {
+  "id": "npc_073",
+  "name": "Nam Cung Hàn Sương",
+  "personality": "Ôn hòa",
+  "traits": {
+   "aggression": 72,
+   "greed": 45,
+   "sociability": 14,
+   "diligence": 86
+  },
+  "realm": 0,
+  "origin": "son_da_tan_tu",
+  "profession": "luyen_khi_su",
+  "sect": null,
+  "home": "co_dao_dich_tram",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   27,
+   9,
+   64
+  ],
+  "dialogue": {
+   "greet": "Nam Cung Hàn Sương khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Nam Cung Hàn Sương mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Nam Cung Hàn Sương lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thien_tuong"
+ },
+ {
+  "id": "npc_074",
+  "name": "Liễu Thiên Hành",
+  "personality": "Cô độc",
+  "traits": {
+   "aggression": 76,
+   "greed": 94,
+   "sociability": 53,
+   "diligence": 96
+  },
+  "realm": 8,
+  "origin": "co_toc_hau_due",
+  "profession": "tran_phap_su",
+  "sect": null,
+  "home": "van_doc_trach",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   59,
+   42,
+   20
+  ],
+  "dialogue": {
+   "greet": "Liễu Thiên Hành khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Liễu Thiên Hành mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Liễu Thiên Hành lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sinh_menh"
+ },
+ {
+  "id": "npc_075",
+  "name": "Thượng Quan Băng Nhi",
+  "personality": "Tham lam",
+  "traits": {
+   "aggression": 33,
+   "greed": 50,
+   "sociability": 22,
+   "diligence": 23
+  },
+  "realm": 11,
+  "origin": "tong_mon_de_tu",
+  "profession": "phu_luc_su",
+  "sect": null,
+  "home": "tu_vong_coc",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   76,
+   18,
+   5
+  ],
+  "dialogue": {
+   "greet": "Thượng Quan Băng Nhi khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Thượng Quan Băng Nhi mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Thượng Quan Băng Nhi lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "than_hon"
+ },
+ {
+  "id": "npc_076",
+  "name": "Hàn Phi Vũ",
+  "personality": "Hào sảng",
+  "traits": {
+   "aggression": 53,
+   "greed": 56,
+   "sociability": 97,
+   "diligence": 51
+  },
+  "realm": 12,
+  "origin": "linh_gioi_di_dan",
+  "profession": "linh_thuc_su",
+  "sect": null,
+  "home": "thai_am_son",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   51,
+   58,
+   10
+  ],
+  "dialogue": {
+   "greet": "Hàn Phi Vũ khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Hàn Phi Vũ mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Hàn Phi Vũ lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "khong_gian"
+ },
+ {
+  "id": "npc_077",
+  "name": "Lục Nguyệt Dao",
+  "personality": "Cẩn trọng",
+  "traits": {
+   "aggression": 20,
+   "greed": 14,
+   "sociability": 8,
+   "diligence": 97
+  },
+  "realm": 15,
+  "origin": "thuong_co_di_mach",
+  "profession": "ngu_linh_su",
+  "sect": null,
+  "home": "phi_tien_nhai",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   55,
+   45,
+   9
+  ],
+  "dialogue": {
+   "greet": "Lục Nguyệt Dao khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lục Nguyệt Dao mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lục Nguyệt Dao lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thoi_gian"
+ },
+ {
+  "id": "npc_078",
+  "name": "Cố Minh Nguyệt",
+  "personality": "Kiêu ngạo",
+  "traits": {
+   "aggression": 72,
+   "greed": 7,
+   "sociability": 39,
+   "diligence": 44
+  },
+  "realm": 20,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "thien_co_su",
+  "sect": null,
+  "home": "van_menh_chi_mon",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   36,
+   11,
+   56
+  ],
+  "dialogue": {
+   "greet": "Cố Minh Nguyệt khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Cố Minh Nguyệt mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Cố Minh Nguyệt lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nhan_qua"
+ },
+ {
+  "id": "npc_079",
+  "name": "Tần Tịch Dương",
+  "personality": "Từ bi",
+  "traits": {
+   "aggression": 7,
+   "greed": 2,
+   "sociability": 71,
+   "diligence": 87
+  },
+  "realm": 25,
+  "origin": "thien_dia_di_linh",
+  "profession": "khoi_loi_su",
+  "sect": null,
+  "home": "hon_don_hai_nhan",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   4,
+   14,
+   9
+  ],
+  "dialogue": {
+   "greet": "Tần Tịch Dương khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tần Tịch Dương mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tần Tịch Dương lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "van_menh"
+ },
+ {
+  "id": "npc_080",
+  "name": "Tư Mã Lăng Tiêu",
+  "personality": "Chính trực",
+  "traits": {
+   "aggression": 9,
+   "greed": 50,
+   "sociability": 97,
+   "diligence": 44
+  },
+  "realm": 27,
+  "origin": "pham_nhan",
+  "profession": "giam_bao_su",
+  "sect": null,
+  "home": "nguyen_so_loi_hai",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   52,
+   46,
+   20
+  ],
+  "dialogue": {
+   "greet": "Tư Mã Lăng Tiêu khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tư Mã Lăng Tiêu mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tư Mã Lăng Tiêu lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "tao_hoa"
+ },
+ {
+  "id": "npc_081",
+  "name": "Bạch Nguyệt Dao",
+  "personality": "Gian xảo",
+  "traits": {
+   "aggression": 53,
+   "greed": 56,
+   "sociability": 71,
+   "diligence": 46
+  },
+  "realm": 34,
+  "origin": "son_da_tan_tu",
+  "profession": "tao_gioi_su",
+  "sect": null,
+  "home": "nhan_qua_tan_dau",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   64,
+   4,
+   30
+  ],
+  "dialogue": {
+   "greet": "Bạch Nguyệt Dao khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Bạch Nguyệt Dao mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Bạch Nguyệt Dao lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "huy_diet"
+ },
+ {
+  "id": "npc_082",
+  "name": "Lục Cửu Ca",
+  "personality": "Hiếu chiến",
+  "traits": {
+   "aggression": 14,
+   "greed": 79,
+   "sociability": 1,
+   "diligence": 48
+  },
+  "realm": 30,
+  "origin": "co_toc_hau_due",
+  "profession": "dao_van_su",
+  "sect": null,
+  "home": "vinh_hang_dien",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   56,
+   20,
+   51
+  ],
+  "dialogue": {
+   "greet": "Lục Cửu Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lục Cửu Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lục Cửu Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "hon_don"
+ },
+ {
+  "id": "npc_083",
+  "name": "Sở Tử Yên",
+  "personality": "Ôn hòa",
+  "traits": {
+   "aggression": 73,
+   "greed": 40,
+   "sociability": 12,
+   "diligence": 78
+  },
+  "realm": 3,
+  "origin": "tong_mon_de_tu",
+  "profession": "cong_phap_dien_hoa_su",
+  "sect": null,
+  "home": "hac_phong_son",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   21,
+   28,
+   16
+  ],
+  "dialogue": {
+   "greet": "Sở Tử Yên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Sở Tử Yên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Sở Tử Yên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sieu_nhien"
+ },
+ {
+  "id": "npc_084",
+  "name": "Liễu Hàn Sương",
+  "personality": "Cô độc",
+  "traits": {
+   "aggression": 53,
+   "greed": 85,
+   "sociability": 50,
+   "diligence": 95
+  },
+  "realm": 6,
+  "origin": "linh_gioi_di_dan",
+  "profession": "luyen_dan_su",
+  "sect": null,
+  "home": "hoang_co_thao_nguyen",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   38,
+   37,
+   33
+  ],
+  "dialogue": {
+   "greet": "Liễu Hàn Sương khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Liễu Hàn Sương mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Liễu Hàn Sương lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nguyen_to"
+ },
+ {
+  "id": "npc_085",
+  "name": "Tô Minh Nguyệt",
+  "personality": "Tham lam",
+  "traits": {
+   "aggression": 8,
+   "greed": 40,
+   "sociability": 48,
+   "diligence": 20
+  },
+  "realm": 6,
+  "origin": "thuong_co_di_mach",
+  "profession": "luyen_khi_su",
+  "sect": null,
+  "home": "co_thu_lam",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   66,
+   35,
+   58
+  ],
+  "dialogue": {
+   "greet": "Tô Minh Nguyệt khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tô Minh Nguyệt mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tô Minh Nguyệt lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thien_tuong"
+ },
+ {
+  "id": "npc_086",
+  "name": "Liễu Huyền Cơ",
+  "personality": "Hào sảng",
+  "traits": {
+   "aggression": 91,
+   "greed": 67,
+   "sociability": 79,
+   "diligence": 55
+  },
+  "realm": 15,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "tran_phap_su",
+  "sect": null,
+  "home": "van_hai_tien_dao",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   59,
+   73,
+   18
+  ],
+  "dialogue": {
+   "greet": "Liễu Huyền Cơ khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Liễu Huyền Cơ mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Liễu Huyền Cơ lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sinh_menh"
+ },
+ {
+  "id": "npc_087",
+  "name": "Hàn Hạo Nhiên",
+  "personality": "Cẩn trọng",
+  "traits": {
+   "aggression": 6,
+   "greed": 7,
+   "sociability": 34,
+   "diligence": 66
+  },
+  "realm": 17,
+  "origin": "thien_dia_di_linh",
+  "profession": "phu_luc_su",
+  "sect": null,
+  "home": "huyen_bang_quat",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   63,
+   50,
+   60
+  ],
+  "dialogue": {
+   "greet": "Hàn Hạo Nhiên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Hàn Hạo Nhiên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Hàn Hạo Nhiên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "than_hon"
+ },
+ {
+  "id": "npc_088",
+  "name": "Hàn Thanh Phong",
+  "personality": "Kiêu ngạo",
+  "traits": {
+   "aggression": 11,
+   "greed": 73,
+   "sociability": 44,
+   "diligence": 65
+  },
+  "realm": 21,
+  "origin": "pham_nhan",
+  "profession": "linh_thuc_su",
+  "sect": null,
+  "home": "thoi_quang_ha",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   53,
+   50,
+   9
+  ],
+  "dialogue": {
+   "greet": "Hàn Thanh Phong khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Hàn Thanh Phong mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Hàn Thanh Phong lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "khong_gian"
+ },
+ {
+  "id": "npc_089",
+  "name": "Vân Lăng Tiêu",
+  "personality": "Từ bi",
+  "traits": {
+   "aggression": 78,
+   "greed": 78,
+   "sociability": 22,
+   "diligence": 22
+  },
+  "realm": 21,
+  "origin": "son_da_tan_tu",
+  "profession": "ngu_linh_su",
+  "sect": null,
+  "home": "van_phap_thanh",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   0,
+   60,
+   41
+  ],
+  "dialogue": {
+   "greet": "Vân Lăng Tiêu khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Vân Lăng Tiêu mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Vân Lăng Tiêu lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thoi_gian"
+ },
+ {
+  "id": "npc_090",
+  "name": "Lăng Băng Nhi",
+  "personality": "Chính trực",
+  "traits": {
+   "aggression": 20,
+   "greed": 42,
+   "sociability": 27,
+   "diligence": 95
+  },
+  "realm": 25,
+  "origin": "co_toc_hau_due",
+  "profession": "thien_co_su",
+  "sect": null,
+  "home": "tinh_ha_nguon",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   35,
+   25,
+   22
+  ],
+  "dialogue": {
+   "greet": "Lăng Băng Nhi khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Lăng Băng Nhi mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Lăng Băng Nhi lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nhan_qua"
+ },
+ {
+  "id": "npc_091",
+  "name": "Cố Trường Ca",
+  "personality": "Gian xảo",
+  "traits": {
+   "aggression": 2,
+   "greed": 82,
+   "sociability": 91,
+   "diligence": 29
+  },
+  "realm": 34,
+  "origin": "tong_mon_de_tu",
+  "profession": "khoi_loi_su",
+  "sect": null,
+  "home": "vo_danh_hoang_mac",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   54,
+   4,
+   21
+  ],
+  "dialogue": {
+   "greet": "Cố Trường Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Cố Trường Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Cố Trường Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "van_menh"
+ },
+ {
+  "id": "npc_092",
+  "name": "Đoan Mộc Vấn Đạo",
+  "personality": "Hiếu chiến",
+  "traits": {
+   "aggression": 79,
+   "greed": 78,
+   "sociability": 82,
+   "diligence": 22
+  },
+  "realm": 33,
+  "origin": "linh_gioi_di_dan",
+  "profession": "giam_bao_su",
+  "sect": null,
+  "home": "bat_dinh_hai",
+  "goal": "bao_thu",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   18,
+   66,
+   51
+  ],
+  "dialogue": {
+   "greet": "Đoan Mộc Vấn Đạo khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Đoan Mộc Vấn Đạo mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Đoan Mộc Vấn Đạo lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "tao_hoa"
+ },
+ {
+  "id": "npc_093",
+  "name": "Diệp Tử Yên",
+  "personality": "Ôn hòa",
+  "traits": {
+   "aggression": 26,
+   "greed": 23,
+   "sociability": 21,
+   "diligence": 66
+  },
+  "realm": 3,
+  "origin": "thuong_co_di_mach",
+  "profession": "tao_gioi_su",
+  "sect": null,
+  "home": "thanh_thach_coc",
+  "goal": "truyen_dao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   35,
+   70,
+   67
+  ],
+  "dialogue": {
+   "greet": "Diệp Tử Yên khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Diệp Tử Yên mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Diệp Tử Yên lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "huy_diet"
+ },
+ {
+  "id": "npc_094",
+  "name": "Đoan Mộc Trường Ca",
+  "personality": "Cô độc",
+  "traits": {
+   "aggression": 24,
+   "greed": 38,
+   "sociability": 4,
+   "diligence": 26
+  },
+  "realm": 3,
+  "origin": "vo_danh_chi_nhan",
+  "profession": "dao_van_su",
+  "sect": null,
+  "home": "tan_nguyet_thanh",
+  "goal": "luyen_dan",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   29,
+   22,
+   17
+  ],
+  "dialogue": {
+   "greet": "Đoan Mộc Trường Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Đoan Mộc Trường Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Đoan Mộc Trường Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "hon_don"
+ },
+ {
+  "id": "npc_095",
+  "name": "Hoa Cửu Ca",
+  "personality": "Tham lam",
+  "traits": {
+   "aggression": 3,
+   "greed": 0,
+   "sociability": 100,
+   "diligence": 48
+  },
+  "realm": 10,
+  "origin": "thien_dia_di_linh",
+  "profession": "cong_phap_dien_hoa_su",
+  "sect": null,
+  "home": "thien_tri",
+  "goal": "kham_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   53,
+   72,
+   44
+  ],
+  "dialogue": {
+   "greet": "Hoa Cửu Ca khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Hoa Cửu Ca mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Hoa Cửu Ca lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sieu_nhien"
+ },
+ {
+  "id": "npc_096",
+  "name": "Tô Vấn Đạo",
+  "personality": "Hào sảng",
+  "traits": {
+   "aggression": 29,
+   "greed": 36,
+   "sociability": 39,
+   "diligence": 46
+  },
+  "realm": 16,
+  "origin": "pham_nhan",
+  "profession": "luyen_dan_su",
+  "sect": null,
+  "home": "huyen_thien_dai",
+  "goal": "dot_pha",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   45,
+   4,
+   70
+  ],
+  "dialogue": {
+   "greet": "Tô Vấn Đạo khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tô Vấn Đạo mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tô Vấn Đạo lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "nguyen_to"
+ },
+ {
+  "id": "npc_097",
+  "name": "Tư Mã Vấn Đạo",
+  "personality": "Cẩn trọng",
+  "traits": {
+   "aggression": 91,
+   "greed": 73,
+   "sociability": 92,
+   "diligence": 60
+  },
+  "realm": 13,
+  "origin": "son_da_tan_tu",
+  "profession": "luyen_khi_su",
+  "sect": null,
+  "home": "thien_co_cac",
+  "goal": "kiem_tien",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "kham_pha"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   79,
+   1,
+   1
+  ],
+  "dialogue": {
+   "greet": "Tư Mã Vấn Đạo khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Tư Mã Vấn Đạo mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Tư Mã Vấn Đạo lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "thien_tuong"
+ },
+ {
+  "id": "npc_098",
+  "name": "Mộ Dung Linh Lung",
+  "personality": "Kiêu ngạo",
+  "traits": {
+   "aggression": 39,
+   "greed": 34,
+   "sociability": 36,
+   "diligence": 62
+  },
+  "realm": 18,
+  "origin": "co_toc_hau_due",
+  "profession": "tran_phap_su",
+  "sect": null,
+  "home": "dao_vuc_chien_truong",
+  "goal": "tim_bao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "ket_giao"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   34,
+   38,
+   79
+  ],
+  "dialogue": {
+   "greet": "Mộ Dung Linh Lung khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Mộ Dung Linh Lung mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Mộ Dung Linh Lung lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "sinh_menh"
+ },
+ {
+  "id": "npc_099",
+  "name": "Đoan Mộc Băng Nhi",
+  "personality": "Từ bi",
+  "traits": {
+   "aggression": 34,
+   "greed": 88,
+   "sociability": 97,
+   "diligence": 49
+  },
+  "realm": 18,
+  "origin": "tong_mon_de_tu",
+  "profession": "phu_luc_su",
+  "sect": null,
+  "home": "am_duong_dao",
+  "goal": "ket_giao",
+  "schedule": [
+   {
+    "hour_from": 0,
+    "activity": "tu_luyen"
+   },
+   {
+    "hour_from": 8,
+    "activity": "giao_dich"
+   },
+   {
+    "hour_from": 14,
+    "activity": "luyen_che"
+   },
+   {
+    "hour_from": 20,
+    "activity": "tu_luyen"
+   }
+  ],
+  "inventory_seed": [
+   64,
+   77,
+   71
+  ],
+  "dialogue": {
+   "greet": "Đoan Mộc Băng Nhi khẽ gật đầu: \"Đạo hữu tìm ta có việc gì?\"",
+   "friendly": "Đoan Mộc Băng Nhi mỉm cười: \"Gặp lại đạo hữu thật là duyên phận.\"",
+   "hostile": "Đoan Mộc Băng Nhi lạnh lùng: \"Đừng làm phiền ta tu luyện.\""
+  },
+  "teaches_dao": "than_hon"
+ }
+]

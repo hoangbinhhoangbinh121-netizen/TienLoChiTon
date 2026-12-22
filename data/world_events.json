@@ -1,0 +1,57 @@
+[
+ {
+  "id": "linh_khi_trieu",
+  "name": "Linh Khí Triều Dâng",
+  "effect": {
+   "spirit_qi_mult": 1.5
+  },
+  "hours": 6,
+  "weight": 30
+ },
+ {
+  "id": "yeu_thu_bao_dong",
+  "name": "Yêu Thú Bạo Động",
+  "effect": {
+   "enemy_mult": 1.3,
+   "drop_mult": 1.6
+  },
+  "hours": 4,
+  "weight": 25
+ },
+ {
+  "id": "bi_canh_khai_mo",
+  "name": "Bí Cảnh Khai Mở",
+  "effect": {
+   "secret_drop_mult": 2.0
+  },
+  "hours": 8,
+  "weight": 15
+ },
+ {
+  "id": "dao_van_hien_the",
+  "name": "Đạo Văn Hiển Thế",
+  "effect": {
+   "fragment_mult": 2.0
+  },
+  "hours": 5,
+  "weight": 15
+ },
+ {
+  "id": "thien_kiep_phong_ba",
+  "name": "Thiên Kiếp Phong Ba",
+  "effect": {
+   "breakthrough_bonus": 5
+  },
+  "hours": 3,
+  "weight": 10
+ },
+ {
+  "id": "thuong_hoi_dai_hoi",
+  "name": "Thương Hội Đại Hội",
+  "effect": {
+   "shop_discount": 0.85
+  },
+  "hours": 12,
+  "weight": 5
+ }
+]

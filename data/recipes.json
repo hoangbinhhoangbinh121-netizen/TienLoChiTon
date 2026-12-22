@@ -1,0 +1,3070 @@
+[
+ {
+  "id": "rc_luyen_dan_su_tu_linh_dan",
+  "profession": "luyen_dan_su",
+  "output": "tu_linh_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hoa_qua",
+    "qty": 2
+   },
+   {
+    "item": "bang_hoa",
+    "qty": 1
+   }
+  ],
+  "level_req": 0,
+  "exp": 20,
+  "cost": {
+   "linh_thach": "50"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_luyen_dan_su_co_co_dan",
+  "profession": "luyen_dan_su",
+  "output": "co_co_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "phuong_sam",
+    "qty": 2
+   },
+   {
+    "item": "van_diep",
+    "qty": 1
+   }
+  ],
+  "level_req": 1,
+  "exp": 25,
+  "cost": {
+   "linh_thach": "200"
+  },
+  "base_success": 89
+ },
+ {
+  "id": "rc_luyen_dan_su_tay_tuy_dan",
+  "profession": "luyen_dan_su",
+  "output": "tay_tuy_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "tinh_truc",
+    "qty": 2
+   },
+   {
+    "item": "thanh_hoa",
+    "qty": 1
+   }
+  ],
+  "level_req": 2,
+  "exp": 30,
+  "cost": {
+   "linh_thach": "450"
+  },
+  "base_success": 88
+ },
+ {
+  "id": "rc_luyen_dan_su_thanh_tam_dan",
+  "profession": "luyen_dan_su",
+  "output": "thanh_tam_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "ngoc_qua",
+    "qty": 2
+   },
+   {
+    "item": "tu_sam",
+    "qty": 1
+   }
+  ],
+  "level_req": 3,
+  "exp": 35,
+  "cost": {
+   "linh_thach": "800"
+  },
+  "base_success": 87
+ },
+ {
+  "id": "rc_luyen_dan_su_dinh_tam_dan",
+  "profession": "luyen_dan_su",
+  "output": "dinh_tam_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "bang_can",
+    "qty": 2
+   },
+   {
+    "item": "linh_truc",
+    "qty": 1
+   }
+  ],
+  "level_req": 4,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "1250"
+  },
+  "base_success": 86
+ },
+ {
+  "id": "rc_luyen_dan_su_hoi_xuan_dan",
+  "profession": "luyen_dan_su",
+  "output": "hoi_xuan_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "tinh_diep",
+    "qty": 2
+   },
+   {
+    "item": "thien_lien",
+    "qty": 1
+   }
+  ],
+  "level_req": 5,
+  "exp": 45,
+  "cost": {
+   "linh_thach": "1800"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_luyen_dan_su_duong_hon_dan",
+  "profession": "luyen_dan_su",
+  "output": "duong_hon_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "van_chi",
+    "qty": 2
+   },
+   {
+    "item": "nguyet_lan",
+    "qty": 1
+   }
+  ],
+  "level_req": 6,
+  "exp": 50,
+  "cost": {
+   "linh_thach": "2450"
+  },
+  "base_success": 84
+ },
+ {
+  "id": "rc_luyen_dan_su_khai_tri_dan",
+  "profession": "luyen_dan_su",
+  "output": "khai_tri_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hac_sam",
+    "qty": 2
+   },
+   {
+    "item": "bach_cuc",
+    "qty": 1
+   }
+  ],
+  "level_req": 7,
+  "exp": 55,
+  "cost": {
+   "linh_thach": "3200"
+  },
+  "base_success": 83
+ },
+ {
+  "id": "rc_luyen_dan_su_pha_canh_dan",
+  "profession": "luyen_dan_su",
+  "output": "pha_canh_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "bang_diep",
+    "qty": 2
+   },
+   {
+    "item": "hoa_sam",
+    "qty": 1
+   }
+  ],
+  "level_req": 8,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "4050"
+  },
+  "base_success": 82
+ },
+ {
+  "id": "rc_luyen_dan_su_tu_khi_dan",
+  "profession": "luyen_dan_su",
+  "output": "tu_khi_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "thanh_chi",
+    "qty": 2
+   },
+   {
+    "item": "huyet_truc",
+    "qty": 1
+   }
+  ],
+  "level_req": 9,
+  "exp": 65,
+  "cost": {
+   "linh_thach": "5000"
+  },
+  "base_success": 81
+ },
+ {
+  "id": "rc_luyen_dan_su_thuong_pham_tu_linh_dan",
+  "profession": "luyen_dan_su",
+  "output": "thuong_pham_tu_linh_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "nguyet_cuc",
+    "qty": 2
+   },
+   {
+    "item": "huyet_lan",
+    "qty": 1
+   }
+  ],
+  "level_req": 10,
+  "exp": 70,
+  "cost": {
+   "linh_thach": "6050"
+  },
+  "base_success": 80
+ },
+ {
+  "id": "rc_luyen_dan_su_thuong_pham_co_co_dan",
+  "profession": "luyen_dan_su",
+  "output": "thuong_pham_co_co_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "kim_qua",
+    "qty": 2
+   },
+   {
+    "item": "tu_lien",
+    "qty": 1
+   }
+  ],
+  "level_req": 11,
+  "exp": 75,
+  "cost": {
+   "linh_thach": "7200"
+  },
+  "base_success": 79
+ },
+ {
+  "id": "rc_luyen_dan_su_thuong_pham_tay_tuy_dan",
+  "profession": "luyen_dan_su",
+  "output": "thuong_pham_tay_tuy_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hoa_linh_thao",
+    "qty": 2
+   },
+   {
+    "item": "cuu_qua",
+    "qty": 1
+   }
+  ],
+  "level_req": 12,
+  "exp": 80,
+  "cost": {
+   "linh_thach": "8450"
+  },
+  "base_success": 78
+ },
+ {
+  "id": "rc_luyen_dan_su_thuong_pham_thanh_tam_dan",
+  "profession": "luyen_dan_su",
+  "output": "thuong_pham_thanh_tam_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "nhat_dang",
+    "qty": 2
+   },
+   {
+    "item": "nhat_qua",
+    "qty": 1
+   }
+  ],
+  "level_req": 13,
+  "exp": 85,
+  "cost": {
+   "linh_thach": "9800"
+  },
+  "base_success": 77
+ },
+ {
+  "id": "rc_luyen_dan_su_thuong_pham_dinh_tam_dan",
+  "profession": "luyen_dan_su",
+  "output": "thuong_pham_dinh_tam_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "thien_dang",
+    "qty": 2
+   },
+   {
+    "item": "thien_truc",
+    "qty": 1
+   }
+  ],
+  "level_req": 14,
+  "exp": 90,
+  "cost": {
+   "linh_thach": "11250"
+  },
+  "base_success": 76
+ },
+ {
+  "id": "rc_luyen_dan_su_thuong_pham_hoi_xuan_dan",
+  "profession": "luyen_dan_su",
+  "output": "thuong_pham_hoi_xuan_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "cuu_chi",
+    "qty": 2
+   },
+   {
+    "item": "hu_dang",
+    "qty": 1
+   }
+  ],
+  "level_req": 15,
+  "exp": 95,
+  "cost": {
+   "linh_thach": "12800"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_luyen_dan_su_thuong_pham_duong_hon_dan",
+  "profession": "luyen_dan_su",
+  "output": "thuong_pham_duong_hon_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "thanh_cuc",
+    "qty": 2
+   },
+   {
+    "item": "linh_cuc",
+    "qty": 1
+   }
+  ],
+  "level_req": 16,
+  "exp": 100,
+  "cost": {
+   "linh_thach": "14450"
+  },
+  "base_success": 74
+ },
+ {
+  "id": "rc_luyen_dan_su_thuong_pham_khai_tri_dan",
+  "profession": "luyen_dan_su",
+  "output": "thuong_pham_khai_tri_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hac_diep",
+    "qty": 2
+   },
+   {
+    "item": "hu_sam",
+    "qty": 1
+   }
+  ],
+  "level_req": 17,
+  "exp": 105,
+  "cost": {
+   "linh_thach": "16200"
+  },
+  "base_success": 73
+ },
+ {
+  "id": "rc_luyen_dan_su_thuong_pham_pha_canh_dan",
+  "profession": "luyen_dan_su",
+  "output": "thuong_pham_pha_canh_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hoa_can",
+    "qty": 2
+   },
+   {
+    "item": "tinh_can",
+    "qty": 1
+   }
+  ],
+  "level_req": 18,
+  "exp": 110,
+  "cost": {
+   "linh_thach": "18050"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_luyen_dan_su_thuong_pham_tu_khi_dan",
+  "profession": "luyen_dan_su",
+  "output": "thuong_pham_tu_khi_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hoa_dang",
+    "qty": 2
+   },
+   {
+    "item": "kim_diep",
+    "qty": 1
+   }
+  ],
+  "level_req": 19,
+  "exp": 115,
+  "cost": {
+   "linh_thach": "20000"
+  },
+  "base_success": 71
+ },
+ {
+  "id": "rc_luyen_dan_su_huyen_pham_tu_linh_dan",
+  "profession": "luyen_dan_su",
+  "output": "huyen_pham_tu_linh_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "bach_dang",
+    "qty": 2
+   },
+   {
+    "item": "ngoc_can",
+    "qty": 1
+   }
+  ],
+  "level_req": 20,
+  "exp": 120,
+  "cost": {
+   "linh_thach": "22050"
+  },
+  "base_success": 70
+ },
+ {
+  "id": "rc_luyen_dan_su_huyen_pham_co_co_dan",
+  "profession": "luyen_dan_su",
+  "output": "huyen_pham_co_co_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "bach_sam",
+    "qty": 2
+   },
+   {
+    "item": "kim_can",
+    "qty": 1
+   }
+  ],
+  "level_req": 21,
+  "exp": 125,
+  "cost": {
+   "linh_thach": "24200"
+  },
+  "base_success": 69
+ },
+ {
+  "id": "rc_luyen_dan_su_huyen_pham_tay_tuy_dan",
+  "profession": "luyen_dan_su",
+  "output": "huyen_pham_tay_tuy_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "cuu_cuc",
+    "qty": 2
+   },
+   {
+    "item": "van_qua",
+    "qty": 1
+   }
+  ],
+  "level_req": 22,
+  "exp": 130,
+  "cost": {
+   "linh_thach": "26450"
+  },
+  "base_success": 68
+ },
+ {
+  "id": "rc_luyen_dan_su_huyen_pham_thanh_tam_dan",
+  "profession": "luyen_dan_su",
+  "output": "huyen_pham_thanh_tam_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hu_chi",
+    "qty": 2
+   },
+   {
+    "item": "nhat_can",
+    "qty": 1
+   }
+  ],
+  "level_req": 23,
+  "exp": 135,
+  "cost": {
+   "linh_thach": "28800"
+  },
+  "base_success": 67
+ },
+ {
+  "id": "rc_luyen_dan_su_huyen_pham_dinh_tam_dan",
+  "profession": "luyen_dan_su",
+  "output": "huyen_pham_dinh_tam_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "bach_lien",
+    "qty": 2
+   },
+   {
+    "item": "hac_truc",
+    "qty": 1
+   }
+  ],
+  "level_req": 24,
+  "exp": 140,
+  "cost": {
+   "linh_thach": "31250"
+  },
+  "base_success": 66
+ },
+ {
+  "id": "rc_luyen_dan_su_huyen_pham_hoi_xuan_dan",
+  "profession": "luyen_dan_su",
+  "output": "huyen_pham_hoi_xuan_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "cuu_dang",
+    "qty": 2
+   },
+   {
+    "item": "u_can",
+    "qty": 1
+   }
+  ],
+  "level_req": 25,
+  "exp": 145,
+  "cost": {
+   "linh_thach": "33800"
+  },
+  "base_success": 65
+ },
+ {
+  "id": "rc_luyen_dan_su_huyen_pham_duong_hon_dan",
+  "profession": "luyen_dan_su",
+  "output": "huyen_pham_duong_hon_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "bach_lan",
+    "qty": 2
+   },
+   {
+    "item": "hu_lien",
+    "qty": 1
+   }
+  ],
+  "level_req": 26,
+  "exp": 150,
+  "cost": {
+   "linh_thach": "36450"
+  },
+  "base_success": 64
+ },
+ {
+  "id": "rc_luyen_dan_su_huyen_pham_khai_tri_dan",
+  "profession": "luyen_dan_su",
+  "output": "huyen_pham_khai_tri_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "phuong_linh_thao",
+    "qty": 2
+   },
+   {
+    "item": "thien_lan",
+    "qty": 1
+   }
+  ],
+  "level_req": 27,
+  "exp": 155,
+  "cost": {
+   "linh_thach": "39200"
+  },
+  "base_success": 63
+ },
+ {
+  "id": "rc_luyen_dan_su_huyen_pham_pha_canh_dan",
+  "profession": "luyen_dan_su",
+  "output": "huyen_pham_pha_canh_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hoa_diep",
+    "qty": 2
+   },
+   {
+    "item": "thanh_lien",
+    "qty": 1
+   }
+  ],
+  "level_req": 28,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "42050"
+  },
+  "base_success": 62
+ },
+ {
+  "id": "rc_luyen_dan_su_huyen_pham_tu_khi_dan",
+  "profession": "luyen_dan_su",
+  "output": "huyen_pham_tu_khi_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hoa_lien",
+    "qty": 2
+   },
+   {
+    "item": "cuu_sam",
+    "qty": 1
+   }
+  ],
+  "level_req": 29,
+  "exp": 165,
+  "cost": {
+   "linh_thach": "45000"
+  },
+  "base_success": 61
+ },
+ {
+  "id": "rc_luyen_dan_su_dia_pham_tu_linh_dan",
+  "profession": "luyen_dan_su",
+  "output": "dia_pham_tu_linh_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "thanh_sam",
+    "qty": 2
+   },
+   {
+    "item": "tu_diep",
+    "qty": 1
+   }
+  ],
+  "level_req": 30,
+  "exp": 170,
+  "cost": {
+   "linh_thach": "48050"
+  },
+  "base_success": 60
+ },
+ {
+  "id": "rc_luyen_dan_su_dia_pham_co_co_dan",
+  "profession": "luyen_dan_su",
+  "output": "dia_pham_co_co_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "bang_truc",
+    "qty": 2
+   },
+   {
+    "item": "u_hoa",
+    "qty": 1
+   }
+  ],
+  "level_req": 31,
+  "exp": 175,
+  "cost": {
+   "linh_thach": "51200"
+  },
+  "base_success": 59
+ },
+ {
+  "id": "rc_luyen_dan_su_dia_pham_tay_tuy_dan",
+  "profession": "luyen_dan_su",
+  "output": "dia_pham_tay_tuy_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "ngoc_diep",
+    "qty": 2
+   },
+   {
+    "item": "u_diep",
+    "qty": 1
+   }
+  ],
+  "level_req": 32,
+  "exp": 180,
+  "cost": {
+   "linh_thach": "54450"
+  },
+  "base_success": 58
+ },
+ {
+  "id": "rc_luyen_dan_su_dia_pham_thanh_tam_dan",
+  "profession": "luyen_dan_su",
+  "output": "dia_pham_thanh_tam_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "thanh_diep",
+    "qty": 2
+   },
+   {
+    "item": "bang_chi",
+    "qty": 1
+   }
+  ],
+  "level_req": 33,
+  "exp": 185,
+  "cost": {
+   "linh_thach": "57800"
+  },
+  "base_success": 57
+ },
+ {
+  "id": "rc_luyen_dan_su_dia_pham_dinh_tam_dan",
+  "profession": "luyen_dan_su",
+  "output": "dia_pham_dinh_tam_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "long_hoa",
+    "qty": 2
+   },
+   {
+    "item": "hac_hoa",
+    "qty": 1
+   }
+  ],
+  "level_req": 34,
+  "exp": 190,
+  "cost": {
+   "linh_thach": "61250"
+  },
+  "base_success": 56
+ },
+ {
+  "id": "rc_luyen_dan_su_dia_pham_hoi_xuan_dan",
+  "profession": "luyen_dan_su",
+  "output": "dia_pham_hoi_xuan_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "nhat_linh_thao",
+    "qty": 2
+   },
+   {
+    "item": "hoa_lan",
+    "qty": 1
+   }
+  ],
+  "level_req": 35,
+  "exp": 195,
+  "cost": {
+   "linh_thach": "64800"
+  },
+  "base_success": 55
+ },
+ {
+  "id": "rc_luyen_dan_su_dia_pham_duong_hon_dan",
+  "profession": "luyen_dan_su",
+  "output": "dia_pham_duong_hon_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "cuu_can",
+    "qty": 2
+   },
+   {
+    "item": "u_cuc",
+    "qty": 1
+   }
+  ],
+  "level_req": 36,
+  "exp": 200,
+  "cost": {
+   "linh_thach": "68450"
+  },
+  "base_success": 54
+ },
+ {
+  "id": "rc_luyen_dan_su_dia_pham_khai_tri_dan",
+  "profession": "luyen_dan_su",
+  "output": "dia_pham_khai_tri_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hac_cuc",
+    "qty": 2
+   },
+   {
+    "item": "bach_hoa",
+    "qty": 1
+   }
+  ],
+  "level_req": 37,
+  "exp": 205,
+  "cost": {
+   "linh_thach": "72200"
+  },
+  "base_success": 53
+ },
+ {
+  "id": "rc_luyen_dan_su_dia_pham_pha_canh_dan",
+  "profession": "luyen_dan_su",
+  "output": "dia_pham_pha_canh_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "ngoc_hoa",
+    "qty": 2
+   },
+   {
+    "item": "tinh_cuc",
+    "qty": 1
+   }
+  ],
+  "level_req": 38,
+  "exp": 210,
+  "cost": {
+   "linh_thach": "76050"
+  },
+  "base_success": 52
+ },
+ {
+  "id": "rc_luyen_dan_su_dia_pham_tu_khi_dan",
+  "profession": "luyen_dan_su",
+  "output": "dia_pham_tu_khi_dan",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "kim_truc",
+    "qty": 2
+   },
+   {
+    "item": "u_lien",
+    "qty": 1
+   }
+  ],
+  "level_req": 39,
+  "exp": 215,
+  "cost": {
+   "linh_thach": "80000"
+  },
+  "base_success": 51
+ },
+ {
+  "id": "rc_luyen_khi_su_tinh_ha_ho_lo",
+  "profession": "luyen_khi_su",
+  "output": "tinh_ha_ho_lo",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "hac_thiet",
+    "qty": 3
+   },
+   {
+    "item": "pham_pham_yeu_dan",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "50"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_luyen_khi_su_vo_luong_an",
+  "profession": "luyen_khi_su",
+  "output": "vo_luong_an",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "xich_thiet",
+    "qty": 3
+   },
+   {
+    "item": "dia_pham_yeu_dan",
+    "qty": 2
+   }
+  ],
+  "level_req": 1,
+  "exp": 48,
+  "cost": {
+   "linh_thach": "200"
+  },
+  "base_success": 89
+ },
+ {
+  "id": "rc_luyen_khi_su_van_tuong_kiem",
+  "profession": "luyen_khi_su",
+  "output": "van_tuong_kiem",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "thanh_thiet",
+    "qty": 3
+   },
+   {
+    "item": "tien_pham_yeu_dan",
+    "qty": 2
+   }
+  ],
+  "level_req": 2,
+  "exp": 56,
+  "cost": {
+   "linh_thach": "450"
+  },
+  "base_success": 88
+ },
+ {
+  "id": "rc_luyen_khi_su_hon_nguyen_chau",
+  "profession": "luyen_khi_su",
+  "output": "hon_nguyen_chau",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tu_thiet",
+    "qty": 3
+   },
+   {
+    "item": "pham_pham_linh_cot",
+    "qty": 2
+   }
+  ],
+  "level_req": 3,
+  "exp": 64,
+  "cost": {
+   "linh_thach": "800"
+  },
+  "base_success": 87
+ },
+ {
+  "id": "rc_luyen_khi_su_loi_dinh_thuan",
+  "profession": "luyen_khi_su",
+  "output": "loi_dinh_thuan",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "bach_thiet",
+    "qty": 3
+   },
+   {
+    "item": "dia_pham_linh_cot",
+    "qty": 2
+   }
+  ],
+  "level_req": 4,
+  "exp": 72,
+  "cost": {
+   "linh_thach": "1250"
+  },
+  "base_success": 86
+ },
+ {
+  "id": "rc_luyen_khi_su_thai_cuc_hoan",
+  "profession": "luyen_khi_su",
+  "output": "thai_cuc_hoan",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "kim_thiet",
+    "qty": 3
+   },
+   {
+    "item": "tien_pham_linh_cot",
+    "qty": 2
+   }
+  ],
+  "level_req": 5,
+  "exp": 80,
+  "cost": {
+   "linh_thach": "1800"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_luyen_khi_su_tinh_ha_boi",
+  "profession": "luyen_khi_su",
+  "output": "tinh_ha_boi",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "huyen_thiet",
+    "qty": 3
+   },
+   {
+    "item": "linh_pham_thu_bi",
+    "qty": 2
+   }
+  ],
+  "level_req": 6,
+  "exp": 88,
+  "cost": {
+   "linh_thach": "2450"
+  },
+  "base_success": 84
+ },
+ {
+  "id": "rc_luyen_khi_su_cuu_u_an",
+  "profession": "luyen_khi_su",
+  "output": "cuu_u_an",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "luu_thiet",
+    "qty": 3
+   },
+   {
+    "item": "thien_pham_thu_bi",
+    "qty": 2
+   }
+  ],
+  "level_req": 7,
+  "exp": 96,
+  "cost": {
+   "linh_thach": "3200"
+  },
+  "base_success": 83
+ },
+ {
+  "id": "rc_luyen_khi_su_thanh_phong_chung",
+  "profession": "luyen_khi_su",
+  "output": "thanh_phong_chung",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tinh_thiet",
+    "qty": 3
+   },
+   {
+    "item": "than_pham_thu_bi",
+    "qty": 2
+   }
+  ],
+  "level_req": 8,
+  "exp": 104,
+  "cost": {
+   "linh_thach": "4050"
+  },
+  "base_success": 82
+ },
+ {
+  "id": "rc_luyen_khi_su_tran_hai_thap",
+  "profession": "luyen_khi_su",
+  "output": "tran_hai_thap",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "ngan_thiet",
+    "qty": 3
+   },
+   {
+    "item": "linh_pham_linh_vu",
+    "qty": 2
+   }
+  ],
+  "level_req": 9,
+  "exp": 112,
+  "cost": {
+   "linh_thach": "5000"
+  },
+  "base_success": 81
+ },
+ {
+  "id": "rc_luyen_khi_su_thai_hu_tram",
+  "profession": "luyen_khi_su",
+  "output": "thai_hu_tram",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "hac_dong",
+    "qty": 3
+   },
+   {
+    "item": "thien_pham_linh_vu",
+    "qty": 2
+   }
+  ],
+  "level_req": 10,
+  "exp": 120,
+  "cost": {
+   "linh_thach": "6050"
+  },
+  "base_success": 80
+ },
+ {
+  "id": "rc_luyen_khi_su_bich_lac_tram",
+  "profession": "luyen_khi_su",
+  "output": "bich_lac_tram",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "xich_dong",
+    "qty": 3
+   },
+   {
+    "item": "than_pham_linh_vu",
+    "qty": 2
+   }
+  ],
+  "level_req": 11,
+  "exp": 128,
+  "cost": {
+   "linh_thach": "7200"
+  },
+  "base_success": 79
+ },
+ {
+  "id": "rc_luyen_khi_su_xich_diem_chau",
+  "profession": "luyen_khi_su",
+  "output": "xich_diem_chau",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "thanh_dong",
+    "qty": 3
+   },
+   {
+    "item": "huyen_pham_tinh_huyet_thu",
+    "qty": 2
+   }
+  ],
+  "level_req": 12,
+  "exp": 136,
+  "cost": {
+   "linh_thach": "8450"
+  },
+  "base_success": 78
+ },
+ {
+  "id": "rc_luyen_khi_su_tran_hai_thuan",
+  "profession": "luyen_khi_su",
+  "output": "tran_hai_thuan",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tu_dong",
+    "qty": 3
+   },
+   {
+    "item": "thanh_pham_tinh_huyet_thu",
+    "qty": 2
+   }
+  ],
+  "level_req": 13,
+  "exp": 144,
+  "cost": {
+   "linh_thach": "9800"
+  },
+  "base_success": 77
+ },
+ {
+  "id": "rc_luyen_khi_su_cuu_u_dao",
+  "profession": "luyen_khi_su",
+  "output": "cuu_u_dao",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "bach_dong",
+    "qty": 3
+   },
+   {
+    "item": "dao_pham_tinh_huyet_thu",
+    "qty": 2
+   }
+  ],
+  "level_req": 14,
+  "exp": 152,
+  "cost": {
+   "linh_thach": "11250"
+  },
+  "base_success": 76
+ },
+ {
+  "id": "rc_luyen_khi_su_huyen_bang_tram",
+  "profession": "luyen_khi_su",
+  "output": "huyen_bang_tram",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "kim_dong",
+    "qty": 3
+   },
+   {
+    "item": "huyen_pham_long_lan",
+    "qty": 2
+   }
+  ],
+  "level_req": 15,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12800"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_luyen_khi_su_vo_luong_boi",
+  "profession": "luyen_khi_su",
+  "output": "vo_luong_boi",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "huyen_dong",
+    "qty": 3
+   },
+   {
+    "item": "thanh_pham_long_lan",
+    "qty": 2
+   }
+  ],
+  "level_req": 16,
+  "exp": 168,
+  "cost": {
+   "linh_thach": "14450"
+  },
+  "base_success": 74
+ },
+ {
+  "id": "rc_luyen_khi_su_liet_duong_thap",
+  "profession": "luyen_khi_su",
+  "output": "liet_duong_thap",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "luu_dong",
+    "qty": 3
+   },
+   {
+    "item": "dao_pham_long_lan",
+    "qty": 2
+   }
+  ],
+  "level_req": 17,
+  "exp": 176,
+  "cost": {
+   "linh_thach": "16200"
+  },
+  "base_success": 73
+ },
+ {
+  "id": "rc_luyen_khi_su_hon_nguyen_hoan",
+  "profession": "luyen_khi_su",
+  "output": "hon_nguyen_hoan",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tinh_dong",
+    "qty": 3
+   },
+   {
+    "item": "dia_pham_phuong_vu",
+    "qty": 2
+   }
+  ],
+  "level_req": 18,
+  "exp": 184,
+  "cost": {
+   "linh_thach": "18050"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_luyen_khi_su_phuong_vu_boi",
+  "profession": "luyen_khi_su",
+  "output": "phuong_vu_boi",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "ngan_dong",
+    "qty": 3
+   },
+   {
+    "item": "tien_pham_phuong_vu",
+    "qty": 2
+   }
+  ],
+  "level_req": 19,
+  "exp": 192,
+  "cost": {
+   "linh_thach": "20000"
+  },
+  "base_success": 71
+ },
+ {
+  "id": "rc_luyen_khi_su_long_lan_dao",
+  "profession": "luyen_khi_su",
+  "output": "long_lan_dao",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "hac_tinh_kim",
+    "qty": 3
+   },
+   {
+    "item": "hon_nguyen_pham_phuong_vu",
+    "qty": 2
+   }
+  ],
+  "level_req": 20,
+  "exp": 200,
+  "cost": {
+   "linh_thach": "22050"
+  },
+  "base_success": 70
+ },
+ {
+  "id": "rc_luyen_khi_su_tran_hai_kiem",
+  "profession": "luyen_khi_su",
+  "output": "tran_hai_kiem",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "xich_tinh_kim",
+    "qty": 3
+   },
+   {
+    "item": "dia_pham_quy_giap",
+    "qty": 2
+   }
+  ],
+  "level_req": 21,
+  "exp": 208,
+  "cost": {
+   "linh_thach": "24200"
+  },
+  "base_success": 69
+ },
+ {
+  "id": "rc_luyen_khi_su_han_nguyet_chung",
+  "profession": "luyen_khi_su",
+  "output": "han_nguyet_chung",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "thanh_tinh_kim",
+    "qty": 3
+   },
+   {
+    "item": "tien_pham_quy_giap",
+    "qty": 2
+   }
+  ],
+  "level_req": 22,
+  "exp": 216,
+  "cost": {
+   "linh_thach": "26450"
+  },
+  "base_success": 68
+ },
+ {
+  "id": "rc_luyen_khi_su_thai_cuc_giap",
+  "profession": "luyen_khi_su",
+  "output": "thai_cuc_giap",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tu_tinh_kim",
+    "qty": 3
+   },
+   {
+    "item": "hon_nguyen_pham_quy_giap",
+    "qty": 2
+   }
+  ],
+  "level_req": 23,
+  "exp": 224,
+  "cost": {
+   "linh_thach": "28800"
+  },
+  "base_success": 67
+ },
+ {
+  "id": "rc_luyen_khi_su_tran_hai_tram",
+  "profession": "luyen_khi_su",
+  "output": "tran_hai_tram",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "bach_tinh_kim",
+    "qty": 3
+   },
+   {
+    "item": "linh_moc",
+    "qty": 2
+   }
+  ],
+  "level_req": 24,
+  "exp": 232,
+  "cost": {
+   "linh_thach": "31250"
+  },
+  "base_success": 66
+ },
+ {
+  "id": "rc_luyen_khi_su_tu_dien_ho_lo",
+  "profession": "luyen_khi_su",
+  "output": "tu_dien_ho_lo",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "kim_tinh_kim",
+    "qty": 3
+   },
+   {
+    "item": "huyen_ti",
+    "qty": 2
+   }
+  ],
+  "level_req": 25,
+  "exp": 240,
+  "cost": {
+   "linh_thach": "33800"
+  },
+  "base_success": 65
+ },
+ {
+  "id": "rc_luyen_khi_su_bich_lac_chau",
+  "profession": "luyen_khi_su",
+  "output": "bich_lac_chau",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "huyen_tinh_kim",
+    "qty": 3
+   },
+   {
+    "item": "van_mau",
+    "qty": 2
+   }
+  ],
+  "level_req": 26,
+  "exp": 248,
+  "cost": {
+   "linh_thach": "36450"
+  },
+  "base_success": 64
+ },
+ {
+  "id": "rc_luyen_khi_su_tinh_ha_hoan",
+  "profession": "luyen_khi_su",
+  "output": "tinh_ha_hoan",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "luu_tinh_kim",
+    "qty": 3
+   },
+   {
+    "item": "tinh_sa",
+    "qty": 2
+   }
+  ],
+  "level_req": 27,
+  "exp": 256,
+  "cost": {
+   "linh_thach": "39200"
+  },
+  "base_success": 63
+ },
+ {
+  "id": "rc_luyen_khi_su_long_lan_thap",
+  "profession": "luyen_khi_su",
+  "output": "long_lan_thap",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tinh_tinh_kim",
+    "qty": 3
+   },
+   {
+    "item": "linh_dich",
+    "qty": 2
+   }
+  ],
+  "level_req": 28,
+  "exp": 264,
+  "cost": {
+   "linh_thach": "42050"
+  },
+  "base_success": 62
+ },
+ {
+  "id": "rc_luyen_khi_su_pha_quan_an",
+  "profession": "luyen_khi_su",
+  "output": "pha_quan_an",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "ngan_tinh_kim",
+    "qty": 3
+   },
+   {
+    "item": "hu_khong_thach",
+    "qty": 2
+   }
+  ],
+  "level_req": 29,
+  "exp": 272,
+  "cost": {
+   "linh_thach": "45000"
+  },
+  "base_success": 61
+ },
+ {
+  "id": "rc_luyen_khi_su_thai_cuc_ho_lo",
+  "profession": "luyen_khi_su",
+  "output": "thai_cuc_ho_lo",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "hac_ngoc_thach",
+    "qty": 3
+   },
+   {
+    "item": "thoi_gian_sa",
+    "qty": 2
+   }
+  ],
+  "level_req": 30,
+  "exp": 280,
+  "cost": {
+   "linh_thach": "48050"
+  },
+  "base_success": 60
+ },
+ {
+  "id": "rc_luyen_khi_su_han_nguyet_tram",
+  "profession": "luyen_khi_su",
+  "output": "han_nguyet_tram",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "xich_ngoc_thach",
+    "qty": 3
+   },
+   {
+    "item": "hon_don_khi",
+    "qty": 2
+   }
+  ],
+  "level_req": 31,
+  "exp": 288,
+  "cost": {
+   "linh_thach": "51200"
+  },
+  "base_success": 59
+ },
+ {
+  "id": "rc_luyen_khi_su_han_nguyet_dao",
+  "profession": "luyen_khi_su",
+  "output": "han_nguyet_dao",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "thanh_ngoc_thach",
+    "qty": 3
+   },
+   {
+    "item": "dao_van_tinh",
+    "qty": 2
+   }
+  ],
+  "level_req": 32,
+  "exp": 296,
+  "cost": {
+   "linh_thach": "54450"
+  },
+  "base_success": 58
+ },
+ {
+  "id": "rc_luyen_khi_su_pha_quan_ho_lo",
+  "profession": "luyen_khi_su",
+  "output": "pha_quan_ho_lo",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tu_ngoc_thach",
+    "qty": 3
+   },
+   {
+    "item": "phu_chi",
+    "qty": 2
+   }
+  ],
+  "level_req": 33,
+  "exp": 304,
+  "cost": {
+   "linh_thach": "57800"
+  },
+  "base_success": 57
+ },
+ {
+  "id": "rc_luyen_khi_su_huyen_bang_thuan",
+  "profession": "luyen_khi_su",
+  "output": "huyen_bang_thuan",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "bach_ngoc_thach",
+    "qty": 3
+   },
+   {
+    "item": "linh_mac",
+    "qty": 2
+   }
+  ],
+  "level_req": 34,
+  "exp": 312,
+  "cost": {
+   "linh_thach": "61250"
+  },
+  "base_success": 56
+ },
+ {
+  "id": "rc_luyen_khi_su_thanh_phong_thap",
+  "profession": "luyen_khi_su",
+  "output": "thanh_phong_thap",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "kim_ngoc_thach",
+    "qty": 3
+   },
+   {
+    "item": "tran_ky",
+    "qty": 2
+   }
+  ],
+  "level_req": 35,
+  "exp": 320,
+  "cost": {
+   "linh_thach": "64800"
+  },
+  "base_success": 55
+ },
+ {
+  "id": "rc_luyen_khi_su_pha_quan_dao",
+  "profession": "luyen_khi_su",
+  "output": "pha_quan_dao",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "huyen_ngoc_thach",
+    "qty": 3
+   },
+   {
+    "item": "khoi_loi_hach",
+    "qty": 2
+   }
+  ],
+  "level_req": 36,
+  "exp": 328,
+  "cost": {
+   "linh_thach": "68450"
+  },
+  "base_success": 54
+ },
+ {
+  "id": "rc_luyen_khi_su_phuong_vu_hoan",
+  "profession": "luyen_khi_su",
+  "output": "phuong_vu_hoan",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "luu_ngoc_thach",
+    "qty": 3
+   },
+   {
+    "item": "thien_co_ti",
+    "qty": 2
+   }
+  ],
+  "level_req": 37,
+  "exp": 336,
+  "cost": {
+   "linh_thach": "72200"
+  },
+  "base_success": 53
+ },
+ {
+  "id": "rc_luyen_khi_su_thanh_phong_an",
+  "profession": "luyen_khi_su",
+  "output": "thanh_phong_an",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tinh_ngoc_thach",
+    "qty": 3
+   },
+   {
+    "item": "gioi_thach",
+    "qty": 2
+   }
+  ],
+  "level_req": 38,
+  "exp": 344,
+  "cost": {
+   "linh_thach": "76050"
+  },
+  "base_success": 52
+ },
+ {
+  "id": "rc_luyen_khi_su_pha_quan_bao",
+  "profession": "luyen_khi_su",
+  "output": "pha_quan_bao",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "ngan_ngoc_thach",
+    "qty": 3
+   },
+   {
+    "item": "menh_ti",
+    "qty": 2
+   }
+  ],
+  "level_req": 39,
+  "exp": 352,
+  "cost": {
+   "linh_thach": "80000"
+  },
+  "base_success": 51
+ },
+ {
+  "id": "rc_tran_phap_su_tu_linh_tran_ky",
+  "profession": "tran_phap_su",
+  "output": "tu_linh_tran_ky",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tran_ky",
+    "qty": 2
+   },
+   {
+    "item": "hac_thiet",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "50"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_tran_phap_su_huyen_linh_tran_ky",
+  "profession": "tran_phap_su",
+  "output": "huyen_linh_tran_ky",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tran_ky",
+    "qty": 3
+   },
+   {
+    "item": "hac_dong",
+    "qty": 2
+   }
+  ],
+  "level_req": 12,
+  "exp": 90,
+  "cost": {
+   "linh_thach": "8450"
+  },
+  "base_success": 78
+ },
+ {
+  "id": "rc_tran_phap_su_thien_linh_tran_ky",
+  "profession": "tran_phap_su",
+  "output": "thien_linh_tran_ky",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "tran_ky",
+    "qty": 4
+   },
+   {
+    "item": "hac_tinh_kim",
+    "qty": 2
+   }
+  ],
+  "level_req": 24,
+  "exp": 120,
+  "cost": {
+   "linh_thach": "31250"
+  },
+  "base_success": 66
+ },
+ {
+  "id": "rc_phu_luc_su_kim_so_dao_van",
+  "profession": "phu_luc_su",
+  "output": "kim_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "phu_chi",
+    "qty": 2
+   },
+   {
+    "item": "linh_mac",
+    "qty": 1
+   },
+   {
+    "item": "nguyet_cuc",
+    "qty": 1
+   }
+  ],
+  "level_req": 0,
+  "exp": 30,
+  "cost": {
+   "linh_thach": "50"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_phu_luc_su_moc_so_dao_van",
+  "profession": "phu_luc_su",
+  "output": "moc_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "phu_chi",
+    "qty": 2
+   },
+   {
+    "item": "linh_mac",
+    "qty": 1
+   },
+   {
+    "item": "huyet_lan",
+    "qty": 1
+   }
+  ],
+  "level_req": 3,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "800"
+  },
+  "base_success": 87
+ },
+ {
+  "id": "rc_phu_luc_su_thuy_so_dao_van",
+  "profession": "phu_luc_su",
+  "output": "thuy_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "phu_chi",
+    "qty": 2
+   },
+   {
+    "item": "linh_mac",
+    "qty": 1
+   },
+   {
+    "item": "kim_qua",
+    "qty": 1
+   }
+  ],
+  "level_req": 6,
+  "exp": 50,
+  "cost": {
+   "linh_thach": "2450"
+  },
+  "base_success": 84
+ },
+ {
+  "id": "rc_phu_luc_su_hoa_so_dao_van",
+  "profession": "phu_luc_su",
+  "output": "hoa_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "phu_chi",
+    "qty": 2
+   },
+   {
+    "item": "linh_mac",
+    "qty": 1
+   },
+   {
+    "item": "tu_lien",
+    "qty": 1
+   }
+  ],
+  "level_req": 9,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "5000"
+  },
+  "base_success": 81
+ },
+ {
+  "id": "rc_phu_luc_su_tho_so_dao_van",
+  "profession": "phu_luc_su",
+  "output": "tho_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "phu_chi",
+    "qty": 2
+   },
+   {
+    "item": "linh_mac",
+    "qty": 1
+   },
+   {
+    "item": "hoa_linh_thao",
+    "qty": 1
+   }
+  ],
+  "level_req": 12,
+  "exp": 70,
+  "cost": {
+   "linh_thach": "8450"
+  },
+  "base_success": 78
+ },
+ {
+  "id": "rc_phu_luc_su_phong_so_dao_van",
+  "profession": "phu_luc_su",
+  "output": "phong_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "phu_chi",
+    "qty": 2
+   },
+   {
+    "item": "linh_mac",
+    "qty": 1
+   },
+   {
+    "item": "cuu_qua",
+    "qty": 1
+   }
+  ],
+  "level_req": 15,
+  "exp": 80,
+  "cost": {
+   "linh_thach": "12800"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_phu_luc_su_loi_so_dao_van",
+  "profession": "phu_luc_su",
+  "output": "loi_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "phu_chi",
+    "qty": 2
+   },
+   {
+    "item": "linh_mac",
+    "qty": 1
+   },
+   {
+    "item": "nhat_dang",
+    "qty": 1
+   }
+  ],
+  "level_req": 18,
+  "exp": 90,
+  "cost": {
+   "linh_thach": "18050"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_phu_luc_su_bang_so_dao_van",
+  "profession": "phu_luc_su",
+  "output": "bang_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "phu_chi",
+    "qty": 2
+   },
+   {
+    "item": "linh_mac",
+    "qty": 1
+   },
+   {
+    "item": "nhat_qua",
+    "qty": 1
+   }
+  ],
+  "level_req": 21,
+  "exp": 100,
+  "cost": {
+   "linh_thach": "24200"
+  },
+  "base_success": 69
+ },
+ {
+  "id": "rc_linh_thuc_su_hoa_qua",
+  "profession": "linh_thuc_su",
+  "output": "hoa_qua",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "hoa_qua",
+    "qty": 1
+   },
+   {
+    "item": "linh_dich",
+    "qty": 1
+   }
+  ],
+  "level_req": 0,
+  "exp": 15,
+  "cost": {
+   "linh_thach": "30"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_linh_thuc_su_tu_sam",
+  "profession": "linh_thuc_su",
+  "output": "tu_sam",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "tu_sam",
+    "qty": 1
+   },
+   {
+    "item": "linh_dich",
+    "qty": 1
+   }
+  ],
+  "level_req": 4,
+  "exp": 23,
+  "cost": {
+   "linh_thach": "30"
+  },
+  "base_success": 86
+ },
+ {
+  "id": "rc_linh_thuc_su_hac_sam",
+  "profession": "linh_thuc_su",
+  "output": "hac_sam",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "hac_sam",
+    "qty": 1
+   },
+   {
+    "item": "linh_dich",
+    "qty": 1
+   }
+  ],
+  "level_req": 8,
+  "exp": 31,
+  "cost": {
+   "linh_thach": "30"
+  },
+  "base_success": 82
+ },
+ {
+  "id": "rc_linh_thuc_su_huyet_lan",
+  "profession": "linh_thuc_su",
+  "output": "huyet_lan",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "huyet_lan",
+    "qty": 1
+   },
+   {
+    "item": "linh_dich",
+    "qty": 1
+   }
+  ],
+  "level_req": 12,
+  "exp": 39,
+  "cost": {
+   "linh_thach": "30"
+  },
+  "base_success": 78
+ },
+ {
+  "id": "rc_linh_thuc_su_thien_dang",
+  "profession": "linh_thuc_su",
+  "output": "thien_dang",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "thien_dang",
+    "qty": 1
+   },
+   {
+    "item": "linh_dich",
+    "qty": 1
+   }
+  ],
+  "level_req": 16,
+  "exp": 47,
+  "cost": {
+   "linh_thach": "30"
+  },
+  "base_success": 74
+ },
+ {
+  "id": "rc_linh_thuc_su_hu_sam",
+  "profession": "linh_thuc_su",
+  "output": "hu_sam",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "hu_sam",
+    "qty": 1
+   },
+   {
+    "item": "linh_dich",
+    "qty": 1
+   }
+  ],
+  "level_req": 20,
+  "exp": 55,
+  "cost": {
+   "linh_thach": "30"
+  },
+  "base_success": 70
+ },
+ {
+  "id": "rc_linh_thuc_su_bach_sam",
+  "profession": "linh_thuc_su",
+  "output": "bach_sam",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "bach_sam",
+    "qty": 1
+   },
+   {
+    "item": "linh_dich",
+    "qty": 1
+   }
+  ],
+  "level_req": 24,
+  "exp": 63,
+  "cost": {
+   "linh_thach": "30"
+  },
+  "base_success": 66
+ },
+ {
+  "id": "rc_linh_thuc_su_hac_truc",
+  "profession": "linh_thuc_su",
+  "output": "hac_truc",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "hac_truc",
+    "qty": 1
+   },
+   {
+    "item": "linh_dich",
+    "qty": 1
+   }
+  ],
+  "level_req": 28,
+  "exp": 71,
+  "cost": {
+   "linh_thach": "30"
+  },
+  "base_success": 62
+ },
+ {
+  "id": "rc_linh_thuc_su_hoa_diep",
+  "profession": "linh_thuc_su",
+  "output": "hoa_diep",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "hoa_diep",
+    "qty": 1
+   },
+   {
+    "item": "linh_dich",
+    "qty": 1
+   }
+  ],
+  "level_req": 32,
+  "exp": 79,
+  "cost": {
+   "linh_thach": "30"
+  },
+  "base_success": 58
+ },
+ {
+  "id": "rc_linh_thuc_su_u_hoa",
+  "profession": "linh_thuc_su",
+  "output": "u_hoa",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "u_hoa",
+    "qty": 1
+   },
+   {
+    "item": "linh_dich",
+    "qty": 1
+   }
+  ],
+  "level_req": 36,
+  "exp": 87,
+  "cost": {
+   "linh_thach": "30"
+  },
+  "base_success": 54
+ },
+ {
+  "id": "rc_ngu_linh_su_linh_coc",
+  "profession": "ngu_linh_su",
+  "output": "linh_coc",
+  "qty": 3,
+  "inputs": [
+   {
+    "item": "hoa_qua",
+    "qty": 2
+   },
+   {
+    "item": "pham_pham_yeu_dan",
+    "qty": 1
+   }
+  ],
+  "level_req": 0,
+  "exp": 25,
+  "cost": {
+   "linh_thach": "50"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_ngu_linh_su_huyet_nhuc_linh_thu",
+  "profession": "ngu_linh_su",
+  "output": "huyet_nhuc_linh_thu",
+  "qty": 3,
+  "inputs": [
+   {
+    "item": "linh_truc",
+    "qty": 2
+   },
+   {
+    "item": "dia_pham_yeu_dan",
+    "qty": 1
+   }
+  ],
+  "level_req": 6,
+  "exp": 35,
+  "cost": {
+   "linh_thach": "2450"
+  },
+  "base_success": 84
+ },
+ {
+  "id": "rc_ngu_linh_su_linh_qua_tap",
+  "profession": "ngu_linh_su",
+  "output": "linh_qua_tap",
+  "qty": 3,
+  "inputs": [
+   {
+    "item": "thanh_chi",
+    "qty": 2
+   },
+   {
+    "item": "tien_pham_yeu_dan",
+    "qty": 1
+   }
+  ],
+  "level_req": 12,
+  "exp": 45,
+  "cost": {
+   "linh_thach": "8450"
+  },
+  "base_success": 78
+ },
+ {
+  "id": "rc_ngu_linh_su_long_huyet_thao_banh",
+  "profession": "ngu_linh_su",
+  "output": "long_huyet_thao_banh",
+  "qty": 3,
+  "inputs": [
+   {
+    "item": "nhat_qua",
+    "qty": 2
+   },
+   {
+    "item": "pham_pham_linh_cot",
+    "qty": 1
+   }
+  ],
+  "level_req": 18,
+  "exp": 55,
+  "cost": {
+   "linh_thach": "18050"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_ngu_linh_su_phuong_hoang_mat",
+  "profession": "ngu_linh_su",
+  "output": "phuong_hoang_mat",
+  "qty": 3,
+  "inputs": [
+   {
+    "item": "hoa_can",
+    "qty": 2
+   },
+   {
+    "item": "dia_pham_linh_cot",
+    "qty": 1
+   }
+  ],
+  "level_req": 24,
+  "exp": 65,
+  "cost": {
+   "linh_thach": "31250"
+  },
+  "base_success": 66
+ },
+ {
+  "id": "rc_thien_co_su_thien_co_lenh",
+  "profession": "thien_co_su",
+  "output": "thien_co_lenh",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "thien_co_ti",
+    "qty": 1
+   },
+   {
+    "item": "tinh_sa",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "50"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_thien_co_su_thien_co_lenh",
+  "profession": "thien_co_su",
+  "output": "thien_co_lenh",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "thien_co_ti",
+    "qty": 2
+   },
+   {
+    "item": "tinh_sa",
+    "qty": 2
+   }
+  ],
+  "level_req": 8,
+  "exp": 55,
+  "cost": {
+   "linh_thach": "4050"
+  },
+  "base_success": 82
+ },
+ {
+  "id": "rc_thien_co_su_thien_co_lenh",
+  "profession": "thien_co_su",
+  "output": "thien_co_lenh",
+  "qty": 3,
+  "inputs": [
+   {
+    "item": "thien_co_ti",
+    "qty": 3
+   },
+   {
+    "item": "tinh_sa",
+    "qty": 2
+   }
+  ],
+  "level_req": 16,
+  "exp": 70,
+  "cost": {
+   "linh_thach": "14450"
+  },
+  "base_success": 74
+ },
+ {
+  "id": "rc_thien_co_su_thien_co_lenh",
+  "profession": "thien_co_su",
+  "output": "thien_co_lenh",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "thien_co_ti",
+    "qty": 4
+   },
+   {
+    "item": "tinh_sa",
+    "qty": 2
+   }
+  ],
+  "level_req": 24,
+  "exp": 85,
+  "cost": {
+   "linh_thach": "31250"
+  },
+  "base_success": 66
+ },
+ {
+  "id": "rc_khoi_loi_su_xich_diem_hoan",
+  "profession": "khoi_loi_su",
+  "output": "xich_diem_hoan",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "khoi_loi_hach",
+    "qty": 1
+   },
+   {
+    "item": "hac_dong",
+    "qty": 3
+   }
+  ],
+  "level_req": 6,
+  "exp": 70,
+  "cost": {
+   "linh_thach": "2450"
+  },
+  "base_success": 84
+ },
+ {
+  "id": "rc_khoi_loi_su_van_tuong_ho_lo",
+  "profession": "khoi_loi_su",
+  "output": "van_tuong_ho_lo",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "khoi_loi_hach",
+    "qty": 1
+   },
+   {
+    "item": "xich_dong",
+    "qty": 3
+   }
+  ],
+  "level_req": 14,
+  "exp": 90,
+  "cost": {
+   "linh_thach": "11250"
+  },
+  "base_success": 76
+ },
+ {
+  "id": "rc_khoi_loi_su_tran_hai_chau",
+  "profession": "khoi_loi_su",
+  "output": "tran_hai_chau",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "khoi_loi_hach",
+    "qty": 1
+   },
+   {
+    "item": "thanh_dong",
+    "qty": 3
+   }
+  ],
+  "level_req": 22,
+  "exp": 110,
+  "cost": {
+   "linh_thach": "26450"
+  },
+  "base_success": 68
+ },
+ {
+  "id": "rc_khoi_loi_su_thanh_phong_boi",
+  "profession": "khoi_loi_su",
+  "output": "thanh_phong_boi",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "khoi_loi_hach",
+    "qty": 1
+   },
+   {
+    "item": "tu_dong",
+    "qty": 3
+   }
+  ],
+  "level_req": 30,
+  "exp": 130,
+  "cost": {
+   "linh_thach": "48050"
+  },
+  "base_success": 60
+ },
+ {
+  "id": "rc_giam_bao_su_ngo_dao_thach",
+  "profession": "giam_bao_su",
+  "output": "ngo_dao_thach",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "hac_thiet",
+    "qty": 4
+   },
+   {
+    "item": "van_mau",
+    "qty": 1
+   }
+  ],
+  "level_req": 0,
+  "exp": 35,
+  "cost": {
+   "linh_thach": "50"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_giam_bao_su_ngo_dao_thach",
+  "profession": "giam_bao_su",
+  "output": "ngo_dao_thach",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "kim_thiet",
+    "qty": 4
+   },
+   {
+    "item": "van_mau",
+    "qty": 1
+   }
+  ],
+  "level_req": 10,
+  "exp": 47,
+  "cost": {
+   "linh_thach": "6050"
+  },
+  "base_success": 80
+ },
+ {
+  "id": "rc_giam_bao_su_ngo_dao_thach",
+  "profession": "giam_bao_su",
+  "output": "ngo_dao_thach",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "hac_dong",
+    "qty": 4
+   },
+   {
+    "item": "van_mau",
+    "qty": 1
+   }
+  ],
+  "level_req": 20,
+  "exp": 59,
+  "cost": {
+   "linh_thach": "22050"
+  },
+  "base_success": 70
+ },
+ {
+  "id": "rc_giam_bao_su_ngo_dao_thach",
+  "profession": "giam_bao_su",
+  "output": "ngo_dao_thach",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "kim_dong",
+    "qty": 4
+   },
+   {
+    "item": "van_mau",
+    "qty": 1
+   }
+  ],
+  "level_req": 30,
+  "exp": 71,
+  "cost": {
+   "linh_thach": "48050"
+  },
+  "base_success": 60
+ },
+ {
+  "id": "rc_tao_gioi_su_gioi_thach",
+  "profession": "tao_gioi_su",
+  "output": "gioi_thach",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "hu_khong_thach",
+    "qty": 1
+   },
+   {
+    "item": "hac_ngoc_thach",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 50,
+  "cost": {
+   "linh_thach": "50"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_tao_gioi_su_gioi_thach",
+  "profession": "tao_gioi_su",
+  "output": "gioi_thach",
+  "qty": 2,
+  "inputs": [
+   {
+    "item": "hu_khong_thach",
+    "qty": 2
+   },
+   {
+    "item": "xich_ngoc_thach",
+    "qty": 2
+   }
+  ],
+  "level_req": 10,
+  "exp": 70,
+  "cost": {
+   "linh_thach": "6050"
+  },
+  "base_success": 80
+ },
+ {
+  "id": "rc_tao_gioi_su_gioi_thach",
+  "profession": "tao_gioi_su",
+  "output": "gioi_thach",
+  "qty": 3,
+  "inputs": [
+   {
+    "item": "hu_khong_thach",
+    "qty": 3
+   },
+   {
+    "item": "thanh_ngoc_thach",
+    "qty": 2
+   }
+  ],
+  "level_req": 20,
+  "exp": 90,
+  "cost": {
+   "linh_thach": "22050"
+  },
+  "base_success": 70
+ },
+ {
+  "id": "rc_tao_gioi_su_gioi_thach",
+  "profession": "tao_gioi_su",
+  "output": "gioi_thach",
+  "qty": 4,
+  "inputs": [
+   {
+    "item": "hu_khong_thach",
+    "qty": 4
+   },
+   {
+    "item": "tu_ngoc_thach",
+    "qty": 2
+   }
+  ],
+  "level_req": 30,
+  "exp": 110,
+  "cost": {
+   "linh_thach": "48050"
+  },
+  "base_success": 60
+ },
+ {
+  "id": "rc_dao_van_su_quang_so_dao_van",
+  "profession": "dao_van_su",
+  "output": "quang_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "kim_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 0,
+  "exp": 130,
+  "cost": {
+   "linh_thach": "50"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_dao_van_su_am_so_dao_van",
+  "profession": "dao_van_su",
+  "output": "am_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "moc_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 4,
+  "exp": 140,
+  "cost": {
+   "linh_thach": "1250"
+  },
+  "base_success": 86
+ },
+ {
+  "id": "rc_dao_van_su_khong_gian_so_dao_van",
+  "profession": "dao_van_su",
+  "output": "khong_gian_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "thuy_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 8,
+  "exp": 150,
+  "cost": {
+   "linh_thach": "4050"
+  },
+  "base_success": 82
+ },
+ {
+  "id": "rc_dao_van_su_thoi_gian_so_dao_van",
+  "profession": "dao_van_su",
+  "output": "thoi_gian_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "hoa_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 12,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "8450"
+  },
+  "base_success": 78
+ },
+ {
+  "id": "rc_dao_van_su_sinh_menh_so_dao_van",
+  "profession": "dao_van_su",
+  "output": "sinh_menh_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "tho_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 16,
+  "exp": 170,
+  "cost": {
+   "linh_thach": "14450"
+  },
+  "base_success": 74
+ },
+ {
+  "id": "rc_dao_van_su_hu_vo_so_dao_van",
+  "profession": "dao_van_su",
+  "output": "hu_vo_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "phong_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 20,
+  "exp": 180,
+  "cost": {
+   "linh_thach": "22050"
+  },
+  "base_success": 70
+ },
+ {
+  "id": "rc_dao_van_su_hon_don_so_dao_van",
+  "profession": "dao_van_su",
+  "output": "hon_don_so_dao_van",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "loi_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 24,
+  "exp": 190,
+  "cost": {
+   "linh_thach": "31250"
+  },
+  "base_success": 66
+ },
+ {
+  "id": "rc_dao_van_su_kim_trung_dao_van_dia",
+  "profession": "dao_van_su",
+  "output": "kim_trung_dao_van_dia",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "bang_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 28,
+  "exp": 200,
+  "cost": {
+   "linh_thach": "42050"
+  },
+  "base_success": 62
+ },
+ {
+  "id": "rc_dao_van_su_moc_trung_dao_van_thien",
+  "profession": "dao_van_su",
+  "output": "moc_trung_dao_van_thien",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "quang_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 32,
+  "exp": 210,
+  "cost": {
+   "linh_thach": "54450"
+  },
+  "base_success": 58
+ },
+ {
+  "id": "rc_dao_van_su_thuy_trung_dao_van_thien",
+  "profession": "dao_van_su",
+  "output": "thuy_trung_dao_van_thien",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "am_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 36,
+  "exp": 220,
+  "cost": {
+   "linh_thach": "68450"
+  },
+  "base_success": 54
+ },
+ {
+  "id": "rc_dao_van_su_hoa_trung_dao_van_thien",
+  "profession": "dao_van_su",
+  "output": "hoa_trung_dao_van_thien",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "khong_gian_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 40,
+  "exp": 230,
+  "cost": {
+   "linh_thach": "84050"
+  },
+  "base_success": 50
+ },
+ {
+  "id": "rc_dao_van_su_tho_trung_dao_van_thien",
+  "profession": "dao_van_su",
+  "output": "tho_trung_dao_van_thien",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "dao_van_tinh",
+    "qty": 1
+   },
+   {
+    "item": "thoi_gian_so_dao_van",
+    "qty": 1
+   }
+  ],
+  "level_req": 44,
+  "exp": 240,
+  "cost": {
+   "linh_thach": "101250"
+  },
+  "base_success": 46
+ },
+ {
+  "id": "rc_cong_phap_dien_hoa_su_linh_duoc_tinh_hoa",
+  "profession": "cong_phap_dien_hoa_su",
+  "output": "linh_duoc_tinh_hoa",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "bach_dang",
+    "qty": 3
+   },
+   {
+    "item": "linh_mac",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 45,
+  "cost": {
+   "linh_thach": "50"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_cong_phap_dien_hoa_su_linh_duoc_tinh_hoa",
+  "profession": "cong_phap_dien_hoa_su",
+  "output": "linh_duoc_tinh_hoa",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "ngoc_can",
+    "qty": 3
+   },
+   {
+    "item": "linh_mac",
+    "qty": 2
+   }
+  ],
+  "level_req": 10,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "6050"
+  },
+  "base_success": 80
+ },
+ {
+  "id": "rc_cong_phap_dien_hoa_su_linh_duoc_tinh_hoa",
+  "profession": "cong_phap_dien_hoa_su",
+  "output": "linh_duoc_tinh_hoa",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "bach_sam",
+    "qty": 3
+   },
+   {
+    "item": "linh_mac",
+    "qty": 2
+   }
+  ],
+  "level_req": 20,
+  "exp": 75,
+  "cost": {
+   "linh_thach": "22050"
+  },
+  "base_success": 70
+ },
+ {
+  "id": "rc_cong_phap_dien_hoa_su_linh_duoc_tinh_hoa",
+  "profession": "cong_phap_dien_hoa_su",
+  "output": "linh_duoc_tinh_hoa",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "kim_can",
+    "qty": 3
+   },
+   {
+    "item": "linh_mac",
+    "qty": 2
+   }
+  ],
+  "level_req": 30,
+  "exp": 90,
+  "cost": {
+   "linh_thach": "48050"
+  },
+  "base_success": 60
+ }
+]

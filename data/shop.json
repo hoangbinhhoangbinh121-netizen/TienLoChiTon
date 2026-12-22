@@ -1,0 +1,527 @@
+[
+ {
+  "item": "tu_linh_dan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "co_co_dan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tay_tuy_dan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "thanh_tam_dan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "dinh_tam_dan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "hoi_xuan_dan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "duong_hon_dan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "khai_tri_dan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "pha_canh_dan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tu_khi_dan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "thuong_pham_tu_linh_dan",
+  "price": "960",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "thuong_pham_co_co_dan",
+  "price": "960",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "thuong_pham_tay_tuy_dan",
+  "price": "960",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "thuong_pham_thanh_tam_dan",
+  "price": "960",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "thuong_pham_dinh_tam_dan",
+  "price": "960",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "thuong_pham_hoi_xuan_dan",
+  "price": "960",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "thuong_pham_duong_hon_dan",
+  "price": "960",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "thuong_pham_khai_tri_dan",
+  "price": "960",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "thuong_pham_pha_canh_dan",
+  "price": "960",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "thuong_pham_tu_khi_dan",
+  "price": "960",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "hoa_qua",
+  "price": "80",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "bang_hoa",
+  "price": "80",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "phuong_sam",
+  "price": "80",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "van_diep",
+  "price": "80",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tinh_truc",
+  "price": "80",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "thanh_hoa",
+  "price": "80",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "ngoc_qua",
+  "price": "80",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tu_sam",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "bang_can",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "linh_truc",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "tinh_diep",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "thien_lien",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "van_chi",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "nguyet_lan",
+  "price": "240",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "hac_sam",
+  "price": "720",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 3
+ },
+ {
+  "item": "hac_thiet",
+  "price": "120",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "xich_thiet",
+  "price": "120",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "thanh_thiet",
+  "price": "120",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tu_thiet",
+  "price": "120",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "bach_thiet",
+  "price": "120",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "kim_thiet",
+  "price": "360",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "huyen_thiet",
+  "price": "360",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "luu_thiet",
+  "price": "360",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "tinh_thiet",
+  "price": "360",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "ngan_thiet",
+  "price": "360",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 1
+ },
+ {
+  "item": "ngo_dao_thach",
+  "price": "6000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 3
+ },
+ {
+  "item": "phu_chi",
+  "price": "102400",
+  "currency": "linh_thach",
+  "daily_limit": 5,
+  "realm_req": 6
+ },
+ {
+  "item": "linh_mac",
+  "price": "204800",
+  "currency": "linh_thach",
+  "daily_limit": 5,
+  "realm_req": 7
+ },
+ {
+  "item": "tran_ky",
+  "price": "409600",
+  "currency": "linh_thach",
+  "daily_limit": 5,
+  "realm_req": 7
+ },
+ {
+  "item": "linh_dich",
+  "price": "3200",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 3
+ },
+ {
+  "item": "khai_mach_dan",
+  "price": "3000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tu_linh_tran_ky",
+  "price": "4000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_luyen_dan_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_luyen_khi_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_tran_phap_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_phu_luc_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_linh_thuc_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_ngu_linh_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_thien_co_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_khoi_loi_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_giam_bao_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_tao_gioi_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_dao_van_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "tool_cong_phap_dien_hoa_su_0",
+  "price": "2000",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "linh_coc",
+  "price": "100",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 0
+ },
+ {
+  "item": "huyet_nhuc_linh_thu",
+  "price": "400",
+  "currency": "linh_thach",
+  "daily_limit": 50,
+  "realm_req": 3
+ },
+ {
+  "item": "ruong_tu_chon_linh_duoc",
+  "price": "300",
+  "currency": "linh_tinh",
+  "daily_limit": 2,
+  "realm_req": 0
+ },
+ {
+  "item": "ngo_dao_thach",
+  "price": "40",
+  "currency": "linh_tinh",
+  "daily_limit": 2,
+  "realm_req": 0
+ },
+ {
+  "item": "tay_can_lenh",
+  "price": "800",
+  "currency": "linh_tinh",
+  "daily_limit": 2,
+  "realm_req": 0
+ },
+ {
+  "item": "truyen_thua_thanh_phong_tong",
+  "price": "2000",
+  "currency": "cong_hien",
+  "daily_limit": 1,
+  "realm_req": 6
+ },
+ {
+  "item": "truyen_thua_xich_diem_mon",
+  "price": "2000",
+  "currency": "cong_hien",
+  "daily_limit": 1,
+  "realm_req": 6
+ },
+ {
+  "item": "truyen_thua_huyen_bang_phai",
+  "price": "2000",
+  "currency": "cong_hien",
+  "daily_limit": 1,
+  "realm_req": 6
+ },
+ {
+  "item": "truyen_thua_loi_dinh_tong",
+  "price": "2000",
+  "currency": "cong_hien",
+  "daily_limit": 1,
+  "realm_req": 6
+ },
+ {
+  "item": "truyen_thua_thai_hu_mon",
+  "price": "4000",
+  "currency": "cong_hien",
+  "daily_limit": 1,
+  "realm_req": 8
+ },
+ {
+  "item": "truyen_thua_cuu_u_phai",
+  "price": "4000",
+  "currency": "cong_hien",
+  "daily_limit": 1,
+  "realm_req": 8
+ }
+]

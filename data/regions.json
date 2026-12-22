@@ -1,0 +1,4014 @@
+[
+ {
+  "id": "thanh_van_tran",
+  "name": "Thanh Vân Trấn",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 0,
+  "spirit_qi": 0.7,
+  "terrain": "Bình nguyên",
+  "elements": [
+   "kim",
+   "kim"
+  ],
+  "unlock": {
+   "realm": 0,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_thanh_van_tran",
+   "name": "Thanh Vân Trấn Bí Cảnh",
+   "banner": "banners/secret_00.png",
+   "realm_req": 1,
+   "enemy_tier": 0
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 0,
+  "resources": [
+   "hoa_qua",
+   "bang_hoa",
+   "phuong_sam",
+   "hac_thiet",
+   "xich_thiet",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_kim_lang",
+   "kim_lang",
+   "kim_lang_vuong"
+  ],
+  "npcs": [
+   "npc_000",
+   "npc_012",
+   "npc_072"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "lac_ha_thon",
+  "name": "Lạc Hà Thôn",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 1,
+  "spirit_qi": 0.78,
+  "terrain": "Núi",
+  "elements": [
+   "moc",
+   "thuy"
+  ],
+  "unlock": {
+   "realm": 0,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_lac_ha_thon",
+   "name": "Lạc Hà Thôn Bí Cảnh",
+   "banner": "banners/secret_01.png",
+   "realm_req": 1,
+   "enemy_tier": 0
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 1,
+  "resources": [
+   "van_diep",
+   "tinh_truc",
+   "thanh_hoa",
+   "thanh_thiet",
+   "tu_thiet",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_thuy_long",
+   "thuy_long",
+   "thuy_long_vuong"
+  ],
+  "npcs": [
+   "npc_001",
+   "npc_013",
+   "npc_031"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "me_vu_lam",
+  "name": "Mê Vụ Lâm",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 2,
+  "spirit_qi": 0.86,
+  "terrain": "Rừng",
+  "elements": [
+   "thuy",
+   "tho"
+  ],
+  "unlock": {
+   "realm": 0,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_me_vu_lam",
+   "name": "Mê Vụ Lâm Bí Cảnh",
+   "banner": "banners/secret_02.png",
+   "realm_req": 1,
+   "enemy_tier": 1
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 2,
+  "resources": [
+   "ngoc_qua",
+   "tu_sam",
+   "bang_can",
+   "bach_thiet",
+   "kim_thiet",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_thuy_long",
+   "thuy_long",
+   "thuy_long_vuong",
+   "au_tho_quy",
+   "tho_quy",
+   "tho_quy_vuong"
+  ],
+  "npcs": [
+   "npc_002",
+   "npc_014",
+   "npc_062"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "thanh_thach_coc",
+  "name": "Thanh Thạch Cốc",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 3,
+  "spirit_qi": 0.94,
+  "terrain": "Hồ",
+  "elements": [
+   "hoa",
+   "loi"
+  ],
+  "unlock": {
+   "realm": 0,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_thanh_thach_coc",
+   "name": "Thanh Thạch Cốc Bí Cảnh",
+   "banner": "banners/secret_03.png",
+   "realm_req": 1,
+   "enemy_tier": 1
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 0,
+  "resources": [
+   "linh_truc",
+   "tinh_diep",
+   "thien_lien",
+   "huyen_thiet",
+   "luu_thiet",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_phong_ho",
+   "au_kim_lang",
+   "au_quang_hac"
+  ],
+  "npcs": [
+   "npc_003",
+   "npc_015",
+   "npc_093"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "bach_thuy_ho",
+  "name": "Bạch Thủy Hồ",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 4,
+  "spirit_qi": 0.7,
+  "terrain": "Sa mạc",
+  "elements": [
+   "tho",
+   "quang"
+  ],
+  "unlock": {
+   "realm": 2,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_bach_thuy_ho",
+   "name": "Bạch Thủy Hồ Bí Cảnh",
+   "banner": "banners/secret_04.png",
+   "realm_req": 3,
+   "enemy_tier": 2
+  },
+  "weather_pool": [
+   "Tuyết rơi",
+   "Linh khí triều",
+   "Nhật thực"
+  ],
+  "danger": 1,
+  "resources": [
+   "van_chi",
+   "nguyet_lan",
+   "hac_sam",
+   "tinh_thiet",
+   "ngan_thiet",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_quang_hac",
+   "quang_hac",
+   "quang_hac_vuong",
+   "au_tho_quy",
+   "tho_quy",
+   "tho_quy_vuong"
+  ],
+  "npcs": [
+   "npc_004",
+   "npc_016",
+   "npc_052"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "hac_phong_son",
+  "name": "Hắc Phong Sơn",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 5,
+  "spirit_qi": 0.78,
+  "terrain": "Thung lũng",
+  "elements": [
+   "phong",
+   "khong_gian"
+  ],
+  "unlock": {
+   "realm": 2,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_hac_phong_son",
+   "name": "Hắc Phong Sơn Bí Cảnh",
+   "banner": "banners/secret_05.png",
+   "realm_req": 3,
+   "enemy_tier": 2
+  },
+  "weather_pool": [
+   "Linh khí triều",
+   "Nhật thực",
+   "Tinh vũ"
+  ],
+  "danger": 2,
+  "resources": [
+   "bach_cuc",
+   "bang_diep",
+   "hoa_sam",
+   "hac_dong",
+   "xich_dong",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_phong_ho",
+   "phong_ho",
+   "phong_ho_vuong"
+  ],
+  "npcs": [
+   "npc_005",
+   "npc_017",
+   "npc_083"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "luu_sa_than",
+  "name": "Lưu Sa Than",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 6,
+  "spirit_qi": 0.86,
+  "terrain": "Đảo",
+  "elements": [
+   "loi",
+   "sinh_menh"
+  ],
+  "unlock": {
+   "realm": 2,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_luu_sa_than",
+   "name": "Lưu Sa Than Bí Cảnh",
+   "banner": "banners/secret_06.png",
+   "realm_req": 3,
+   "enemy_tier": 3
+  },
+  "weather_pool": [
+   "Nhật thực",
+   "Tinh vũ",
+   "Quang đãng"
+  ],
+  "danger": 0,
+  "resources": [
+   "thanh_chi",
+   "huyet_truc",
+   "nguyet_cuc",
+   "thanh_dong",
+   "tu_dong",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_phong_ho",
+   "au_kim_lang",
+   "au_quang_hac"
+  ],
+  "npcs": [
+   "npc_006",
+   "npc_018",
+   "npc_042"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "co_dao_dich_tram",
+  "name": "Cổ Đạo Dịch Trạm",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 7,
+  "spirit_qi": 0.94,
+  "terrain": "Hang động",
+  "elements": [
+   "bang",
+   "hon_don"
+  ],
+  "unlock": {
+   "realm": 2,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_co_dao_dich_tram",
+   "name": "Cổ Đạo Dịch Trạm Bí Cảnh",
+   "banner": "banners/secret_07.png",
+   "realm_req": 3,
+   "enemy_tier": 3
+  },
+  "weather_pool": [
+   "Tinh vũ",
+   "Quang đãng",
+   "Mưa linh"
+  ],
+  "danger": 1,
+  "resources": [
+   "huyet_lan",
+   "kim_qua",
+   "tu_lien",
+   "bach_dong",
+   "kim_dong",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_phong_ho",
+   "au_kim_lang",
+   "au_quang_hac"
+  ],
+  "npcs": [
+   "npc_007",
+   "npc_019",
+   "npc_073"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "linh_tuyen_khe",
+  "name": "Linh Tuyền Khê",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 8,
+  "spirit_qi": 0.7,
+  "terrain": "Băng nguyên",
+  "elements": [
+   "quang",
+   "moc"
+  ],
+  "unlock": {
+   "realm": 4,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_linh_tuyen_khe",
+   "name": "Linh Tuyền Khê Bí Cảnh",
+   "banner": "banners/secret_08.png",
+   "realm_req": 5,
+   "enemy_tier": 4
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 2,
+  "resources": [
+   "hoa_linh_thao",
+   "cuu_qua",
+   "nhat_dang",
+   "huyen_dong",
+   "luu_dong",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_quang_hac",
+   "quang_hac",
+   "quang_hac_vuong"
+  ],
+  "npcs": [
+   "npc_008",
+   "npc_020",
+   "npc_032"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "doan_kiem_nhai",
+  "name": "Đoạn Kiếm Nhai",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 9,
+  "spirit_qi": 0.78,
+  "terrain": "Thành trì",
+  "elements": [
+   "am",
+   "hoa"
+  ],
+  "unlock": {
+   "realm": 4,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_doan_kiem_nhai",
+   "name": "Đoạn Kiếm Nhai Bí Cảnh",
+   "banner": "banners/secret_09.png",
+   "realm_req": 5,
+   "enemy_tier": 4
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 0,
+  "resources": [
+   "nhat_qua",
+   "thien_dang",
+   "thien_truc",
+   "tinh_dong",
+   "ngan_dong",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_phong_ho",
+   "au_kim_lang",
+   "au_quang_hac"
+  ],
+  "npcs": [
+   "npc_009",
+   "npc_021",
+   "npc_063"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "tan_nguyet_thanh",
+  "name": "Tàn Nguyệt Thành",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 10,
+  "spirit_qi": 0.86,
+  "terrain": "Vực sâu",
+  "elements": [
+   "khong_gian",
+   "phong"
+  ],
+  "unlock": {
+   "realm": 4,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_tan_nguyet_thanh",
+   "name": "Tàn Nguyệt Thành Bí Cảnh",
+   "banner": "banners/secret_10.png",
+   "realm_req": 5,
+   "enemy_tier": 5
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 1,
+  "resources": [
+   "cuu_chi",
+   "hu_dang",
+   "thanh_cuc",
+   "hac_tinh_kim",
+   "xich_tinh_kim",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_phong_ho",
+   "phong_ho",
+   "phong_ho_vuong"
+  ],
+  "npcs": [
+   "npc_010",
+   "npc_022",
+   "npc_094"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "van_thu_linh",
+  "name": "Vạn Thú Lĩnh",
+  "layer": 0,
+  "layer_name": "Phàm Vực",
+  "idx": 11,
+  "spirit_qi": 0.94,
+  "terrain": "Hư không",
+  "elements": [
+   "thoi_gian",
+   "bang"
+  ],
+  "unlock": {
+   "realm": 4,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_van_thu_linh",
+   "name": "Vạn Thú Lĩnh Bí Cảnh",
+   "banner": "banners/secret_11.png",
+   "realm_req": 5,
+   "enemy_tier": 5
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 2,
+  "resources": [
+   "linh_cuc",
+   "hac_diep",
+   "hu_sam",
+   "thanh_tinh_kim",
+   "tu_tinh_kim",
+   "realm_mat_00",
+   "realm_mat_02",
+   "realm_mat_04"
+  ],
+  "beasts": [
+   "au_phong_ho",
+   "au_kim_lang",
+   "au_quang_hac"
+  ],
+  "npcs": [
+   "npc_011",
+   "npc_023",
+   "npc_053"
+  ],
+  "enemies": [
+   "enemy_00_0",
+   "enemy_00_1",
+   "enemy_01_0",
+   "enemy_01_1",
+   "enemy_02_0",
+   "enemy_02_1"
+  ]
+ },
+ {
+  "id": "hoang_co_thao_nguyen",
+  "name": "Hoang Cổ Thảo Nguyên",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 12,
+  "spirit_qi": 1.15,
+  "terrain": "Núi",
+  "elements": [
+   "phong",
+   "hoa"
+  ],
+  "unlock": {
+   "realm": 6,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_hoang_co_thao_nguyen",
+   "name": "Hoang Cổ Thảo Nguyên Bí Cảnh",
+   "banner": "banners/secret_12.png",
+   "realm_req": 7,
+   "enemy_tier": 6
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 2,
+  "resources": [
+   "hoa_can",
+   "tinh_can",
+   "hoa_dang",
+   "bach_tinh_kim",
+   "kim_tinh_kim",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_phong_ung",
+   "phong_ung",
+   "phong_ung_vuong",
+   "au_hoa_ky_lan",
+   "hoa_ky_lan",
+   "hoa_ky_lan_vuong",
+   "au_hoa_phuong",
+   "hoa_phuong",
+   "hoa_phuong_vuong"
+  ],
+  "npcs": [
+   "npc_084"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "huyet_sac_sa_mac",
+  "name": "Huyết Sắc Sa Mạc",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 13,
+  "spirit_qi": 1.23,
+  "terrain": "Rừng",
+  "elements": [
+   "loi",
+   "phong"
+  ],
+  "unlock": {
+   "realm": 6,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_huyet_sac_sa_mac",
+   "name": "Huyết Sắc Sa Mạc Bí Cảnh",
+   "banner": "banners/secret_13.png",
+   "realm_req": 7,
+   "enemy_tier": 6
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 3,
+  "resources": [
+   "kim_diep",
+   "bach_dang",
+   "ngoc_can",
+   "huyen_tinh_kim",
+   "luu_tinh_kim",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_phong_ung",
+   "phong_ung",
+   "phong_ung_vuong"
+  ],
+  "npcs": [
+   "npc_043"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "van_doc_trach",
+  "name": "Vạn Độc Trạch",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 14,
+  "spirit_qi": 1.31,
+  "terrain": "Hồ",
+  "elements": [
+   "bang",
+   "bang"
+  ],
+  "unlock": {
+   "realm": 6,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_van_doc_trach",
+   "name": "Vạn Độc Trạch Bí Cảnh",
+   "banner": "banners/secret_14.png",
+   "realm_req": 7,
+   "enemy_tier": 7
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 4,
+  "resources": [
+   "bach_sam",
+   "kim_can",
+   "cuu_cuc",
+   "tinh_tinh_kim",
+   "ngan_tinh_kim",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_loi_bao",
+   "au_tho_hung",
+   "au_loi_dieu"
+  ],
+  "npcs": [
+   "npc_074"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "loi_minh_son_mach",
+  "name": "Lôi Minh Sơn Mạch",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 15,
+  "spirit_qi": 1.39,
+  "terrain": "Sa mạc",
+  "elements": [
+   "quang",
+   "am"
+  ],
+  "unlock": {
+   "realm": 6,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_loi_minh_son_mach",
+   "name": "Lôi Minh Sơn Mạch Bí Cảnh",
+   "banner": "banners/secret_15.png",
+   "realm_req": 7,
+   "enemy_tier": 7
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 2,
+  "resources": [
+   "van_qua",
+   "hu_chi",
+   "nhat_can",
+   "hac_ngoc_thach",
+   "xich_ngoc_thach",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_am_xa",
+   "am_xa",
+   "am_xa_vuong"
+  ],
+  "npcs": [
+   "npc_033"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "tuyet_vuc_bang_nguyen",
+  "name": "Tuyết Vực Băng Nguyên",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 16,
+  "spirit_qi": 1.15,
+  "terrain": "Thung lũng",
+  "elements": [
+   "am",
+   "thoi_gian"
+  ],
+  "unlock": {
+   "realm": 8,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_tuyet_vuc_bang_nguyen",
+   "name": "Tuyết Vực Băng Nguyên Bí Cảnh",
+   "banner": "banners/secret_16.png",
+   "realm_req": 9,
+   "enemy_tier": 8
+  },
+  "weather_pool": [
+   "Tuyết rơi",
+   "Linh khí triều",
+   "Nhật thực"
+  ],
+  "danger": 3,
+  "resources": [
+   "bach_lien",
+   "hac_truc",
+   "cuu_dang",
+   "thanh_ngoc_thach",
+   "tu_ngoc_thach",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_am_xa",
+   "am_xa",
+   "am_xa_vuong"
+  ],
+  "npcs": [
+   "npc_064"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "thien_tri",
+  "name": "Thiên Trì",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 17,
+  "spirit_qi": 1.23,
+  "terrain": "Đảo",
+  "elements": [
+   "khong_gian",
+   "hu_vo"
+  ],
+  "unlock": {
+   "realm": 8,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_thien_tri",
+   "name": "Thiên Trì Bí Cảnh",
+   "banner": "banners/secret_17.png",
+   "realm_req": 9,
+   "enemy_tier": 8
+  },
+  "weather_pool": [
+   "Linh khí triều",
+   "Nhật thực",
+   "Tinh vũ"
+  ],
+  "danger": 4,
+  "resources": [
+   "u_can",
+   "bach_lan",
+   "hu_lien",
+   "bach_ngoc_thach",
+   "kim_ngoc_thach",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_loi_bao",
+   "au_tho_hung",
+   "au_loi_dieu"
+  ],
+  "npcs": [
+   "npc_095"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "hoa_diem_son",
+  "name": "Hỏa Diệm Sơn",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 18,
+  "spirit_qi": 1.31,
+  "terrain": "Hang động",
+  "elements": [
+   "thoi_gian",
+   "kim"
+  ],
+  "unlock": {
+   "realm": 8,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_hoa_diem_son",
+   "name": "Hỏa Diệm Sơn Bí Cảnh",
+   "banner": "banners/secret_18.png",
+   "realm_req": 9,
+   "enemy_tier": 9
+  },
+  "weather_pool": [
+   "Nhật thực",
+   "Tinh vũ",
+   "Quang đãng"
+  ],
+  "danger": 2,
+  "resources": [
+   "phuong_linh_thao",
+   "thien_lan",
+   "hoa_diep",
+   "huyen_ngoc_thach",
+   "luu_ngoc_thach",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_kim_ho",
+   "kim_ho",
+   "kim_ho_vuong"
+  ],
+  "npcs": [
+   "npc_054"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "co_thu_lam",
+  "name": "Cổ Thụ Lâm",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 19,
+  "spirit_qi": 1.39,
+  "terrain": "Băng nguyên",
+  "elements": [
+   "sinh_menh",
+   "thuy"
+  ],
+  "unlock": {
+   "realm": 8,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_co_thu_lam",
+   "name": "Cổ Thụ Lâm Bí Cảnh",
+   "banner": "banners/secret_19.png",
+   "realm_req": 9,
+   "enemy_tier": 9
+  },
+  "weather_pool": [
+   "Tinh vũ",
+   "Quang đãng",
+   "Mưa linh"
+  ],
+  "danger": 3,
+  "resources": [
+   "thanh_lien",
+   "hoa_lien",
+   "cuu_sam",
+   "tinh_ngoc_thach",
+   "ngan_ngoc_thach",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_loi_bao",
+   "au_tho_hung",
+   "au_loi_dieu"
+  ],
+  "npcs": [
+   "npc_085"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "phong_bao_hiep",
+  "name": "Phong Bạo Hiệp",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 20,
+  "spirit_qi": 1.15,
+  "terrain": "Thành trì",
+  "elements": [
+   "hu_vo",
+   "tho"
+  ],
+  "unlock": {
+   "realm": 10,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_phong_bao_hiep",
+   "name": "Phong Bạo Hiệp Bí Cảnh",
+   "banner": "banners/secret_20.png",
+   "realm_req": 11,
+   "enemy_tier": 10
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 4,
+  "resources": [
+   "thanh_sam",
+   "tu_diep",
+   "bang_truc",
+   "hac_thuy_tinh",
+   "xich_thuy_tinh",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_loi_bao",
+   "au_tho_hung",
+   "au_loi_dieu"
+  ],
+  "npcs": [
+   "npc_044"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "tu_vong_coc",
+  "name": "Tử Vong Cốc",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 21,
+  "spirit_qi": 1.23,
+  "terrain": "Vực sâu",
+  "elements": [
+   "hon_don",
+   "loi"
+  ],
+  "unlock": {
+   "realm": 10,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_tu_vong_coc",
+   "name": "Tử Vong Cốc Bí Cảnh",
+   "banner": "banners/secret_21.png",
+   "realm_req": 11,
+   "enemy_tier": 10
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 2,
+  "resources": [
+   "u_hoa",
+   "ngoc_diep",
+   "u_diep",
+   "thanh_thuy_tinh",
+   "tu_thuy_tinh",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_loi_bao",
+   "au_tho_hung",
+   "au_loi_dieu"
+  ],
+  "npcs": [
+   "npc_075"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "long_mach_phong",
+  "name": "Long Mạch Phong",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 22,
+  "spirit_qi": 1.31,
+  "terrain": "Hư không",
+  "elements": [
+   "kim",
+   "quang"
+  ],
+  "unlock": {
+   "realm": 10,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_long_mach_phong",
+   "name": "Long Mạch Phong Bí Cảnh",
+   "banner": "banners/secret_22.png",
+   "realm_req": 11,
+   "enemy_tier": 11
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 3,
+  "resources": [
+   "thanh_diep",
+   "bang_chi",
+   "long_hoa",
+   "bach_thuy_tinh",
+   "kim_thuy_tinh",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_kim_ho",
+   "kim_ho",
+   "kim_ho_vuong"
+  ],
+  "npcs": [
+   "npc_034"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "linh_hoang_co_thanh",
+  "name": "Linh Hoang Cổ Thành",
+  "layer": 1,
+  "layer_name": "Linh Hoang",
+  "idx": 23,
+  "spirit_qi": 1.39,
+  "terrain": "Bình nguyên",
+  "elements": [
+   "moc",
+   "khong_gian"
+  ],
+  "unlock": {
+   "realm": 10,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_linh_hoang_co_thanh",
+   "name": "Linh Hoang Cổ Thành Bí Cảnh",
+   "banner": "banners/secret_23.png",
+   "realm_req": 11,
+   "enemy_tier": 11
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 4,
+  "resources": [
+   "hac_hoa",
+   "nhat_linh_thao",
+   "hoa_lan",
+   "huyen_thuy_tinh",
+   "luu_thuy_tinh",
+   "realm_mat_06",
+   "realm_mat_08",
+   "realm_mat_10"
+  ],
+  "beasts": [
+   "au_loi_bao",
+   "au_tho_hung",
+   "au_loi_dieu"
+  ],
+  "npcs": [
+   "npc_065"
+  ],
+  "enemies": [
+   "enemy_06_0",
+   "enemy_06_1",
+   "enemy_07_0",
+   "enemy_07_1",
+   "enemy_08_0",
+   "enemy_08_1"
+  ]
+ },
+ {
+  "id": "huyen_thien_dai",
+  "name": "Huyền Thiên Đài",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 24,
+  "spirit_qi": 1.6,
+  "terrain": "Rừng",
+  "elements": [
+   "khong_gian",
+   "loi"
+  ],
+  "unlock": {
+   "realm": 12,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_huyen_thien_dai",
+   "name": "Huyền Thiên Đài Bí Cảnh",
+   "banner": "banners/secret_24.png",
+   "realm_req": 13,
+   "enemy_tier": 12
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 4,
+  "resources": [
+   "cuu_can",
+   "u_cuc",
+   "hac_cuc",
+   "tinh_thuy_tinh",
+   "ngan_thuy_tinh",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_loi_bao",
+   "loi_bao",
+   "loi_bao_vuong",
+   "au_loi_dieu",
+   "loi_dieu",
+   "loi_dieu_vuong"
+  ],
+  "npcs": [
+   "npc_024",
+   "npc_096"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "tinh_lac_hai",
+  "name": "Tinh Lạc Hải",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 25,
+  "spirit_qi": 1.68,
+  "terrain": "Hồ",
+  "elements": [
+   "thoi_gian",
+   "quang"
+  ],
+  "unlock": {
+   "realm": 12,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_tinh_lac_hai",
+   "name": "Tinh Lạc Hải Bí Cảnh",
+   "banner": "banners/secret_25.png",
+   "realm_req": 13,
+   "enemy_tier": 12
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 5,
+  "resources": [
+   "bach_hoa",
+   "ngoc_hoa",
+   "tinh_cuc",
+   "hac_thiet",
+   "xich_thiet",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_hon_don_te",
+   "au_am_thu",
+   "au_moc_loc"
+  ],
+  "npcs": [
+   "npc_055"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "van_hai_tien_dao",
+  "name": "Vân Hải Tiên Đảo",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 26,
+  "spirit_qi": 1.76,
+  "terrain": "Sa mạc",
+  "elements": [
+   "sinh_menh",
+   "khong_gian"
+  ],
+  "unlock": {
+   "realm": 12,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_van_hai_tien_dao",
+   "name": "Vân Hải Tiên Đảo Bí Cảnh",
+   "banner": "banners/secret_26.png",
+   "realm_req": 13,
+   "enemy_tier": 13
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 6,
+  "resources": [
+   "kim_truc",
+   "u_lien",
+   "hoa_qua",
+   "thanh_thiet",
+   "tu_thiet",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_sinh_menh_huou",
+   "sinh_menh_huou",
+   "sinh_menh_huou_vuong"
+  ],
+  "npcs": [
+   "npc_086"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "cuu_u_uyen",
+  "name": "Cửu U Uyên",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 27,
+  "spirit_qi": 1.84,
+  "terrain": "Thung lũng",
+  "elements": [
+   "hu_vo",
+   "sinh_menh"
+  ],
+  "unlock": {
+   "realm": 12,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_cuu_u_uyen",
+   "name": "Cửu U Uyên Bí Cảnh",
+   "banner": "banners/secret_27.png",
+   "realm_req": 13,
+   "enemy_tier": 13
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 4,
+  "resources": [
+   "bang_hoa",
+   "phuong_sam",
+   "van_diep",
+   "bach_thiet",
+   "kim_thiet",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_sinh_menh_huou",
+   "sinh_menh_huou",
+   "sinh_menh_huou_vuong"
+  ],
+  "npcs": [
+   "npc_045"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "thai_am_son",
+  "name": "Thái Âm Sơn",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 28,
+  "spirit_qi": 1.6,
+  "terrain": "Đảo",
+  "elements": [
+   "hon_don",
+   "hon_don"
+  ],
+  "unlock": {
+   "realm": 14,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_thai_am_son",
+   "name": "Thái Âm Sơn Bí Cảnh",
+   "banner": "banners/secret_28.png",
+   "realm_req": 15,
+   "enemy_tier": 14
+  },
+  "weather_pool": [
+   "Tuyết rơi",
+   "Linh khí triều",
+   "Nhật thực"
+  ],
+  "danger": 5,
+  "resources": [
+   "tinh_truc",
+   "thanh_hoa",
+   "ngoc_qua",
+   "huyen_thiet",
+   "luu_thiet",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_hon_don_te",
+   "au_am_thu",
+   "au_moc_loc"
+  ],
+  "npcs": [
+   "npc_076"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "liet_duong_cung",
+  "name": "Liệt Dương Cung",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 29,
+  "spirit_qi": 1.68,
+  "terrain": "Hang động",
+  "elements": [
+   "kim",
+   "moc"
+  ],
+  "unlock": {
+   "realm": 14,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_liet_duong_cung",
+   "name": "Liệt Dương Cung Bí Cảnh",
+   "banner": "banners/secret_29.png",
+   "realm_req": 15,
+   "enemy_tier": 14
+  },
+  "weather_pool": [
+   "Linh khí triều",
+   "Nhật thực",
+   "Tinh vũ"
+  ],
+  "danger": 6,
+  "resources": [
+   "tu_sam",
+   "bang_can",
+   "linh_truc",
+   "tinh_thiet",
+   "ngan_thiet",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_hon_don_te",
+   "au_am_thu",
+   "au_moc_loc"
+  ],
+  "npcs": [
+   "npc_035"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "van_kiem_trung",
+  "name": "Vạn Kiếm Trủng",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 30,
+  "spirit_qi": 1.76,
+  "terrain": "Băng nguyên",
+  "elements": [
+   "moc",
+   "hoa"
+  ],
+  "unlock": {
+   "realm": 14,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_van_kiem_trung",
+   "name": "Vạn Kiếm Trủng Bí Cảnh",
+   "banner": "banners/secret_30.png",
+   "realm_req": 15,
+   "enemy_tier": 15
+  },
+  "weather_pool": [
+   "Nhật thực",
+   "Tinh vũ",
+   "Quang đãng"
+  ],
+  "danger": 4,
+  "resources": [
+   "tinh_diep",
+   "thien_lien",
+   "van_chi",
+   "hac_dong",
+   "xich_dong",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_hon_don_te",
+   "au_am_thu",
+   "au_moc_loc"
+  ],
+  "npcs": [
+   "npc_066"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "thien_co_cac",
+  "name": "Thiên Cơ Các",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 31,
+  "spirit_qi": 1.84,
+  "terrain": "Thành trì",
+  "elements": [
+   "thuy",
+   "phong"
+  ],
+  "unlock": {
+   "realm": 14,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_thien_co_cac",
+   "name": "Thiên Cơ Các Bí Cảnh",
+   "banner": "banners/secret_31.png",
+   "realm_req": 15,
+   "enemy_tier": 15
+  },
+  "weather_pool": [
+   "Tinh vũ",
+   "Quang đãng",
+   "Mưa linh"
+  ],
+  "danger": 5,
+  "resources": [
+   "nguyet_lan",
+   "hac_sam",
+   "bach_cuc",
+   "thanh_dong",
+   "tu_dong",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_hon_don_te",
+   "au_am_thu",
+   "au_moc_loc"
+  ],
+  "npcs": [
+   "npc_025",
+   "npc_097"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "bich_lac_ho",
+  "name": "Bích Lạc Hồ",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 32,
+  "spirit_qi": 1.6,
+  "terrain": "Vực sâu",
+  "elements": [
+   "hoa",
+   "bang"
+  ],
+  "unlock": {
+   "realm": 16,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_bich_lac_ho",
+   "name": "Bích Lạc Hồ Bí Cảnh",
+   "banner": "banners/secret_32.png",
+   "realm_req": 17,
+   "enemy_tier": 16
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 6,
+  "resources": [
+   "bang_diep",
+   "hoa_sam",
+   "thanh_chi",
+   "bach_dong",
+   "kim_dong",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_bang_thiem",
+   "bang_thiem",
+   "bang_thiem_vuong"
+  ],
+  "npcs": [
+   "npc_056"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "huyen_bang_quat",
+  "name": "Huyền Băng Quật",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 33,
+  "spirit_qi": 1.68,
+  "terrain": "Hư không",
+  "elements": [
+   "tho",
+   "am"
+  ],
+  "unlock": {
+   "realm": 16,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_huyen_bang_quat",
+   "name": "Huyền Băng Quật Bí Cảnh",
+   "banner": "banners/secret_33.png",
+   "realm_req": 17,
+   "enemy_tier": 16
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 4,
+  "resources": [
+   "huyet_truc",
+   "nguyet_cuc",
+   "huyet_lan",
+   "huyen_dong",
+   "luu_dong",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_tho_hung",
+   "tho_hung",
+   "tho_hung_vuong"
+  ],
+  "npcs": [
+   "npc_087"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "than_moc_lam",
+  "name": "Thần Mộc Lâm",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 34,
+  "spirit_qi": 1.76,
+  "terrain": "Bình nguyên",
+  "elements": [
+   "phong",
+   "thoi_gian"
+  ],
+  "unlock": {
+   "realm": 16,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_than_moc_lam",
+   "name": "Thần Mộc Lâm Bí Cảnh",
+   "banner": "banners/secret_34.png",
+   "realm_req": 17,
+   "enemy_tier": 17
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 5,
+  "resources": [
+   "kim_qua",
+   "tu_lien",
+   "hoa_linh_thao",
+   "tinh_dong",
+   "ngan_dong",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_hon_don_te",
+   "au_am_thu",
+   "au_moc_loc"
+  ],
+  "npcs": [
+   "npc_046"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "phi_tien_nhai",
+  "name": "Phi Tiên Nhai",
+  "layer": 2,
+  "layer_name": "Huyền Thiên",
+  "idx": 35,
+  "spirit_qi": 1.84,
+  "terrain": "Núi",
+  "elements": [
+   "loi",
+   "hu_vo"
+  ],
+  "unlock": {
+   "realm": 16,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_phi_tien_nhai",
+   "name": "Phi Tiên Nhai Bí Cảnh",
+   "banner": "banners/secret_35.png",
+   "realm_req": 17,
+   "enemy_tier": 17
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 6,
+  "resources": [
+   "cuu_qua",
+   "nhat_dang",
+   "nhat_qua",
+   "hac_tinh_kim",
+   "xich_tinh_kim",
+   "realm_mat_12",
+   "realm_mat_14",
+   "realm_mat_16"
+  ],
+  "beasts": [
+   "au_loi_bao",
+   "loi_bao",
+   "loi_bao_vuong",
+   "au_loi_dieu",
+   "loi_dieu",
+   "loi_dieu_vuong"
+  ],
+  "npcs": [
+   "npc_077"
+  ],
+  "enemies": [
+   "enemy_12_0",
+   "enemy_12_1",
+   "enemy_13_0",
+   "enemy_13_1",
+   "enemy_14_0",
+   "enemy_14_1"
+  ]
+ },
+ {
+  "id": "van_dao_bi_lam",
+  "name": "Vạn Đạo Bi Lâm",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 36,
+  "spirit_qi": 2.05,
+  "terrain": "Hồ",
+  "elements": [
+   "kim",
+   "am"
+  ],
+  "unlock": {
+   "realm": 18,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_van_dao_bi_lam",
+   "name": "Vạn Đạo Bi Lâm Bí Cảnh",
+   "banner": "banners/secret_36.png",
+   "realm_req": 19,
+   "enemy_tier": 18
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 6,
+  "resources": [
+   "thien_dang",
+   "thien_truc",
+   "cuu_chi",
+   "thanh_tinh_kim",
+   "tu_tinh_kim",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_036"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "luat_phap_thien_dinh",
+  "name": "Luật Pháp Thiên Đình",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 37,
+  "spirit_qi": 2.13,
+  "terrain": "Sa mạc",
+  "elements": [
+   "moc",
+   "thoi_gian"
+  ],
+  "unlock": {
+   "realm": 18,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_luat_phap_thien_dinh",
+   "name": "Luật Pháp Thiên Đình Bí Cảnh",
+   "banner": "banners/secret_37.png",
+   "realm_req": 19,
+   "enemy_tier": 18
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 7,
+  "resources": [
+   "hu_dang",
+   "thanh_cuc",
+   "linh_cuc",
+   "bach_tinh_kim",
+   "kim_tinh_kim",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [
+   "au_moc_mang",
+   "moc_mang",
+   "moc_mang_vuong",
+   "au_thoi_gian_vien",
+   "thoi_gian_vien",
+   "thoi_gian_vien_vuong"
+  ],
+  "npcs": [
+   "npc_067"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "dao_vuc_chien_truong",
+  "name": "Đạo Vực Chiến Trường",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 38,
+  "spirit_qi": 2.21,
+  "terrain": "Thung lũng",
+  "elements": [
+   "thuy",
+   "hu_vo"
+  ],
+  "unlock": {
+   "realm": 18,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_dao_vuc_chien_truong",
+   "name": "Đạo Vực Chiến Trường Bí Cảnh",
+   "banner": "banners/secret_38.png",
+   "realm_req": 19,
+   "enemy_tier": 19
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 8,
+  "resources": [
+   "hac_diep",
+   "hu_sam",
+   "hoa_can",
+   "huyen_tinh_kim",
+   "luu_tinh_kim",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [
+   "au_thuy_ngu",
+   "thuy_ngu",
+   "thuy_ngu_vuong",
+   "au_hu_vo_bang",
+   "hu_vo_bang",
+   "hu_vo_bang_vuong"
+  ],
+  "npcs": [
+   "npc_026",
+   "npc_098"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "hu_khong_hanh_lang",
+  "name": "Hư Không Hành Lang",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 39,
+  "spirit_qi": 2.29,
+  "terrain": "Đảo",
+  "elements": [
+   "hoa",
+   "kim"
+  ],
+  "unlock": {
+   "realm": 18,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_hu_khong_hanh_lang",
+   "name": "Hư Không Hành Lang Bí Cảnh",
+   "banner": "banners/secret_39.png",
+   "realm_req": 19,
+   "enemy_tier": 19
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 6,
+  "resources": [
+   "tinh_can",
+   "hoa_dang",
+   "kim_diep",
+   "tinh_tinh_kim",
+   "ngan_tinh_kim",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_057"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "thoi_quang_ha",
+  "name": "Thời Quang Hà",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 40,
+  "spirit_qi": 2.05,
+  "terrain": "Hang động",
+  "elements": [
+   "tho",
+   "thuy"
+  ],
+  "unlock": {
+   "realm": 20,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_thoi_quang_ha",
+   "name": "Thời Quang Hà Bí Cảnh",
+   "banner": "banners/secret_40.png",
+   "realm_req": 21,
+   "enemy_tier": 20
+  },
+  "weather_pool": [
+   "Tuyết rơi",
+   "Linh khí triều",
+   "Nhật thực"
+  ],
+  "danger": 7,
+  "resources": [
+   "bach_dang",
+   "ngoc_can",
+   "bach_sam",
+   "hac_ngoc_thach",
+   "xich_ngoc_thach",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [
+   "au_thuy_ngu",
+   "thuy_ngu",
+   "thuy_ngu_vuong"
+  ],
+  "npcs": [
+   "npc_088"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "nhan_qua_thu",
+  "name": "Nhân Quả Thụ",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 41,
+  "spirit_qi": 2.13,
+  "terrain": "Băng nguyên",
+  "elements": [
+   "phong",
+   "tho"
+  ],
+  "unlock": {
+   "realm": 20,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_nhan_qua_thu",
+   "name": "Nhân Quả Thụ Bí Cảnh",
+   "banner": "banners/secret_41.png",
+   "realm_req": 21,
+   "enemy_tier": 20
+  },
+  "weather_pool": [
+   "Linh khí triều",
+   "Nhật thực",
+   "Tinh vũ"
+  ],
+  "danger": 8,
+  "resources": [
+   "kim_can",
+   "cuu_cuc",
+   "van_qua",
+   "thanh_ngoc_thach",
+   "tu_ngoc_thach",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_047"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "van_menh_chi_mon",
+  "name": "Vận Mệnh Chi Môn",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 42,
+  "spirit_qi": 2.21,
+  "terrain": "Thành trì",
+  "elements": [
+   "loi",
+   "loi"
+  ],
+  "unlock": {
+   "realm": 20,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_van_menh_chi_mon",
+   "name": "Vận Mệnh Chi Môn Bí Cảnh",
+   "banner": "banners/secret_42.png",
+   "realm_req": 21,
+   "enemy_tier": 21
+  },
+  "weather_pool": [
+   "Nhật thực",
+   "Tinh vũ",
+   "Quang đãng"
+  ],
+  "danger": 6,
+  "resources": [
+   "hu_chi",
+   "nhat_can",
+   "bach_lien",
+   "bach_ngoc_thach",
+   "kim_ngoc_thach",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_078"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "tao_hoa_lo",
+  "name": "Tạo Hóa Lò",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 43,
+  "spirit_qi": 2.29,
+  "terrain": "Vực sâu",
+  "elements": [
+   "bang",
+   "quang"
+  ],
+  "unlock": {
+   "realm": 20,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_tao_hoa_lo",
+   "name": "Tạo Hóa Lò Bí Cảnh",
+   "banner": "banners/secret_43.png",
+   "realm_req": 21,
+   "enemy_tier": 21
+  },
+  "weather_pool": [
+   "Tinh vũ",
+   "Quang đãng",
+   "Mưa linh"
+  ],
+  "danger": 7,
+  "resources": [
+   "hac_truc",
+   "cuu_dang",
+   "u_can",
+   "huyen_ngoc_thach",
+   "luu_ngoc_thach",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_037"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "huy_diet_ho",
+  "name": "Hủy Diệt Hố",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 44,
+  "spirit_qi": 2.05,
+  "terrain": "Hư không",
+  "elements": [
+   "quang",
+   "khong_gian"
+  ],
+  "unlock": {
+   "realm": 22,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_huy_diet_ho",
+   "name": "Hủy Diệt Hố Bí Cảnh",
+   "banner": "banners/secret_44.png",
+   "realm_req": 23,
+   "enemy_tier": 22
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 8,
+  "resources": [
+   "bach_lan",
+   "hu_lien",
+   "phuong_linh_thao",
+   "tinh_ngoc_thach",
+   "ngan_ngoc_thach",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [
+   "au_khong_gian_diep",
+   "khong_gian_diep",
+   "khong_gian_diep_vuong"
+  ],
+  "npcs": [
+   "npc_068"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "am_duong_dao",
+  "name": "Âm Dương Đảo",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 45,
+  "spirit_qi": 2.13,
+  "terrain": "Bình nguyên",
+  "elements": [
+   "am",
+   "sinh_menh"
+  ],
+  "unlock": {
+   "realm": 22,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_am_duong_dao",
+   "name": "Âm Dương Đảo Bí Cảnh",
+   "banner": "banners/secret_45.png",
+   "realm_req": 23,
+   "enemy_tier": 22
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 6,
+  "resources": [
+   "thien_lan",
+   "hoa_diep",
+   "thanh_lien",
+   "hac_thuy_tinh",
+   "xich_thuy_tinh",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_027",
+   "npc_099"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "ngu_hanh_son",
+  "name": "Ngũ Hành Sơn",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 46,
+  "spirit_qi": 2.21,
+  "terrain": "Núi",
+  "elements": [
+   "khong_gian",
+   "hon_don"
+  ],
+  "unlock": {
+   "realm": 22,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_ngu_hanh_son",
+   "name": "Ngũ Hành Sơn Bí Cảnh",
+   "banner": "banners/secret_46.png",
+   "realm_req": 23,
+   "enemy_tier": 23
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 7,
+  "resources": [
+   "hoa_lien",
+   "cuu_sam",
+   "thanh_sam",
+   "thanh_thuy_tinh",
+   "tu_thuy_tinh",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [
+   "au_khong_gian_diep",
+   "khong_gian_diep",
+   "khong_gian_diep_vuong"
+  ],
+  "npcs": [
+   "npc_058"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "van_phap_thanh",
+  "name": "Vạn Pháp Thành",
+  "layer": 3,
+  "layer_name": "Vạn Đạo Giới",
+  "idx": 47,
+  "spirit_qi": 2.29,
+  "terrain": "Rừng",
+  "elements": [
+   "thoi_gian",
+   "moc"
+  ],
+  "unlock": {
+   "realm": 22,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_van_phap_thanh",
+   "name": "Vạn Pháp Thành Bí Cảnh",
+   "banner": "banners/secret_47.png",
+   "realm_req": 23,
+   "enemy_tier": 23
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 8,
+  "resources": [
+   "tu_diep",
+   "bang_truc",
+   "u_hoa",
+   "bach_thuy_tinh",
+   "kim_thuy_tinh",
+   "realm_mat_18",
+   "realm_mat_20",
+   "realm_mat_22"
+  ],
+  "beasts": [
+   "au_moc_mang",
+   "moc_mang",
+   "moc_mang_vuong",
+   "au_thoi_gian_vien",
+   "thoi_gian_vien",
+   "thoi_gian_vien_vuong"
+  ],
+  "npcs": [
+   "npc_089"
+  ],
+  "enemies": [
+   "enemy_18_0",
+   "enemy_18_1",
+   "enemy_19_0",
+   "enemy_19_1",
+   "enemy_20_0",
+   "enemy_20_1"
+  ]
+ },
+ {
+  "id": "thai_so_bo_bien",
+  "name": "Thái Sơ Bờ Biển",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 48,
+  "spirit_qi": 2.5,
+  "terrain": "Sa mạc",
+  "elements": [
+   "phong",
+   "sinh_menh"
+  ],
+  "unlock": {
+   "realm": 24,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_thai_so_bo_bien",
+   "name": "Thái Sơ Bờ Biển Bí Cảnh",
+   "banner": "banners/secret_48.png",
+   "realm_req": 25,
+   "enemy_tier": 24
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 8,
+  "resources": [
+   "ngoc_diep",
+   "u_diep",
+   "thanh_diep",
+   "huyen_thuy_tinh",
+   "luu_thuy_tinh",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_048"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "hon_don_hai_nhan",
+  "name": "Hỗn Độn Hải Nhãn",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 49,
+  "spirit_qi": 2.58,
+  "terrain": "Thung lũng",
+  "elements": [
+   "loi",
+   "hon_don"
+  ],
+  "unlock": {
+   "realm": 24,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_hon_don_hai_nhan",
+   "name": "Hỗn Độn Hải Nhãn Bí Cảnh",
+   "banner": "banners/secret_49.png",
+   "realm_req": 25,
+   "enemy_tier": 24
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 9,
+  "resources": [
+   "bang_chi",
+   "long_hoa",
+   "hac_hoa",
+   "tinh_thuy_tinh",
+   "ngan_thuy_tinh",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [
+   "au_hon_don_te",
+   "hon_don_te",
+   "hon_don_te_vuong"
+  ],
+  "npcs": [
+   "npc_079"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "hong_mong_dao",
+  "name": "Hồng Mông Đảo",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 50,
+  "spirit_qi": 2.66,
+  "terrain": "Đảo",
+  "elements": [
+   "bang",
+   "moc"
+  ],
+  "unlock": {
+   "realm": 24,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_hong_mong_dao",
+   "name": "Hồng Mông Đảo Bí Cảnh",
+   "banner": "banners/secret_50.png",
+   "realm_req": 25,
+   "enemy_tier": 25
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 10,
+  "resources": [
+   "nhat_linh_thao",
+   "hoa_lan",
+   "cuu_can",
+   "hac_thiet",
+   "xich_thiet",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [
+   "au_moc_loc",
+   "moc_loc",
+   "moc_loc_vuong"
+  ],
+  "npcs": [
+   "npc_038"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "ky_nguyen_phe_tich",
+  "name": "Kỷ Nguyên Phế Tích",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 51,
+  "spirit_qi": 2.74,
+  "terrain": "Hang động",
+  "elements": [
+   "quang",
+   "hoa"
+  ],
+  "unlock": {
+   "realm": 24,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_ky_nguyen_phe_tich",
+   "name": "Kỷ Nguyên Phế Tích Bí Cảnh",
+   "banner": "banners/secret_51.png",
+   "realm_req": 25,
+   "enemy_tier": 25
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 8,
+  "resources": [
+   "u_cuc",
+   "hac_cuc",
+   "bach_hoa",
+   "thanh_thiet",
+   "tu_thiet",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [
+   "au_quang_tuoc",
+   "quang_tuoc",
+   "quang_tuoc_vuong"
+  ],
+  "npcs": [
+   "npc_069"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "sang_the_dai",
+  "name": "Sáng Thế Đài",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 52,
+  "spirit_qi": 2.5,
+  "terrain": "Băng nguyên",
+  "elements": [
+   "am",
+   "phong"
+  ],
+  "unlock": {
+   "realm": 26,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_sang_the_dai",
+   "name": "Sáng Thế Đài Bí Cảnh",
+   "banner": "banners/secret_52.png",
+   "realm_req": 27,
+   "enemy_tier": 26
+  },
+  "weather_pool": [
+   "Tuyết rơi",
+   "Linh khí triều",
+   "Nhật thực"
+  ],
+  "danger": 9,
+  "resources": [
+   "ngoc_hoa",
+   "tinh_cuc",
+   "kim_truc",
+   "bach_thiet",
+   "kim_thiet",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [
+   "au_am_thu",
+   "am_thu",
+   "am_thu_vuong",
+   "au_am_tri_chu",
+   "am_tri_chu",
+   "am_tri_chu_vuong"
+  ],
+  "npcs": [
+   "npc_028"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "vo_luong_hai",
+  "name": "Vô Lượng Hải",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 53,
+  "spirit_qi": 2.58,
+  "terrain": "Thành trì",
+  "elements": [
+   "khong_gian",
+   "bang"
+  ],
+  "unlock": {
+   "realm": 26,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_vo_luong_hai",
+   "name": "Vô Lượng Hải Bí Cảnh",
+   "banner": "banners/secret_53.png",
+   "realm_req": 27,
+   "enemy_tier": 26
+  },
+  "weather_pool": [
+   "Linh khí triều",
+   "Nhật thực",
+   "Tinh vũ"
+  ],
+  "danger": 10,
+  "resources": [
+   "u_lien",
+   "hoa_qua",
+   "bang_hoa",
+   "huyen_thiet",
+   "luu_thiet",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_059"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "tinh_ha_nguon",
+  "name": "Tinh Hà Nguồn",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 54,
+  "spirit_qi": 2.66,
+  "terrain": "Vực sâu",
+  "elements": [
+   "thoi_gian",
+   "am"
+  ],
+  "unlock": {
+   "realm": 26,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_tinh_ha_nguon",
+   "name": "Tinh Hà Nguồn Bí Cảnh",
+   "banner": "banners/secret_54.png",
+   "realm_req": 27,
+   "enemy_tier": 27
+  },
+  "weather_pool": [
+   "Nhật thực",
+   "Tinh vũ",
+   "Quang đãng"
+  ],
+  "danger": 8,
+  "resources": [
+   "phuong_sam",
+   "van_diep",
+   "tinh_truc",
+   "tinh_thiet",
+   "ngan_thiet",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [
+   "au_am_thu",
+   "am_thu",
+   "am_thu_vuong",
+   "au_am_tri_chu",
+   "am_tri_chu",
+   "am_tri_chu_vuong"
+  ],
+  "npcs": [
+   "npc_090"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "dao_to_di_tich",
+  "name": "Đạo Tổ Di Tích",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 55,
+  "spirit_qi": 2.74,
+  "terrain": "Hư không",
+  "elements": [
+   "sinh_menh",
+   "thoi_gian"
+  ],
+  "unlock": {
+   "realm": 26,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_dao_to_di_tich",
+   "name": "Đạo Tổ Di Tích Bí Cảnh",
+   "banner": "banners/secret_55.png",
+   "realm_req": 27,
+   "enemy_tier": 27
+  },
+  "weather_pool": [
+   "Tinh vũ",
+   "Quang đãng",
+   "Mưa linh"
+  ],
+  "danger": 9,
+  "resources": [
+   "thanh_hoa",
+   "ngoc_qua",
+   "tu_sam",
+   "hac_dong",
+   "xich_dong",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_049"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "nguyen_so_loi_hai",
+  "name": "Nguyên Sơ Lôi Hải",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 56,
+  "spirit_qi": 2.5,
+  "terrain": "Bình nguyên",
+  "elements": [
+   "hu_vo",
+   "hu_vo"
+  ],
+  "unlock": {
+   "realm": 28,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_nguyen_so_loi_hai",
+   "name": "Nguyên Sơ Lôi Hải Bí Cảnh",
+   "banner": "banners/secret_56.png",
+   "realm_req": 29,
+   "enemy_tier": 28
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 10,
+  "resources": [
+   "bang_can",
+   "linh_truc",
+   "tinh_diep",
+   "thanh_dong",
+   "tu_dong",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_080"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "thai_so_than_thu",
+  "name": "Thái Sơ Thần Thụ",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 57,
+  "spirit_qi": 2.58,
+  "terrain": "Núi",
+  "elements": [
+   "hon_don",
+   "kim"
+  ],
+  "unlock": {
+   "realm": 28,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_thai_so_than_thu",
+   "name": "Thái Sơ Thần Thụ Bí Cảnh",
+   "banner": "banners/secret_57.png",
+   "realm_req": 29,
+   "enemy_tier": 28
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 8,
+  "resources": [
+   "thien_lien",
+   "van_chi",
+   "nguyet_lan",
+   "bach_dong",
+   "kim_dong",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [
+   "au_hon_don_te",
+   "hon_don_te",
+   "hon_don_te_vuong"
+  ],
+  "npcs": [
+   "npc_039"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "van_gioi_mon",
+  "name": "Vạn Giới Môn",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 58,
+  "spirit_qi": 2.66,
+  "terrain": "Rừng",
+  "elements": [
+   "kim",
+   "thuy"
+  ],
+  "unlock": {
+   "realm": 28,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_van_gioi_mon",
+   "name": "Vạn Giới Môn Bí Cảnh",
+   "banner": "banners/secret_58.png",
+   "realm_req": 29,
+   "enemy_tier": 29
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 9,
+  "resources": [
+   "hac_sam",
+   "bach_cuc",
+   "bang_diep",
+   "huyen_dong",
+   "luu_dong",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_070"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "chuong_menh_dien",
+  "name": "Chưởng Mệnh Điện",
+  "layer": 4,
+  "layer_name": "Thái Sơ Hải",
+  "idx": 59,
+  "spirit_qi": 2.74,
+  "terrain": "Hồ",
+  "elements": [
+   "moc",
+   "tho"
+  ],
+  "unlock": {
+   "realm": 28,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_chuong_menh_dien",
+   "name": "Chưởng Mệnh Điện Bí Cảnh",
+   "banner": "banners/secret_59.png",
+   "realm_req": 29,
+   "enemy_tier": 29
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 10,
+  "resources": [
+   "hoa_sam",
+   "thanh_chi",
+   "huyet_truc",
+   "tinh_dong",
+   "ngan_dong",
+   "realm_mat_24",
+   "realm_mat_26",
+   "realm_mat_28"
+  ],
+  "beasts": [
+   "au_moc_loc",
+   "moc_loc",
+   "moc_loc_vuong"
+  ],
+  "npcs": [
+   "npc_029"
+  ],
+  "enemies": [
+   "enemy_24_0",
+   "enemy_24_1",
+   "enemy_25_0",
+   "enemy_25_1",
+   "enemy_26_0",
+   "enemy_26_1"
+  ]
+ },
+ {
+  "id": "bi_ngan_hoa_dien",
+  "name": "Bỉ Ngạn Hoa Điền",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 60,
+  "spirit_qi": 2.95,
+  "terrain": "Thung lũng",
+  "elements": [
+   "khong_gian",
+   "kim"
+  ],
+  "unlock": {
+   "realm": 30,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_bi_ngan_hoa_dien",
+   "name": "Bỉ Ngạn Hoa Điền Bí Cảnh",
+   "banner": "banners/secret_60.png",
+   "realm_req": 31,
+   "enemy_tier": 30
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 10,
+  "resources": [
+   "nguyet_cuc",
+   "huyet_lan",
+   "kim_qua",
+   "hac_tinh_kim",
+   "xich_tinh_kim",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_060"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "vo_danh_hoang_mac",
+  "name": "Vô Danh Hoang Mạc",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 61,
+  "spirit_qi": 3.03,
+  "terrain": "Đảo",
+  "elements": [
+   "thoi_gian",
+   "thuy"
+  ],
+  "unlock": {
+   "realm": 30,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_vo_danh_hoang_mac",
+   "name": "Vô Danh Hoang Mạc Bí Cảnh",
+   "banner": "banners/secret_61.png",
+   "realm_req": 31,
+   "enemy_tier": 30
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 11,
+  "resources": [
+   "tu_lien",
+   "hoa_linh_thao",
+   "cuu_qua",
+   "thanh_tinh_kim",
+   "tu_tinh_kim",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [
+   "au_thuy_giao",
+   "thuy_giao",
+   "thuy_giao_vuong"
+  ],
+  "npcs": [
+   "npc_091"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "tuyet_khong_chi_dia",
+  "name": "Tuyệt Không Chi Địa",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 62,
+  "spirit_qi": 3.11,
+  "terrain": "Hang động",
+  "elements": [
+   "sinh_menh",
+   "tho"
+  ],
+  "unlock": {
+   "realm": 30,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_tuyet_khong_chi_dia",
+   "name": "Tuyệt Không Chi Địa Bí Cảnh",
+   "banner": "banners/secret_62.png",
+   "realm_req": 31,
+   "enemy_tier": 31
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 12,
+  "resources": [
+   "nhat_dang",
+   "nhat_qua",
+   "thien_dang",
+   "bach_tinh_kim",
+   "kim_tinh_kim",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_050"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "nhan_qua_tan_dau",
+  "name": "Nhân Quả Tận Đầu",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 63,
+  "spirit_qi": 3.19,
+  "terrain": "Băng nguyên",
+  "elements": [
+   "hu_vo",
+   "loi"
+  ],
+  "unlock": {
+   "realm": 30,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_nhan_qua_tan_dau",
+   "name": "Nhân Quả Tận Đầu Bí Cảnh",
+   "banner": "banners/secret_63.png",
+   "realm_req": 31,
+   "enemy_tier": 31
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 10,
+  "resources": [
+   "thien_truc",
+   "cuu_chi",
+   "hu_dang",
+   "huyen_tinh_kim",
+   "luu_tinh_kim",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_081"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "vo_chung_ha",
+  "name": "Vô Chung Hà",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 64,
+  "spirit_qi": 2.95,
+  "terrain": "Thành trì",
+  "elements": [
+   "hon_don",
+   "quang"
+  ],
+  "unlock": {
+   "realm": 32,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_vo_chung_ha",
+   "name": "Vô Chung Hà Bí Cảnh",
+   "banner": "banners/secret_64.png",
+   "realm_req": 33,
+   "enemy_tier": 32
+  },
+  "weather_pool": [
+   "Tuyết rơi",
+   "Linh khí triều",
+   "Nhật thực"
+  ],
+  "danger": 11,
+  "resources": [
+   "thanh_cuc",
+   "linh_cuc",
+   "hac_diep",
+   "tinh_tinh_kim",
+   "ngan_tinh_kim",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_040"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "quy_tich_tham_uyen",
+  "name": "Quy Tịch Thâm Uyên",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 65,
+  "spirit_qi": 3.03,
+  "terrain": "Vực sâu",
+  "elements": [
+   "kim",
+   "khong_gian"
+  ],
+  "unlock": {
+   "realm": 32,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_quy_tich_tham_uyen",
+   "name": "Quy Tịch Thâm Uyên Bí Cảnh",
+   "banner": "banners/secret_65.png",
+   "realm_req": 33,
+   "enemy_tier": 32
+  },
+  "weather_pool": [
+   "Linh khí triều",
+   "Nhật thực",
+   "Tinh vũ"
+  ],
+  "danger": 12,
+  "resources": [
+   "hu_sam",
+   "hoa_can",
+   "tinh_can",
+   "hac_ngoc_thach",
+   "xich_ngoc_thach",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_071"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "nhat_niem_dai",
+  "name": "Nhất Niệm Đài",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 66,
+  "spirit_qi": 3.11,
+  "terrain": "Hư không",
+  "elements": [
+   "moc",
+   "sinh_menh"
+  ],
+  "unlock": {
+   "realm": 32,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_nhat_niem_dai",
+   "name": "Nhất Niệm Đài Bí Cảnh",
+   "banner": "banners/secret_66.png",
+   "realm_req": 33,
+   "enemy_tier": 33
+  },
+  "weather_pool": [
+   "Nhật thực",
+   "Tinh vũ",
+   "Quang đãng"
+  ],
+  "danger": 10,
+  "resources": [
+   "hoa_dang",
+   "kim_diep",
+   "bach_dang",
+   "thanh_ngoc_thach",
+   "tu_ngoc_thach",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_030"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "sieu_ky_mon",
+  "name": "Siêu Kỷ Môn",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 67,
+  "spirit_qi": 3.19,
+  "terrain": "Bình nguyên",
+  "elements": [
+   "thuy",
+   "hon_don"
+  ],
+  "unlock": {
+   "realm": 32,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_sieu_ky_mon",
+   "name": "Siêu Kỷ Môn Bí Cảnh",
+   "banner": "banners/secret_67.png",
+   "realm_req": 33,
+   "enemy_tier": 33
+  },
+  "weather_pool": [
+   "Tinh vũ",
+   "Quang đãng",
+   "Mưa linh"
+  ],
+  "danger": 11,
+  "resources": [
+   "ngoc_can",
+   "bach_sam",
+   "kim_can",
+   "bach_ngoc_thach",
+   "kim_ngoc_thach",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [
+   "au_thuy_giao",
+   "thuy_giao",
+   "thuy_giao_vuong"
+  ],
+  "npcs": [
+   "npc_061"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "bat_dinh_hai",
+  "name": "Bất Định Hải",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 68,
+  "spirit_qi": 2.95,
+  "terrain": "Núi",
+  "elements": [
+   "hoa",
+   "moc"
+  ],
+  "unlock": {
+   "realm": 34,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_bat_dinh_hai",
+   "name": "Bất Định Hải Bí Cảnh",
+   "banner": "banners/secret_68.png",
+   "realm_req": 35,
+   "enemy_tier": 34
+  },
+  "weather_pool": [
+   "Quang đãng",
+   "Mưa linh",
+   "Sương mù"
+  ],
+  "danger": 12,
+  "resources": [
+   "cuu_cuc",
+   "van_qua",
+   "hu_chi",
+   "huyen_ngoc_thach",
+   "luu_ngoc_thach",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_092"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "ngoai_dao_thien_mon",
+  "name": "Ngoại Đạo Thiên Môn",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 69,
+  "spirit_qi": 3.03,
+  "terrain": "Rừng",
+  "elements": [
+   "tho",
+   "hoa"
+  ],
+  "unlock": {
+   "realm": 34,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_ngoai_dao_thien_mon",
+   "name": "Ngoại Đạo Thiên Môn Bí Cảnh",
+   "banner": "banners/secret_69.png",
+   "realm_req": 35,
+   "enemy_tier": 34
+  },
+  "weather_pool": [
+   "Mưa linh",
+   "Sương mù",
+   "Lôi bạo"
+  ],
+  "danger": 10,
+  "resources": [
+   "nhat_can",
+   "bach_lien",
+   "hac_truc",
+   "tinh_ngoc_thach",
+   "ngan_ngoc_thach",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_051"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "vinh_hang_dien",
+  "name": "Vĩnh Hằng Điện",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 70,
+  "spirit_qi": 3.11,
+  "terrain": "Hồ",
+  "elements": [
+   "phong",
+   "phong"
+  ],
+  "unlock": {
+   "realm": 34,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_vinh_hang_dien",
+   "name": "Vĩnh Hằng Điện Bí Cảnh",
+   "banner": "banners/secret_70.png",
+   "realm_req": 35,
+   "enemy_tier": 35
+  },
+  "weather_pool": [
+   "Sương mù",
+   "Lôi bạo",
+   "Tuyết rơi"
+  ],
+  "danger": 11,
+  "resources": [
+   "cuu_dang",
+   "u_can",
+   "bach_lan",
+   "hac_thuy_tinh",
+   "xich_thuy_tinh",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [],
+  "npcs": [
+   "npc_082"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ },
+ {
+  "id": "dao_ngoai_chi_dinh",
+  "name": "Đạo Ngoại Chi Đỉnh",
+  "layer": 5,
+  "layer_name": "Đạo Ngoại Thiên",
+  "idx": 71,
+  "spirit_qi": 3.19,
+  "terrain": "Sa mạc",
+  "elements": [
+   "loi",
+   "bang"
+  ],
+  "unlock": {
+   "realm": 34,
+   "previous": null
+  },
+  "secret_realm": {
+   "id": "bc_dao_ngoai_chi_dinh",
+   "name": "Đạo Ngoại Chi Đỉnh Bí Cảnh",
+   "banner": "banners/secret_71.png",
+   "realm_req": 35,
+   "enemy_tier": 35
+  },
+  "weather_pool": [
+   "Lôi bạo",
+   "Tuyết rơi",
+   "Linh khí triều"
+  ],
+  "danger": 12,
+  "resources": [
+   "hu_lien",
+   "phuong_linh_thao",
+   "thien_lan",
+   "thanh_thuy_tinh",
+   "tu_thuy_tinh",
+   "realm_mat_30",
+   "realm_mat_32",
+   "realm_mat_34"
+  ],
+  "beasts": [
+   "au_bang_ngac",
+   "bang_ngac"
+  ],
+  "npcs": [
+   "npc_041"
+  ],
+  "enemies": [
+   "enemy_30_0",
+   "enemy_30_1",
+   "enemy_31_0",
+   "enemy_31_1",
+   "enemy_32_0",
+   "enemy_32_1"
+  ]
+ }
+]
