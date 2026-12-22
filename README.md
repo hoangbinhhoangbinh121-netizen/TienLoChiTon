@@ -18,7 +18,7 @@ python -m bot.main
 Trên Discord Developer Portal → Bot: bật **Message Content Intent** (cần cho lệnh `?`/`.`).
 Mời bot với scope `bot applications.commands`, quyền: Send Messages, Embed Links, Attach Files, Use External Emojis, Read Message History.
 
-Hướng dẫn chi tiết: [docs/VPS.md](docs/VPS.md) · [docs/TERMUX.md](docs/TERMUX.md) · [docs/DENBU.md](docs/DENBU.md) (đền bù, đền bù cũ, hết hạn) · [docs/SAOLUU.md](docs/SAOLUU.md) (sao lưu, khôi phục, cài file từ Google Drive)
+Hướng dẫn chi tiết: [docs/VPS.md](docs/VPS.md) · [docs/TERMUX.md](docs/TERMUX.md) · [docs/DENBU.md](docs/DENBU.md) (đền bù, đền bù cũ, hết hạn) · [docs/HOSTING.md](docs/HOSTING.md) (hosting, Docker, Railway) · [docs/SAOLUU.md](docs/SAOLUU.md) (sao lưu, khôi phục, cài file từ Google Drive)
 
 ## Cấu trúc
 

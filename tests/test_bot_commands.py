@@ -131,3 +131,22 @@ async def test_admin_cog_check(bot):
     assert "quyền" in str(ei.value).lower() or isinstance(unwrap(ei.value), GameError)
     ctx = FakeCtx(bot, user_id=999)
     assert await cog.cog_check(ctx)
+
+
+async def test_health_server(tmp_path):
+    import aiohttp
+    b = ThaiSoBot(make_config(tmp_path))
+    await b.start_health_server(0)  # cổng 0 = hệ điều hành chọn cổng trống
+    port = b._health_runner.addresses[0][1]
+    async with aiohttp.ClientSession() as s, s.get(f"http://127.0.0.1:{port}/health") as r:
+        assert r.status == 200 and (await r.json())["status"] in ("ok", "starting")
+    await b._health_runner.cleanup()
+
+
+def test_root_main_entrypoint_runs(tmp_path):
+    import subprocess
+    import sys
+    from .conftest import ROOT
+    env = {"PATH": "/usr/bin:/bin", "DISCORD_TOKEN": "", "HOME": str(tmp_path)}
+    r = subprocess.run([sys.executable, str(ROOT / "main.py")], capture_output=True, text=True, env=env, cwd=tmp_path, timeout=60)
+    assert r.returncode != 0 and "DISCORD_TOKEN" in r.stderr

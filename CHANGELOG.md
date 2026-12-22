@@ -7,6 +7,10 @@
   (687 emoji). Mọi nút Discord dùng emoji Unicode được tự đổi sang icon pixel tương ứng khi đã đồng bộ (`EmojiManager.button`).
 - Đồng bộ emoji tự thay ảnh trên Discord khi icon được vẽ lại (so mã băm file); bot tự đồng bộ khi khởi động nếu có emoji thiếu/đổi.
 
+### Hosting
+- `main.py` ở thư mục gốc (`python main.py`) cho panel hosting; `Dockerfile` (dữ liệu ở volume `/data`), `Procfile`, `runtime.txt`.
+- Biến `PORT`: mở `/health` cho hosting dạng web service. Hướng dẫn: `docs/HOSTING.md`.
+
 ### Sao lưu & cài file
 - `?backupdb` / `/backupdb`: sao lưu ngay, gửi file `.zip` riêng cho admin (slash: chỉ mình thấy; prefix: tin nhắn riêng).
 - `?saoluu`: quản lý sao lưu (tạo, tải về, khôi phục). `?khoiphuc`: khôi phục khi bot đang chạy, tự sao lưu bản hiện tại trước.

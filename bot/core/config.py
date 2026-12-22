@@ -39,6 +39,7 @@ class Config:
     legacy_import_secret: str = ""
     log_level: str = "INFO"
     log_json: bool = True
+    port: int = 0  # >0: mở cổng HTTP kiểm tra sức khỏe (hosting kiểu web service: Render, Koyeb, Railway…)
     data_dir: str = str(ROOT / "data")
     assets_dir: str = str(ROOT / "assets")
 
@@ -65,5 +66,7 @@ class Config:
         c.npc_tick_min = int(os.getenv("NPC_TICK_MIN", c.npc_tick_min))
         c.legacy_import_secret = os.getenv("LEGACY_IMPORT_SECRET", "")
         c.log_level = os.getenv("LOG_LEVEL", c.log_level)
+        port = os.getenv("PORT", "").strip()
+        c.port = int(port) if port.isdigit() else 0
         c.log_json = os.getenv("LOG_JSON", "1") not in ("0", "false", "False")
         return c

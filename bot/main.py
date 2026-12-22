@@ -76,6 +76,24 @@ class ThaiSoBot(commands.Bot):
         log.info("đồng bộ %d slash command", len(synced))
         for loop in (self.npc_loop, self.world_loop, self.backup_loop, self.economy_loop, self.outbox_loop):
             loop.start()
+        if self.config.port:
+            await self.start_health_server(self.config.port)
+
+    async def start_health_server(self, port: int) -> None:
+        """Cổng HTTP nhỏ cho hosting yêu cầu web service (trả 200 khi bot sống). Không lộ dữ liệu."""
+        from aiohttp import web
+
+        async def health(request):
+            ready = self.is_ready()
+            return web.json_response({"status": "ok" if ready else "starting", "guilds": len(self.guilds) if ready else 0},
+                                     status=200)
+
+        app = web.Application()
+        app.add_routes([web.get("/", health), web.get("/health", health)])
+        self._health_runner = web.AppRunner(app, access_log=None)
+        await self._health_runner.setup()
+        await web.TCPSite(self._health_runner, "0.0.0.0", port).start()
+        log.info("health check http://0.0.0.0:%d/health", port)
 
     async def on_ready(self) -> None:
         log.info("đăng nhập %s (%s) — %d máy chủ", self.user, self.user.id if self.user else "?", len(self.guilds))
@@ -104,6 +122,9 @@ class ThaiSoBot(commands.Bot):
     async def close(self) -> None:
         for loop in (self.npc_loop, self.world_loop, self.backup_loop, self.economy_loop, self.outbox_loop):
             loop.cancel()
+        if getattr(self, "_health_runner", None) is not None:
+            await self._health_runner.cleanup()
+            self._health_runner = None
         try:
             await self.game.stop()
         finally:
