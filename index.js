@@ -16,6 +16,14 @@ const DEPS = path.join(ROOT, ".pydeps");
 const MARK = path.join(DEPS, ".requirements.sha1");
 const REQ = path.join(ROOT, "requirements.txt");
 const log = (m) => console.log(`[thaiso] ${m}`);
+// Tương thích Node cũ (12+): không dùng fs.rmSync / toán tử ??
+function rm(p) {
+  try {
+    if (!fs.existsSync(p)) return;
+    if (fs.statSync(p).isDirectory()) fs.rmdirSync(p, { recursive: true });
+    else fs.unlinkSync(p);
+  } catch (e) { /* bỏ qua */ }
+}
 
 function pyVersion(bin) {
   const r = spawnSync(bin, ["-c", "import sys;print('%d.%d' % sys.version_info[:2])"], { encoding: "utf8" });
@@ -55,7 +63,7 @@ function noPython(old) {
 }
 
 function run(bin, args, extraEnv = {}) {
-  const r = spawnSync(bin, args, { cwd: ROOT, stdio: "inherit", env: { ...process.env, ...extraEnv } });
+  const r = spawnSync(bin, args, { cwd: ROOT, stdio: "inherit", env: Object.assign({}, process.env, extraEnv) });
   return r.status === 0;
 }
 
@@ -86,7 +94,7 @@ async function ensurePip(py) {
   const gp = path.join(ROOT, ".get-pip.py");
   await download("https://bootstrap.pypa.io/get-pip.py", gp);
   const ok = run(py, [gp, "--user", "--no-warn-script-location"], pipEnv);
-  fs.rmSync(gp, { force: true });
+  rm(gp);
   if (!ok || !hasPip(py)) throw new Error("Không cài được pip cho Python trên server.");
 }
 
@@ -95,7 +103,7 @@ async function ensureDeps(py) {
   if (fs.existsSync(MARK) && fs.readFileSync(MARK, "utf8").trim() === want) return;
   await ensurePip(py.bin);
   log("Cài thư viện Python vào .pydeps (lần đầu mất 1–3 phút)…");
-  fs.rmSync(DEPS, { recursive: true, force: true });
+  rm(DEPS);
   const ok = run(py.bin, ["-m", "pip", "install", "--no-cache-dir", "--upgrade", "--target", DEPS, "-r", REQ],
                  { PIP_BREAK_SYSTEM_PACKAGES: "1", PIP_DISABLE_PIP_VERSION_CHECK: "1" });
   if (!ok) throw new Error("pip install thất bại (xem log phía trên).");
@@ -107,11 +115,11 @@ async function main() {
   if (!py || py.tooOld) noPython(py && py.tooOld);
   log(`Python ${py.text} (${py.bin})`);
   await ensureDeps(py);
-  const env = { ...process.env, PYTHONUNBUFFERED: "1",
-                PYTHONPATH: [DEPS, process.env.PYTHONPATH].filter(Boolean).join(path.delimiter) };
+  const env = Object.assign({}, process.env, { PYTHONUNBUFFERED: "1",
+                PYTHONPATH: [DEPS, process.env.PYTHONPATH].filter(Boolean).join(path.delimiter) });
   const child = spawn(py.bin, ["main.py"], { cwd: ROOT, stdio: "inherit", env });
   for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => child.kill(sig));
-  child.on("exit", (code, signal) => process.exit(signal ? 0 : code ?? 0));
+  child.on("exit", (code, signal) => process.exit(signal ? 0 : (code == null ? 0 : code)));
 }
 
 main().catch((e) => {
