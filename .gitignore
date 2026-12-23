@@ -10,3 +10,6 @@ logs/
 .pytest_cache/
 dist/
 art_kit/
+.pydeps/
+.get-pip.py
+node_modules/

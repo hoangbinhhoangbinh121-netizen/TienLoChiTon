@@ -1,0 +1,9 @@
+{
+  "name": "thai-so-dao-gioi",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Bot Discord Thái Sơ Đạo Giới (Python). index.js chỉ khởi động bot Python trên hosting Node.js.",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=16" }
+}

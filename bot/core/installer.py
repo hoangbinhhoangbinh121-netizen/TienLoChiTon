@@ -31,7 +31,7 @@ MAX_UNZIPPED = 600 * 1024 * 1024
 UPDATE_SKIP = (".venv/", "backups/", "dist/", "art_kit/", "__pycache__/", ".git/")
 UPDATE_TOP = ("bot/", "tools/", "migrations/", "data/", "assets/", "tests/", "docs/")
 UPDATE_FILES = ("requirements.txt", "requirements-dev.txt", "README.md", "CHANGELOG.md", "IMPLEMENTATION_STATUS.md", ".env.example",
-                "pytest.ini", ".gitignore", "run.sh", "main.py", "Dockerfile", ".dockerignore", "Procfile", "runtime.txt", ".python-version")
+                "pytest.ini", ".gitignore", "run.sh", "main.py", "Dockerfile", ".dockerignore", "Procfile", "runtime.txt", ".python-version", "index.js", "package.json")
 
 
 # ====================================================================== link

@@ -37,6 +37,15 @@ Phổ biến ở các dịch vụ hosting bot giá rẻ / miễn phí.
 4. Bấm **Start** một lần: bot tự tạo `.env` rồi dừng. Mở `.env` trong File Manager, điền `DISCORD_TOKEN`, `ADMIN_IDS` (hoặc điền ở tab Startup nếu panel có).
 5. Bấm **Start** lại, xem Console. Database `thaiso.db` nằm trong thư mục server, không mất khi khởi động lại.
 
+### Server panel loại Node.js (báo `Cannot find module '/home/container/index.js'`)
+Bot là Python, nhưng repo có sẵn `index.js` để chạy được trên server Node:
+1. Đưa code vào **thư mục gốc** của server (`/home/container`): tab **GitHub** / Git Repo điền link repo, hoặc
+   upload `thaiso_v1.0.1.zip` → Unarchive → chuyển **nội dung** thư mục `thaiso/` ra ngoài. Phải thấy `index.js`, `main.py`, `bot/` ở ngay thư mục gốc.
+2. Startup: `MAIN_FILE` (file chạy) = `index.js`.
+3. Start: `index.js` tìm Python ≥ 3.11, tự cài thư viện vào `.pydeps` (lần đầu 1–3 phút), rồi chạy `main.py`.
+4. Console báo *Server này là Node.js và KHÔNG có Python* → vào **Startup → Docker Image** chọn Python 3.12
+   (nếu có), hoặc tạo server loại Python / nhờ nhà cung cấp đổi egg. Với server Python: file chạy `main.py`.
+
 ## 2. Railway
 1. **New Project → Deploy from GitHub repo** → chọn repo. Railway tự nhận `Dockerfile`.
 2. **Variables**: thêm `DISCORD_TOKEN`, `ADMIN_IDS`, `LEGACY_IMPORT_SECRET`.

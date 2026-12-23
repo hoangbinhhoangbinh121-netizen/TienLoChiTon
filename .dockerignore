@@ -11,3 +11,5 @@ dist/
 art_kit/
 .pytest_cache/
 logs/
+.pydeps/
+node_modules/
