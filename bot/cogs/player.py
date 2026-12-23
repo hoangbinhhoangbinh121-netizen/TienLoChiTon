@@ -13,6 +13,7 @@ from ..core.errors import GameError
 from ..services.cultivation import CLOSED_MODES, NGODAO_METHODS
 from ..ui import cultivation as uc
 from ..ui import gear as ug
+from ..ui import odds as uo
 from ..ui import rewards as ur
 from ..ui import screens as us
 from ..ui import social as uso
@@ -318,6 +319,16 @@ class RewardCog(GameCog, name="Quà & đền bù"):
     @commands.hybrid_command(name="denbucu", description="Kho đền bù cũ")
     async def denbucu(self, ctx):
         await self.show(ctx, ur.denbucu_screen)
+
+    @commands.hybrid_command(name="tilerot", aliases=["tlr", "droprate", "bangroi"],
+                             description="Bảng tỉ lệ rơi vật phẩm: khám phá, chiến đấu, phó bản, boss, bí cảnh, tra từng vật phẩm")
+    async def tilerot(self, ctx):
+        await self.show(ctx, uo.drop_screen)
+
+    @commands.hybrid_command(name="tuchat", aliases=["bangtuchat", "tc"],
+                             description="Bảng tư chất: tỉ lệ linh căn (hạ → thiên phẩm), thể chất, tinh thuần, biến dị")
+    async def tuchat(self, ctx):
+        await self.show(ctx, uo.aptitude_screen)
 
     @commands.hybrid_command(name="hethan", aliases=["hh"], description="Gói đền bù, thư, hiệu ứng đã/sắp hết hạn")
     async def hethan(self, ctx):

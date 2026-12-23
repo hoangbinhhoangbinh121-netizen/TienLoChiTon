@@ -11,6 +11,7 @@ from ..core.text import bar
 from ..services.cultivation import CLOSED_MODES, NGODAO_METHODS
 from .battle import battle_screen
 from .cards import attach_card, breakthrough_card, cultivation_card
+from ..services.odds import pct
 from .common import (COLOR_ERR, COLOR_OK, FormModal, OwnedView, Paginator, Screen, add_field, attach_banner, embed, lines_block,
                      parse_int, show)
 from .registry import screen
@@ -234,6 +235,9 @@ async def linhcan_screen(game, user, guild_id, note: str | None = None, page: in
     add_field(e1, "Linh căn", f"**{root['name']}** · phẩm {root['tier']} · hệ số ×{root['mult']}\n"
                               f"Thuộc tính: {', '.join(reg.elements[x]['emoji'] + ' ' + reg.elements[x]['name'] for x in root['elements'])}")
     add_field(e1, "Tinh thuần", f"{info['purity']}% {bar(info['purity'], 100)}")
+    apt = next((r for r in game.odds.root_table(info["ctx"].player["origin"]) if r["id"] == root["id"]), None)
+    if apt:
+        add_field(e1, "Tư chất", f"**{apt['grade']['name']}** · {apt['rarity']} (tỉ lệ khai mở {pct(apt['chance'])}) — xem `?tuchat`")
     if info["root_evo"]:
         ev = info["root_evo"]
         add_field(e1, f"Tiến hóa → {ev['to']['name']}", f"{'✅' if ev['purity'][0] >= ev['purity'][1] else '❌'} Tinh thuần {ev['purity'][0]}/{ev['purity'][1]}\n"

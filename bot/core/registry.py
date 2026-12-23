@@ -58,6 +58,7 @@ class Registry:
         self.achievements = {a["id"]: a for a in r["achievements"]}
         self.titles: dict[str, dict] = r["titles"]
         self.origins = {o["id"]: o for o in r["origins"]}
+        self.odds: dict = r["odds"]  # mọi tỉ lệ ngẫu nhiên (rơi đồ, tư chất) — nguồn duy nhất cho gameplay và bảng ?tilerot
         self.orientations = {o["id"]: o for o in r["orientations"]}
         self.meridians: list[dict] = r["meridians"]
         self.shop: list[dict] = r["shop"]
@@ -181,6 +182,18 @@ class Registry:
                 need(e in self.enemies, f"region {reg['id']} enemy sai")
         for s in self.shop:
             need(s["item"] in self.items, f"shop item sai {s['item']}")
+        ox = self.odds["explore"]
+        need(all(v >= 0 for v in ox["weights"].values()) and sum(ox["weights"].values()) > 0, "odds: trọng số khám phá sai")
+        for r in ox["relics"]:
+            need(r in self.items, f"odds: di vật {r} không tồn tại")
+        need(all(0 <= self.odds[k][c] <= 1 for k, c in (("explore", "rare_chance"), ("combat", "region_item_chance"),
+                                                      ("combat", "material_chance"), ("secret_realm", "legacy_chance"))),
+             "odds: xác suất phải trong [0, 1]")
+        for o in self.odds["aptitude"]["special_origins"] + list(self.odds["aptitude"]["body_origin_bonus"]):
+            need(o in self.origins, f"odds: xuất thân {o} không tồn tại")
+        for b in self.bosses.values():
+            for d in b["drops"]:
+                need(0 <= d["chance"] <= 100, f"boss {b['id']} tỉ lệ rơi sai")
         return errs
 
     def validate_reward(self, rw: dict, ctx: str) -> list[str]:

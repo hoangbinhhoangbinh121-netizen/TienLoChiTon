@@ -15,4 +15,4 @@ def screen(key: str):
 
 def load_all() -> None:
     """Import mọi module UI để các @screen được đăng ký."""
-    from . import cultivation, gear, rewards, screens, social, world  # noqa: F401
+    from . import cultivation, gear, odds, rewards, screens, social, world  # noqa: F401

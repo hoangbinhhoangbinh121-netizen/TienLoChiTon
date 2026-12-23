@@ -19,6 +19,7 @@ from .cultivation import CultivationService
 from .dao import DaoService
 from .economy import EconomyService
 from .backup import BackupService
+from .odds import OddsService
 from .giftcode import GiftcodeService
 from .inner_world import InnerWorldService
 from .items import ItemService
@@ -72,6 +73,7 @@ class Game:
         self.quests = QuestService(self)
         self.giftcodes = GiftcodeService(self)
         self.backups = BackupService(self)
+        self.odds = OddsService(self)
         self.compensation = CompensationService(self)
         self.mail = MailService(self)
         self.welfare = WelfareService(self)

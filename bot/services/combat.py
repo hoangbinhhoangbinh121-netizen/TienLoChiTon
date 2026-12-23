@@ -249,24 +249,30 @@ class CombatService(Service):
         if not won:
             await tx.emit("BATTLE_LOST", {"player_id": pid, "kind": kind})
             return ["Thất bại — tu dưỡng rồi thử lại. Mệt mỏi đã giảm nhờ thay đổi hoạt động."]
-        stones = int(60 * (1.5 ** tier) * drop_mult * rng.uniform(0.8, 1.2))
+        oc = self.reg.odds["combat"]
+        stones = int(oc["stone_base"] * (oc["stone_growth"] ** tier) * drop_mult * rng.uniform(0.8, 1.2))
         await self.cur.add(tx, pid, "linh_thach", stones)
         lines.append(f"{self.em.get('currency.spirit_stone')} +{bignum.fmt(stones)} Linh Thạch")
         if region_id:
             reg = self.reg.regions[region_id]
-            if rng.random() < 0.6 * drop_mult:
+            if rng.random() < oc["region_item_chance"] * drop_mult:
                 item = rng.choice(reg["resources"])
                 await self.inv.add(tx, pid, item, 1, origin=f"chiến đấu tại {reg['name']}")
                 await tx.emit("ITEM_ACQUIRED", {"player_id": pid, "item": item, "count": 1, "source": kind})
                 lines.append(f"{self.em.item(self.reg.items[item])} {self.reg.items[item]['name']} ×1")
-        parts = [i for i in self.reg.items.values() if i["category"] == "nguyen_lieu" and "Phẩm" in i["name"]
-                 and i["grade"] <= max(0, tier // 3)]
-        if parts and rng.random() < 0.35 * drop_mult:
+        parts = self.material_pool(tier)
+        if parts and rng.random() < oc["material_chance"] * drop_mult:
             p = rng.choice(parts)
             await self.inv.add(tx, pid, p["id"], 1, origin=kind)
             lines.append(f"{self.em.item(p)} {p['name']} ×1")
         await tx.emit("BATTLE_WON", {"player_id": pid, "kind": kind, "tier": tier})
         return lines
+
+    def material_pool(self, tier: int) -> list[dict]:
+        """Nguyên liệu yêu thú có thể rơi khi thắng quái cấp `tier`."""
+        div = self.reg.odds["combat"]["material_grade_div"]
+        return [i for i in self.reg.items.values() if i["category"] == "nguyen_lieu" and "Phẩm" in i["name"]
+                and i["grade"] <= max(0, tier // div)]
 
     async def _guard_cooldown(self, tx: Tx, pid: int, key: str, seconds: int) -> None:
         t = now()
@@ -301,11 +307,15 @@ class CombatService(Service):
                 raise GameError(f"Cần đạt **{self.reg.realm(boss['realm_req'])['name']}** để khiêu chiến {boss['name']}.")
             await self._guard_cooldown(tx, pid, f"boss:{boss_id}", 600)
             res = self.simulate([self.fighter_from_ctx(ctx)], [self.fighter_from_enemy(boss)], rng, max_rounds=40)
-            lines = await self.after_battle(tx, pid, res.winner == 0, boss["tier"], "boss", rng, ctx.player["current_region"], 2.0)
+            lines = await self.after_battle(tx, pid, res.winner == 0, boss["tier"], "boss", rng, ctx.player["current_region"],
+                                            self.reg.odds["combat"]["mult"]["boss"])
             if res.winner == 0:
                 lines += await self._boss_drops(tx, pid, boss, rng)
                 await tx.emit("BOSS_DEFEATED", {"player_id": pid, "boss": boss_id})
             return res, lines, boss
+
+    def boss_artifact_pool(self, grade: int) -> list[dict]:
+        return [i for i in self.reg.items.values() if i["category"] == "phap_bao" and i["grade"] == grade and i["tradeable"]]
 
     async def _boss_drops(self, tx: Tx, pid: int, boss: dict, rng: random.Random) -> list[str]:
         lines = []
@@ -313,7 +323,7 @@ class CombatService(Service):
             if rng.random() * 100 >= d["chance"]:
                 continue
             if d["pool"] == "artifacts":
-                pool = [i for i in self.reg.items.values() if i["category"] == "phap_bao" and i["grade"] == d["grade"] and i["tradeable"]]
+                pool = self.boss_artifact_pool(d["grade"])
                 if pool:
                     it = rng.choice(pool)
                     await self.inv.add(tx, pid, it["id"], 1, origin=f"boss {boss['name']}")
@@ -418,7 +428,8 @@ class CombatService(Service):
                     f.hp = min(f.max_hp, f.hp + f.max_hp // 5)
             drops: dict[int, list[str]] = {}
             for c in ctxs:
-                drops[c.pid] = await self.after_battle(tx, c.pid, won, d["enemy_tier"] + 2, "dungeon", rng, d["region"], 1.8)
+                drops[c.pid] = await self.after_battle(tx, c.pid, won, d["enemy_tier"] + self.reg.odds["combat"]["tier_bonus"]["dungeon"],
+                                                     "dungeon", rng, d["region"], self.reg.odds["combat"]["mult"]["dungeon"])
                 if won:
                     await tx.emit("DUNGEON_CLEARED", {"player_id": c.pid, "dungeon": dungeon_id})
             return won, all_rounds, drops

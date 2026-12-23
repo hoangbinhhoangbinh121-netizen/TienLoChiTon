@@ -7,6 +7,14 @@
   (687 emoji). Mọi nút Discord dùng emoji Unicode được tự đổi sang icon pixel tương ứng khi đã đồng bộ (`EmojiManager.button`).
 - Đồng bộ emoji tự thay ảnh trên Discord khi icon được vẽ lại (so mã băm file); bot tự đồng bộ khi khởi động nếu có emoji thiếu/đổi.
 
+### Bảng tỉ lệ
+- `?tilerot` (`?tlr`, `/tilerot`): tỉ lệ rơi mọi vật phẩm — tổng quan, khám phá theo khu vực, chiến đấu & phó bản,
+  boss, bí cảnh, tất cả vật phẩm rơi (tỉ lệ tốt nhất, độ hiếm, nơi rơi), vật phẩm không rơi; nút **Tra vật phẩm** xem mọi nơi rơi.
+- `?tuchat` (`?tc`, `/tuchat`): bảng tư chất linh căn Hạ / Trung / Thượng / Thiên phẩm (tỉ lệ, độ hiếm, tốc độ tu luyện, tiến hóa),
+  thể chất, tinh thuần, biến dị; xem theo từng xuất thân. `?linhcan` hiện phẩm tư chất của bản thân.
+- Mọi tỉ lệ ngẫu nhiên chuyển vào `data/odds.json`: gameplay và bảng dùng chung một nguồn (test so với kết quả quay thật).
+- `docs/TI_LE.md` (sinh bằng `python tools/gen_odds_doc.py`).
+
 ### Hosting
 - Sửa lỗi cú pháp f-string chỉ chạy trên Python 3.12 (`bot/ui/gear.py`); toàn bộ test chạy được trên Python 3.11, thêm test kiểm tra.
 - `index.js` + `package.json`: chạy bot Python trên server panel loại Node.js (tìm Python ≥ 3.11, tự cài thư viện vào `.pydeps`,

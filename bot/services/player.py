@@ -82,20 +82,26 @@ class PlayerService(Service):
         return [r for r in self.reg.region_list if r["layer"] == 0 and r["unlock"]["realm"] == 0]
 
     def roll_root(self, rng: random.Random, origin: str) -> tuple[str, int]:
-        roots = list(self.reg.roots.values())
-        weights = []
-        for r in roots:
-            w = r["weight"]
-            if r["special"] and origin in ("thien_dia_di_linh", "thuong_co_di_mach"):
-                w *= 2
-            weights.append(w)
+        roots, weights = self.root_weights(origin)
         root = rng.choices(roots, weights=weights)[0]
-        purity = rng.randint(35, 75) + (10 if root["special"] else 0)
+        oa = self.reg.odds["aptitude"]
+        purity = rng.randint(*oa["purity"]) + (oa["special_purity_bonus"] if root["special"] else 0)
         return root["id"], min(100, purity)
 
-    def roll_body(self, rng: random.Random, origin: str) -> str:
+    def root_weights(self, origin: str | None) -> tuple[list[dict], list[float]]:
+        """Trọng số linh căn khi khai mở (theo xuất thân) — dùng chung cho việc quay và bảng ?tuchat."""
+        oa = self.reg.odds["aptitude"]
+        roots = list(self.reg.roots.values())
+        boost = oa["special_origin_mult"] if origin in oa["special_origins"] else 1
+        return roots, [r["weight"] * (boost if r["special"] else 1) for r in roots]
+
+    def body_weights(self, origin: str | None) -> tuple[list[dict], list[float]]:
+        ob = self.reg.odds["aptitude"]["body_origin_bonus"].get(origin or "", {})
         bodies = [b for b in self.reg.bodies.values() if b["tier"] <= 1]
-        weights = [b["weight"] * (2 if origin == "co_toc_hau_due" and b["tier"] == 1 else 1) for b in bodies]
+        return bodies, [b["weight"] * (ob.get("mult", 1) if b["tier"] == ob.get("tier") else 1) for b in bodies]
+
+    def roll_body(self, rng: random.Random, origin: str) -> str:
+        bodies, weights = self.body_weights(origin)
         return rng.choices(bodies, weights=weights)[0]["id"]
 
     async def create(self, pid: int, dao_hieu: str, origin: str, region: str, orientation: str,

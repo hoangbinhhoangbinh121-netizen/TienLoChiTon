@@ -57,6 +57,19 @@ class WorldService(Service):
     def enemy_modifier(self, region_id: str) -> float:
         return self._effect(region_id, "enemy_mult", 1.0)
 
+    def explore_weights(self, region_id: str) -> dict[str, int]:
+        """Trọng số kết quả khám phá tại khu vực (có tính thời tiết hiện tại)."""
+        ox = self.reg.odds["explore"]
+        w = dict(ox["weights"])
+        for k, v in ox["weather_bonus"].get(self.weather(region_id), {}).items():
+            w[k] = w.get(k, 0) + v
+        return w
+
+    def legacy_pool(self, reg: dict) -> list[dict]:
+        o = self.reg.odds["secret_realm"]
+        cap = reg["layer"] * o["legacy_grade_per_layer"] + o["legacy_grade_base"]
+        return [i for i in self.reg.items.values() if i["category"] == "truyen_thua" and i["grade"] <= cap]
+
     def drop_modifier(self, region_id: str) -> float:
         return self._effect(region_id, "drop_mult", 1.0)
 
@@ -130,20 +143,19 @@ class WorldService(Service):
             await tx.execute("UPDATE player_regions SET explore_count=explore_count+1 WHERE player_id=? AND region_id=?", (pid, reg["id"]))
             drop = self.drop_modifier(reg["id"]) * (1 + self.game.stats.bonus_pct(ctx).get("drop_pct", 0) / 100
                                                      + self.game.beasts.support_bonus(ctx.active_beast, "explore"))
-            weights = {"resource": 35, "fragment": 15, "enemy": 18, "beast": 10, "npc": 8, "stones": 10, "relic": 4}
-            if self.weather(reg["id"]) == "Lôi bạo":
-                weights["fragment"] += 5
+            ox = self.reg.odds["explore"]
+            weights = self.explore_weights(reg["id"])
             kind = rng.choices(list(weights), weights=list(weights.values()))[0]
             out = {"kind": kind, "region": reg, "lines": dev_lines[:], "encounter": None}
             lines = out["lines"]
             if kind == "resource":
-                item = rng.choice(reg["resources"][:5])
-                qty = max(1, int(rng.randint(1, 3) * drop))
+                item = rng.choice(reg["resources"][:ox["common_slots"]])
+                qty = max(1, int(rng.randint(*ox["resource_qty"]) * drop))
                 await self.inv.add(tx, pid, item, qty, origin=f"khám phá {reg['name']}")
                 await tx.emit(ITEM_ACQUIRED, {"player_id": pid, "item": item, "count": qty, "source": "explore"})
                 lines.append(f"{self.em.item(self.reg.items[item])} Thu thập **{self.reg.items[item]['name']}** ×{qty}")
-                if rng.random() < 0.12:
-                    rm = rng.choice(reg["resources"][5:])
+                if rng.random() < ox["rare_chance"]:
+                    rm = rng.choice(reg["resources"][ox["common_slots"]:])
                     await self.inv.add(tx, pid, rm, 1, origin=f"khám phá {reg['name']}")
                     lines.append(f"✨ Cơ duyên: **{self.reg.items[rm]['name']}** ×1")
             elif kind == "fragment":
@@ -171,7 +183,7 @@ class WorldService(Service):
                 await self.cur.add(tx, pid, "linh_thach", amt)
                 lines.append(f"{self.em.get('currency.spirit_stone')} Nhặt được túi linh thạch: **{bignum.fmt(amt)}**")
             else:
-                relic = rng.choice(["co_thu_rach", "chia_khoa_bi_canh", "ban_do_co", "manh_bia_da"])
+                relic = rng.choice(ox["relics"])
                 await self.inv.add(tx, pid, relic, 1, origin=f"di tích {reg['name']}")
                 lines.append(f"🏺 Phát hiện di tích: **{self.reg.items[relic]['name']}**")
                 if relic == "ban_do_co":
@@ -214,12 +226,13 @@ class WorldService(Service):
                     won = False
                     break
                 me.hp = min(me.max_hp, me.hp + me.max_hp // 4)
-            mult = self._effect(reg["id"], "secret_drop_mult", 1.0) * 1.6
+            osr = self.reg.odds["secret_realm"]
+            mult = self._effect(reg["id"], "secret_drop_mult", 1.0) * osr["drop_mult"]
             lines = await cs.after_battle(tx, pid, won, sr["enemy_tier"] + 1, "secret_realm", rng, reg["id"], mult)
             if won:
                 lines.append(await self.game.daos.gain_fragment(tx, ctx, rng, element=rng.choice(reg["elements"]), source="bí cảnh"))
-                if rng.random() < 0.25:
-                    leg = [i for i in self.reg.items.values() if i["category"] == "truyen_thua" and i["grade"] <= reg["layer"] * 2 + 3]
+                if rng.random() < osr["legacy_chance"]:
+                    leg = self.legacy_pool(reg)
                     if leg:
                         it = rng.choice(leg)
                         await self.inv.add(tx, pid, it["id"], 1, origin=sr["name"])

@@ -1,0 +1,139 @@
+{
+ "_note": "Mọi tỉ lệ ngẫu nhiên của gameplay đọc từ file này; lệnh ?tilerot / ?tuchat hiển thị đúng các số này.",
+ "explore": {
+  "weights": {
+   "resource": 35,
+   "fragment": 15,
+   "enemy": 18,
+   "beast": 10,
+   "npc": 8,
+   "stones": 10,
+   "relic": 4
+  },
+  "weather_bonus": {
+   "Lôi bạo": {
+    "fragment": 5
+   }
+  },
+  "common_slots": 5,
+  "resource_qty": [
+   1,
+   3
+  ],
+  "rare_chance": 0.12,
+  "relics": [
+   "co_thu_rach",
+   "chia_khoa_bi_canh",
+   "ban_do_co",
+   "manh_bia_da"
+  ]
+ },
+ "combat": {
+  "region_item_chance": 0.6,
+  "material_chance": 0.35,
+  "stone_base": 60,
+  "stone_growth": 1.5,
+  "material_grade_div": 3,
+  "mult": {
+   "region": 1.0,
+   "explore": 1.0,
+   "dungeon": 1.8,
+   "boss": 2.0
+  },
+  "tier_bonus": {
+   "dungeon": 2
+  }
+ },
+ "secret_realm": {
+  "drop_mult": 1.6,
+  "legacy_chance": 0.25,
+  "legacy_grade_per_layer": 2,
+  "legacy_grade_base": 3
+ },
+ "aptitude": {
+  "purity": [
+   35,
+   75
+  ],
+  "special_purity_bonus": 10,
+  "special_origin_mult": 2,
+  "special_origins": [
+   "thien_dia_di_linh",
+   "thuong_co_di_mach"
+  ],
+  "grades": [
+   {
+    "id": "ha",
+    "name": "Hạ phẩm",
+    "min_mult": 0.0,
+    "color": 10070709
+   },
+   {
+    "id": "trung",
+    "name": "Trung phẩm",
+    "min_mult": 0.96,
+    "color": 5763719
+   },
+   {
+    "id": "thuong",
+    "name": "Thượng phẩm",
+    "min_mult": 1.1,
+    "color": 3447003
+   },
+   {
+    "id": "thien",
+    "name": "Thiên phẩm",
+    "min_mult": 1.3,
+    "color": 15844367
+   }
+  ],
+  "body_tier_names": [
+   "Phàm thể",
+   "Linh thể",
+   "Thánh thể",
+   "Thần thể"
+  ],
+  "body_origin_bonus": {
+   "co_toc_hau_due": {
+    "tier": 1,
+    "mult": 2
+   }
+  },
+  "rarity_tiers": [
+   {
+    "min": 0.04,
+    "name": "Phổ biến"
+   },
+   {
+    "min": 0.02,
+    "name": "Thường gặp"
+   },
+   {
+    "min": 0.005,
+    "name": "Hiếm"
+   },
+   {
+    "min": 0,
+    "name": "Cực hiếm"
+   }
+  ]
+ },
+ "drop_rarity_tiers": [
+  {
+   "min": 0.2,
+   "name": "Dễ rơi"
+  },
+  {
+   "min": 0.05,
+   "name": "Thường"
+  },
+  {
+   "min": 0.01,
+   "name": "Hiếm"
+  },
+  {
+   "min": 0,
+   "name": "Cực hiếm"
+  }
+ ]
+}

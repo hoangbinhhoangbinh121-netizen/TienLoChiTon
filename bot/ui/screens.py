@@ -317,7 +317,8 @@ COMMAND_GROUPS = [
     ("Công pháp & trang bị", "congphap, thanthong, tuido, dung, khoa, phapbao, trangbi, linhthu, nghenghiep"),
     ("Thế giới & chiến đấu", "thegioi, bando, didi, khampha, bicanh, npc, daohuu, thach dau, phoban, boss"),
     ("Xã hội & kinh tế", "tongmon, cuahang, cho, giaodich, luanhoi/chuyenthe"),
-    ("Phúc lợi & quà", "nhiemvu, thanhtuu, phucloi, diemdanh, thu, code/giftcode, denbu, denbucu, lichsudenbu"),
+    ("Phúc lợi & quà", "nhiemvu, thanhtuu, phucloi, diemdanh, thu, code/giftcode, denbu, denbucu, lichsudenbu, hethan"),
+    ("Bảng tỉ lệ", "tilerot (tỉ lệ rơi mọi vật phẩm), tuchat (tư chất linh căn / thể chất)"),
     ("Quản trị (slash)", "/admin code create|edit|disable|list|stats|export · /admin compensation create|publish|archive|"
                          "reopen|expire|import|history|preview|map|reconcile · /admin emoji sync|report · /admin audit"),
     ("Sao lưu & cài file (admin)", "backupdb, saoluu, khoiphuc, caifile (Google Drive / link / đính kèm), khoidonglai"),
