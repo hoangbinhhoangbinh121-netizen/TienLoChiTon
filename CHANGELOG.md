@@ -8,6 +8,7 @@
 - Đồng bộ emoji tự thay ảnh trên Discord khi icon được vẽ lại (so mã băm file); bot tự đồng bộ khi khởi động nếu có emoji thiếu/đổi.
 
 ### Hosting
+- Sửa lỗi cú pháp f-string chỉ chạy trên Python 3.12 (`bot/ui/gear.py`); toàn bộ test chạy được trên Python 3.11, thêm test kiểm tra.
 - `index.js` + `package.json`: chạy bot Python trên server panel loại Node.js (tìm Python ≥ 3.11, tự cài thư viện vào `.pydeps`,
   cài lại khi `requirements.txt` đổi; không có Python thì in hướng dẫn đổi sang server Python).
 - Tự tạo `.env` khi chạy lần đầu (`bot/core/envsetup.py`): chép từ `.env.example`, quyền 600, tự sinh `LEGACY_IMPORT_SECRET`;

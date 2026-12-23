@@ -368,9 +368,10 @@ async def nghenghiep_screen(game, user, guild_id, prof: str | None = None, note=
     if prof:
         p = reg.professions[prof]
         prow = mine.get(prof)
+        titles = ", ".join("%s (Lv.%s)" % (t["title"], t["level"]) for t in p["titles"])
         add_field(e, f"{p['name']}", f"{p['desc']}\nLiên kết: {', '.join(reg.professions[s]['name'] for s in p['synergy'])}\n"
                   f"Công cụ: {', '.join(reg.items[t]['name'] for t in p['tools'])}\n"
-                  f"Danh hiệu: {', '.join(f'{t['title']} (Lv.{t['level']})' for t in p['titles'])}")
+                  f"Danh hiệu: {titles}")
         specs = json.loads(prow["specs"]) if prow else []
         add_field(e, "Cây chuyên môn", "\n".join(f"{'✅' if s['id'] in specs else '▫️'} {s['name']} (Lv.{s['level_req']}) — {s['effect']} {s['value']:+d}%"
                                                  for s in p["spec_tree"]))
