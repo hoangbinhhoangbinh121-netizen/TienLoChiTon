@@ -148,10 +148,69 @@ async def drop_screen(game, user, guild_id, section: str = "tongquan", region: s
 
 
 def find_items(game, query: str) -> list[dict]:
+    """Khớp đúng tên/ID, hoặc chứa chuỗi tìm (bỏ dấu, không phân biệt hoa thường)."""
     q = normalize(query)
     items = list(game.reg.items.values())
     exact = [i for i in items if normalize(i["name"]) == q or i["id"] == query.strip()]
     return exact or [i for i in items if q and q in normalize(i["name"])]
+
+
+def suggest_items(game, query: str, limit: int = 25) -> list[dict]:
+    """Gợi ý gần đúng khi không khớp: ưu tiên tên chứa nhiều từ của chuỗi tìm, rồi độ giống ký tự."""
+    import difflib
+    q = normalize(query)
+    words = [w for w in q.split() if len(w) > 1]
+    scored = []
+    for it in game.reg.items.values():
+        n = normalize(it["name"])
+        hit = sum(1 for w in words if w in n.split())
+        ratio = difflib.SequenceMatcher(None, q, n).ratio()
+        if hit >= max(1, len(words) - 1) or ratio >= 0.62:
+            scored.append((hit, ratio, it))
+    scored.sort(key=lambda x: (-x[0], -x[1], x[2]["grade"]))
+    return [x[2] for x in scored[:limit]]
+
+
+def find_currencies(game, query: str) -> list[dict]:
+    q = normalize(query)
+    return [c for c in game.reg.currencies.values() if q and (normalize(c["name"]) in q or q in normalize(c["name"]))]
+
+
+def currency_screen(game, user, cid: str) -> Screen:
+    reg, o = game.reg, game.odds
+    c = reg.currencies[cid]
+    e = embed(game, f"Nguồn: {c['name']}", c.get("emoji") or "ui.inventory",
+              desc=f"{game.emoji.get(c.get('emoji'))} **{c['name']}** là **tiền tệ** (không phải vật phẩm) — xem số dư trong `?hoso` / `?tuido`.")
+    rows = []
+    if cid == "linh_thach":
+        oc = reg.odds["combat"]
+        stones = dict(o.explore_outcomes(reg.region_list[0]["id"])).get("stones", 0)
+        rows += [f"Khám phá: túi linh thạch **{pct(stones)}** mỗi lần (nhiều hơn ở tầng thế giới cao)",
+                 f"Mọi trận thắng: **100%** — {oc['stone_base']} × {oc['stone_growth']}^cấp quái (phó bản ×{oc['mult']['dungeon']}, "
+                 f"boss ×{oc['mult']['boss']}, bí cảnh ×{reg.odds['secret_realm']['drop_mult']})",
+                 "Bán vật phẩm trên chợ / giao dịch, sự kiện thế giới"]
+    src = set()
+    for q in reg.quests.values():
+        src |= {"Nhiệm vụ" for rw in q["rewards"] if rw.get("type") == "currency" and rw.get("key") == cid}
+    for a in reg.achievements.values():
+        src |= {"Thành tựu" for rw in a["rewards"] if rw.get("type") == "currency" and rw.get("key") == cid}
+    for g in reg.rewards_config["giftcodes"]:
+        src |= {"Giftcode" for rw in g["rewards"] if rw.get("type") == "currency" and rw.get("key") == cid}
+    for t in reg.rewards_config["compensation_templates"]:
+        src |= {"Đền bù" for rw in t["rewards"] if rw.get("type") == "currency" and rw.get("key") == cid}
+    if src:
+        rows.append("Phần thưởng: " + ", ".join(sorted(src)))
+    bags = [i for i in reg.items.values() if (i.get("use") or {}).get("currency") == cid]
+    if bags:
+        rows.append("Mở vật phẩm: " + ", ".join(i["name"] for i in bags))
+    add_field(e, "Cách có", lines_block(rows) or "Phần thưởng nhiệm vụ, phúc lợi, sự kiện")
+    v = OwnedView(game, user.id, back=False)
+
+    async def again(i):
+        await i.response.send_modal(item_search_modal(game))
+
+    v.button("Tra cái khác", again, emoji="🔍", style=discord.ButtonStyle.success)
+    return Screen(e, v)
 
 
 async def item_odds_screen(game, user, iid: str) -> Screen:
@@ -188,25 +247,42 @@ async def item_odds_screen(game, user, iid: str) -> Screen:
 
 def item_search_modal(game) -> FormModal:
     async def submit(interaction: discord.Interaction, vals):
-        found = find_items(game, vals["q"])
-        if not found:
-            from ..core.errors import GameError
-            raise GameError(f"Không tìm thấy vật phẩm “{vals['q']}”.", hint="Gõ một phần tên, ví dụ: `Tụ Linh`, `Yêu Đan`.")
-        if len(found) == 1:
+        q = vals["q"]
+        nq = normalize(q)
+        found, curs = find_items(game, q), find_currencies(game, q)
+        exact_cur = [c for c in curs if normalize(c["name"]) == nq]
+        exact_item = [i for i in found if normalize(i["name"]) == nq or i["id"] == q.strip()]
+        if exact_cur and not exact_item:
+            scr = currency_screen(game, interaction.user, exact_cur[0]["id"])
+            return await interaction.response.send_message(embed=scr.embed, view=scr.view, ephemeral=True)
+        if len(found) == 1 and not curs:
             scr = await item_odds_screen(game, interaction.user, found[0]["id"])
             return await interaction.response.send_message(embed=scr.embed, view=scr.view, ephemeral=True)
+        fuzzy = not found
+        if fuzzy:
+            found = suggest_items(game, q, 25 - len(curs))
+        if not found and not curs:
+            from ..core.errors import GameError
+            raise GameError(f"Không tìm thấy “{q}” — trong game không có vật phẩm hay tiền tệ nào tên như vậy.",
+                            hint="Gõ một phần tên, ví dụ: `Tụ Linh`, `Yêu Đan`, `Linh Thạch`.")
         v = OwnedView(game, interaction.user.id, back=False)
 
         async def picked(i, values):
-            await show(i, await item_odds_screen(game, i.user, values[0]))
+            val = values[0]
+            if val.startswith("cur:"):
+                return await show(i, currency_screen(game, i.user, val[4:]))
+            await show(i, await item_odds_screen(game, i.user, val))
 
-        v.select("Chọn vật phẩm…", [discord.SelectOption(label=i["name"][:100], value=i["id"], description=game.reg.grades[i["grade"]])
-                                    for i in found[:25]], picked)
-        e = embed(game, "Kết quả tìm", "ui.inventory", desc=f"Có **{len(found)}** vật phẩm khớp “{vals['q']}”" +
-                  (" (hiện 25 đầu tiên)." if len(found) > 25 else "."))
+        opts = [discord.SelectOption(label=c["name"][:100], value=f"cur:{c['id']}", description="Tiền tệ") for c in curs]
+        opts += [discord.SelectOption(label=i["name"][:100], value=i["id"], description=game.reg.grades[i["grade"]]) for i in found]
+        v.select("Chọn…", opts[:25], picked)
+        n = len(found) + len(curs)
+        head = (f"Không có “{q}” trong game. **Có phải bạn tìm:**" if fuzzy else f"Có **{n}** kết quả khớp “{q}”"
+                + (" (hiện 25 đầu tiên)." if n > 25 else "."))
+        e = embed(game, "Kết quả tìm", "ui.inventory", desc=head + "\n" + "\n".join(f"• {o.label}" for o in opts[:10]))
         await interaction.response.send_message(embed=e, view=v, ephemeral=True)
 
-    return FormModal(game, "Tra tỉ lệ rơi vật phẩm", [("q", "Tên vật phẩm (một phần cũng được)", "Tụ Linh Đan", None, True, False)], submit)
+    return FormModal(game, "Tra tỉ lệ rơi vật phẩm", [("q", "Tên vật phẩm / tiền tệ (gần đúng cũng được)", "Tụ Linh Đan", None, True, False)], submit)
 
 
 # ====================================================================== ?tuchat

@@ -161,3 +161,31 @@ async def test_item_search_modal(game, errors):
     await m.on_submit(i)
     assert "Không tìm thấy" in i.response.sent[0]["embed"].description
     errors("search")
+
+
+async def test_search_nonexistent_name_suggests(game, errors):
+    """“Tụ Linh Thạch” không tồn tại → gợi ý Tụ Linh Đan / Linh Thạch thay vì báo lỗi trơn."""
+    m = uo.item_search_modal(game)
+    m.inputs["q"]._value = "tụ linh thạch"
+    i = FakeInteraction(game, user_id=5)
+    await m.on_submit(i)
+    sent = i.response.sent[0]
+    assert "Có phải bạn tìm" in sent["embed"].description
+    vals = [o.value for o in sent["view"].children[0].options]
+    assert "cur:linh_thach" in vals and "tu_linh_dan" in vals
+    # chọn tiền tệ trong gợi ý
+    sel = sent["view"].children[0]
+    sel._values = ["cur:linh_thach"]
+    j = FakeInteraction(game, user_id=5)
+    await sel.callback(j)
+    errors("suggest")
+
+
+async def test_search_currency(game, errors):
+    m = uo.item_search_modal(game)
+    m.inputs["q"]._value = "Linh Thạch"
+    i = FakeInteraction(game, user_id=5)
+    await m.on_submit(i)
+    e = i.response.sent[0]["embed"]
+    assert "tiền tệ" in e.description and any("trận thắng" in f.value for f in e.fields)
+    errors("currency")
