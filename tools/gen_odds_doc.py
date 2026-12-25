@@ -53,6 +53,12 @@ async def build() -> str:
               f"Trận thắng: tài nguyên khu vực {pct(oc['region_item_chance'])}, nguyên liệu yêu thú {pct(oc['material_chance'])} "
               f"(phó bản ×{oc['mult']['dungeon']}, boss ×{oc['mult']['boss']}, bí cảnh ×{osr['drop_mult']}; tối đa 100%). "
               f"Bí cảnh: truyền thừa {pct(osr['legacy_chance'])}.", ""]
+        ls = reg.odds["loot_sources"]
+        L += ["## Bảng rơi thêm", "", "Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khám phá); vật phẩm chọn ngẫu nhiên theo phẩm hợp cấp quái.", "",
+              "| Bảng | " + " | ".join(ls.values()) + " |", "|---|" + "---|" * len(ls)]
+        for t in reg.odds["loot_tables"]:
+            L.append(f"| {t['name']} | " + " | ".join(pct(t['chance'][k]) if k in t['chance'] else "—" for k in ls) + " |")
+        L += [""]
         L += ["## Boss", "", "| Boss | Yêu cầu | Rơi | Tỉ lệ |", "|---|---|---|---|"]
         for b in sorted(reg.bosses.values(), key=lambda b: b["realm_req"]):
             for row in o.boss_drops(b):

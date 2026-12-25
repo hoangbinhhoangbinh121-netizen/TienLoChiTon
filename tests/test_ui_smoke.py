@@ -62,7 +62,8 @@ async def rich_player(game, pid=1):
 def fill_modal(modal: discord.ui.Modal) -> None:
     for item in modal.children:
         if isinstance(item, discord.ui.TextInput):
-            item._value = item.default or ("1" if "số" in (item.label or "").lower() else "Thanh Van")
+            label = item._underlying.label or ""
+            item._value = item.default or ("1" if "số" in label.lower() else "Thanh Van")
 
 
 @pytest.fixture

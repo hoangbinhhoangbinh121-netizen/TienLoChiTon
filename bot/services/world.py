@@ -190,10 +190,19 @@ class WorldService(Service):
                     hidden = [r for r in self.reg.region_list if r["layer"] == reg["layer"] and self.can_enter(ctx.realm_idx, r)]
                     if hidden:
                         lines += await self.discover(tx, pid, rng.choice(hidden)["id"])
+            lines += await self.game.combat.roll_loot(tx, pid, "explore_any", self.region_tier(reg), rng, origin=f"khám phá {reg['name']}")
             await self.game.daos.record_action(tx, pid, "explore", 2)
             await self.game.players.touch(tx, pid)
             await tx.emit("EXPLORE_DONE", {"player_id": pid, "region": reg["id"], "kind": kind})
             return out
+
+    def region_tier(self, reg: dict) -> int:
+        """Cấp đại diện của khu vực cho bảng rơi khi khám phá: cấp yêu thú cao nhất ở đó."""
+        return max((self.reg.enemies[e]["tier"] for e in reg["enemies"]), default=0)
+
+    def event_item_pool(self) -> list[dict]:
+        cat = self.reg.odds["world_event_items"]["category"]
+        return [i for i in self.reg.items.values() if i["category"] == cat]
 
     # ---------------------------------------------------------------- bí cảnh
     async def secret_realm(self, pid: int, rng: random.Random | None = None) -> dict:
@@ -273,5 +282,8 @@ class WorldService(Service):
             amt = 500 * (1 + ctx.realm_idx) ** 2
             await self.cur.add(tx, pid, "linh_thach", amt)
             await self.inv.add(tx, pid, "phao_hoa_khai_gioi", 1, origin=d["name"])
+            gift = random.choice(self.event_item_pool())
+            gq = random.randint(*self.reg.odds["world_event_items"]["qty"])
+            await self.inv.add(tx, pid, gift["id"], gq, origin=d["name"])
             await tx.emit("WORLD_EVENT_JOINED", {"player_id": pid, "event": ev["event_key"]})
-            return [f"Tham gia **{d['name']}**: +{bignum.fmt(amt)} Linh Thạch, Pháo Hoa Khai Giới ×1"]
+            return [f"Tham gia **{d['name']}**: +{bignum.fmt(amt)} Linh Thạch, Pháo Hoa Khai Giới ×1, {gift['name']} ×{gq}"]

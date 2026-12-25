@@ -265,7 +265,63 @@ class CombatService(Service):
             p = rng.choice(parts)
             await self.inv.add(tx, pid, p["id"], 1, origin=kind)
             lines.append(f"{self.em.item(p)} {p['name']} ×1")
+        lines += await self.roll_loot(tx, pid, kind, tier, rng, origin=kind)
         await tx.emit("BATTLE_WON", {"player_id": pid, "kind": kind, "tier": tier})
+        return lines
+
+    # ---------------------------------------------------------------- bảng rơi bổ sung (data/odds.json → loot_tables)
+    def loot_base(self, table: dict) -> list[dict]:
+        """Toàn bộ vật phẩm thuộc một bảng rơi (chưa lọc phẩm cấp)."""
+        cache = self.__dict__.setdefault("_loot_base", {})
+        if table["id"] in cache:
+            return cache[table["id"]]
+        f = table["filter"]
+        res_items = {i for r in self.reg.region_list for i in r["resources"]}
+        special = {t["scroll"] for t in self.reg.techniques.values() if t["special"]}
+        out = []
+        for it in self.reg.items.values():
+            use = it.get("use") or {}
+            if "category" in f and it["category"] != f["category"]:
+                continue
+            if "use_types" in f and use.get("type") not in f["use_types"]:
+                continue
+            if f.get("exclude_special_techniques") and it["id"] in special:
+                continue
+            if f.get("exclude_region_resources") and it["id"] in res_items:
+                continue
+            if f.get("exclude_name") and f["exclude_name"] in it["name"]:
+                continue
+            if f.get("exclude_prefix") and it["id"].startswith(f["exclude_prefix"]):
+                continue
+            if f.get("include_prefix") and not it["id"].startswith(f["include_prefix"]):
+                continue
+            out.append(it)
+        cache[table["id"]] = out
+        return out
+
+    def loot_pool(self, table: dict, tier: int) -> list[dict]:
+        """Vật phẩm có thể rơi từ bảng ở cấp quái `tier`: phẩm quanh tier // loot_grade_div (kẹp về phẩm cao nhất có trong bảng)."""
+        base = self.loot_base(table)
+        if not base:
+            return []
+        g = min(max(0, tier) // self.reg.odds["loot_grade_div"], max(i["grade"] for i in base))
+        lo, hi = table["grade_window"]
+        return [i for i in base if g - lo <= i["grade"] <= g + hi]
+
+    async def roll_loot(self, tx: Tx, pid: int, source: str, tier: int, rng: random.Random, origin: str) -> list[str]:
+        """Mỗi bảng rơi có nguồn này: 1 lượt quay độc lập."""
+        lines = []
+        for t in self.reg.odds["loot_tables"]:
+            p = t["chance"].get(source)
+            if not p or rng.random() >= p:
+                continue
+            pool = self.loot_pool(t, tier)
+            if not pool:
+                continue
+            it = rng.choice(pool)
+            await self.inv.add(tx, pid, it["id"], 1, origin=origin)
+            await tx.emit("ITEM_ACQUIRED", {"player_id": pid, "item": it["id"], "count": 1, "source": source})
+            lines.append(f"{self.em.item(it)} **{it['name']}** ×1 ({t['name'].lower()})")
         return lines
 
     def material_pool(self, tier: int) -> list[dict]:

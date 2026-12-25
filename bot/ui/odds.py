@@ -80,6 +80,10 @@ async def drop_screen(game, user, guild_id, section: str = "tongquan", region: s
             f"Nguyên liệu yêu thú: **{pct(min(1, oc['material_chance']))}** (phẩm theo cấp quái)",
             f"Linh thạch: {oc['stone_base']} × {oc['stone_growth']}^cấp quái (±20%)"]))
         add_field(e, "🌀 Bí cảnh (vượt đủ 3 tầng)", f"Rơi chiến đấu ×{osr['drop_mult']} · truyền thừa **{pct(osr['legacy_chance'])}** · 1 mảnh đạo lý")
+        ls = reg.odds["loot_sources"]
+        add_field(e, "🎁 Bảng rơi thêm (mỗi trận thắng / lần khám phá)", lines_block([
+            f"**{t['name']}**: " + " · ".join(f"{ls[k]} {pct(v)}" for k, v in t["chance"].items()) for t in reg.odds["loot_tables"]])
+            + "\nPhẩm vật phẩm theo cấp quái (cấp càng cao, phẩm càng cao).")
         n_drop = len(o.item_sources())
         add_field(e, "Thống kê", f"**{n_drop}** vật phẩm rơi ngẫu nhiên · **{len(reg.items) - n_drop}** vật phẩm lấy từ cửa hàng / chế tạo / nhiệm vụ / quà")
         add_field(e, "Ghi chú", "Tỉ lệ là **mỗi lượt**, chưa tính buff rơi đồ (công pháp, linh thú đồng hành) và sự kiện thế giới. "

@@ -189,3 +189,48 @@ async def test_search_currency(game, errors):
     e = i.response.sent[0]["embed"]
     assert "tiền tệ" in e.description and any("trận thắng" in f.value for f in e.fields)
     errors("currency")
+
+
+def test_every_item_has_a_source(game):
+    """Không còn vật phẩm nào 'chết': mọi vật phẩm đều rơi ngẫu nhiên hoặc có nguồn cố định."""
+    src, other = game.odds.item_sources(), game.odds.other_sources()
+    missing = [i["name"] for i in game.reg.items.values() if i["id"] not in src and i["id"] not in other]
+    assert missing == []
+
+
+def test_breakthrough_stones_reachable(game):
+    """Đạo Tinh Thạch của mỗi cảnh giới rơi được từ quái không cao hơn cảnh giới đó quá 2 cấp."""
+    t = next(t for t in game.reg.odds["loot_tables"] if t["id"] == "dao_tinh_thach")
+    for r in game.reg.realms:
+        sp = r["special_resource"]
+        ok = any(sp in {i["id"] for i in game.combat.loot_pool(t, tier)} for tier in range(0, r["idx"] + 3))
+        assert ok, r["name"]
+
+
+async def test_roll_loot_matches_table(game, player):
+    """Quay bảng rơi thật 6000 lần (nguồn boss, cấp 9): tần suất theo bảng khớp ±1.5%."""
+    rng = random.Random(5)
+    n, got = 6000, Counter()
+    async with game.db.tx() as tx:
+        for _ in range(n):
+            for ln in await game.combat.roll_loot(tx, player, "boss", 9, rng, origin="test"):
+                got[ln.rsplit("(", 1)[1].rstrip(")")] += 1
+    for t in game.reg.odds["loot_tables"]:
+        if t["chance"].get("boss") and game.combat.loot_pool(t, 9):
+            assert abs(got[t["name"].lower()] / n - t["chance"]["boss"]) < 0.015, t["id"]
+    expected = game.odds.loot_drops("boss", 9)
+    assert abs(sum(expected.values()) - sum(t["chance"].get("boss", 0) for t in game.reg.odds["loot_tables"] if game.combat.loot_pool(t, 9))) < 1e-9
+
+
+async def test_world_event_gives_event_item(game, player):
+    """Tham gia sự kiện thế giới nhận thêm 1 vật phẩm sự kiện (Lồng Đèn, Bánh Chưng Tiên…)."""
+    here = await game.db.fetchval("SELECT current_region FROM players WHERE player_id=?", (player,))
+    for seed in range(200):
+        await game.world.maybe_start_event(random.Random(seed), force=True)
+        if game.world._events_in(here):
+            break
+    lines = await game.world.join_event(player)
+    names = [i["name"] for i in game.world.event_item_pool()]
+    assert any(n in lines[0] for n in names)
+    inv = await game.db.fetchall("SELECT item_id FROM player_inventory WHERE player_id=?", (player,))
+    assert {r["item_id"] for r in inv} & {i["id"] for i in game.world.event_item_pool()}

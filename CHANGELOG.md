@@ -7,6 +7,14 @@
   (687 emoji). Mọi nút Discord dùng emoji Unicode được tự đổi sang icon pixel tương ứng khi đã đồng bộ (`EmojiManager.button`).
 - Đồng bộ emoji tự thay ảnh trên Discord khi icon được vẽ lại (so mã băm file); bot tự đồng bộ khi khởi động nếu có emoji thiếu/đổi.
 
+### Nguồn rơi cho mọi vật phẩm
+- Bảng rơi thêm (`loot_tables` trong `data/odds.json`): Đạo Tinh Thạch đột phá, bí kíp công pháp/thần thông, đan dược,
+  nguyên liệu chế tạo, công cụ nghề, túi linh thạch/hạp, vật phẩm nhiệm vụ — rơi từ chiến đấu, khám phá, phó bản, boss, bí cảnh;
+  phẩm vật phẩm theo cấp quái.
+- **Sửa lỗi kẹt cảnh giới**: 12 loại Đạo Tinh Thạch (Tụ Linh Hải, Chú Đạo Thai, Vô Cấu, Thiên Tâm…) trước đây không rơi ở đâu.
+- Tham gia sự kiện thế giới nhận thêm 1–2 vật phẩm sự kiện.
+- Không còn vật phẩm nào thiếu nguồn (có test kiểm tra).
+
 ### Bảng tỉ lệ
 - `?tilerot` (`?tlr`, `/tilerot`): tỉ lệ rơi mọi vật phẩm — tổng quan, khám phá theo khu vực, chiến đấu & phó bản,
   boss, bí cảnh, tất cả vật phẩm rơi (tỉ lệ tốt nhất, độ hiếm, nơi rơi), vật phẩm không rơi; nút **Tra vật phẩm** xem mọi nơi rơi.

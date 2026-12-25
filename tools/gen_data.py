@@ -471,7 +471,7 @@ def gen_items(techniques, skills, beasts_food_names):
         else:
             cur = ["linh_tinh", "dao_tinh", "thien_co"][i - 3]
             use = {"type": "currency", "currency": cur, "amount": str([50, 2, 10][i - 3])}
-        add(n, "linh_thach", min(i, 4), f"Mở ra nhận tiền tệ.", amt // 2 if amt else 500 * (i - 2), use)
+        add(n, "linh_thach", min(i, 4), "Mở ra nhận tiền tệ.", amt // 2 if amt else 500 * (i - 2), use)
     # linh dược 80 (+ tinh huyết cho thể chất)
     combos = [(p, b) for p in HERB_PREFIX for b in HERB_BASE]
     RNG.shuffle(combos)
@@ -589,7 +589,7 @@ def gen_items(techniques, skills, beasts_food_names):
     # công cụ nghề
     for pid, tn in TOOLS.items():
         for g, q in enumerate(["Sơ Cấp", "Trung Cấp", "Cao Cấp"]):
-            add(f"{q} {tn}", "cong_cu", g * 3, f"Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+            add(f"{q} {tn}", "cong_cu", g * 3, "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
                 1000 * (8 ** g), stackable=False, tool_for=pid, tool_bonus=5 + 10 * g, iid=f"tool_{pid}_{g}")
     # trận kỳ dùng tăng tốc tu luyện
     for g, n in enumerate(["Tụ Linh Trận Kỳ", "Huyền Linh Trận Kỳ", "Thiên Linh Trận Kỳ"]):
@@ -1043,7 +1043,7 @@ def gen_origins():
         ("thien_dia_di_linh", "Thiên Địa Dị Linh", "Sinh ra từ linh khí thiên địa.", {"linh_luc": 12, "than_hon": 4}, {"dao_tam": -4, "khi_van": -2}, "Mệt mỏi tu luyện hồi nhanh.", {"fatigue_recovery_pct": 25}),
     ]
     return [{"id": a, "name": b, "desc": c, "bonus": d, "penalty": e, "perk": f, "perk_effect": g,
-             "questline": f"cot_truyen_1", "rarity_weight": [30, 20, 12, 15, 10, 6, 5, 2][i]}
+             "questline": "cot_truyen_1", "rarity_weight": [30, 20, 12, 15, 10, 6, 5, 2][i]}
             for i, (a, b, c, d, e, f, g) in enumerate(rows)]
 
 

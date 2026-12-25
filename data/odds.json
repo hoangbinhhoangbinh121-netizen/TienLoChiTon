@@ -135,5 +135,152 @@
    "min": 0,
    "name": "Cực hiếm"
   }
- ]
+ ],
+ "loot_tables": [
+  {
+   "id": "dao_tinh_thach",
+   "name": "Đạo Tinh Thạch đột phá",
+   "filter": {
+    "category": "nguyen_lieu",
+    "include_prefix": "realm_mat_"
+   },
+   "grade_window": [
+    0,
+    0
+   ],
+   "chance": {
+    "region": 0.06,
+    "explore": 0.06,
+    "dungeon": 0.1,
+    "boss": 0.2,
+    "secret_realm": 0.12
+   }
+  },
+  {
+   "id": "bi_kip",
+   "name": "Bí kíp công pháp / thần thông",
+   "filter": {
+    "use_types": [
+     "learn_technique",
+     "learn_skill"
+    ],
+    "exclude_special_techniques": true
+   },
+   "grade_window": [
+    1,
+    0
+   ],
+   "chance": {
+    "region": 0.02,
+    "explore": 0.02,
+    "dungeon": 0.08,
+    "boss": 0.25,
+    "secret_realm": 0.12
+   }
+  },
+  {
+   "id": "dan_duoc",
+   "name": "Đan dược",
+   "filter": {
+    "category": "dan_duoc"
+   },
+   "grade_window": [
+    1,
+    0
+   ],
+   "chance": {
+    "region": 0.03,
+    "explore": 0.03,
+    "dungeon": 0.1,
+    "boss": 0.3,
+    "secret_realm": 0.15
+   }
+  },
+  {
+   "id": "nguyen_lieu",
+   "name": "Nguyên liệu chế tạo",
+   "filter": {
+    "category": "nguyen_lieu",
+    "exclude_region_resources": true,
+    "exclude_name": "Phẩm",
+    "exclude_prefix": "realm_mat_"
+   },
+   "grade_window": [
+    2,
+    0
+   ],
+   "chance": {
+    "region": 0.05,
+    "explore": 0.05,
+    "dungeon": 0.12,
+    "boss": 0.2,
+    "secret_realm": 0.15,
+    "explore_any": 0.04
+   }
+  },
+  {
+   "id": "cong_cu",
+   "name": "Công cụ nghề nghiệp",
+   "filter": {
+    "category": "cong_cu"
+   },
+   "grade_window": [
+    99,
+    0
+   ],
+   "chance": {
+    "dungeon": 0.04,
+    "boss": 0.12,
+    "secret_realm": 0.06
+   }
+  },
+  {
+   "id": "tui_tien",
+   "name": "Túi linh thạch / Hạp",
+   "filter": {
+    "category": "linh_thach"
+   },
+   "grade_window": [
+    0,
+    0
+   ],
+   "chance": {
+    "region": 0.005,
+    "dungeon": 0.02,
+    "boss": 0.1,
+    "secret_realm": 0.03,
+    "explore_any": 0.01
+   }
+  },
+  {
+   "id": "nhiem_vu",
+   "name": "Vật phẩm nhiệm vụ",
+   "filter": {
+    "category": "nhiem_vu"
+   },
+   "grade_window": [
+    99,
+    0
+   ],
+   "chance": {
+    "explore_any": 0.03
+   }
+  }
+ ],
+ "loot_grade_div": 3,
+ "loot_sources": {
+  "region": "Chiến đấu khu vực",
+  "explore": "Gặp yêu thú khi khám phá",
+  "explore_any": "Mỗi lần khám phá",
+  "dungeon": "Phó bản",
+  "boss": "Boss",
+  "secret_realm": "Bí cảnh"
+ },
+ "world_event_items": {
+  "category": "su_kien",
+  "qty": [
+   1,
+   2
+  ]
+ }
 }

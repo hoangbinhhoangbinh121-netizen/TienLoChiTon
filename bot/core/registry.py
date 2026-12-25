@@ -189,6 +189,10 @@ class Registry:
         need(all(0 <= self.odds[k][c] <= 1 for k, c in (("explore", "rare_chance"), ("combat", "region_item_chance"),
                                                       ("combat", "material_chance"), ("secret_realm", "legacy_chance"))),
              "odds: xác suất phải trong [0, 1]")
+        for lt in self.odds["loot_tables"]:
+            need(all(k in self.odds["loot_sources"] and 0 <= v <= 1 for k, v in lt["chance"].items()), f"odds: bảng rơi {lt['id']} sai nguồn/xác suất")
+            need(len(lt["grade_window"]) == 2 and min(lt["grade_window"]) >= 0, f"odds: bảng rơi {lt['id']} grade_window sai")
+        need(any(i["category"] == self.odds["world_event_items"]["category"] for i in self.items.values()), "odds: thiếu vật phẩm sự kiện")
         for o in self.odds["aptitude"]["special_origins"] + list(self.odds["aptitude"]["body_origin_bonus"]):
             need(o in self.origins, f"odds: xuất thân {o} không tồn tại")
         for b in self.bosses.values():

@@ -47,7 +47,26 @@ class OddsService(Service):
         tot = sum(w.values())
         return [(k, v / tot) for k, v in w.items()]
 
-    def battle_drops(self, region: dict, tier: int, mult: float) -> dict[str, float]:
+    def loot_drops(self, source: str, tier: int) -> dict[str, float]:
+        """Bảng rơi bổ sung (loot_tables) cho một nguồn ở cấp `tier` — đúng như Combat.roll_loot."""
+        out: dict[str, float] = defaultdict(float)
+        for t in self.reg.odds["loot_tables"]:
+            p = t["chance"].get(source)
+            pool = self.game.combat.loot_pool(t, tier) if p else []
+            for it in pool:
+                out[it["id"]] += p / len(pool)
+        return out
+
+    def loot_rows(self, source: str, tier: int) -> list[dict]:
+        rows = []
+        for t in self.reg.odds["loot_tables"]:
+            p = t["chance"].get(source)
+            pool = self.game.combat.loot_pool(t, tier) if p else []
+            if pool:
+                rows.append({"label": f"{t['name']} (ngẫu nhiên 1/{len(pool)})", "chance": p, "items": {i["id"]: p / len(pool) for i in pool}})
+        return rows
+
+    def battle_drops(self, region: dict, tier: int, mult: float, source: str = "region") -> dict[str, float]:
         """Xác suất mỗi vật phẩm rơi sau MỘT trận thắng (theo after_battle)."""
         oc = self.reg.odds["combat"]
         out: dict[str, float] = defaultdict(float)
@@ -60,6 +79,8 @@ class OddsService(Service):
             p_mat = cap(oc["material_chance"] * mult)
             for it in parts:
                 out[it["id"]] += p_mat / len(parts)
+        for i, p in self.loot_drops(source, tier).items():
+            out[i] += p
         return dict(out)
 
     def explore_drops(self, region: dict) -> dict[str, float]:
@@ -77,8 +98,10 @@ class OddsService(Service):
         if region["enemies"]:
             tiers = [self.reg.enemies[e]["tier"] for e in region["enemies"]]
             for t in tiers:
-                for i, p in self.battle_drops(region, t, 1.0).items():
+                for i, p in self.battle_drops(region, t, 1.0, "explore").items():
                     out[i] += oc.get("enemy", 0) * p / len(tiers)
+        for i, p in self.loot_drops("explore_any", self.game.world.region_tier(region)).items():
+            out[i] += p
         return dict(out)
 
     def region_fight_drops(self, region: dict) -> dict[str, float]:
@@ -91,7 +114,8 @@ class OddsService(Service):
 
     def dungeon_drops(self, d: dict) -> dict[str, float]:
         oc = self.reg.odds["combat"]
-        return self.battle_drops(self.reg.regions[d["region"]], d["enemy_tier"] + oc["tier_bonus"]["dungeon"], oc["mult"]["dungeon"])
+        return self.battle_drops(self.reg.regions[d["region"]], d["enemy_tier"] + oc["tier_bonus"]["dungeon"], oc["mult"]["dungeon"],
+                                 "dungeon")
 
     def boss_drops(self, boss: dict) -> list[dict]:
         """Rơi riêng của boss (ngoài phần chiến đấu chung): mỗi dòng = một lượt quay độc lập."""
@@ -105,13 +129,13 @@ class OddsService(Service):
             elif d["pool"] == "realm_mats":
                 iid = f"realm_mat_{d['idx']:02d}"
                 rows.append({"label": self.reg.items[iid]["name"], "chance": p, "items": {iid: p}})
-        return rows
+        return rows + self.loot_rows("boss", boss["tier"])
 
     def secret_drops(self, region: dict) -> tuple[dict[str, float], float, list[dict]]:
         """Bí cảnh (khi vượt đủ 3 tầng): rơi chiến đấu ×drop_mult + truyền thừa."""
         o = self.reg.odds["secret_realm"]
         sr = region["secret_realm"]
-        drops = self.battle_drops(region, sr["enemy_tier"] + 1, o["drop_mult"])
+        drops = self.battle_drops(region, sr["enemy_tier"] + 1, o["drop_mult"], "secret_realm")
         return drops, o["legacy_chance"], self.game.world.legacy_pool(region)
 
     # ------------------------------------------------------------------ tra theo vật phẩm
@@ -186,6 +210,8 @@ class OddsService(Service):
             if it["category"] == "dao_van":
                 out[it["id"]].append("Phá hạn")
         out["phao_hoa_khai_gioi"].append("Sự kiện thế giới")
+        for it in self.game.world.event_item_pool():
+            out[it["id"]].append("Sự kiện thế giới")
         for it in self.reg.items.values():
             use = it.get("use") or {}
             if use.get("type") == "choice":

@@ -94,34 +94,120 @@ Thể chất bậc cao hơn chỉ đạt được bằng tiến hóa: Huyền Th
 Thời tiết Lôi bạo: mảnh đạo lý +5. Thu thập: 1 trong 5 tài nguyên thường; cơ duyên tài nguyên quý 12%.
 Trận thắng: tài nguyên khu vực 60%, nguyên liệu yêu thú 35% (phó bản ×1.8, boss ×2.0, bí cảnh ×1.6; tối đa 100%). Bí cảnh: truyền thừa 25%.
 
+## Bảng rơi thêm
+
+Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khám phá); vật phẩm chọn ngẫu nhiên theo phẩm hợp cấp quái.
+
+| Bảng | Chiến đấu khu vực | Gặp yêu thú khi khám phá | Mỗi lần khám phá | Phó bản | Boss | Bí cảnh |
+|---|---|---|---|---|---|---|
+| Đạo Tinh Thạch đột phá | 6.00% | 6.00% | — | 10% | 20% | 12% |
+| Bí kíp công pháp / thần thông | 2.00% | 2.00% | — | 8.00% | 25% | 12% |
+| Đan dược | 3.00% | 3.00% | — | 10% | 30% | 15% |
+| Nguyên liệu chế tạo | 5.00% | 5.00% | 4.00% | 12% | 20% | 15% |
+| Công cụ nghề nghiệp | — | — | — | 4.00% | 12% | 6.00% |
+| Túi linh thạch / Hạp | 0.50% | — | 1.00% | 2.00% | 10% | 3.00% |
+| Vật phẩm nhiệm vụ | — | — | 3.00% | — | — | — |
+
 ## Boss
 
 | Boss | Yêu cầu | Rơi | Tỉ lệ |
 |---|---|---|---|
 | Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Pháp bảo phẩm Phàm (ngẫu nhiên 1/9) | 35% |
 | Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Huyền Mạch Đạo Tinh Thạch | 60% |
+| Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/11) | 25% |
+| Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Đan dược (ngẫu nhiên 1/11) | 30% |
+| Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/4) | 20% |
+| Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/12) | 12% |
+| Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/1) | 10% |
 | Huyết Sa Ma Tôn | Chú Đạo Thai | Pháp bảo phẩm Linh (ngẫu nhiên 1/8) | 35% |
 | Huyết Sa Ma Tôn | Chú Đạo Thai | Vạn Tượng Đạo Tinh Thạch | 60% |
+| Huyết Sa Ma Tôn | Chú Đạo Thai | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Huyết Sa Ma Tôn | Chú Đạo Thai | Bí kíp công pháp / thần thông (ngẫu nhiên 1/28) | 25% |
+| Huyết Sa Ma Tôn | Chú Đạo Thai | Đan dược (ngẫu nhiên 1/21) | 30% |
+| Huyết Sa Ma Tôn | Chú Đạo Thai | Nguyên liệu chế tạo (ngẫu nhiên 1/6) | 20% |
+| Huyết Sa Ma Tôn | Chú Đạo Thai | Công cụ nghề nghiệp (ngẫu nhiên 1/12) | 12% |
+| Huyết Sa Ma Tôn | Chú Đạo Thai | Túi linh thạch / Hạp (ngẫu nhiên 1/1) | 10% |
 | Cửu U Minh Xà | Chiếu Thần Cảnh | Pháp bảo phẩm Huyền (ngẫu nhiên 1/8) | 35% |
 | Cửu U Minh Xà | Chiếu Thần Cảnh | Hư Mệnh Đạo Tinh Thạch | 60% |
+| Cửu U Minh Xà | Chiếu Thần Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Cửu U Minh Xà | Chiếu Thần Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/36) | 25% |
+| Cửu U Minh Xà | Chiếu Thần Cảnh | Đan dược (ngẫu nhiên 1/20) | 30% |
+| Cửu U Minh Xà | Chiếu Thần Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/9) | 20% |
+| Cửu U Minh Xà | Chiếu Thần Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/12) | 12% |
+| Cửu U Minh Xà | Chiếu Thần Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/1) | 10% |
 | Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Pháp bảo phẩm Địa (ngẫu nhiên 1/8) | 35% |
 | Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Bất Hủ Linh Đạo Tinh Thạch | 60% |
+| Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/46) | 25% |
+| Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Đan dược (ngẫu nhiên 1/21) | 30% |
+| Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/8) | 20% |
+| Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/24) | 12% |
+| Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/1) | 10% |
 | Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Pháp bảo phẩm Thiên (ngẫu nhiên 1/9) | 35% |
 | Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Ngự Tắc Đạo Tinh Thạch | 60% |
+| Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/51) | 25% |
+| Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Đan dược (ngẫu nhiên 1/21) | 30% |
+| Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/9) | 20% |
+| Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/24) | 12% |
+| Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
 | Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Pháp bảo phẩm Thánh (ngẫu nhiên 1/8) | 35% |
 | Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Vô Tướng Đạo Chủ Đạo Tinh Thạch | 60% |
+| Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/47) | 25% |
+| Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Đan dược (ngẫu nhiên 1/20) | 30% |
+| Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/21) | 20% |
+| Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/24) | 12% |
+| Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
 | Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Pháp bảo phẩm Tiên (ngẫu nhiên 1/8) | 35% |
 | Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Chưởng Mệnh Đạo Tinh Thạch | 60% |
+| Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/49) | 25% |
+| Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Đan dược (ngẫu nhiên 1/21) | 30% |
+| Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/22) | 20% |
+| Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
 | Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Pháp bảo phẩm Thần (ngẫu nhiên 1/8) | 35% |
 | Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Thái Sơ Đạo Tổ Đạo Tinh Thạch | 60% |
+| Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Bí kíp công pháp / thần thông (ngẫu nhiên 1/44) | 25% |
+| Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Đan dược (ngẫu nhiên 1/21) | 30% |
+| Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Nguyên liệu chế tạo (ngẫu nhiên 1/21) | 20% |
+| Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
 | Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Pháp bảo phẩm Đạo (ngẫu nhiên 1/9) | 35% |
 | Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Vô Danh Đạo Tinh Thạch | 60% |
+| Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Bí kíp công pháp / thần thông (ngẫu nhiên 1/33) | 25% |
+| Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Đan dược (ngẫu nhiên 1/21) | 30% |
+| Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Nguyên liệu chế tạo (ngẫu nhiên 1/7) | 20% |
+| Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
 | Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Pháp bảo phẩm Hỗn Nguyên (ngẫu nhiên 1/8) | 35% |
 | Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Bất Khả Định Đạo Tinh Thạch | 60% |
+| Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/31) | 25% |
+| Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Đan dược (ngẫu nhiên 1/21) | 30% |
+| Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/7) | 20% |
+| Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
 | Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Pháp bảo phẩm Thái Sơ (ngẫu nhiên 1/8) | 35% |
 | Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Nguyên Sơ Chi Ngoại Đạo Tinh Thạch | 60% |
+| Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/25) | 25% |
+| Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Đan dược (ngẫu nhiên 1/21) | 30% |
+| Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/7) | 20% |
+| Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
 | Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Pháp bảo phẩm Đạo Ngoại (ngẫu nhiên 1/8) | 35% |
 | Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Nhất Niệm Vĩnh Hằng Đạo Tinh Thạch | 60% |
+| Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
+| Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Bí kíp công pháp / thần thông (ngẫu nhiên 1/24) | 25% |
+| Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Đan dược (ngẫu nhiên 1/21) | 30% |
+| Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Nguyên liệu chế tạo (ngẫu nhiên 1/7) | 20% |
+| Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
 
 ## Mọi vật phẩm rơi ngẫu nhiên
 
@@ -129,799 +215,799 @@ Trận thắng: tài nguyên khu vực 60%, nguyên liệu yêu thú 35% (phó b
 |---|---|---|---|---|---|
 | Băng Hoa | Phàm | Thường | 12.5% | Phó bản: Phó Bản Thanh Vân Trấn | 11 |
 | Bạch Thiết | Phàm | Thường | 12.5% | Phó bản: Phó Bản Cửu U Uyên | 10 |
-| Bản Đồ Cổ | Phàm | Hiếm | 1.00% | Khám phá: Thanh Vân Trấn | 72 |
-| Chìa Khóa Bí Cảnh | Phàm | Hiếm | 1.00% | Khám phá: Thanh Vân Trấn | 72 |
-| Cổ Thư Rách | Phàm | Hiếm | 1.00% | Khám phá: Thanh Vân Trấn | 72 |
+| Bản Đồ Cổ | Phàm | Hiếm | 1.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Canh Kim Chưởng Ngọc Giản | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
+| Canh Kim Quyết Bí Kíp | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
+| Chìa Khóa Bí Cảnh | Phàm | Hiếm | 1.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Cố Cơ Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
+| Cổ Thư Rách | Phàm | Hiếm | 1.20% | Khám phá: Thanh Vân Trấn | 72 |
 | Cửu U Ấn | Phàm | Hiếm | 3.89% | Boss: Hắc Phong Yêu Vương | 1 |
-| Huyền Mạch Đạo Tinh Thạch | Phàm | Dễ rơi | 60% | Boss: Hắc Phong Yêu Vương | 41 |
+| Dưỡng Hồn Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
+| Huyết Thư | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Huyền Mạch Đạo Tinh Thạch | Phàm | Dễ rơi | 60% | Boss: Hắc Phong Yêu Vương | 42 |
+| Huyền Thủy Chưởng Ngọc Giản | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
+| Huyền Thủy Quyết Bí Kíp | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
+| Huyền Ti | Phàm | Thường | 5.00% | Boss: Hắc Phong Yêu Vương | 71 |
+| Hương Án Cổ | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Hậu Thổ Chưởng Ngọc Giản | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
+| Hậu Thổ Quyết Bí Kíp | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
 | Hắc Thiết | Phàm | Thường | 12.5% | Phó bản: Phó Bản Thanh Vân Trấn | 10 |
 | Hỏa Quả | Phàm | Thường | 12.5% | Phó bản: Phó Bản Thanh Vân Trấn | 10 |
+| Hồi Xuân Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
+| Hồn Thạch | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
 | Hỗn Nguyên Châu | Phàm | Hiếm | 3.89% | Boss: Hắc Phong Yêu Vương | 1 |
-| Khai Mệnh Đạo Tinh Thạch | Phàm | Thường | 12.5% | Phó bản: Phó Bản Thanh Vân Trấn | 40 |
+| Khai Mạch Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
+| Khai Mệnh Đạo Tinh Thạch | Phàm | Thường | 16% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 41 |
+| Khai Trí Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
+| Linh Cốc | Phàm | Thường | 5.00% | Boss: Hắc Phong Yêu Vương | 71 |
+| Linh Mộc | Phàm | Thường | 5.00% | Boss: Hắc Phong Yêu Vương | 71 |
+| Linh Đăng | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Liệt Hỏa Chưởng Ngọc Giản | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
+| Liệt Hỏa Quyết Bí Kíp | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
 | Lôi Đình Thuẫn | Phàm | Hiếm | 3.89% | Boss: Hắc Phong Yêu Vương | 1 |
-| Mảnh Bia Đá | Phàm | Hiếm | 1.00% | Khám phá: Thanh Vân Trấn | 72 |
+| Lệnh Bài Tông Môn | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Lệnh Truy Nã | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Mảnh Bia Đá | Phàm | Hiếm | 1.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Ngọc Bội Thất Lạc | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
 | Ngọc Quả | Phàm | Thường | 12% | Bí cảnh: Mê Vụ Lâm Bí Cảnh | 9 |
 | Phàm Phẩm Linh Cốt | Phàm | Dễ rơi | 28% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 240 |
 | Phàm Phẩm Yêu Đan | Phàm | Dễ rơi | 28% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 240 |
+| Phá Cảnh Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
 | Phượng Sâm | Phàm | Thường | 12.5% | Phó bản: Phó Bản Thanh Vân Trấn | 12 |
+| Sơ Cấp Diễn Hóa Ngọc Giản | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Giám Bảo Kính | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Khôi Lỗi Đao | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Linh Sừ | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Luyện Khí Chùy | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Ngự Linh Tiêu | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Phù Bút | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Thiên Cơ Bàn | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Trận Bàn | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Tạo Giới Thạch Bút | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Đan Lô | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Đạo Văn Khắc Đao | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
 | Thanh Hoa | Phàm | Thường | 12% | Bí cảnh: Lạc Hà Thôn Bí Cảnh | 9 |
+| Thanh Mộc Chưởng Ngọc Giản | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
+| Thanh Mộc Quyết Bí Kíp | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
 | Thanh Phong Chung | Phàm | Hiếm | 3.89% | Boss: Hắc Phong Yêu Vương | 1 |
 | Thanh Thiết | Phàm | Thường | 12.5% | Phó bản: Phó Bản Kỷ Nguyên Phế Tích | 10 |
+| Thanh Tâm Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
 | Thái Cực Hoàn | Phàm | Hiếm | 3.89% | Boss: Hắc Phong Yêu Vương | 1 |
+| Thư Nhà | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Thư Tiến Cử | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
 | Tinh Hà Bội | Phàm | Hiếm | 3.89% | Boss: Hắc Phong Yêu Vương | 1 |
 | Tinh Hà Hồ Lô | Phàm | Hiếm | 3.89% | Boss: Hắc Phong Yêu Vương | 1 |
 | Tinh Trúc | Phàm | Thường | 12.5% | Phó bản: Phó Bản Tinh Hà Nguồn | 10 |
+| Tiểu Linh Thạch Túi | Phàm | Thường | 10% | Boss: Hắc Phong Yêu Vương | 29 |
+| Tín Vật Kết Giao | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Tẩy Tủy Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
+| Tật Phong Quyết Bí Kíp | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
+| Tụ Khí Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
+| Tụ Linh Hải Đạo Tinh Thạch | Phàm | Thường | 6.67% | Boss: Hắc Phong Yêu Vương | 29 |
+| Tụ Linh Trận Kỳ | Phàm | Thường | 5.00% | Boss: Hắc Phong Yêu Vương | 71 |
+| Tụ Linh Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
 | Tử Thiết | Phàm | Thường | 12.5% | Phó bản: Phó Bản Kỷ Nguyên Phế Tích | 10 |
 | Vân Diệp | Phàm | Thường | 12.5% | Phó bản: Phó Bản Cửu U Uyên | 11 |
 | Vô Lượng Ấn | Phàm | Hiếm | 3.89% | Boss: Hắc Phong Yêu Vương | 1 |
 | Vạn Tượng Kiếm | Phàm | Hiếm | 3.89% | Boss: Hắc Phong Yêu Vương | 1 |
 | Xích Thiết | Phàm | Thường | 12.5% | Phó bản: Phó Bản Thanh Vân Trấn | 10 |
+| Định Tâm Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
+| Ấn Tín Trưởng Lão | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
 | Bích Lạc Trâm | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
 | Băng Căn | Linh | Thường | 12% | Bí cảnh: Mê Vụ Lâm Bí Cảnh | 9 |
+| Canh Kim Kinh Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Canh Kim Kiếm Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Chú Đạo Thai Đạo Tinh Thạch | Linh | Thường | 6.67% | Boss: Huyết Sa Ma Tôn | 10 |
+| Cửu Lôi Chưởng Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Cửu Lôi Quyết Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Cửu U Đao | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
 | Huyền Băng Trâm | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
 | Huyền Thiết | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Thạch Cốc | 10 |
+| Huyền Thủy Kinh Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Huyền Thủy Kiếm Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Hàn Băng Chưởng Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Hàn Băng Quyết Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Hư Không Quyết Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Hậu Thổ Kiếm Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Kim Thiết | Linh | Thường | 12.5% | Phó bản: Phó Bản Cửu U Uyên | 10 |
 | Linh Phẩm Linh Vũ | Linh | Thường | 15.8% | Phó bản: Phó Bản Thanh Vân Trấn | 212 |
 | Linh Phẩm Thú Bì | Linh | Thường | 15.8% | Phó bản: Phó Bản Thanh Vân Trấn | 212 |
 | Linh Trúc | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Thạch Cốc | 10 |
-| Linh Tướng Đạo Tinh Thạch | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Vân Trấn | 40 |
+| Linh Tướng Đạo Tinh Thạch | Linh | Thường | 16% | Bí cảnh: Bạch Thủy Hồ Bí Cảnh | 41 |
+| Liệt Hỏa Kiếm Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Lưu Thiết | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Thạch Cốc | 10 |
 | Nguyệt Lan | Linh | Thường | 12.5% | Phó bản: Phó Bản Thái Sơ Thần Thụ | 10 |
 | Ngân Thiết | Linh | Thường | 12.5% | Phó bản: Phó Bản Tinh Hà Nguồn | 10 |
+| Thanh Mộc Kinh Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Thanh Mộc Kiếm Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Thiên Liên | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Thạch Cốc | 12 |
 | Thái Hư Trâm | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
+| Thượng Phẩm Cố Cơ Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Thượng Phẩm Dưỡng Hồn Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Thượng Phẩm Hồi Xuân Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Thượng Phẩm Khai Trí Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Thượng Phẩm Phá Cảnh Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Thượng Phẩm Thanh Tâm Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Thượng Phẩm Tẩy Tủy Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Thượng Phẩm Tụ Khí Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Thượng Phẩm Tụ Linh Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Thượng Phẩm Định Tâm Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
 | Tinh Diệp | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Thạch Cốc | 11 |
+| Tinh Sa | Linh | Hiếm | 3.33% | Boss: Huyết Sa Ma Tôn | 52 |
 | Tinh Thiết | Linh | Thường | 12.5% | Phó bản: Phó Bản Tinh Hà Nguồn | 10 |
+| Trung Linh Thạch Túi | Linh | Thường | 10% | Boss: Huyết Sa Ma Tôn | 10 |
 | Trấn Hải Thuẫn | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
 | Trấn Hải Tháp | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
+| Tuế Nguyệt Quyết Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Tật Phong Chưởng Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Tử Sâm | Linh | Thường | 12% | Bí cảnh: Mê Vụ Lâm Bí Cảnh | 9 |
+| U Minh Quyết Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Vân Chi | Linh | Thường | 12.5% | Phó bản: Phó Bản Vạn Kiếm Trủng | 11 |
+| Vân Mẫu | Linh | Hiếm | 3.33% | Boss: Huyết Sa Ma Tôn | 52 |
 | Vô Lượng Bội | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
-| Vạn Tượng Đạo Tinh Thạch | Linh | Dễ rơi | 60% | Boss: Huyết Sa Ma Tôn | 1 |
+| Vạn Tượng Đạo Tinh Thạch | Linh | Dễ rơi | 60% | Boss: Huyết Sa Ma Tôn | 11 |
 | Xích Diễm Châu | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
+| Đại Nhật Quyết Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Băng Diệp | Huyền | Thường | 12% | Bí cảnh: Hắc Phong Sơn Bí Cảnh | 9 |
 | Bạch Cúc | Huyền | Thường | 12% | Bí cảnh: Hắc Phong Sơn Bí Cảnh | 9 |
 | Bạch Đồng | Huyền | Thường | 12.5% | Phó bản: Phó Bản Thái Sơ Thần Thụ | 10 |
-| Chiếu Thần Đạo Tinh Thạch | Huyền | Thường | 12.5% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 40 |
+| Canh Kim Ấn Ngọc Giản | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Chiếu Thần Đạo Tinh Thạch | Huyền | Thường | 16% | Bí cảnh: Hoang Cổ Thảo Nguyên Bí Cảnh | 44 |
+| Cửu Lôi Kinh Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Cửu Lôi Kiếm Ngọc Giản | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Huyết Nhục Linh Thú | Huyền | Hiếm | 2.50% | Boss: Vạn Kiếm Tàn Hồn | 74 |
 | Huyết Trúc | Huyền | Thường | 12.5% | Phó bản: Phó Bản Lưu Sa Than | 11 |
+| Huyền Phẩm Cố Cơ Đan | Huyền | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Huyền Phẩm Dưỡng Hồn Đan | Huyền | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Huyền Phẩm Hồi Xuân Đan | Huyền | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Huyền Phẩm Khai Trí Đan | Huyền | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
 | Huyền Phẩm Long Lân | Huyền | Thường | 10.5% | Phó bản: Phó Bản Lưu Sa Than | 203 |
+| Huyền Phẩm Phá Cảnh Đan | Huyền | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Huyền Phẩm Thanh Tâm Đan | Huyền | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
 | Huyền Phẩm Tinh Huyết Thú | Huyền | Thường | 10.5% | Phó bản: Phó Bản Lưu Sa Than | 203 |
+| Huyền Phẩm Tẩy Tủy Đan | Huyền | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Huyền Phẩm Tụ Khí Đan | Huyền | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Huyền Phẩm Tụ Linh Đan | Huyền | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Huyền Phẩm Định Tâm Đan | Huyền | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Huyền Thủy Ấn Ngọc Giản | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Hàn Băng Kinh Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Hàn Băng Kiếm Ngọc Giản | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
 | Hàn Nguyệt Chung | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
-| Hư Mệnh Đạo Tinh Thạch | Huyền | Dễ rơi | 60% | Boss: Cửu U Minh Xà | 41 |
+| Hư Không Thạch | Huyền | Hiếm | 2.50% | Boss: Vạn Kiếm Tàn Hồn | 74 |
+| Hư Mệnh Đạo Tinh Thạch | Huyền | Dễ rơi | 60% | Boss: Cửu U Minh Xà | 45 |
+| Hậu Thổ Kinh Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Hậu Thổ Ấn Ngọc Giản | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
 | Hắc Sâm | Huyền | Thường | 12% | Bí cảnh: Bạch Thủy Hồ Bí Cảnh | 9 |
 | Hắc Đồng | Huyền | Thường | 12.5% | Phó bản: Phó Bản Vạn Kiếm Trủng | 10 |
 | Hỏa Sâm | Huyền | Thường | 12% | Bí cảnh: Hắc Phong Sơn Bí Cảnh | 9 |
 | Hỗn Nguyên Hoàn | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
+| Hỗn Độn Quyết Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Linh Dịch | Huyền | Hiếm | 2.50% | Boss: Vạn Kiếm Tàn Hồn | 74 |
 | Liệt Dương Tháp | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
+| Liệt Hỏa Kinh Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Liệt Hỏa Ấn Ngọc Giản | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
 | Long Lân Đao | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
 | Nguyệt Cúc | Huyền | Thường | 12.5% | Phó bản: Phó Bản Lưu Sa Than | 12 |
 | Phượng Vũ Bội | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
 | Thanh Chi | Huyền | Thường | 12.5% | Phó bản: Phó Bản Lưu Sa Than | 10 |
+| Thanh Mộc Ấn Ngọc Giản | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
 | Thanh Đồng | Huyền | Thường | 12.5% | Phó bản: Phó Bản Lưu Sa Than | 10 |
 | Thái Cực Giáp | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
+| Thái Hư Quyết Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Trường Sinh Quyết Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
 | Trấn Hải Kiếm | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
 | Trấn Hải Trâm | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
+| Tật Phong Kinh Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Tật Phong Kiếm Ngọc Giản | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
 | Tử Đồng | Huyền | Thường | 12.5% | Phó bản: Phó Bản Lưu Sa Than | 10 |
+| U Minh Chưởng Ngọc Giản | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Vô Cấu Đạo Tinh Thạch | Huyền | Thường | 6.67% | Boss: Cửu U Minh Xà | 32 |
 | Xích Đồng | Huyền | Thường | 12.5% | Phó bản: Phó Bản Vạn Kiếm Trủng | 10 |
+| Đại Linh Thạch Túi | Huyền | Thường | 10% | Boss: Cửu U Minh Xà | 32 |
+| Đại Nhật Chưởng Ngọc Giản | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Đại Nhật Kinh Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
 | Bích Lạc Châu | Địa | Hiếm | 4.38% | Boss: Vạn Kiếm Tàn Hồn | 1 |
-| Bất Hủ Linh Đạo Tinh Thạch | Địa | Dễ rơi | 60% | Boss: Vạn Kiếm Tàn Hồn | 1 |
+| Bất Hủ Linh Đạo Tinh Thạch | Địa | Dễ rơi | 60% | Boss: Vạn Kiếm Tàn Hồn | 11 |
+| Canh Kim Công Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Canh Kim Thuẫn Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Cửu Lôi Ấn Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Cửu Quả | Địa | Thường | 12% | Bí cảnh: Linh Tuyền Khê Bí Cảnh | 9 |
 | Huyết Lan | Địa | Thường | 12.5% | Phó bản: Phó Bản Huyền Băng Quật | 11 |
+| Huyền Linh Trận Kỳ | Địa | Hiếm | 2.50% | Boss: Vạn Kiếm Tàn Hồn | 51 |
+| Huyền Thủy Công Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Huyền Thủy Thuẫn Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Huyền Đồng | Địa | Thường | 12.5% | Phó bản: Phó Bản Huyền Băng Quật | 10 |
+| Hàn Băng Ấn Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Hàn Nguyệt Trâm | Địa | Hiếm | 4.38% | Boss: Vạn Kiếm Tàn Hồn | 1 |
 | Hàn Nguyệt Đao | Địa | Hiếm | 4.38% | Boss: Vạn Kiếm Tàn Hồn | 1 |
-| Hóa Giới Đạo Tinh Thạch | Địa | Thường | 12.5% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 40 |
+| Hóa Giới Đạo Tinh Thạch | Địa | Thường | 16% | Bí cảnh: Tuyết Vực Băng Nguyên Bí Cảnh | 41 |
+| Hư Không Chưởng Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Hư Không Kinh Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Hậu Thổ Công Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Hậu Thổ Thuẫn Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Hỏa Linh Thảo | Địa | Thường | 12% | Bí cảnh: Linh Tuyền Khê Bí Cảnh | 9 |
+| Hỗn Độn Chưởng Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Hỗn Độn Khí | Địa | Hiếm | 2.50% | Boss: Vạn Kiếm Tàn Hồn | 51 |
+| Hỗn Độn Kinh Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Kim Quả | Địa | Thường | 12.5% | Phó bản: Phó Bản Bỉ Ngạn Hoa Điền | 10 |
 | Kim Đồng | Địa | Thường | 12.5% | Phó bản: Phó Bản Thái Sơ Thần Thụ | 10 |
+| Linh Tinh Hạp | Địa | Thường | 10% | Boss: Vạn Kiếm Tàn Hồn | 10 |
+| Liệt Hỏa Công Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Liệt Hỏa Thuẫn Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Long Lân Tháp | Địa | Hiếm | 4.38% | Boss: Vạn Kiếm Tàn Hồn | 1 |
 | Lưu Đồng | Địa | Thường | 12.5% | Phó bản: Phó Bản Huyền Băng Quật | 10 |
 | Ngân Đồng | Địa | Thường | 12.5% | Phó bản: Phó Bản Đoạn Kiếm Nhai | 10 |
 | Nhật Quả | Địa | Thường | 12.5% | Phó bản: Phó Bản Đoạn Kiếm Nhai | 10 |
 | Nhật Đằng | Địa | Thường | 12% | Bí cảnh: Linh Tuyền Khê Bí Cảnh | 9 |
 | Phá Quân Ấn | Địa | Hiếm | 4.38% | Boss: Vạn Kiếm Tàn Hồn | 1 |
+| Thanh Mộc Công Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Thanh Mộc Thuẫn Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Thiên Tâm Đạo Tinh Thạch | Địa | Thường | 6.67% | Boss: Vạn Kiếm Tàn Hồn | 10 |
 | Thái Cực Hồ Lô | Địa | Hiếm | 4.38% | Boss: Vạn Kiếm Tàn Hồn | 1 |
+| Thái Hư Chưởng Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Thái Hư Kinh Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Thông Mạch Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Thời Gian Sa | Địa | Hiếm | 2.50% | Boss: Vạn Kiếm Tàn Hồn | 51 |
 | Tinh Hà Hoàn | Địa | Hiếm | 4.38% | Boss: Vạn Kiếm Tàn Hồn | 1 |
 | Tinh Đồng | Địa | Thường | 12.5% | Phó bản: Phó Bản Đoạn Kiếm Nhai | 10 |
+| Trung Cấp Diễn Hóa Ngọc Giản | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Giám Bảo Kính | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Khôi Lỗi Đao | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Linh Sừ | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Luyện Khí Chùy | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Ngự Linh Tiêu | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Phù Bút | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Thiên Cơ Bàn | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Trận Bàn | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Tạo Giới Thạch Bút | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Đan Lô | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Đạo Văn Khắc Đao | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
 | Truyền Thừa Huyền Băng Phái | Địa | Thường | 6.25% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 72 |
 | Truyền Thừa Lôi Đình Tông | Địa | Thường | 6.25% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 72 |
 | Truyền Thừa Thanh Phong Tông | Địa | Thường | 6.25% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 72 |
 | Truyền Thừa Xích Diễm Môn | Địa | Thường | 6.25% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 72 |
+| Trường Sinh Chưởng Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Trường Sinh Kinh Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Tuế Nguyệt Chưởng Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Tuế Nguyệt Kinh Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Tật Phong Công Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Tật Phong Ấn Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Tử Liên | Địa | Thường | 12% | Bí cảnh: Cổ Đạo Dịch Trạm Bí Cảnh | 9 |
 | Tử Điện Hồ Lô | Địa | Hiếm | 4.38% | Boss: Vạn Kiếm Tàn Hồn | 1 |
+| U Minh Kinh Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| U Minh Kiếm Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Đại Nhật Kiếm Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Địa Phẩm Cố Cơ Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Địa Phẩm Dưỡng Hồn Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Địa Phẩm Hồi Xuân Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Địa Phẩm Khai Trí Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Địa Phẩm Linh Cốt | Địa | Thường | 6.30% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 172 |
+| Địa Phẩm Phá Cảnh Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Địa Phẩm Phượng Vũ | Địa | Thường | 6.30% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 172 |
 | Địa Phẩm Quy Giáp | Địa | Thường | 6.30% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 172 |
+| Địa Phẩm Thanh Tâm Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Địa Phẩm Tẩy Tủy Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Địa Phẩm Tụ Khí Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Địa Phẩm Tụ Linh Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Địa Phẩm Yêu Đan | Địa | Thường | 6.30% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 172 |
+| Địa Phẩm Định Tâm Đan | Địa | Hiếm | 1.43% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Bạch Tinh Kim | Thiên | Thường | 12.5% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 10 |
+| Canh Kim Vực Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Canh Kim Điển Bí Kíp | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Cửu Chi | Thiên | Thường | 12.5% | Phó bản: Phó Bản Vạn Đạo Bi Lâm | 11 |
+| Cửu Lôi Công Bí Kíp | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Cửu Lôi Thuẫn Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Huyền Băng Thuẫn | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
+| Huyền Thủy Vực Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Huyền Thủy Điển Bí Kíp | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Hàn Băng Công Bí Kíp | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Hàn Băng Thuẫn Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Hư Không Công Bí Kíp | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Hư Không Kiếm Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Hư Đằng | Thiên | Thường | 12.5% | Phó bản: Phó Bản Nhân Quả Tận Đầu | 10 |
+| Hậu Thổ Vực Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Hắc Diệp | Thiên | Thường | 12% | Bí cảnh: Vạn Thú Lĩnh Bí Cảnh | 9 |
 | Hắc Tinh Kim | Thiên | Thường | 12.5% | Phó bản: Phó Bản Bỉ Ngạn Hoa Điền | 10 |
-| Kiến Đạo Đạo Tinh Thạch | Thiên | Thường | 12.5% | Phó bản: Phó Bản Huyền Thiên Đài | 40 |
+| Hỗn Độn Kiếm Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Khắc Luật Đạo Tinh Thạch | Thiên | Thường | 6.67% | Boss: Luật Pháp Cự Nhân | 32 |
+| Kiến Đạo Đạo Tinh Thạch | Thiên | Thường | 16% | Bí cảnh: Huyền Thiên Đài Bí Cảnh | 44 |
 | Linh Cúc | Thiên | Thường | 12% | Bí cảnh: Vạn Thú Lĩnh Bí Cảnh | 9 |
-| Ngự Tắc Đạo Tinh Thạch | Thiên | Dễ rơi | 60% | Boss: Luật Pháp Cự Nhân | 41 |
+| Linh Quả Tạp | Thiên | Hiếm | 2.22% | Boss: Luật Pháp Cự Nhân | 74 |
+| Liệt Hỏa Vực Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Ngự Tắc Đạo Tinh Thạch | Thiên | Dễ rơi | 60% | Boss: Luật Pháp Cự Nhân | 45 |
 | Phá Quân Bào | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Phá Quân Hồ Lô | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Phá Quân Đao | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
+| Phù Chỉ | Thiên | Hiếm | 2.22% | Boss: Luật Pháp Cự Nhân | 74 |
 | Phượng Vũ Hoàn | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Thanh Cúc | Thiên | Thường | 12% | Bí cảnh: Tàn Nguyệt Thành Bí Cảnh | 9 |
+| Thanh Mộc Vực Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Thanh Mộc Điển Bí Kíp | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Thanh Phong Tháp | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Thanh Phong Ấn | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Thanh Tinh Kim | Thiên | Thường | 12.5% | Phó bản: Phó Bản Vạn Đạo Bi Lâm | 10 |
+| Thiên Cơ Lệnh | Thiên | Thường | 5.00% | Boss: Luật Pháp Cự Nhân | 171 |
+| Thiên Phẩm Cố Cơ Đan | Thiên | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Thiên Phẩm Dưỡng Hồn Đan | Thiên | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Thiên Phẩm Hồi Xuân Đan | Thiên | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Thiên Phẩm Khai Trí Đan | Thiên | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Thiên Phẩm Linh Vũ | Thiên | Thường | 5.25% | Phó bản: Phó Bản Lôi Minh Sơn Mạch | 163 |
+| Thiên Phẩm Phá Cảnh Đan | Thiên | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Thiên Phẩm Thanh Tâm Đan | Thiên | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Thiên Phẩm Thú Bì | Thiên | Thường | 5.25% | Phó bản: Phó Bản Lôi Minh Sơn Mạch | 163 |
+| Thiên Phẩm Tẩy Tủy Đan | Thiên | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Thiên Phẩm Tụ Khí Đan | Thiên | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Thiên Phẩm Tụ Linh Đan | Thiên | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Thiên Phẩm Định Tâm Đan | Thiên | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Thiên Trúc | Thiên | Thường | 12.5% | Phó bản: Phó Bản Đoạn Kiếm Nhai | 12 |
 | Thiên Đằng | Thiên | Thường | 12.5% | Phó bản: Phó Bản Đoạn Kiếm Nhai | 11 |
+| Thái Hư Kiếm Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Tinh Hà Kiếm | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Tinh Hà Thương | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Truyền Thừa Cửu U Phái | Thiên | Hiếm | 2.08% | Bí cảnh: Hoang Cổ Thảo Nguyên Bí Cảnh | 60 |
 | Truyền Thừa Thái Hư Môn | Thiên | Hiếm | 2.08% | Bí cảnh: Hoang Cổ Thảo Nguyên Bí Cảnh | 60 |
 | Truyền Thừa Tinh Hà Tông | Thiên | Hiếm | 2.08% | Bí cảnh: Hoang Cổ Thảo Nguyên Bí Cảnh | 60 |
 | Truyền Thừa Vạn Tượng Môn | Thiên | Hiếm | 2.08% | Bí cảnh: Hoang Cổ Thảo Nguyên Bí Cảnh | 60 |
+| Trường Sinh Kiếm Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Tuế Nguyệt Công Bí Kíp | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Tuế Nguyệt Kiếm Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Tật Phong Thuẫn Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Tử Tinh Kim | Thiên | Thường | 12.5% | Phó bản: Phó Bản Vạn Đạo Bi Lâm | 10 |
+| U Minh Công Bí Kíp | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| U Minh Ấn Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Xích Tinh Kim | Thiên | Thường | 12.5% | Phó bản: Phó Bản Bỉ Ngạn Hoa Điền | 10 |
+| Đại Nhật Công Bí Kíp | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Đại Nhật Ấn Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Đạo Tinh Hạp | Thiên | Thường | 5.00% | Boss: Luật Pháp Cự Nhân | 171 |
+| Đạo Vận Tinh | Thiên | Hiếm | 2.22% | Boss: Luật Pháp Cự Nhân | 74 |
 | Bích Lạc Hồ Lô | Thánh | Hiếm | 4.38% | Boss: Hỗn Độn Cổ Thú | 1 |
 | Bạch Đằng | Thánh | Thường | 12.5% | Phó bản: Phó Bản Nhất Niệm Đài | 10 |
+| Canh Kim Hồi Xuân Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Cửu Lôi Vực Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Cửu Lôi Điển Bí Kíp | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
 | Huyền Băng Chung | Thánh | Hiếm | 4.38% | Boss: Hỗn Độn Cổ Thú | 1 |
+| Huyền Thủy Hồi Xuân Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Huyền Thủy Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
 | Huyền Tinh Kim | Thánh | Thường | 12.5% | Phó bản: Phó Bản Nhân Quả Tận Đầu | 10 |
+| Hàn Băng Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
+| Hàn Băng Vực Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Hàn Băng Điển Bí Kíp | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Hư Không Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
+| Hư Không Ấn Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
 | Hư Sâm | Thánh | Thường | 12% | Bí cảnh: Vạn Thú Lĩnh Bí Cảnh | 9 |
+| Hậu Thổ Hồi Xuân Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Hậu Thổ Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
+| Hậu Thổ Điển Bí Kíp | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
 | Hỏa Căn | Thánh | Thường | 12.5% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 10 |
 | Hỏa Đằng | Thánh | Thường | 12.5% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 12 |
 | Hỗn Nguyên Trâm | Thánh | Hiếm | 4.38% | Boss: Hỗn Độn Cổ Thú | 1 |
+| Hỗn Độn Công Bí Kíp | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Hỗn Độn Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
+| Kim Cương Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
 | Kim Diệp | Thánh | Thường | 12.5% | Phó bản: Phó Bản Hư Không Hành Lang | 11 |
 | Kim Tinh Kim | Thánh | Thường | 12.5% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 10 |
+| Linh Mặc | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
+| Liệt Hỏa Hồi Xuân Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Liệt Hỏa Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
+| Liệt Hỏa Điển Bí Kíp | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Lôi Linh Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
 | Lưu Tinh Kim | Thánh | Thường | 12.5% | Phó bản: Phó Bản Nhân Quả Tận Đầu | 10 |
 | Ngân Tinh Kim | Thánh | Thường | 12.5% | Phó bản: Phó Bản Hư Không Hành Lang | 10 |
 | Ngọc Căn | Thánh | Thường | 12% | Bí cảnh: Huyết Sắc Sa Mạc Bí Cảnh | 9 |
+| Thanh Mộc Hồi Xuân Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thanh Mộc Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
+| Thái Hư Công Bí Kíp | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thái Hư Ấn Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thánh Phẩm Cố Cơ Đan | Thánh | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thánh Phẩm Dưỡng Hồn Đan | Thánh | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thánh Phẩm Hồi Xuân Đan | Thánh | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thánh Phẩm Khai Trí Đan | Thánh | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 42 |
 | Thánh Phẩm Long Lân | Thánh | Hiếm | 4.50% | Phó bản: Phó Bản Cửu U Uyên | 132 |
+| Thánh Phẩm Phá Cảnh Đan | Thánh | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thánh Phẩm Thanh Tâm Đan | Thánh | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 42 |
 | Thánh Phẩm Tinh Huyết Thú | Thánh | Hiếm | 4.50% | Phó bản: Phó Bản Cửu U Uyên | 132 |
+| Thánh Phẩm Tẩy Tủy Đan | Thánh | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thánh Phẩm Tụ Khí Đan | Thánh | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thánh Phẩm Tụ Linh Đan | Thánh | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thánh Phẩm Định Tâm Đan | Thánh | Hiếm | 1.50% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Thánh Quang Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
 | Tinh Căn | Thánh | Thường | 12.5% | Phó bản: Phó Bản Hoang Cổ Thảo Nguyên | 11 |
 | Tinh Tinh Kim | Thánh | Thường | 12.5% | Phó bản: Phó Bản Hư Không Hành Lang | 10 |
 | Truyền Thừa Hỗn Nguyên Phái | Thánh | Hiếm | 2.08% | Bí cảnh: Hoang Cổ Thảo Nguyên Bí Cảnh | 60 |
 | Truyền Thừa Long Lân Môn | Thánh | Hiếm | 2.08% | Bí cảnh: Hoang Cổ Thảo Nguyên Bí Cảnh | 60 |
 | Truyền Thừa Phượng Vũ Phái | Thánh | Hiếm | 2.08% | Bí cảnh: Hoang Cổ Thảo Nguyên Bí Cảnh | 60 |
 | Truyền Thừa Tử Điện Tông | Thánh | Hiếm | 2.08% | Bí cảnh: Hoang Cổ Thảo Nguyên Bí Cảnh | 60 |
+| Trường Sinh Công Bí Kíp | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Trường Sinh Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
+| Trường Sinh Ấn Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Trận Kỳ | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
+| Tuế Nguyệt Ấn Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Tật Phong Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
+| Tật Phong Vực Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Tật Phong Điển Bí Kíp | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
 | Tử Điện Bội | Thánh | Hiếm | 4.38% | Boss: Hỗn Độn Cổ Thú | 1 |
+| U Minh Thuẫn Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| U Minh Tinh Huyết | Thánh | Cực hiếm | 0.95% | Boss: Hỗn Độn Cổ Thú | 52 |
 | Vô Lượng Giáp | Thánh | Hiếm | 4.38% | Boss: Hỗn Độn Cổ Thú | 1 |
 | Vô Lượng Đao | Thánh | Hiếm | 4.38% | Boss: Hỗn Độn Cổ Thú | 1 |
-| Vô Tướng Đạo Chủ Đạo Tinh Thạch | Thánh | Dễ rơi | 60% | Boss: Hỗn Độn Cổ Thú | 1 |
-| Vạn Pháp Quy Nhất Đạo Tinh Thạch | Thánh | Thường | 12.5% | Phó bản: Phó Bản Huyền Thiên Đài | 40 |
+| Vô Tướng Đạo Chủ Đạo Tinh Thạch | Thánh | Dễ rơi | 60% | Boss: Hỗn Độn Cổ Thú | 10 |
+| Vạn Pháp Quy Nhất Đạo Tinh Thạch | Thánh | Thường | 16% | Bí cảnh: Thái Âm Sơn Bí Cảnh | 41 |
 | Vạn Tượng Tháp | Thánh | Hiếm | 4.38% | Boss: Hỗn Độn Cổ Thú | 1 |
 | Vạn Tượng Ấn | Thánh | Hiếm | 4.38% | Boss: Hỗn Độn Cổ Thú | 1 |
+| Đại Nhật Thuẫn Ngọc Giản | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Đại Nhật Điển Bí Kíp | Thánh | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 42 |
+| Đạo Vực Đạo Tinh Thạch | Thánh | Thường | 6.67% | Boss: Hỗn Độn Cổ Thú | 9 |
 | Bạch Liên | Tiên | Thường | 12.5% | Phó bản: Phó Bản Vận Mệnh Chi Môn | 11 |
 | Bạch Ngọc Thạch | Tiên | Thường | 12.5% | Phó bản: Phó Bản Vận Mệnh Chi Môn | 10 |
 | Bạch Sâm | Tiên | Thường | 12% | Bí cảnh: Vạn Độc Trạch Bí Cảnh | 9 |
-| Chưởng Mệnh Đạo Tinh Thạch | Tiên | Dễ rơi | 60% | Boss: Tinh Hà Thôn Phệ Giả | 41 |
+| Canh Kim Chân Giải Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Canh Kim Diệt Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Cao Cấp Diễn Hóa Ngọc Giản | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Giám Bảo Kính | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Khôi Lỗi Đao | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Linh Sừ | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Luyện Khí Chùy | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Ngự Linh Tiêu | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Phù Bút | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Thiên Cơ Bàn | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Trận Bàn | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Tạo Giới Thạch Bút | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Đan Lô | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Đạo Văn Khắc Đao | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Chưởng Mệnh Đạo Tinh Thạch | Tiên | Dễ rơi | 60% | Boss: Tinh Hà Thôn Phệ Giả | 46 |
 | Cửu Cúc | Tiên | Thường | 12% | Bí cảnh: Vạn Độc Trạch Bí Cảnh | 9 |
+| Cửu Lôi Hồi Xuân Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Diễn Giới Đạo Tinh Thạch | Tiên | Thường | 6.67% | Boss: Tinh Hà Thôn Phệ Giả | 33 |
 | Huyền Băng Thương | Tiên | Hiếm | 4.38% | Boss: Tinh Hà Thôn Phệ Giả | 1 |
+| Huyền Mạch Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
+| Huyền Thủy Chân Giải Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Huyền Thủy Diệt Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Hàn Băng Hồi Xuân Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
 | Hư Chi | Tiên | Thường | 12.5% | Phó bản: Phó Bản Lôi Minh Sơn Mạch | 11 |
+| Hư Không Thuẫn Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Hư Không Điển Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Hậu Thổ Chân Giải Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Hậu Thổ Diệt Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
 | Hắc Ngọc Thạch | Tiên | Thường | 12.5% | Phó bản: Phó Bản Lôi Minh Sơn Mạch | 10 |
-| Khai Thiên Đạo Tinh Thạch | Tiên | Thường | 12.5% | Phó bản: Phó Bản Vạn Đạo Bi Lâm | 40 |
+| Hỗn Độn Điển Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Khai Thiên Đạo Tinh Thạch | Tiên | Thường | 16% | Bí cảnh: Vạn Đạo Bi Lâm Bí Cảnh | 45 |
+| Khôi Lỗi Hạch | Tiên | Hiếm | 2.86% | Boss: Bỉ Ngạn Hoa Yêu | 130 |
 | Kim Căn | Tiên | Thường | 12% | Bí cảnh: Vạn Độc Trạch Bí Cảnh | 9 |
+| Liệt Hỏa Chân Giải Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Liệt Hỏa Diệt Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Long Huyết Thảo Bánh | Tiên | Hiếm | 2.86% | Boss: Bỉ Ngạn Hoa Yêu | 130 |
 | Lôi Đình Hồ Lô | Tiên | Hiếm | 4.38% | Boss: Tinh Hà Thôn Phệ Giả | 1 |
 | Nhật Căn | Tiên | Thường | 12.5% | Phó bản: Phó Bản Lôi Minh Sơn Mạch | 12 |
+| Thanh Mộc Chân Giải Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Thanh Mộc Diệt Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
 | Thanh Ngọc Thạch | Tiên | Thường | 12.5% | Phó bản: Phó Bản Nhất Niệm Đài | 10 |
 | Thanh Phong Bội | Tiên | Hiếm | 4.38% | Boss: Tinh Hà Thôn Phệ Giả | 1 |
+| Thiên Cơ Ti | Tiên | Hiếm | 2.86% | Boss: Bỉ Ngạn Hoa Yêu | 130 |
+| Thiên Linh Trận Kỳ | Tiên | Hiếm | 2.86% | Boss: Bỉ Ngạn Hoa Yêu | 130 |
+| Thái Hư Thuẫn Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Thái Hư Điển Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Tiên Phẩm Cố Cơ Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
+| Tiên Phẩm Dưỡng Hồn Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
+| Tiên Phẩm Hồi Xuân Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
+| Tiên Phẩm Khai Trí Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
 | Tiên Phẩm Linh Cốt | Tiên | Hiếm | 3.50% | Phó bản: Phó Bản Huyền Thiên Đài | 124 |
+| Tiên Phẩm Phá Cảnh Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
 | Tiên Phẩm Phượng Vũ | Tiên | Hiếm | 3.50% | Phó bản: Phó Bản Huyền Thiên Đài | 124 |
 | Tiên Phẩm Quy Giáp | Tiên | Hiếm | 3.50% | Phó bản: Phó Bản Huyền Thiên Đài | 124 |
+| Tiên Phẩm Thanh Tâm Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
+| Tiên Phẩm Tẩy Tủy Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
+| Tiên Phẩm Tụ Khí Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
+| Tiên Phẩm Tụ Linh Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
 | Tiên Phẩm Yêu Đan | Tiên | Hiếm | 3.50% | Phó bản: Phó Bản Huyền Thiên Đài | 124 |
+| Tiên Phẩm Định Tâm Đan | Tiên | Hiếm | 1.43% | Boss: Tinh Hà Thôn Phệ Giả | 130 |
 | Truyền Thừa Liệt Dương Tông | Tiên | Hiếm | 1.25% | Bí cảnh: Huyền Thiên Đài Bí Cảnh | 48 |
 | Truyền Thừa Phá Quân Môn | Tiên | Hiếm | 1.25% | Bí cảnh: Huyền Thiên Đài Bí Cảnh | 48 |
 | Truyền Thừa Thái Cực Tông | Tiên | Hiếm | 1.25% | Bí cảnh: Huyền Thiên Đài Bí Cảnh | 48 |
 | Truyền Thừa Trấn Hải Phái | Tiên | Hiếm | 1.25% | Bí cảnh: Huyền Thiên Đài Bí Cảnh | 48 |
+| Trường Sinh Thuẫn Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Trường Sinh Điển Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
 | Trấn Hải Châu | Tiên | Hiếm | 4.38% | Boss: Tinh Hà Thôn Phệ Giả | 1 |
+| Tuế Nguyệt Thuẫn Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Tuế Nguyệt Điển Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Tật Phong Chân Giải Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| Tật Phong Hồi Xuân Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
 | Tử Ngọc Thạch | Tiên | Thường | 12.5% | Phó bản: Phó Bản Nhất Niệm Đài | 10 |
 | Tử Điện Phiến | Tiên | Hiếm | 4.38% | Boss: Tinh Hà Thôn Phệ Giả | 1 |
+| U Minh Vực Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
+| U Minh Điển Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
 | Vân Quả | Tiên | Thường | 12.5% | Phó bản: Phó Bản Lôi Minh Sơn Mạch | 10 |
 | Vô Lượng Hoàn | Tiên | Hiếm | 4.38% | Boss: Tinh Hà Thôn Phệ Giả | 1 |
 | Vạn Tượng Hồ Lô | Tiên | Hiếm | 4.38% | Boss: Tinh Hà Thôn Phệ Giả | 1 |
 | Xích Diễm Hoàn | Tiên | Hiếm | 4.38% | Boss: Tinh Hà Thôn Phệ Giả | 1 |
 | Xích Ngọc Thạch | Tiên | Thường | 12.5% | Phó bản: Phó Bản Lôi Minh Sơn Mạch | 10 |
+| Đại Nhật Vực Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
 | Bạch Lan | Thần | Thường | 12% | Bí cảnh: Thiên Trì Bí Cảnh | 9 |
+| Canh Kim Bí Lục Bí Kíp | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
+| Cửu Lôi Chân Giải Bí Kíp | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
+| Cửu Lôi Diệt Ngọc Giản | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
 | Cửu Đằng | Thần | Thường | 12% | Bí cảnh: Tuyết Vực Băng Nguyên Bí Cảnh | 9 |
+| Giới Thạch | Thần | Hiếm | 2.86% | Boss: Bỉ Ngạn Hoa Yêu | 97 |
 | Huyền Băng Kiếm | Thần | Hiếm | 4.38% | Boss: Kỷ Nguyên Tàn Ảnh | 1 |
 | Huyền Ngọc Thạch | Thần | Thường | 12.5% | Phó bản: Phó Bản Hỏa Diệm Sơn | 10 |
+| Huyền Thủy Bí Lục Bí Kíp | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
+| Hàn Băng Chân Giải Bí Kíp | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
+| Hàn Băng Diệt Ngọc Giản | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
 | Hàn Nguyệt Thuẫn | Thần | Hiếm | 4.38% | Boss: Kỷ Nguyên Tàn Ảnh | 1 |
+| Hư Không Chân Giải Bí Kíp | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
+| Hư Không Vực Ngọc Giản | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
 | Hư Liên | Thần | Thường | 12% | Bí cảnh: Thiên Trì Bí Cảnh | 9 |
 | Hắc Trúc | Thần | Thường | 12.5% | Phó bản: Phó Bản Ngoại Đạo Thiên Môn | 10 |
 | Kim Ngọc Thạch | Thần | Thường | 12.5% | Phó bản: Phó Bản Vận Mệnh Chi Môn | 10 |
-| Kỷ Nguyên Đạo Tinh Thạch | Thần | Thường | 12.5% | Phó bản: Phó Bản Vạn Đạo Bi Lâm | 40 |
+| Kỷ Nguyên Đạo Tinh Thạch | Thần | Thường | 16% | Bí cảnh: Thời Quang Hà Bí Cảnh | 41 |
 | Liệt Dương Giáp | Thần | Hiếm | 4.38% | Boss: Kỷ Nguyên Tàn Ảnh | 1 |
 | Lưu Ngọc Thạch | Thần | Thường | 12.5% | Phó bản: Phó Bản Hỏa Diệm Sơn | 10 |
+| Mệnh Ti | Thần | Hiếm | 2.86% | Boss: Bỉ Ngạn Hoa Yêu | 97 |
 | Ngân Ngọc Thạch | Thần | Thường | 12.5% | Phó bản: Phó Bản Ngoại Đạo Thiên Môn | 10 |
 | Phượng Linh Thảo | Thần | Thường | 12.5% | Phó bản: Phó Bản Hỏa Diệm Sơn | 10 |
+| Thanh Mộc Bí Lục Bí Kíp | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
 | Thiên Lan | Thần | Thường | 12.5% | Phó bản: Phó Bản Hỏa Diệm Sơn | 11 |
 | Thái Hư Tháp | Thần | Hiếm | 4.38% | Boss: Kỷ Nguyên Tàn Ảnh | 1 |
-| Thái Sơ Đạo Tổ Đạo Tinh Thạch | Thần | Dễ rơi | 60% | Boss: Kỷ Nguyên Tàn Ảnh | 1 |
+| Thái Hư Vực Ngọc Giản | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
+| Thái Sơ Đạo Tổ Đạo Tinh Thạch | Thần | Dễ rơi | 60% | Boss: Kỷ Nguyên Tàn Ảnh | 11 |
+| Thần Phẩm Cố Cơ Đan | Thần | Hiếm | 1.43% | Boss: Kỷ Nguyên Tàn Ảnh | 97 |
+| Thần Phẩm Dưỡng Hồn Đan | Thần | Hiếm | 1.43% | Boss: Kỷ Nguyên Tàn Ảnh | 97 |
+| Thần Phẩm Hồi Xuân Đan | Thần | Hiếm | 1.43% | Boss: Kỷ Nguyên Tàn Ảnh | 97 |
+| Thần Phẩm Khai Trí Đan | Thần | Hiếm | 1.43% | Boss: Kỷ Nguyên Tàn Ảnh | 97 |
 | Thần Phẩm Linh Vũ | Thần | Hiếm | 3.15% | Phó bản: Phó Bản Vạn Đạo Bi Lâm | 92 |
+| Thần Phẩm Phá Cảnh Đan | Thần | Hiếm | 1.43% | Boss: Kỷ Nguyên Tàn Ảnh | 97 |
+| Thần Phẩm Thanh Tâm Đan | Thần | Hiếm | 1.43% | Boss: Kỷ Nguyên Tàn Ảnh | 97 |
 | Thần Phẩm Thú Bì | Thần | Hiếm | 3.15% | Phó bản: Phó Bản Vạn Đạo Bi Lâm | 92 |
+| Thần Phẩm Tẩy Tủy Đan | Thần | Hiếm | 1.43% | Boss: Kỷ Nguyên Tàn Ảnh | 97 |
+| Thần Phẩm Tụ Khí Đan | Thần | Hiếm | 1.43% | Boss: Kỷ Nguyên Tàn Ảnh | 97 |
+| Thần Phẩm Tụ Linh Đan | Thần | Hiếm | 1.43% | Boss: Kỷ Nguyên Tàn Ảnh | 97 |
+| Thần Phẩm Định Tâm Đan | Thần | Hiếm | 1.43% | Boss: Kỷ Nguyên Tàn Ảnh | 97 |
 | Tinh Ngọc Thạch | Thần | Thường | 12.5% | Phó bản: Phó Bản Ngoại Đạo Thiên Môn | 10 |
 | Truyền Thừa Bích Lạc Phái | Thần | Hiếm | 1.25% | Bí cảnh: Huyền Thiên Đài Bí Cảnh | 48 |
 | Truyền Thừa Hàn Nguyệt Môn | Thần | Hiếm | 1.25% | Bí cảnh: Huyền Thiên Đài Bí Cảnh | 48 |
 | Truyền Thừa Thiên Cơ Tông | Thần | Hiếm | 1.25% | Bí cảnh: Huyền Thiên Đài Bí Cảnh | 48 |
 | Truyền Thừa Vô Lượng Môn | Thần | Hiếm | 1.25% | Bí cảnh: Huyền Thiên Đài Bí Cảnh | 48 |
+| Trường Sinh Vực Ngọc Giản | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
 | Trấn Hải Phiến | Thần | Hiếm | 4.38% | Boss: Kỷ Nguyên Tàn Ảnh | 1 |
+| Tuế Nguyệt Chân Giải Bí Kíp | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
+| Tuế Nguyệt Vực Ngọc Giản | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
+| Tật Phong Diệt Ngọc Giản | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
 | U Căn | Thần | Thường | 12% | Bí cảnh: Thiên Trì Bí Cảnh | 9 |
+| U Minh Chân Giải Bí Kíp | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
+| U Minh Hồi Xuân Ngọc Giản | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
 | Vô Lượng Bào | Thần | Hiếm | 4.38% | Boss: Kỷ Nguyên Tàn Ảnh | 1 |
 | Vô Lượng Châu | Thần | Hiếm | 4.38% | Boss: Kỷ Nguyên Tàn Ảnh | 1 |
+| Vạn Giới Chi Chủ Đạo Tinh Thạch | Thần | Thường | 6.67% | Boss: Kỷ Nguyên Tàn Ảnh | 10 |
 | Xích Diễm Thương | Thần | Hiếm | 4.38% | Boss: Kỷ Nguyên Tàn Ảnh | 1 |
+| Đại Nhật Chân Giải Bí Kíp | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
+| Đại Nhật Hồi Xuân Ngọc Giản | Thần | Cực hiếm | 0.76% | Boss: Bỉ Ngạn Hoa Yêu | 42 |
 | Băng Trúc | Đạo | Thường | 12% | Bí cảnh: Phong Bạo Hiệp Bí Cảnh | 6 |
 | Bạch Thủy Tinh | Đạo | Thường | 12% | Bí cảnh: Long Mạch Phong Bí Cảnh | 6 |
+| Cửu Lôi Bí Lục Bí Kíp | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
 | Cửu Sâm | Đạo | Thường | 12% | Bí cảnh: Cổ Thụ Lâm Bí Cảnh | 6 |
 | Huyền Băng Giáp | Đạo | Hiếm | 3.89% | Boss: Bỉ Ngạn Hoa Yêu | 1 |
+| Hàn Băng Bí Lục Bí Kíp | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
+| Hư Không Hồi Xuân Ngọc Giản | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
+| Hậu Thổ Bí Lục Bí Kíp | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
 | Hắc Thủy Tinh | Đạo | Thường | 12.5% | Phó bản: Phó Bản Âm Dương Đảo | 10 |
 | Hỏa Diệp | Đạo | Thường | 12.5% | Phó bản: Phó Bản Hỏa Diệm Sơn | 8 |
 | Hỏa Liên | Đạo | Thường | 12% | Bí cảnh: Cổ Thụ Lâm Bí Cảnh | 6 |
+| Hỗn Độn Chân Giải Bí Kíp | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
 | Liệt Dương Trâm | Đạo | Hiếm | 3.89% | Boss: Bỉ Ngạn Hoa Yêu | 1 |
+| Liệt Hỏa Bí Lục Bí Kíp | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
 | Long Lân Giáp | Đạo | Hiếm | 3.89% | Boss: Bỉ Ngạn Hoa Yêu | 1 |
-| Ly Nhân Quả Đạo Tinh Thạch | Đạo | Thường | 12.5% | Phó bản: Phó Bản Thái Sơ Bờ Biển | 40 |
+| Ly Nhân Quả Đạo Tinh Thạch | Đạo | Thường | 16% | Bí cảnh: Thái Sơ Bờ Biển Bí Cảnh | 44 |
+| Phượng Hoàng Mật | Đạo | Hiếm | 2.86% | Boss: Bỉ Ngạn Hoa Yêu | 87 |
 | Thanh Liên | Đạo | Thường | 12.5% | Phó bản: Phó Bản Âm Dương Đảo | 7 |
 | Thanh Sâm | Đạo | Thường | 12% | Bí cảnh: Phong Bạo Hiệp Bí Cảnh | 6 |
 | Thanh Thủy Tinh | Đạo | Thường | 12.5% | Phó bản: Phó Bản Tử Vong Cốc | 10 |
 | Thiên Cơ Hồ Lô | Đạo | Hiếm | 3.89% | Boss: Bỉ Ngạn Hoa Yêu | 1 |
 | Thái Cực Bào | Đạo | Hiếm | 3.89% | Boss: Bỉ Ngạn Hoa Yêu | 1 |
 | Thái Cực Thuẫn | Đạo | Hiếm | 3.89% | Boss: Bỉ Ngạn Hoa Yêu | 1 |
+| Thái Hư Chân Giải Bí Kíp | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
 | Thái Hư Hoàn | Đạo | Hiếm | 3.89% | Boss: Bỉ Ngạn Hoa Yêu | 1 |
+| Thái Hư Hồi Xuân Ngọc Giản | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
 | Truyền Thừa Huyền Băng Môn | Đạo | Cực hiếm | 0.89% | Bí cảnh: Vạn Đạo Bi Lâm Bí Cảnh | 36 |
 | Truyền Thừa Lôi Đình Phái | Đạo | Cực hiếm | 0.89% | Bí cảnh: Vạn Đạo Bi Lâm Bí Cảnh | 36 |
 | Truyền Thừa Thanh Phong Phái | Đạo | Cực hiếm | 0.89% | Bí cảnh: Vạn Đạo Bi Lâm Bí Cảnh | 36 |
 | Truyền Thừa Xích Diễm Tông | Đạo | Cực hiếm | 0.89% | Bí cảnh: Vạn Đạo Bi Lâm Bí Cảnh | 36 |
+| Trường Sinh Chân Giải Bí Kíp | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
+| Trường Sinh Hồi Xuân Ngọc Giản | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
+| Tuyệt Thời Không Đạo Tinh Thạch | Đạo | Thường | 6.67% | Boss: Bỉ Ngạn Hoa Yêu | 32 |
+| Tuế Nguyệt Hồi Xuân Ngọc Giản | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
+| Tật Phong Bí Lục Bí Kíp | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
 | Tử Diệp | Đạo | Thường | 12% | Bí cảnh: Phong Bạo Hiệp Bí Cảnh | 6 |
 | Tử Thủy Tinh | Đạo | Thường | 12.5% | Phó bản: Phó Bản Tử Vong Cốc | 10 |
 | Tử Điện Châu | Đạo | Hiếm | 3.89% | Boss: Bỉ Ngạn Hoa Yêu | 1 |
-| Vô Danh Đạo Tinh Thạch | Đạo | Dễ rơi | 60% | Boss: Bỉ Ngạn Hoa Yêu | 41 |
+| U Minh Diệt Ngọc Giản | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
+| Vô Danh Đạo Tinh Thạch | Đạo | Dễ rơi | 60% | Boss: Bỉ Ngạn Hoa Yêu | 45 |
 | Vạn Tượng Phiến | Đạo | Hiếm | 3.89% | Boss: Bỉ Ngạn Hoa Yêu | 1 |
 | Xích Thủy Tinh | Đạo | Thường | 12.5% | Phó bản: Phó Bản Âm Dương Đảo | 10 |
+| Đại Nhật Bí Lục Bí Kíp | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
+| Đại Nhật Diệt Ngọc Giản | Đạo | Cực hiếm | 0.81% | Boss: Vô Danh Chi Ảnh | 42 |
 | Đạo Phẩm Long Lân | Đạo | Hiếm | 2.86% | Phó bản: Phó Bản Vận Mệnh Chi Môn | 83 |
 | Đạo Phẩm Tinh Huyết Thú | Đạo | Hiếm | 2.86% | Phó bản: Phó Bản Vận Mệnh Chi Môn | 83 |
 | Băng Chi | Hỗn Nguyên | Thường | 12% | Bí cảnh: Long Mạch Phong Bí Cảnh | 6 |
-| Bất Khả Định Đạo Tinh Thạch | Hỗn Nguyên | Dễ rơi | 60% | Boss: Vô Danh Chi Ảnh | 1 |
+| Bất Khả Định Đạo Tinh Thạch | Hỗn Nguyên | Dễ rơi | 60% | Boss: Vô Danh Chi Ảnh | 11 |
+| Bỉ Ngạn Đạo Tinh Thạch | Hỗn Nguyên | Thường | 6.67% | Boss: Vô Danh Chi Ảnh | 10 |
+| Canh Kim Tâm Pháp Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
 | Huyền Băng Ấn | Hỗn Nguyên | Hiếm | 4.38% | Boss: Vô Danh Chi Ảnh | 1 |
 | Huyền Thủy Tinh | Hỗn Nguyên | Thường | 12.5% | Phó bản: Phó Bản Thái Sơ Bờ Biển | 7 |
+| Huyền Thủy Tâm Pháp Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
+| Hư Không Bí Lục Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
+| Hư Không Diệt Ngọc Giản | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
+| Hậu Thổ Tâm Pháp Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
 | Hắc Hoa | Hỗn Nguyên | Thường | 12% | Bí cảnh: Linh Hoang Cổ Thành Bí Cảnh | 6 |
 | Hỗn Nguyên Phẩm Phượng Vũ | Hỗn Nguyên | Hiếm | 2.62% | Phó bản: Phó Bản Thái Sơ Bờ Biển | 52 |
 | Hỗn Nguyên Phẩm Quy Giáp | Hỗn Nguyên | Hiếm | 2.62% | Phó bản: Phó Bản Thái Sơ Bờ Biển | 52 |
+| Hỗn Độn Bí Lục Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
 | Kim Thủy Tinh | Hỗn Nguyên | Thường | 12% | Bí cảnh: Long Mạch Phong Bí Cảnh | 6 |
 | Liệt Dương Đao | Hỗn Nguyên | Hiếm | 4.38% | Boss: Vô Danh Chi Ảnh | 1 |
+| Liệt Hỏa Tâm Pháp Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
 | Long Hoa | Hỗn Nguyên | Thường | 12% | Bí cảnh: Long Mạch Phong Bí Cảnh | 6 |
 | Lưu Thủy Tinh | Hỗn Nguyên | Thường | 12.5% | Phó bản: Phó Bản Thái Sơ Bờ Biển | 7 |
 | Ngân Thủy Tinh | Hỗn Nguyên | Thường | 12.5% | Phó bản: Phó Bản Huyền Thiên Đài | 7 |
 | Ngọc Diệp | Hỗn Nguyên | Thường | 12.5% | Phó bản: Phó Bản Tử Vong Cốc | 8 |
-| Siêu Kỷ Nguyên Đạo Tinh Thạch | Hỗn Nguyên | Thường | 12.5% | Phó bản: Phó Bản Thái Sơ Bờ Biển | 40 |
+| Siêu Kỷ Nguyên Đạo Tinh Thạch | Hỗn Nguyên | Thường | 16% | Bí cảnh: Sáng Thế Đài Bí Cảnh | 41 |
 | Thanh Diệp | Hỗn Nguyên | Thường | 12.5% | Phó bản: Phó Bản Thái Sơ Bờ Biển | 7 |
+| Thanh Mộc Tâm Pháp Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
 | Thanh Phong Bào | Hỗn Nguyên | Hiếm | 4.38% | Boss: Vô Danh Chi Ảnh | 1 |
 | Thanh Phong Hồ Lô | Hỗn Nguyên | Hiếm | 4.38% | Boss: Vô Danh Chi Ảnh | 1 |
+| Thái Hư Bí Lục Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
 | Thái Hư Bội | Hỗn Nguyên | Hiếm | 4.38% | Boss: Vô Danh Chi Ảnh | 1 |
+| Thái Hư Diệt Ngọc Giản | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
 | Tinh Hà Phiến | Hỗn Nguyên | Hiếm | 4.38% | Boss: Vô Danh Chi Ảnh | 1 |
 | Tinh Thủy Tinh | Hỗn Nguyên | Thường | 12.5% | Phó bản: Phó Bản Huyền Thiên Đài | 7 |
 | Truyền Thừa Cửu U Môn | Hỗn Nguyên | Cực hiếm | 0.89% | Bí cảnh: Vạn Đạo Bi Lâm Bí Cảnh | 36 |
 | Truyền Thừa Thái Hư Tông | Hỗn Nguyên | Cực hiếm | 0.89% | Bí cảnh: Vạn Đạo Bi Lâm Bí Cảnh | 36 |
 | Truyền Thừa Tinh Hà Phái | Hỗn Nguyên | Cực hiếm | 0.89% | Bí cảnh: Vạn Đạo Bi Lâm Bí Cảnh | 36 |
 | Truyền Thừa Vạn Tượng Tông | Hỗn Nguyên | Cực hiếm | 0.89% | Bí cảnh: Vạn Đạo Bi Lâm Bí Cảnh | 36 |
+| Trường Sinh Bí Lục Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
+| Trường Sinh Diệt Ngọc Giản | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
 | Trấn Hải Bào | Hỗn Nguyên | Hiếm | 4.38% | Boss: Vô Danh Chi Ảnh | 1 |
 | Trấn Hải Giáp | Hỗn Nguyên | Hiếm | 4.38% | Boss: Vô Danh Chi Ảnh | 1 |
+| Tuế Nguyệt Bí Lục Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
+| Tuế Nguyệt Diệt Ngọc Giản | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
+| Tật Phong Tâm Pháp Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
 | U Diệp | Hỗn Nguyên | Thường | 12.5% | Phó bản: Phó Bản Tử Vong Cốc | 8 |
 | U Hoa | Hỗn Nguyên | Thường | 12.5% | Phó bản: Phó Bản Tử Vong Cốc | 7 |
+| U Minh Bí Lục Bí Kíp | Hỗn Nguyên | Hiếm | 1.00% | Boss: Quy Tịch Ma Thần | 42 |
 | Bích Lạc Kính | Thái Sơ | Hiếm | 4.38% | Boss: Quy Tịch Ma Thần | 1 |
 | Bích Lạc Thuẫn | Thái Sơ | Hiếm | 4.38% | Boss: Quy Tịch Ma Thần | 1 |
 | Bạch Hoa | Thái Sơ | Thường | 12.5% | Phó bản: Phó Bản Kỷ Nguyên Phế Tích | 7 |
+| Canh Kim Thiên Thư Bí Kíp | Thái Sơ | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 45 |
 | Cửu Căn | Thái Sơ | Thường | 12.5% | Phó bản: Phó Bản Huyền Thiên Đài | 7 |
+| Cửu Lôi Tâm Pháp Bí Kíp | Thái Sơ | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 45 |
 | Cửu U Giáp | Thái Sơ | Hiếm | 4.38% | Boss: Quy Tịch Ma Thần | 1 |
+| Huyền Thủy Thiên Thư Bí Kíp | Thái Sơ | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 45 |
+| Hàn Băng Tâm Pháp Bí Kíp | Thái Sơ | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 45 |
+| Hư Không Tâm Pháp Bí Kíp | Thái Sơ | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 45 |
 | Hắc Cúc | Thái Sơ | Thường | 12.5% | Phó bản: Phó Bản Huyền Thiên Đài | 8 |
 | Hỏa Lan | Thái Sơ | Thường | 12% | Bí cảnh: Linh Hoang Cổ Thành Bí Cảnh | 6 |
 | Hỗn Nguyên Kiếm | Thái Sơ | Hiếm | 4.38% | Boss: Quy Tịch Ma Thần | 1 |
 | Liệt Dương Thương | Thái Sơ | Hiếm | 4.38% | Boss: Quy Tịch Ma Thần | 1 |
-| Ngoại Đạo Đạo Tinh Thạch | Thái Sơ | Thường | 12.5% | Phó bản: Phó Bản Bỉ Ngạn Hoa Điền | 40 |
-| Nguyên Sơ Chi Ngoại Đạo Tinh Thạch | Thái Sơ | Dễ rơi | 60% | Boss: Quy Tịch Ma Thần | 41 |
+| Ngoại Đạo Đạo Tinh Thạch | Thái Sơ | Thường | 16% | Bí cảnh: Bỉ Ngạn Hoa Điền Bí Cảnh | 44 |
+| Nguyên Sơ Chi Ngoại Đạo Tinh Thạch | Thái Sơ | Dễ rơi | 60% | Boss: Quy Tịch Ma Thần | 45 |
 | Ngọc Hoa | Thái Sơ | Thường | 12% | Bí cảnh: Tinh Lạc Hải Bí Cảnh | 6 |
 | Nhật Linh Thảo | Thái Sơ | Thường | 12% | Bí cảnh: Linh Hoang Cổ Thành Bí Cảnh | 6 |
+| Thanh Mộc Thiên Thư Bí Kíp | Thái Sơ | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 45 |
 | Thái Hư Kính | Thái Sơ | Hiếm | 4.38% | Boss: Quy Tịch Ma Thần | 1 |
 | Thái Hư Thương | Thái Sơ | Hiếm | 4.38% | Boss: Quy Tịch Ma Thần | 1 |
 | Truyền Thừa Hỗn Nguyên Môn | Thái Sơ | Cực hiếm | 0.83% | Bí cảnh: Thái Sơ Bờ Biển Bí Cảnh | 24 |
 | Truyền Thừa Tử Điện Phái | Thái Sơ | Cực hiếm | 0.83% | Bí cảnh: Thái Sơ Bờ Biển Bí Cảnh | 24 |
+| Tuế Nguyệt Tâm Pháp Bí Kíp | Thái Sơ | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 45 |
 | U Cúc | Thái Sơ | Thường | 12.5% | Phó bản: Phó Bản Huyền Thiên Đài | 8 |
+| U Minh Tâm Pháp Bí Kíp | Thái Sơ | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 45 |
+| Vô Chung Đạo Tinh Thạch | Thái Sơ | Thường | 6.67% | Boss: Quy Tịch Ma Thần | 32 |
 | Vạn Tượng Hoàn | Thái Sơ | Hiếm | 4.38% | Boss: Quy Tịch Ma Thần | 1 |
+| Đại Nhật Tâm Pháp Bí Kíp | Thái Sơ | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 45 |
+| Cửu Lôi Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
 | Huyền Băng Bào | Đạo Ngoại | Hiếm | 4.38% | Boss: Nhất Niệm Thiên Ma | 1 |
+| Hàn Băng Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
+| Hư Không Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
+| Hậu Thổ Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
+| Hỗn Độn Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
+| Hỗn Độn Tâm Pháp Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
 | Kim Trúc | Đạo Ngoại | Thường | 12% | Bí cảnh: Vân Hải Tiên Đảo Bí Cảnh | 6 |
-| Nhất Niệm Vĩnh Hằng Đạo Tinh Thạch | Đạo Ngoại | Dễ rơi | 60% | Boss: Nhất Niệm Thiên Ma | 1 |
+| Liệt Hỏa Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
+| Nhất Niệm Vĩnh Hằng Đạo Tinh Thạch | Đạo Ngoại | Dễ rơi | 60% | Boss: Nhất Niệm Thiên Ma | 14 |
 | Phượng Vũ Châu | Đạo Ngoại | Hiếm | 4.38% | Boss: Nhất Niệm Thiên Ma | 1 |
 | Phượng Vũ Thuẫn | Đạo Ngoại | Hiếm | 4.38% | Boss: Nhất Niệm Thiên Ma | 1 |
 | Thiên Cơ Kính | Đạo Ngoại | Hiếm | 4.38% | Boss: Nhất Niệm Thiên Ma | 1 |
 | Thiên Cơ Ấn | Đạo Ngoại | Hiếm | 4.38% | Boss: Nhất Niệm Thiên Ma | 1 |
 | Thái Hư Kiếm | Đạo Ngoại | Hiếm | 4.38% | Boss: Nhất Niệm Thiên Ma | 1 |
+| Thái Hư Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
+| Thái Hư Tâm Pháp Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
 | Tinh Cúc | Đạo Ngoại | Thường | 12% | Bí cảnh: Tinh Lạc Hải Bí Cảnh | 6 |
+| Trường Sinh Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
+| Trường Sinh Tâm Pháp Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
+| Tuế Nguyệt Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
+| Tật Phong Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
 | U Liên | Đạo Ngoại | Thường | 12% | Bí cảnh: Vân Hải Tiên Đảo Bí Cảnh | 6 |
+| U Minh Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
 | Vô Lượng Kiếm | Đạo Ngoại | Hiếm | 4.38% | Boss: Nhất Niệm Thiên Ma | 1 |
+| Vạn Hữu Quy Tịch Đạo Tinh Thạch | Đạo Ngoại | Thường | 6.67% | Boss: Nhất Niệm Thiên Ma | 13 |
 | Vạn Tượng Chung | Đạo Ngoại | Hiếm | 4.38% | Boss: Nhất Niệm Thiên Ma | 1 |
-| Đạo Bất Khả Danh Đạo Tinh Thạch | Đạo Ngoại | Thường | 12.5% | Phó bản: Phó Bản Bỉ Ngạn Hoa Điền | 40 |
+| Đại Nhật Thiên Thư Bí Kíp | Đạo Ngoại | Hiếm | 1.04% | Boss: Nhất Niệm Thiên Ma | 13 |
+| Đạo Bất Khả Danh Đạo Tinh Thạch | Đạo Ngoại | Thường | 16% | Bí cảnh: Vô Chung Hà Bí Cảnh | 41 |
 
 ## Vật phẩm không rơi ngẫu nhiên
 
 | Vật phẩm | Phẩm | Nguồn |
 |---|---|---|
-| Canh Kim Chưởng Ngọc Giản | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Canh Kim Quyết Bí Kíp | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cố Cơ Đan | Phàm | Chế tạo (Luyện Đan Sư), Cửa hàng, Giftcode, Nhiệm vụ, Đền bù |
-| Dưỡng Hồn Đan | Phàm | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Huyết Thư | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Chưởng Ngọc Giản | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Quyết Bí Kíp | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Ti | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hương Án Cổ | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Chưởng Ngọc Giản | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Quyết Bí Kíp | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Hỏa Sơ Đạo Văn | Phàm | Chế tạo (Phù Lục Sư), Phá hạn |
-| Hồi Xuân Đan | Phàm | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Hồn Thạch | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Khai Mạch Đan | Phàm | Cửa hàng |
-| Khai Trí Đan | Phàm | Chế tạo (Luyện Đan Sư), Cửa hàng |
 | Kim Sơ Đạo Văn | Phàm | Chế tạo (Phù Lục Sư), Phá hạn |
-| Linh Cốc | Phàm | Chế tạo (Ngự Linh Sư), Cửa hàng |
-| Linh Mộc | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Linh Đăng | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Chưởng Ngọc Giản | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Quyết Bí Kíp | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Lệnh Bài Tông Môn | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Lệnh Truy Nã | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Mộc Sơ Đạo Văn | Phàm | Chế tạo (Phù Lục Sư), Phá hạn |
-| Ngọc Bội Thất Lạc | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Phá Cảnh Đan | Phàm | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Sơ Cấp Diễn Hóa Ngọc Giản | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Giám Bảo Kính | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Khôi Lỗi Đao | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Linh Sừ | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Luyện Khí Chùy | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Ngự Linh Tiêu | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Phù Bút | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Thiên Cơ Bàn | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Trận Bàn | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Tạo Giới Thạch Bút | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Đan Lô | Phàm | Cửa hàng, Nhiệm vụ |
-| Sơ Cấp Đạo Văn Khắc Đao | Phàm | Cửa hàng, Nhiệm vụ |
-| Thanh Mộc Chưởng Ngọc Giản | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thanh Mộc Quyết Bí Kíp | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thanh Tâm Đan | Phàm | Chế tạo (Luyện Đan Sư), Cửa hàng, Nhiệm vụ |
-| Thư Nhà | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thư Tiến Cử | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Thủy Sơ Đạo Văn | Phàm | Chế tạo (Phù Lục Sư), Phá hạn |
-| Tiểu Linh Thạch Túi | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tín Vật Kết Giao | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tẩy Tủy Đan | Phàm | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Tật Phong Quyết Bí Kíp | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tụ Khí Đan | Phàm | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Tụ Linh Hải Đạo Tinh Thạch | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tụ Linh Trận Kỳ | Phàm | Chế tạo (Trận Pháp Sư), Cửa hàng |
-| Tụ Linh Đan | Phàm | Chế tạo (Luyện Đan Sư), Cửa hàng, Giftcode, Nhiệm vụ, Đền bù |
-| Định Tâm Đan | Phàm | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Ấn Tín Trưởng Lão | Phàm | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Băng Sơ Đạo Văn | Linh | Chế tạo (Phù Lục Sư), Phá hạn |
-| Canh Kim Kinh Bí Kíp | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Canh Kim Kiếm Ngọc Giản | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Chú Đạo Thai Đạo Tinh Thạch | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Chưởng Ngọc Giản | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Quyết Bí Kíp | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Kinh Bí Kíp | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Kiếm Ngọc Giản | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Chưởng Ngọc Giản | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Quyết Bí Kíp | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Quyết Bí Kíp | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Kiếm Ngọc Giản | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Khởi Nguyên Đạo Kinh Bí Kíp | Linh | Giftcode, Phá hạn |
-| Liệt Hỏa Kiếm Ngọc Giản | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Lôi Sơ Đạo Văn | Linh | Chế tạo (Phù Lục Sư), Phá hạn |
 | Phong Sơ Đạo Văn | Linh | Chế tạo (Phù Lục Sư), Phá hạn |
 | Pháp Bảo Khởi Nguyên | Linh | Giftcode |
-| Thanh Mộc Kinh Bí Kíp | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thanh Mộc Kiếm Ngọc Giản | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thượng Phẩm Cố Cơ Đan | Linh | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Thượng Phẩm Dưỡng Hồn Đan | Linh | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Thượng Phẩm Hồi Xuân Đan | Linh | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Thượng Phẩm Khai Trí Đan | Linh | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Thượng Phẩm Phá Cảnh Đan | Linh | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Thượng Phẩm Thanh Tâm Đan | Linh | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Thượng Phẩm Tẩy Tủy Đan | Linh | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Thượng Phẩm Tụ Khí Đan | Linh | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Thượng Phẩm Tụ Linh Đan | Linh | Chế tạo (Luyện Đan Sư), Cửa hàng |
-| Thượng Phẩm Định Tâm Đan | Linh | Chế tạo (Luyện Đan Sư), Cửa hàng |
 | Thổ Sơ Đạo Văn | Linh | Chế tạo (Phù Lục Sư), Phá hạn |
-| Tinh Sa | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Linh Thạch Túi | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Quyết Bí Kíp | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Chưởng Ngọc Giản | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Quyết Bí Kíp | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Vân Mẫu | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Quyết Bí Kíp | Linh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Bánh Chưng Tiên | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Canh Kim Ấn Ngọc Giản | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Kinh Bí Kíp | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Kiếm Ngọc Giản | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hoa Đào Linh | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huy Chương Luận Đạo | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyết Nhục Linh Thú | Huyền | Chế tạo (Ngự Linh Sư), Cửa hàng |
-| Huyền Phẩm Cố Cơ Đan | Huyền | Chế tạo (Luyện Đan Sư) |
-| Huyền Phẩm Dưỡng Hồn Đan | Huyền | Chế tạo (Luyện Đan Sư) |
-| Huyền Phẩm Hồi Xuân Đan | Huyền | Chế tạo (Luyện Đan Sư) |
-| Huyền Phẩm Khai Trí Đan | Huyền | Chế tạo (Luyện Đan Sư) |
-| Huyền Phẩm Phá Cảnh Đan | Huyền | Chế tạo (Luyện Đan Sư) |
-| Huyền Phẩm Thanh Tâm Đan | Huyền | Chế tạo (Luyện Đan Sư) |
-| Huyền Phẩm Tẩy Tủy Đan | Huyền | Chế tạo (Luyện Đan Sư) |
-| Huyền Phẩm Tụ Khí Đan | Huyền | Chế tạo (Luyện Đan Sư) |
-| Huyền Phẩm Tụ Linh Đan | Huyền | Chế tạo (Luyện Đan Sư) |
-| Huyền Phẩm Định Tâm Đan | Huyền | Chế tạo (Luyện Đan Sư) |
-| Huyền Thủy Ấn Ngọc Giản | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Kinh Bí Kíp | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Kiếm Ngọc Giản | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Thạch | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Kinh Bí Kíp | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Ấn Ngọc Giản | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hồng Bao Kỷ Nguyên | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hỗn Độn Quyết Bí Kíp | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
+| Bánh Chưng Tiên | Huyền | Sự kiện thế giới |
+| Hoa Đào Linh | Huyền | Sự kiện thế giới |
+| Huy Chương Luận Đạo | Huyền | Sự kiện thế giới |
+| Hồng Bao Kỷ Nguyên | Huyền | Sự kiện thế giới |
 | Không Gian Sơ Đạo Văn | Huyền | Chế tạo (Đạo Văn Sư), Phá hạn |
-| Kỷ Niệm Bài | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Linh Dịch | Huyền | Cửa hàng |
-| Liệt Hỏa Kinh Bí Kíp | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Ấn Ngọc Giản | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Lồng Đèn Trung Thu | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Nguyệt Bính | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
+| Kỷ Niệm Bài | Huyền | Sự kiện thế giới |
+| Lồng Đèn Trung Thu | Huyền | Sự kiện thế giới |
+| Nguyệt Bính | Huyền | Sự kiện thế giới |
 | Ngộ Đạo Thạch | Huyền | Chế tạo (Giám Bảo Sư), Cửa hàng, Giftcode, Nhiệm vụ, Đền bù |
 | Pháo Hoa Khai Giới | Huyền | Sự kiện thế giới |
 | Quang Sơ Đạo Văn | Huyền | Chế tạo (Đạo Văn Sư), Phá hạn |
-| Thanh Mộc Ấn Ngọc Giản | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Quyết Bí Kíp | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Thời Gian Sơ Đạo Văn | Huyền | Chế tạo (Đạo Văn Sư), Phá hạn |
-| Trường Sinh Quyết Bí Kíp | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuyết Linh Châu | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Kinh Bí Kíp | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Kiếm Ngọc Giản | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Chưởng Ngọc Giản | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Vô Cấu Đạo Tinh Thạch | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
+| Tuyết Linh Châu | Huyền | Sự kiện thế giới |
 | Ám Sơ Đạo Văn | Huyền | Chế tạo (Đạo Văn Sư), Phá hạn |
-| Đèn Hoa Đăng | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Linh Thạch Túi | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Chưởng Ngọc Giản | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Kinh Bí Kíp | Huyền | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Canh Kim Công Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Canh Kim Thuẫn Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Ấn Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Linh Trận Kỳ | Địa | Chế tạo (Trận Pháp Sư) |
-| Huyền Thủy Công Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Thuẫn Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Ấn Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Chưởng Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Kinh Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
+| Đèn Hoa Đăng | Huyền | Sự kiện thế giới |
 | Hư Vô Sơ Đạo Văn | Địa | Chế tạo (Đạo Văn Sư), Phá hạn |
-| Hậu Thổ Công Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Thuẫn Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hỗn Độn Chưởng Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hỗn Độn Khí | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hỗn Độn Kinh Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Hỗn Độn Sơ Đạo Văn | Địa | Chế tạo (Đạo Văn Sư), Phá hạn |
 | Kim Trung Đạo Văn Địa | Địa | Chế tạo (Đạo Văn Sư), Phá hạn |
-| Linh Tinh Hạp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Công Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Thuẫn Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Sinh Mệnh Sơ Đạo Văn | Địa | Chế tạo (Đạo Văn Sư), Phá hạn |
-| Thanh Mộc Công Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thanh Mộc Thuẫn Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Tâm Đạo Tinh Thạch | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Chưởng Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Kinh Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Thái Sơ Hỗn Nguyên Công Bí Kíp | Địa | Phá hạn |
-| Thông Mạch Đan | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thời Gian Sa | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Diễn Hóa Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Giám Bảo Kính | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Khôi Lỗi Đao | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Linh Sừ | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Luyện Khí Chùy | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Ngự Linh Tiêu | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Phù Bút | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Thiên Cơ Bàn | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Trận Bàn | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Tạo Giới Thạch Bút | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Đan Lô | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trung Cấp Đạo Văn Khắc Đao | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trường Sinh Chưởng Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trường Sinh Kinh Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Chưởng Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Kinh Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Công Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Ấn Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Kinh Bí Kíp | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Kiếm Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Kiếm Ngọc Giản | Địa | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Địa Phẩm Cố Cơ Đan | Địa | Chế tạo (Luyện Đan Sư) |
-| Địa Phẩm Dưỡng Hồn Đan | Địa | Chế tạo (Luyện Đan Sư) |
-| Địa Phẩm Hồi Xuân Đan | Địa | Chế tạo (Luyện Đan Sư) |
-| Địa Phẩm Khai Trí Đan | Địa | Chế tạo (Luyện Đan Sư) |
-| Địa Phẩm Phá Cảnh Đan | Địa | Chế tạo (Luyện Đan Sư) |
-| Địa Phẩm Thanh Tâm Đan | Địa | Chế tạo (Luyện Đan Sư) |
-| Địa Phẩm Tẩy Tủy Đan | Địa | Chế tạo (Luyện Đan Sư) |
-| Địa Phẩm Tụ Khí Đan | Địa | Chế tạo (Luyện Đan Sư) |
-| Địa Phẩm Tụ Linh Đan | Địa | Chế tạo (Luyện Đan Sư) |
-| Địa Phẩm Định Tâm Đan | Địa | Chế tạo (Luyện Đan Sư) |
-| Canh Kim Vực Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Canh Kim Điển Bí Kíp | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Cửu Chuyển Huyền Công Bí Kíp | Thiên | Phá hạn |
-| Cửu Lôi Công Bí Kíp | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Thuẫn Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Vực Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Điển Bí Kíp | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Công Bí Kíp | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Thuẫn Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Công Bí Kíp | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Kiếm Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Vực Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Hỏa Trung Đạo Văn Thiên | Thiên | Chế tạo (Đạo Văn Sư), Phá hạn |
-| Hỗn Độn Kiếm Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Khắc Luật Đạo Tinh Thạch | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Linh Dược Tinh Hoa | Thiên | Chế tạo (Công Pháp Diễn Hóa Sư), Giftcode, Nhiệm vụ |
-| Linh Quả Tạp | Thiên | Chế tạo (Ngự Linh Sư) |
-| Liệt Hỏa Vực Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Mộc Trung Đạo Văn Thiên | Thiên | Chế tạo (Đạo Văn Sư), Phá hạn |
-| Phù Chỉ | Thiên | Cửa hàng |
-| Rương Tự Chọn Linh Dược | Thiên | Cửa hàng, Nhiệm vụ, Đền bù |
-| Rương Tự Chọn Nguyên Liệu | Thiên | Nhiệm vụ, Đền bù |
-| Thanh Mộc Vực Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thanh Mộc Điển Bí Kíp | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Cơ Lệnh | Thiên | Chế tạo (Thiên Cơ Sư) |
-| Thiên Phẩm Cố Cơ Đan | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Phẩm Dưỡng Hồn Đan | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Phẩm Hồi Xuân Đan | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Phẩm Khai Trí Đan | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Phẩm Phá Cảnh Đan | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Phẩm Thanh Tâm Đan | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Phẩm Tẩy Tủy Đan | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Phẩm Tụ Khí Đan | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Phẩm Tụ Linh Đan | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Phẩm Định Tâm Đan | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Kiếm Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
+| Rương Tự Chọn Linh Dược | Thiên | Cửa hàng, Nhiệm vụ, Sự kiện thế giới, Đền bù |
+| Rương Tự Chọn Nguyên Liệu | Thiên | Nhiệm vụ, Sự kiện thế giới, Đền bù |
 | Thổ Trung Đạo Văn Thiên | Thiên | Chế tạo (Đạo Văn Sư), Phá hạn |
 | Thủy Trung Đạo Văn Thiên | Thiên | Chế tạo (Đạo Văn Sư), Phá hạn |
-| Trường Sinh Kiếm Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Công Bí Kíp | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Kiếm Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Thuẫn Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Công Bí Kíp | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Ấn Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Vạn Đạo Quy Tông Quyết Bí Kíp | Thiên | Phá hạn |
-| Đại Nhật Công Bí Kíp | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Ấn Ngọc Giản | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đạo Tinh Hạp | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đạo Vận Tinh | Thiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Băng Trung Đạo Văn Thánh | Thánh | Phá hạn |
 | Bất Diệt Kim Thân Quyết Bí Kíp | Thánh | Phá hạn |
-| Canh Kim Hồi Xuân Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Vực Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Điển Bí Kíp | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Hồi Xuân Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Vực Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Điển Bí Kíp | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Ấn Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Hồi Xuân Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Điển Bí Kíp | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hỗn Độn Công Bí Kíp | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hỗn Độn Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Kim Cương Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Linh Mặc | Thánh | Cửa hàng |
-| Liệt Hỏa Hồi Xuân Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Điển Bí Kíp | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Lôi Linh Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Lôi Trung Đạo Văn Thánh | Thánh | Phá hạn |
 | Phong Trung Đạo Văn Thánh | Thánh | Phá hạn |
 | Quang Trung Đạo Văn Thánh | Thánh | Phá hạn |
-| Rương Tự Chọn Pháp Bảo | Thánh | Nhiệm vụ, Đền bù |
-| Thanh Mộc Hồi Xuân Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thanh Mộc Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
+| Rương Tự Chọn Pháp Bảo | Thánh | Nhiệm vụ, Sự kiện thế giới, Đền bù |
 | Thiên Diễn Vô Cực Kinh Bí Kíp | Thánh | Phá hạn |
-| Thái Hư Công Bí Kíp | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Ấn Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Phẩm Cố Cơ Đan | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Phẩm Dưỡng Hồn Đan | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Phẩm Hồi Xuân Đan | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Phẩm Khai Trí Đan | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Phẩm Phá Cảnh Đan | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Phẩm Thanh Tâm Đan | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Phẩm Tẩy Tủy Đan | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Phẩm Tụ Khí Đan | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Phẩm Tụ Linh Đan | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Phẩm Định Tâm Đan | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thánh Quang Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trường Sinh Công Bí Kíp | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trường Sinh Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trường Sinh Ấn Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trận Kỳ | Thánh | Cửa hàng |
-| Tuế Nguyệt Ấn Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Vực Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Điển Bí Kíp | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Thuẫn Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Tinh Huyết | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Thuẫn Ngọc Giản | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Điển Bí Kíp | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đạo Vực Đạo Tinh Thạch | Thánh | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Canh Kim Chân Giải Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Canh Kim Diệt Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Diễn Hóa Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Giám Bảo Kính | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Khôi Lỗi Đao | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Linh Sừ | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Luyện Khí Chùy | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Ngự Linh Tiêu | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Phù Bút | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Thiên Cơ Bàn | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Trận Bàn | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Tạo Giới Thạch Bút | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Đan Lô | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cao Cấp Đạo Văn Khắc Đao | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Hồi Xuân Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Diễn Giới Đạo Tinh Thạch | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Mạch Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Chân Giải Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Diệt Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Hồi Xuân Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Thuẫn Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Điển Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Chân Giải Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Diệt Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hỗn Độn Điển Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Khôi Lỗi Hạch | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Không Gian Trung Đạo Văn Tiên | Tiên | Phá hạn |
-| Liệt Hỏa Chân Giải Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Diệt Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Long Huyết Thảo Bánh | Tiên | Chế tạo (Ngự Linh Sư) |
 | Luân Hồi Đạo Điển Bí Kíp | Tiên | Phá hạn |
 | Nhân Quả Thiên Thư Bí Kíp | Tiên | Phá hạn |
 | Sinh Mệnh Trung Đạo Văn Tiên | Tiên | Phá hạn |
-| Thanh Mộc Chân Giải Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thanh Mộc Diệt Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Cơ Ti | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thiên Linh Trận Kỳ | Tiên | Chế tạo (Trận Pháp Sư) |
-| Thái Hư Thuẫn Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Điển Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Thời Gian Trung Đạo Văn Tiên | Tiên | Phá hạn |
-| Tiên Phẩm Cố Cơ Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tiên Phẩm Dưỡng Hồn Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tiên Phẩm Hồi Xuân Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tiên Phẩm Khai Trí Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tiên Phẩm Phá Cảnh Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tiên Phẩm Thanh Tâm Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tiên Phẩm Tẩy Tủy Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tiên Phẩm Tụ Khí Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tiên Phẩm Tụ Linh Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tiên Phẩm Định Tâm Đan | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trường Sinh Thuẫn Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trường Sinh Điển Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Thuẫn Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Điển Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tẩy Căn Lệnh | Tiên | Cửa hàng |
-| Tật Phong Chân Giải Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Hồi Xuân Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Vực Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Điển Bí Kíp | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
+| Tẩy Căn Lệnh | Tiên | Cửa hàng, Sự kiện thế giới |
 | Ám Trung Đạo Văn Tiên | Tiên | Phá hạn |
-| Đại Nhật Vực Ngọc Giản | Tiên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Canh Kim Bí Lục Bí Kíp | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Chân Giải Bí Kíp | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Diệt Ngọc Giản | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Giới Thạch | Thần | Chế tạo (Tạo Giới Sư) |
-| Huyền Thủy Bí Lục Bí Kíp | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Chân Giải Bí Kíp | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Diệt Ngọc Giản | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Chân Giải Bí Kíp | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Vực Ngọc Giản | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Hư Vô Trung Đạo Văn Thần | Thần | Phá hạn |
 | Hỗn Độn Trung Đạo Văn Thần | Thần | Phá hạn |
 | Kim Cao Đạo Văn Thần | Thần | Phá hạn |
-| Mệnh Ti | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Mộc Cao Đạo Văn Thần | Thần | Phá hạn |
-| Thanh Mộc Bí Lục Bí Kíp | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Vực Ngọc Giản | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thần Phẩm Cố Cơ Đan | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thần Phẩm Dưỡng Hồn Đan | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thần Phẩm Hồi Xuân Đan | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thần Phẩm Khai Trí Đan | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thần Phẩm Phá Cảnh Đan | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thần Phẩm Thanh Tâm Đan | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thần Phẩm Tẩy Tủy Đan | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thần Phẩm Tụ Khí Đan | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thần Phẩm Tụ Linh Đan | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thần Phẩm Định Tâm Đan | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Tinh Thần Biến Bí Kíp | Thần | Phá hạn |
-| Trường Sinh Vực Ngọc Giản | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Chân Giải Bí Kíp | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Vực Ngọc Giản | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Diệt Ngọc Giản | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Chân Giải Bí Kíp | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Hồi Xuân Ngọc Giản | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Vô Tướng Thần Công Bí Kíp | Thần | Phá hạn |
-| Vạn Giới Chi Chủ Đạo Tinh Thạch | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Chân Giải Bí Kíp | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Hồi Xuân Ngọc Giản | Thần | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Bí Lục Bí Kíp | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Bí Lục Bí Kíp | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Hồi Xuân Ngọc Giản | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Bí Lục Bí Kíp | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Hỏa Cao Đạo Văn Đạo | Đạo | Phá hạn |
-| Hỗn Độn Chân Giải Bí Kíp | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Bí Lục Bí Kíp | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Phong Cao Đạo Văn Đạo | Đạo | Phá hạn |
-| Phượng Hoàng Mật | Đạo | Chế tạo (Ngự Linh Sư) |
-| Thái Hư Chân Giải Bí Kíp | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Hồi Xuân Ngọc Giản | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Thổ Cao Đạo Văn Đạo | Đạo | Phá hạn |
 | Thủy Cao Đạo Văn Đạo | Đạo | Phá hạn |
-| Trường Sinh Chân Giải Bí Kíp | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trường Sinh Hồi Xuân Ngọc Giản | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuyệt Thời Không Đạo Tinh Thạch | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Hồi Xuân Ngọc Giản | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Tạo Hóa Ngọc Điệp Bí Kíp | Đạo | Phá hạn |
-| Tật Phong Bí Lục Bí Kíp | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Diệt Ngọc Giản | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Đại Diễn Thiên Cơ Quyết Bí Kíp | Đạo | Phá hạn |
-| Đại Nhật Bí Lục Bí Kíp | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Diệt Ngọc Giản | Đạo | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Băng Cao Đạo Văn Hỗn Nguyên | Hỗn Nguyên | Phá hạn |
-| Bỉ Ngạn Đạo Tinh Thạch | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Canh Kim Tâm Pháp Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Tâm Pháp Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Bí Lục Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Diệt Ngọc Giản | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Tâm Pháp Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Hồng Mông Tử Khí Quyết Bí Kíp | Hỗn Nguyên | Phá hạn |
-| Hỗn Độn Bí Lục Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Tâm Pháp Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Lôi Cao Đạo Văn Hỗn Nguyên | Hỗn Nguyên | Phá hạn |
 | Quang Cao Đạo Văn Hỗn Nguyên | Hỗn Nguyên | Phá hạn |
-| Thanh Mộc Tâm Pháp Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Bí Lục Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Diệt Ngọc Giản | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Thời Không Đạo Kinh Bí Kíp | Hỗn Nguyên | Phá hạn |
-| Trường Sinh Bí Lục Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trường Sinh Diệt Ngọc Giản | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Bí Lục Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Diệt Ngọc Giản | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Tâm Pháp Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Bí Lục Bí Kíp | Hỗn Nguyên | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Ám Cao Đạo Văn Hỗn Nguyên | Hỗn Nguyên | Phá hạn |
-| Canh Kim Thiên Thư Bí Kíp | Thái Sơ | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Cửu Lôi Tâm Pháp Bí Kíp | Thái Sơ | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Huyền Thủy Thiên Thư Bí Kíp | Thái Sơ | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Tâm Pháp Bí Kíp | Thái Sơ | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Tâm Pháp Bí Kíp | Thái Sơ | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thanh Mộc Thiên Thư Bí Kíp | Thái Sơ | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Thôn Thiên Ma Công Bí Kíp | Thái Sơ | Phá hạn |
-| Tuế Nguyệt Tâm Pháp Bí Kíp | Thái Sơ | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Tâm Pháp Bí Kíp | Thái Sơ | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Vô Chung Đạo Tinh Thạch | Thái Sơ | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Vạn Linh Sinh Tử Quyết Bí Kíp | Thái Sơ | Phá hạn |
-| Đại Nhật Tâm Pháp Bí Kíp | Thái Sơ | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Bỉ Ngạn Độ Thế Kinh Bí Kíp | Đạo Ngoại | Phá hạn |
-| Cửu Lôi Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hàn Băng Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hư Không Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hậu Thổ Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hỗn Độn Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Hỗn Độn Tâm Pháp Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Liệt Hỏa Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Ngoại Đạo Chân Giải Bí Kíp | Đạo Ngoại | Phá hạn |
 | Nhất Niệm Vĩnh Hằng Kinh Bí Kíp | Đạo Ngoại | Phá hạn |
-| Thái Hư Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Thái Hư Tâm Pháp Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
 | Thái Thượng Vong Tình Lục Bí Kíp | Đạo Ngoại | Phá hạn |
-| Trường Sinh Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Trường Sinh Tâm Pháp Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tuế Nguyệt Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Tật Phong Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| U Minh Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Vạn Hữu Quy Tịch Đạo Tinh Thạch | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
-| Đại Nhật Thiên Thư Bí Kíp | Đạo Ngoại | Chưa có nguồn trong game (chỉ giao dịch / chợ) |
