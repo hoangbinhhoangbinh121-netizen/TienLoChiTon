@@ -542,3 +542,27 @@ Tổng số bảng: **64** (+ `schema_migrations` do trình chạy migration t�
 - `event_id` INTEGER NOT NULL
 - `handler` TEXT NOT NULL
 - `handled_at` INTEGER NOT NULL
+
+## V1.1.0 — migration 002
+
+Theo tài khoản (`user_id`/`owner_id`), không tham chiếu `players` nên còn nguyên sau luân hồi.
+
+| Bảng | Cột |
+|---|---|
+| `spirits` | id, owner_id, kind, ref, name, stage, exp, personality, mood, bond, goal, goal_progress, goals_done, evolve_bonus, active, memory, last_talk_day, created_at |
+| `chronicle` | id, kind, text, user_id, epoch, data, ts |
+| `heaven_firsts` | kind, key, user_id, name, ts |
+| `heaven_metrics` | law, value, epoch_value |
+| `heaven_contrib` | user_id, epoch, points |
+| `heaven_quests` | id, user_id, day_key, destiny, progress, target, status, created_at |
+| `custom_realms` | id, creator_id, creator_name, name, name_norm, dao_id, direction, rule, condition, symbol, base_realm, power, status, progress, is_open, last_research, created_at, recognized_at |
+| `custom_realm_practice` | user_id, realm_id, level, exp, active, last_ts |
+| `doctrines` | id, name, name_norm, founder_id, founder_name, dao_id, thesis, prestige, recruiting, status, created_at |
+| `doctrine_members` | user_id, doctrine_id, role, contribution, joined_at |
+| `doctrine_techniques` | doctrine_id, technique_id, added_by, ts |
+| `usage_limits` | user_id, key, count, ts |
+| `timeline_runs` | id, user_id, timeline_id, step, state, status, ending, started_at, finished_at |
+| `karma_seals` | id, user_id, kind, other_kind, other_id, weight, life_no, due, status, created_at, closed_at |
+| `library_entries` | id, author_id, author_name, life_no, category, ref, title, body, status, votes, studies, created_at |
+| `library_votes` | entry_id, user_id |
+| `knowledge` | user_id, points, total |

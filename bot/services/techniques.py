@@ -174,6 +174,7 @@ class TechniqueService(Service):
             await tx.execute("UPDATE player_techniques SET mastery=? WHERE player_id=? AND technique_id=?",
                              (td["upgrade"][1]["mastery_req"] // 2, student, tid))
             await self.cur.add(tx, teacher, "danh_vong", 3)
+            await tx.emit("TECHNIQUE_TAUGHT", {"player_id": teacher, "student": student, "technique": tid})
             return msg
 
     # ---------------------------------------------------------------- thần thông

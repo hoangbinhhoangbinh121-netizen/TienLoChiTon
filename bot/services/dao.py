@@ -32,7 +32,7 @@ class DaoService(Service):
                 pool = [d for d in self.reg.dao_list if d["tier"] <= tier_cap]
             dao_id = rng.choice(pool)["id"]
         mult = self.game.world.fragment_modifier(ctx.player["current_region"])
-        count = max(1, int(count * mult))
+        count = max(1, int(count * mult + 0.5))
         await tx.execute(
             "INSERT INTO player_dao_fragments(player_id, dao_id, count) VALUES (?,?,?) "
             "ON CONFLICT(player_id, dao_id) DO UPDATE SET count=count+excluded.count", (ctx.pid, dao_id, count))

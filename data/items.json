@@ -11784,5 +11784,1364 @@
   "use": {
    "type": "reroll_root"
   }
+ },
+ {
+  "id": "tool_khai_linh_su_0",
+  "name": "Sơ Cấp Linh Khế Bút",
+  "category": "cong_cu",
+  "grade": 0,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 1000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_khai_linh_su_0",
+  "tool_for": "khai_linh_su",
+  "tool_bonus": 5
+ },
+ {
+  "id": "tool_khai_linh_su_1",
+  "name": "Trung Cấp Linh Khế Bút",
+  "category": "cong_cu",
+  "grade": 3,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 8000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_khai_linh_su_1",
+  "tool_for": "khai_linh_su",
+  "tool_bonus": 15
+ },
+ {
+  "id": "tool_khai_linh_su_2",
+  "name": "Cao Cấp Linh Khế Bút",
+  "category": "cong_cu",
+  "grade": 6,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 64000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_khai_linh_su_2",
+  "tool_for": "khai_linh_su",
+  "tool_bonus": 25
+ },
+ {
+  "id": "tool_menh_van_su_0",
+  "name": "Sơ Cấp Mệnh Bàn",
+  "category": "cong_cu",
+  "grade": 0,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 1000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_menh_van_su_0",
+  "tool_for": "menh_van_su",
+  "tool_bonus": 5
+ },
+ {
+  "id": "tool_menh_van_su_1",
+  "name": "Trung Cấp Mệnh Bàn",
+  "category": "cong_cu",
+  "grade": 3,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 8000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_menh_van_su_1",
+  "tool_for": "menh_van_su",
+  "tool_bonus": 15
+ },
+ {
+  "id": "tool_menh_van_su_2",
+  "name": "Cao Cấp Mệnh Bàn",
+  "category": "cong_cu",
+  "grade": 6,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 64000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_menh_van_su_2",
+  "tool_for": "menh_van_su",
+  "tool_bonus": 25
+ },
+ {
+  "id": "tool_nhan_qua_su_0",
+  "name": "Sơ Cấp Nhân Quả La Bàn",
+  "category": "cong_cu",
+  "grade": 0,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 1000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_nhan_qua_su_0",
+  "tool_for": "nhan_qua_su",
+  "tool_bonus": 5
+ },
+ {
+  "id": "tool_nhan_qua_su_1",
+  "name": "Trung Cấp Nhân Quả La Bàn",
+  "category": "cong_cu",
+  "grade": 3,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 8000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_nhan_qua_su_1",
+  "tool_for": "nhan_qua_su",
+  "tool_bonus": 15
+ },
+ {
+  "id": "tool_nhan_qua_su_2",
+  "name": "Cao Cấp Nhân Quả La Bàn",
+  "category": "cong_cu",
+  "grade": 6,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 64000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_nhan_qua_su_2",
+  "tool_for": "nhan_qua_su",
+  "tool_bonus": 25
+ },
+ {
+  "id": "tool_su_dao_su_0",
+  "name": "Sơ Cấp Sử Đạo Trúc Giản",
+  "category": "cong_cu",
+  "grade": 0,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 1000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_su_dao_su_0",
+  "tool_for": "su_dao_su",
+  "tool_bonus": 5
+ },
+ {
+  "id": "tool_su_dao_su_1",
+  "name": "Trung Cấp Sử Đạo Trúc Giản",
+  "category": "cong_cu",
+  "grade": 3,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 8000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_su_dao_su_1",
+  "tool_for": "su_dao_su",
+  "tool_bonus": 15
+ },
+ {
+  "id": "tool_su_dao_su_2",
+  "name": "Cao Cấp Sử Đạo Trúc Giản",
+  "category": "cong_cu",
+  "grade": 6,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 64000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_su_dao_su_2",
+  "tool_for": "su_dao_su",
+  "tool_bonus": 25
+ },
+ {
+  "id": "tool_thoi_khong_su_0",
+  "name": "Sơ Cấp Thời Không Sa Lậu",
+  "category": "cong_cu",
+  "grade": 0,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 1000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_thoi_khong_su_0",
+  "tool_for": "thoi_khong_su",
+  "tool_bonus": 5
+ },
+ {
+  "id": "tool_thoi_khong_su_1",
+  "name": "Trung Cấp Thời Không Sa Lậu",
+  "category": "cong_cu",
+  "grade": 3,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 8000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_thoi_khong_su_1",
+  "tool_for": "thoi_khong_su",
+  "tool_bonus": 15
+ },
+ {
+  "id": "tool_thoi_khong_su_2",
+  "name": "Cao Cấp Thời Không Sa Lậu",
+  "category": "cong_cu",
+  "grade": 6,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 64000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_thoi_khong_su_2",
+  "tool_for": "thoi_khong_su",
+  "tool_bonus": 25
+ },
+ {
+  "id": "tool_thien_luat_su_0",
+  "name": "Sơ Cấp Thiên Luật Thước",
+  "category": "cong_cu",
+  "grade": 0,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 1000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_thien_luat_su_0",
+  "tool_for": "thien_luat_su",
+  "tool_bonus": 5
+ },
+ {
+  "id": "tool_thien_luat_su_1",
+  "name": "Trung Cấp Thiên Luật Thước",
+  "category": "cong_cu",
+  "grade": 3,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 8000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_thien_luat_su_1",
+  "tool_for": "thien_luat_su",
+  "tool_bonus": 15
+ },
+ {
+  "id": "tool_thien_luat_su_2",
+  "name": "Cao Cấp Thiên Luật Thước",
+  "category": "cong_cu",
+  "grade": 6,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 64000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_thien_luat_su_2",
+  "tool_for": "thien_luat_su",
+  "tool_bonus": 25
+ },
+ {
+  "id": "tool_dao_thong_su_0",
+  "name": "Sơ Cấp Đạo Thống Ấn Tỷ",
+  "category": "cong_cu",
+  "grade": 0,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 1000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_dao_thong_su_0",
+  "tool_for": "dao_thong_su",
+  "tool_bonus": 5
+ },
+ {
+  "id": "tool_dao_thong_su_1",
+  "name": "Trung Cấp Đạo Thống Ấn Tỷ",
+  "category": "cong_cu",
+  "grade": 3,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 8000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_dao_thong_su_1",
+  "tool_for": "dao_thong_su",
+  "tool_bonus": 15
+ },
+ {
+  "id": "tool_dao_thong_su_2",
+  "name": "Cao Cấp Đạo Thống Ấn Tỷ",
+  "category": "cong_cu",
+  "grade": 6,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 64000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_dao_thong_su_2",
+  "tool_for": "dao_thong_su",
+  "tool_bonus": 25
+ },
+ {
+  "id": "tool_dien_hoa_su_0",
+  "name": "Sơ Cấp Diễn Hóa Đỉnh",
+  "category": "cong_cu",
+  "grade": 0,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 1000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_dien_hoa_su_0",
+  "tool_for": "dien_hoa_su",
+  "tool_bonus": 5
+ },
+ {
+  "id": "tool_dien_hoa_su_1",
+  "name": "Trung Cấp Diễn Hóa Đỉnh",
+  "category": "cong_cu",
+  "grade": 3,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 8000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_dien_hoa_su_1",
+  "tool_for": "dien_hoa_su",
+  "tool_bonus": 15
+ },
+ {
+  "id": "tool_dien_hoa_su_2",
+  "name": "Cao Cấp Diễn Hóa Đỉnh",
+  "category": "cong_cu",
+  "grade": 6,
+  "desc": "Công cụ nghề nghiệp. Tăng tỷ lệ thành công chế tạo.",
+  "value": 64000,
+  "stackable": false,
+  "tradeable": true,
+  "emoji": "item.tool_dien_hoa_su_2",
+  "tool_for": "dien_hoa_su",
+  "tool_bonus": 25
+ },
+ {
+  "id": "khai_linh_tinh_hoa",
+  "name": "Khai Linh Tinh Hoa",
+  "category": "linh_vat",
+  "grade": 3,
+  "desc": "Dùng khi thức tỉnh linh vật (?linhvat).",
+  "value": 3000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.khai_linh_tinh_hoa"
+ },
+ {
+  "id": "nhan_qua_thach",
+  "name": "Nhân Quả Thạch",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Dùng để cắt nhân quả (?catnhanqua).",
+  "value": 5000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.nhan_qua_thach"
+ },
+ {
+  "id": "core_dan_duoc_0",
+  "name": "Hạ Phẩm Đan Dược Linh Tủy",
+  "category": "linh_vat",
+  "grade": 0,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 300,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_dan_duoc_0",
+  "spirit_kind": "dan_duoc",
+  "spirit_exp": 15
+ },
+ {
+  "id": "core_dan_duoc_1",
+  "name": "Trung Phẩm Đan Dược Linh Tủy",
+  "category": "linh_vat",
+  "grade": 2,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 1500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_dan_duoc_1",
+  "spirit_kind": "dan_duoc",
+  "spirit_exp": 50
+ },
+ {
+  "id": "core_dan_duoc_2",
+  "name": "Thượng Phẩm Đan Dược Linh Tủy",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 7500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_dan_duoc_2",
+  "spirit_kind": "dan_duoc",
+  "spirit_exp": 160
+ },
+ {
+  "id": "core_linh_thach_0",
+  "name": "Hạ Phẩm Linh Thạch Linh Tủy",
+  "category": "linh_vat",
+  "grade": 0,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 300,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_linh_thach_0",
+  "spirit_kind": "linh_thach",
+  "spirit_exp": 15
+ },
+ {
+  "id": "core_linh_thach_1",
+  "name": "Trung Phẩm Linh Thạch Linh Tủy",
+  "category": "linh_vat",
+  "grade": 2,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 1500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_linh_thach_1",
+  "spirit_kind": "linh_thach",
+  "spirit_exp": 50
+ },
+ {
+  "id": "core_linh_thach_2",
+  "name": "Thượng Phẩm Linh Thạch Linh Tủy",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 7500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_linh_thach_2",
+  "spirit_kind": "linh_thach",
+  "spirit_exp": 160
+ },
+ {
+  "id": "core_cong_phap_0",
+  "name": "Hạ Phẩm Công Pháp Linh Tủy",
+  "category": "linh_vat",
+  "grade": 0,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 300,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_cong_phap_0",
+  "spirit_kind": "cong_phap",
+  "spirit_exp": 15
+ },
+ {
+  "id": "core_cong_phap_1",
+  "name": "Trung Phẩm Công Pháp Linh Tủy",
+  "category": "linh_vat",
+  "grade": 2,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 1500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_cong_phap_1",
+  "spirit_kind": "cong_phap",
+  "spirit_exp": 50
+ },
+ {
+  "id": "core_cong_phap_2",
+  "name": "Thượng Phẩm Công Pháp Linh Tủy",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 7500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_cong_phap_2",
+  "spirit_kind": "cong_phap",
+  "spirit_exp": 160
+ },
+ {
+  "id": "core_tran_phap_0",
+  "name": "Hạ Phẩm Trận Pháp Linh Tủy",
+  "category": "linh_vat",
+  "grade": 0,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 300,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_tran_phap_0",
+  "spirit_kind": "tran_phap",
+  "spirit_exp": 15
+ },
+ {
+  "id": "core_tran_phap_1",
+  "name": "Trung Phẩm Trận Pháp Linh Tủy",
+  "category": "linh_vat",
+  "grade": 2,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 1500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_tran_phap_1",
+  "spirit_kind": "tran_phap",
+  "spirit_exp": 50
+ },
+ {
+  "id": "core_tran_phap_2",
+  "name": "Thượng Phẩm Trận Pháp Linh Tủy",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 7500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_tran_phap_2",
+  "spirit_kind": "tran_phap",
+  "spirit_exp": 160
+ },
+ {
+  "id": "core_linh_mach_0",
+  "name": "Hạ Phẩm Linh Mạch Linh Tủy",
+  "category": "linh_vat",
+  "grade": 0,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 300,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_linh_mach_0",
+  "spirit_kind": "linh_mach",
+  "spirit_exp": 15
+ },
+ {
+  "id": "core_linh_mach_1",
+  "name": "Trung Phẩm Linh Mạch Linh Tủy",
+  "category": "linh_vat",
+  "grade": 2,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 1500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_linh_mach_1",
+  "spirit_kind": "linh_mach",
+  "spirit_exp": 50
+ },
+ {
+  "id": "core_linh_mach_2",
+  "name": "Thượng Phẩm Linh Mạch Linh Tủy",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 7500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_linh_mach_2",
+  "spirit_kind": "linh_mach",
+  "spirit_exp": 160
+ },
+ {
+  "id": "core_co_thu_0",
+  "name": "Hạ Phẩm Cổ Thụ Linh Tủy",
+  "category": "linh_vat",
+  "grade": 0,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 300,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_co_thu_0",
+  "spirit_kind": "co_thu",
+  "spirit_exp": 15
+ },
+ {
+  "id": "core_co_thu_1",
+  "name": "Trung Phẩm Cổ Thụ Linh Tủy",
+  "category": "linh_vat",
+  "grade": 2,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 1500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_co_thu_1",
+  "spirit_kind": "co_thu",
+  "spirit_exp": 50
+ },
+ {
+  "id": "core_co_thu_2",
+  "name": "Thượng Phẩm Cổ Thụ Linh Tủy",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 7500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_co_thu_2",
+  "spirit_kind": "co_thu",
+  "spirit_exp": 160
+ },
+ {
+  "id": "core_son_mach_0",
+  "name": "Hạ Phẩm Sơn Mạch Linh Tủy",
+  "category": "linh_vat",
+  "grade": 0,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 300,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_son_mach_0",
+  "spirit_kind": "son_mach",
+  "spirit_exp": 15
+ },
+ {
+  "id": "core_son_mach_1",
+  "name": "Trung Phẩm Sơn Mạch Linh Tủy",
+  "category": "linh_vat",
+  "grade": 2,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 1500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_son_mach_1",
+  "spirit_kind": "son_mach",
+  "spirit_exp": 50
+ },
+ {
+  "id": "core_son_mach_2",
+  "name": "Thượng Phẩm Sơn Mạch Linh Tủy",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 7500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_son_mach_2",
+  "spirit_kind": "son_mach",
+  "spirit_exp": 160
+ },
+ {
+  "id": "core_bi_canh_0",
+  "name": "Hạ Phẩm Bí Cảnh Linh Tủy",
+  "category": "linh_vat",
+  "grade": 0,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 300,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_bi_canh_0",
+  "spirit_kind": "bi_canh",
+  "spirit_exp": 15
+ },
+ {
+  "id": "core_bi_canh_1",
+  "name": "Trung Phẩm Bí Cảnh Linh Tủy",
+  "category": "linh_vat",
+  "grade": 2,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 1500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_bi_canh_1",
+  "spirit_kind": "bi_canh",
+  "spirit_exp": 50
+ },
+ {
+  "id": "core_bi_canh_2",
+  "name": "Thượng Phẩm Bí Cảnh Linh Tủy",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 7500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_bi_canh_2",
+  "spirit_kind": "bi_canh",
+  "spirit_exp": 160
+ },
+ {
+  "id": "core_tong_mon_0",
+  "name": "Hạ Phẩm Tông Môn Linh Tủy",
+  "category": "linh_vat",
+  "grade": 0,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 300,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_tong_mon_0",
+  "spirit_kind": "tong_mon",
+  "spirit_exp": 15
+ },
+ {
+  "id": "core_tong_mon_1",
+  "name": "Trung Phẩm Tông Môn Linh Tủy",
+  "category": "linh_vat",
+  "grade": 2,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 1500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_tong_mon_1",
+  "spirit_kind": "tong_mon",
+  "spirit_exp": 50
+ },
+ {
+  "id": "core_tong_mon_2",
+  "name": "Thượng Phẩm Tông Môn Linh Tủy",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 7500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_tong_mon_2",
+  "spirit_kind": "tong_mon",
+  "spirit_exp": 160
+ },
+ {
+  "id": "core_noi_canh_0",
+  "name": "Hạ Phẩm Nội Cảnh Linh Tủy",
+  "category": "linh_vat",
+  "grade": 0,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 300,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_noi_canh_0",
+  "spirit_kind": "noi_canh",
+  "spirit_exp": 15
+ },
+ {
+  "id": "core_noi_canh_1",
+  "name": "Trung Phẩm Nội Cảnh Linh Tủy",
+  "category": "linh_vat",
+  "grade": 2,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 1500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_noi_canh_1",
+  "spirit_kind": "noi_canh",
+  "spirit_exp": 50
+ },
+ {
+  "id": "core_noi_canh_2",
+  "name": "Thượng Phẩm Nội Cảnh Linh Tủy",
+  "category": "linh_vat",
+  "grade": 4,
+  "desc": "Nuôi linh vật, hợp loại được thêm linh tính.",
+  "value": 7500,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.core_noi_canh_2",
+  "spirit_kind": "noi_canh",
+  "spirit_exp": 160
+ },
+ {
+  "id": "relic_mat_phap_0",
+  "name": "Di Vật · Linh Tuyền Tái Sinh",
+  "category": "di_vat",
+  "grade": 2,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 4000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_mat_phap_0",
+  "use": {
+   "type": "dao_tam",
+   "value": 5
+  }
+ },
+ {
+  "id": "relic_mat_phap_1",
+  "name": "Di Vật · Độc Chiếm Tàn Linh",
+  "category": "di_vat",
+  "grade": 2,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 4000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_mat_phap_1",
+  "use": {
+   "type": "stat",
+   "stat": "khi_van",
+   "value": 1
+  }
+ },
+ {
+  "id": "relic_mat_phap_2",
+  "name": "Di Vật · Người Chép Mạt Pháp",
+  "category": "di_vat",
+  "grade": 2,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 4000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_mat_phap_2",
+  "use": {
+   "type": "cam_ngo",
+   "value": 30
+  }
+ },
+ {
+  "id": "relic_mat_phap_3",
+  "name": "Tín Vật Mạt Pháp Kỷ",
+  "category": "di_vat",
+  "grade": 3,
+  "desc": "Tín vật của người ở dòng thời gian khác.",
+  "value": 6000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_mat_phap_3",
+  "use": {
+   "type": "dao_fragment",
+   "count": 2
+  }
+ },
+ {
+  "id": "relic_van_thu_0",
+  "name": "Di Vật · Nhân Thú Đồng Minh",
+  "category": "di_vat",
+  "grade": 3,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 8000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_van_thu_0",
+  "use": {
+   "type": "dao_tam",
+   "value": 5
+  }
+ },
+ {
+  "id": "relic_van_thu_1",
+  "name": "Di Vật · Bách Thú Chi Chủ",
+  "category": "di_vat",
+  "grade": 3,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 8000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_van_thu_1",
+  "use": {
+   "type": "stat",
+   "stat": "khi_van",
+   "value": 1
+  }
+ },
+ {
+  "id": "relic_van_thu_2",
+  "name": "Di Vật · Người Ghi Cổ Khế",
+  "category": "di_vat",
+  "grade": 3,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 8000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_van_thu_2",
+  "use": {
+   "type": "cam_ngo",
+   "value": 30
+  }
+ },
+ {
+  "id": "relic_van_thu_3",
+  "name": "Tín Vật Vạn Thú Kỷ",
+  "category": "di_vat",
+  "grade": 4,
+  "desc": "Tín vật của người ở dòng thời gian khác.",
+  "value": 12000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_van_thu_3",
+  "use": {
+   "type": "dao_fragment",
+   "count": 2
+  }
+ },
+ {
+  "id": "relic_that_truyen_0",
+  "name": "Di Vật · Khai Tông Truyền Pháp",
+  "category": "di_vat",
+  "grade": 4,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 12000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_that_truyen_0",
+  "use": {
+   "type": "dao_tam",
+   "value": 5
+  }
+ },
+ {
+  "id": "relic_that_truyen_1",
+  "name": "Di Vật · Độc Bộ Cổ Kinh",
+  "category": "di_vat",
+  "grade": 4,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 12000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_that_truyen_1",
+  "use": {
+   "type": "stat",
+   "stat": "khi_van",
+   "value": 1
+  }
+ },
+ {
+  "id": "relic_that_truyen_2",
+  "name": "Di Vật · Vô Tự Chân Kinh",
+  "category": "di_vat",
+  "grade": 4,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 12000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_that_truyen_2",
+  "use": {
+   "type": "cam_ngo",
+   "value": 30
+  }
+ },
+ {
+  "id": "relic_that_truyen_3",
+  "name": "Tín Vật Thất Truyền Kỷ",
+  "category": "di_vat",
+  "grade": 5,
+  "desc": "Tín vật của người ở dòng thời gian khác.",
+  "value": 18000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_that_truyen_3",
+  "use": {
+   "type": "dao_fragment",
+   "count": 2
+  }
+ },
+ {
+  "id": "relic_vo_thien_0",
+  "name": "Di Vật · Khai Thiên Lập Luật",
+  "category": "di_vat",
+  "grade": 5,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 16000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_vo_thien_0",
+  "use": {
+   "type": "dao_tam",
+   "value": 5
+  }
+ },
+ {
+  "id": "relic_vo_thien_1",
+  "name": "Di Vật · Tự Thân Vi Thiên",
+  "category": "di_vat",
+  "grade": 5,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 16000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_vo_thien_1",
+  "use": {
+   "type": "stat",
+   "stat": "khi_van",
+   "value": 1
+  }
+ },
+ {
+  "id": "relic_vo_thien_2",
+  "name": "Di Vật · Thiên Đạo Tự Sinh",
+  "category": "di_vat",
+  "grade": 5,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 16000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_vo_thien_2",
+  "use": {
+   "type": "cam_ngo",
+   "value": 30
+  }
+ },
+ {
+  "id": "relic_vo_thien_3",
+  "name": "Tín Vật Vô Thiên Kỷ",
+  "category": "di_vat",
+  "grade": 6,
+  "desc": "Tín vật của người ở dòng thời gian khác.",
+  "value": 24000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_vo_thien_3",
+  "use": {
+   "type": "dao_fragment",
+   "count": 2
+  }
+ },
+ {
+  "id": "relic_tang_dao_0",
+  "name": "Di Vật · Hoàn Nguyện Kỷ Nguyên",
+  "category": "di_vat",
+  "grade": 6,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 20000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_tang_dao_0",
+  "use": {
+   "type": "dao_tam",
+   "value": 5
+  }
+ },
+ {
+  "id": "relic_tang_dao_1",
+  "name": "Di Vật · Đạo Tặc Thời Gian",
+  "category": "di_vat",
+  "grade": 6,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 20000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_tang_dao_1",
+  "use": {
+   "type": "stat",
+   "stat": "khi_van",
+   "value": 1
+  }
+ },
+ {
+  "id": "relic_tang_dao_2",
+  "name": "Di Vật · Bia Ghi Vĩnh Tịch",
+  "category": "di_vat",
+  "grade": 6,
+  "desc": "Di vật mang về từ dòng thời gian.",
+  "value": 20000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_tang_dao_2",
+  "use": {
+   "type": "cam_ngo",
+   "value": 30
+  }
+ },
+ {
+  "id": "relic_tang_dao_3",
+  "name": "Tín Vật Táng Đạo Kỷ",
+  "category": "di_vat",
+  "grade": 7,
+  "desc": "Tín vật của người ở dòng thời gian khác.",
+  "value": 30000,
+  "stackable": true,
+  "tradeable": false,
+  "emoji": "item.relic_tang_dao_3",
+  "use": {
+   "type": "dao_fragment",
+   "count": 2
+  }
+ },
+ {
+  "id": "vm_khai_linh_su",
+  "name": "Linh Khế Chỉ",
+  "category": "linh_vat",
+  "grade": 1,
+  "desc": "Nguyên liệu nghề nghiệp.",
+  "value": 400,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vm_khai_linh_su"
+ },
+ {
+  "id": "vm_menh_van_su",
+  "name": "Mệnh Sa",
+  "category": "linh_vat",
+  "grade": 1,
+  "desc": "Nguyên liệu nghề nghiệp.",
+  "value": 400,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vm_menh_van_su"
+ },
+ {
+  "id": "vm_nhan_qua_su",
+  "name": "Nhân Quả Ti",
+  "category": "linh_vat",
+  "grade": 1,
+  "desc": "Nguyên liệu nghề nghiệp.",
+  "value": 400,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vm_nhan_qua_su"
+ },
+ {
+  "id": "vm_su_dao_su",
+  "name": "Cổ Sử Mặc",
+  "category": "linh_vat",
+  "grade": 1,
+  "desc": "Nguyên liệu nghề nghiệp.",
+  "value": 400,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vm_su_dao_su"
+ },
+ {
+  "id": "vm_thoi_khong_su",
+  "name": "Thời Không Trần",
+  "category": "linh_vat",
+  "grade": 1,
+  "desc": "Nguyên liệu nghề nghiệp.",
+  "value": 400,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vm_thoi_khong_su"
+ },
+ {
+  "id": "vm_thien_luat_su",
+  "name": "Thiên Luật Tiết",
+  "category": "linh_vat",
+  "grade": 1,
+  "desc": "Nguyên liệu nghề nghiệp.",
+  "value": 400,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vm_thien_luat_su"
+ },
+ {
+  "id": "vm_dao_thong_su",
+  "name": "Hương Hỏa Tinh",
+  "category": "linh_vat",
+  "grade": 1,
+  "desc": "Nguyên liệu nghề nghiệp.",
+  "value": 400,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vm_dao_thong_su"
+ },
+ {
+  "id": "vm_dien_hoa_su",
+  "name": "Diễn Hóa Dịch",
+  "category": "linh_vat",
+  "grade": 1,
+  "desc": "Nguyên liệu nghề nghiệp.",
+  "value": 400,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vm_dien_hoa_su"
+ },
+ {
+  "id": "vp_khai_linh_su_0",
+  "name": "Khai Linh Phù",
+  "category": "dao_khi",
+  "grade": 2,
+  "desc": "Đạo khí của Khai Linh Sư.",
+  "value": 3000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_khai_linh_su_0",
+  "use": {
+   "type": "spirit_exp",
+   "value": 80
+  }
+ },
+ {
+  "id": "vp_khai_linh_su_1",
+  "name": "Vạn Linh Phù",
+  "category": "dao_khi",
+  "grade": 5,
+  "desc": "Đạo khí của Khai Linh Sư.",
+  "value": 15000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_khai_linh_su_1",
+  "use": {
+   "type": "spirit_exp",
+   "value": 300
+  }
+ },
+ {
+  "id": "vp_menh_van_su_0",
+  "name": "Mệnh Văn Thạch",
+  "category": "dao_khi",
+  "grade": 2,
+  "desc": "Đạo khí của Mệnh Văn Sư.",
+  "value": 3000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_menh_van_su_0",
+  "use": {
+   "type": "stat",
+   "value": 1,
+   "stat": "khi_van"
+  }
+ },
+ {
+  "id": "vp_menh_van_su_1",
+  "name": "Thiên Mệnh Văn Thạch",
+  "category": "dao_khi",
+  "grade": 5,
+  "desc": "Đạo khí của Mệnh Văn Sư.",
+  "value": 15000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_menh_van_su_1",
+  "use": {
+   "type": "stat",
+   "value": 3,
+   "stat": "khi_van"
+  }
+ },
+ {
+  "id": "vp_nhan_qua_su_0",
+  "name": "Đoạn Nhân Quả Đao",
+  "category": "dao_khi",
+  "grade": 2,
+  "desc": "Đạo khí của Nhân Quả Sư.",
+  "value": 3000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_nhan_qua_su_0",
+  "use": {
+   "type": "karma_purge",
+   "value": 2
+  }
+ },
+ {
+  "id": "vp_nhan_qua_su_1",
+  "name": "Trảm Nghiệp Đao",
+  "category": "dao_khi",
+  "grade": 5,
+  "desc": "Đạo khí của Nhân Quả Sư.",
+  "value": 15000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_nhan_qua_su_1",
+  "use": {
+   "type": "karma_purge",
+   "value": 8
+  }
+ },
+ {
+  "id": "vp_su_dao_su_0",
+  "name": "Sử Đạo Bút",
+  "category": "dao_khi",
+  "grade": 2,
+  "desc": "Đạo khí của Sử Đạo Sư.",
+  "value": 3000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_su_dao_su_0",
+  "use": {
+   "type": "knowledge",
+   "value": 5
+  }
+ },
+ {
+  "id": "vp_su_dao_su_1",
+  "name": "Xuân Thu Bút",
+  "category": "dao_khi",
+  "grade": 5,
+  "desc": "Đạo khí của Sử Đạo Sư.",
+  "value": 15000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_su_dao_su_1",
+  "use": {
+   "type": "knowledge",
+   "value": 20
+  }
+ },
+ {
+  "id": "vp_thoi_khong_su_0",
+  "name": "Thời Không Toa",
+  "category": "dao_khi",
+  "grade": 2,
+  "desc": "Đạo khí của Thời Không Sư.",
+  "value": 3000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_thoi_khong_su_0",
+  "use": {
+   "type": "timeline_ticket",
+   "value": 1
+  }
+ },
+ {
+  "id": "vp_thoi_khong_su_1",
+  "name": "Vạn Giới Thời Toa",
+  "category": "dao_khi",
+  "grade": 5,
+  "desc": "Đạo khí của Thời Không Sư.",
+  "value": 15000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_thoi_khong_su_1",
+  "use": {
+   "type": "timeline_ticket",
+   "value": 2
+  }
+ },
+ {
+  "id": "vp_thien_luat_su_0",
+  "name": "Thiên Luật Lệnh",
+  "category": "dao_khi",
+  "grade": 2,
+  "desc": "Đạo khí của Thiên Luật Sư.",
+  "value": 3000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_thien_luat_su_0",
+  "use": {
+   "type": "heaven_contrib",
+   "value": 5
+  }
+ },
+ {
+  "id": "vp_thien_luat_su_1",
+  "name": "Đại Thiên Luật Lệnh",
+  "category": "dao_khi",
+  "grade": 5,
+  "desc": "Đạo khí của Thiên Luật Sư.",
+  "value": 15000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_thien_luat_su_1",
+  "use": {
+   "type": "heaven_contrib",
+   "value": 20
+  }
+ },
+ {
+  "id": "vp_dao_thong_su_0",
+  "name": "Đạo Thống Phù Ấn",
+  "category": "dao_khi",
+  "grade": 2,
+  "desc": "Đạo khí của Đạo Thống Sư.",
+  "value": 3000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_dao_thong_su_0",
+  "use": {
+   "type": "doctrine_prestige",
+   "value": 10
+  }
+ },
+ {
+  "id": "vp_dao_thong_su_1",
+  "name": "Đạo Thống Kim Ấn",
+  "category": "dao_khi",
+  "grade": 5,
+  "desc": "Đạo khí của Đạo Thống Sư.",
+  "value": 15000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_dao_thong_su_1",
+  "use": {
+   "type": "doctrine_prestige",
+   "value": 40
+  }
+ },
+ {
+  "id": "vp_dien_hoa_su_0",
+  "name": "Diễn Hóa Đan",
+  "category": "dao_khi",
+  "grade": 2,
+  "desc": "Đạo khí của Diễn Hóa Sư.",
+  "value": 3000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_dien_hoa_su_0",
+  "use": {
+   "type": "spirit_evolve",
+   "value": 5
+  }
+ },
+ {
+  "id": "vp_dien_hoa_su_1",
+  "name": "Tạo Hóa Đan",
+  "category": "dao_khi",
+  "grade": 5,
+  "desc": "Đạo khí của Diễn Hóa Sư.",
+  "value": 15000,
+  "stackable": true,
+  "tradeable": true,
+  "emoji": "item.vp_dien_hoa_su_1",
+  "use": {
+   "type": "spirit_evolve",
+   "value": 15
+  }
  }
 ]

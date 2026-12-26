@@ -1,0 +1,41 @@
+{
+ "categories": {
+  "cong_phap": "Công pháp",
+  "lich_su": "Lịch sử",
+  "linh_duoc": "Linh dược",
+  "quy_luat": "Quy luật",
+  "bi_mat": "Bí mật thế giới",
+  "hoc_thuyet": "Học thuyết"
+ },
+ "publish_points": 10,
+ "publish_per_day": 3,
+ "vote_points": 2,
+ "study_per_day": 3,
+ "study_cam_ngo": 3,
+ "study_author_points": 1,
+ "body_min": 10,
+ "body_max": 1200,
+ "inherit_cost": 30,
+ "exchange": [
+  {
+   "id": "ngo_dao_thach",
+   "cost": 20,
+   "qty": 1
+  },
+  {
+   "id": "khai_linh_tinh_hoa",
+   "cost": 25,
+   "qty": 1
+  },
+  {
+   "id": "nhan_qua_thach",
+   "cost": 40,
+   "qty": 1
+  },
+  {
+   "id": "vp_thoi_khong_su_0",
+   "cost": 60,
+   "qty": 1
+  }
+ ]
+}

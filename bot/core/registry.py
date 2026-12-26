@@ -64,6 +64,16 @@ class Registry:
         self.shop: list[dict] = r["shop"]
         self.world_events = {w["id"]: w for w in r["world_events"]}
         self.rewards_config = r["rewards_config"]
+        # V1.1.0 Vạn Vật Khai Đạo
+        self.spirits: dict = r["spirits"]
+        self.spirit_kinds = {k["id"]: k for k in self.spirits["kinds"]}
+        self.heaven: dict = r["heaven"]
+        self.creation: dict = r["creation"]
+        self.timelines = {t["id"]: t for t in r["timelines"]}
+        self.karma: dict = r["karma"]
+        self.karma_kinds = {k["id"]: k for k in self.karma["kinds"]}
+        self.doctrine: dict = r["doctrine"]
+        self.library: dict = r["library"]
         self.secret_realms = {reg["secret_realm"]["id"]: {**reg["secret_realm"], "region": reg["id"]}
                               for reg in self.region_list}
 
@@ -139,7 +149,8 @@ class Registry:
         need(len(self.beasts) >= 80, "cần >=80 linh thú")
         need(len(self.regions) >= 72, "cần >=72 khu vực")
         need(len(self.npcs) >= 100, "cần >=100 NPC")
-        need(len(self.professions) == 12, "cần 12 nghề")
+        need(len(self.professions) == 20, "cần 20 nghề")
+        errs += self._validate_v11()
         ids = [r["id"] for r in self.realms]
         need(len(set(ids)) == len(ids), "ID cảnh giới trùng")
         for r in self.realms:
@@ -198,6 +209,35 @@ class Registry:
         for b in self.bosses.values():
             for d in b["drops"]:
                 need(0 <= d["chance"] <= 100, f"boss {b['id']} tỉ lệ rơi sai")
+        return errs
+
+    def _validate_v11(self) -> list[str]:
+        errs: list[str] = []
+
+        def need(cond, msg):
+            if not cond:
+                errs.append(msg)
+        need(len(self.spirit_kinds) == 10 and len(self.spirits["stages"]) == 7, "linh vật: cần 10 loại, 7 giai đoạn")
+        need(self.spirits["essence_item"] in self.items, "linh vật: thiếu vật phẩm thức tỉnh")
+        for it in self.items.values():
+            if "spirit_kind" in it:
+                need(it["spirit_kind"] in self.spirit_kinds, f"linh tủy {it['id']} sai loại")
+        for d in self.heaven["destinies"]:
+            need(d["law"] in self.heaven["laws"], f"thiên mệnh {d['id']} sai luật")
+        need(self.heaven["omen_event"] in self.world_events, "thiếu sự kiện dị tượng")
+        need(all(lw in self.heaven["wills"] for lw in self.heaven["laws"]), "thiếu ý chí cho một thiên luật")
+        for rk in self.heaven["ranking_rewards"] + [{"rewards": self.heaven["destiny_rewards"]["items"]}]:
+            for rw in rk["rewards"]:
+                errs += self.validate_reward(rw, "thiên đạo")
+        need(self.creation["research_item"] in self.items, "sáng đạo: thiếu vật phẩm")
+        need(all(abs(sum(d["weights"].values()) - 1) < 1e-6 for d in self.creation["directions"]), "sáng đạo: trọng số hướng phải bằng 1")
+        for t in self.timelines.values():
+            need(t["token"] in self.items and all(e["relic"] in self.items for e in t["endings"].values()), f"dòng thời gian {t['id']} thiếu di vật")
+        need(self.karma["cut_item"] in self.items, "nhân quả: thiếu vật phẩm cắt")
+        for k in self.karma_kinds.values():
+            errs += self.validate_reward(k["reward"], f"nhân quả {k['id']}")
+        need(all(e["kind"] in self.karma_kinds for e in self.karma["events"].values()), "nhân quả: sự kiện sai loại")
+        need(all(x["id"] in self.items for x in self.library["exchange"]), "đạo tàng: vật phẩm đổi sai")
         return errs
 
     def validate_reward(self, rw: dict, ctx: str) -> list[str]:

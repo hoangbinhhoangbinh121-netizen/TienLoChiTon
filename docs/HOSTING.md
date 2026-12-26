@@ -32,7 +32,7 @@ Phổ biến ở các dịch vụ hosting bot giá rẻ / miễn phí.
 1. Tạo server loại **Python**, chọn phiên bản **3.11 / 3.12**.
 2. Đưa code lên:
    - Panel có ô **Git Repo**: điền `https://github.com/hoangbinhhoangbinh121-netizen/TienLoChiTon` (repo riêng tư thì điền thêm username + Personal Access Token).
-   - Hoặc **File Manager → Upload** file `thaiso_v1.0.1.zip` → chuột phải **Unarchive** → chuyển nội dung thư mục `thaiso/` ra ngoài thư mục gốc.
+   - Hoặc **File Manager → Upload** file `thaiso_v1.1.0.zip` → chuột phải **Unarchive** → chuyển nội dung thư mục `thaiso/` ra ngoài thư mục gốc.
 3. **Startup**: file chạy (`App py file` / `BOT PY FILE`) = `main.py`; file thư viện = `requirements.txt`.
 4. Bấm **Start** một lần: bot tự tạo `.env` rồi dừng. Mở `.env` trong File Manager, điền `DISCORD_TOKEN`, `ADMIN_IDS` (hoặc điền ở tab Startup nếu panel có).
 5. Bấm **Start** lại, xem Console. Database `thaiso.db` nằm trong thư mục server, không mất khi khởi động lại.
@@ -40,7 +40,7 @@ Phổ biến ở các dịch vụ hosting bot giá rẻ / miễn phí.
 ### Server panel loại Node.js (báo `Cannot find module '/home/container/index.js'`)
 Bot là Python, nhưng repo có sẵn `index.js` để chạy được trên server Node:
 1. Đưa code vào **thư mục gốc** của server (`/home/container`): tab **GitHub** / Git Repo điền link repo, hoặc
-   upload `thaiso_v1.0.1.zip` → Unarchive → chuyển **nội dung** thư mục `thaiso/` ra ngoài. Phải thấy `index.js`, `main.py`, `bot/` ở ngay thư mục gốc.
+   upload `thaiso_v1.1.0.zip` → Unarchive → chuyển **nội dung** thư mục `thaiso/` ra ngoài. Phải thấy `index.js`, `main.py`, `bot/` ở ngay thư mục gốc.
 2. Startup: `MAIN_FILE` (file chạy) = `index.js`.
 3. Start: `index.js` tìm Python ≥ 3.11, tự cài thư viện vào `.pydeps` (lần đầu 1–3 phút), rồi chạy `main.py`.
 4. Console báo *Server này là Node.js và KHÔNG có Python* → vào **Startup → Docker Image** chọn Python 3.12

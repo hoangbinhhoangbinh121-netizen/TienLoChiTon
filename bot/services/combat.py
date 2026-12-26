@@ -283,6 +283,8 @@ class CombatService(Service):
             use = it.get("use") or {}
             if "category" in f and it["category"] != f["category"]:
                 continue
+            if "ids" in f and it["id"] not in f["ids"] or it["id"] in f.get("exclude_ids", ()):
+                continue
             if "use_types" in f and use.get("type") not in f["use_types"]:
                 continue
             if f.get("exclude_special_techniques") and it["id"] in special:

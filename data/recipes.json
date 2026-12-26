@@ -3066,5 +3066,761 @@
    "linh_thach": "48050"
   },
   "base_success": 60
+ },
+ {
+  "id": "rc_khai_linh_su_vp_khai_linh_su_0",
+  "profession": "khai_linh_su",
+  "output": "vp_khai_linh_su_0",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vm_khai_linh_su",
+    "qty": 3
+   },
+   {
+    "item": "hac_thiet",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "3000"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_khai_linh_su_vp_khai_linh_su_1",
+  "profession": "khai_linh_su",
+  "output": "vp_khai_linh_su_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vp_khai_linh_su_0",
+    "qty": 3
+   },
+   {
+    "item": "vm_khai_linh_su",
+    "qty": 5
+   }
+  ],
+  "level_req": 15,
+  "exp": 180,
+  "cost": {
+   "linh_thach": "30000"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_menh_van_su_vp_menh_van_su_0",
+  "profession": "menh_van_su",
+  "output": "vp_menh_van_su_0",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vm_menh_van_su",
+    "qty": 3
+   },
+   {
+    "item": "xich_thiet",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "3000"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_menh_van_su_vp_menh_van_su_1",
+  "profession": "menh_van_su",
+  "output": "vp_menh_van_su_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vp_menh_van_su_0",
+    "qty": 3
+   },
+   {
+    "item": "vm_menh_van_su",
+    "qty": 5
+   }
+  ],
+  "level_req": 15,
+  "exp": 180,
+  "cost": {
+   "linh_thach": "30000"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_nhan_qua_su_vp_nhan_qua_su_0",
+  "profession": "nhan_qua_su",
+  "output": "vp_nhan_qua_su_0",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vm_nhan_qua_su",
+    "qty": 3
+   },
+   {
+    "item": "thanh_thiet",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "3000"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_nhan_qua_su_vp_nhan_qua_su_1",
+  "profession": "nhan_qua_su",
+  "output": "vp_nhan_qua_su_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vp_nhan_qua_su_0",
+    "qty": 3
+   },
+   {
+    "item": "vm_nhan_qua_su",
+    "qty": 5
+   }
+  ],
+  "level_req": 15,
+  "exp": 180,
+  "cost": {
+   "linh_thach": "30000"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_su_dao_su_vp_su_dao_su_0",
+  "profession": "su_dao_su",
+  "output": "vp_su_dao_su_0",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vm_su_dao_su",
+    "qty": 3
+   },
+   {
+    "item": "tu_thiet",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "3000"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_su_dao_su_vp_su_dao_su_1",
+  "profession": "su_dao_su",
+  "output": "vp_su_dao_su_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vp_su_dao_su_0",
+    "qty": 3
+   },
+   {
+    "item": "vm_su_dao_su",
+    "qty": 5
+   }
+  ],
+  "level_req": 15,
+  "exp": 180,
+  "cost": {
+   "linh_thach": "30000"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_thoi_khong_su_vp_thoi_khong_su_0",
+  "profession": "thoi_khong_su",
+  "output": "vp_thoi_khong_su_0",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vm_thoi_khong_su",
+    "qty": 3
+   },
+   {
+    "item": "bach_thiet",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "3000"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_thoi_khong_su_vp_thoi_khong_su_1",
+  "profession": "thoi_khong_su",
+  "output": "vp_thoi_khong_su_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vp_thoi_khong_su_0",
+    "qty": 3
+   },
+   {
+    "item": "vm_thoi_khong_su",
+    "qty": 5
+   }
+  ],
+  "level_req": 15,
+  "exp": 180,
+  "cost": {
+   "linh_thach": "30000"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_thien_luat_su_vp_thien_luat_su_0",
+  "profession": "thien_luat_su",
+  "output": "vp_thien_luat_su_0",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vm_thien_luat_su",
+    "qty": 3
+   },
+   {
+    "item": "kim_thiet",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "3000"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_thien_luat_su_vp_thien_luat_su_1",
+  "profession": "thien_luat_su",
+  "output": "vp_thien_luat_su_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vp_thien_luat_su_0",
+    "qty": 3
+   },
+   {
+    "item": "vm_thien_luat_su",
+    "qty": 5
+   }
+  ],
+  "level_req": 15,
+  "exp": 180,
+  "cost": {
+   "linh_thach": "30000"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_dao_thong_su_vp_dao_thong_su_0",
+  "profession": "dao_thong_su",
+  "output": "vp_dao_thong_su_0",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vm_dao_thong_su",
+    "qty": 3
+   },
+   {
+    "item": "huyen_thiet",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "3000"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_dao_thong_su_vp_dao_thong_su_1",
+  "profession": "dao_thong_su",
+  "output": "vp_dao_thong_su_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vp_dao_thong_su_0",
+    "qty": 3
+   },
+   {
+    "item": "vm_dao_thong_su",
+    "qty": 5
+   }
+  ],
+  "level_req": 15,
+  "exp": 180,
+  "cost": {
+   "linh_thach": "30000"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_dien_hoa_su_vp_dien_hoa_su_0",
+  "profession": "dien_hoa_su",
+  "output": "vp_dien_hoa_su_0",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vm_dien_hoa_su",
+    "qty": 3
+   },
+   {
+    "item": "luu_thiet",
+    "qty": 2
+   }
+  ],
+  "level_req": 0,
+  "exp": 40,
+  "cost": {
+   "linh_thach": "3000"
+  },
+  "base_success": 90
+ },
+ {
+  "id": "rc_dien_hoa_su_vp_dien_hoa_su_1",
+  "profession": "dien_hoa_su",
+  "output": "vp_dien_hoa_su_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vp_dien_hoa_su_0",
+    "qty": 3
+   },
+   {
+    "item": "vm_dien_hoa_su",
+    "qty": 5
+   }
+  ],
+  "level_req": 15,
+  "exp": 180,
+  "cost": {
+   "linh_thach": "30000"
+  },
+  "base_success": 75
+ },
+ {
+  "id": "rc_khai_linh_su_khai_linh_tinh_hoa",
+  "profession": "khai_linh_su",
+  "output": "khai_linh_tinh_hoa",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vm_khai_linh_su",
+    "qty": 4
+   },
+   {
+    "item": "core_linh_thach_0",
+    "qty": 2
+   }
+  ],
+  "level_req": 3,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "5000"
+  },
+  "base_success": 87
+ },
+ {
+  "id": "rc_nhan_qua_su_nhan_qua_thach",
+  "profession": "nhan_qua_su",
+  "output": "nhan_qua_thach",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "vm_nhan_qua_su",
+    "qty": 5
+   },
+   {
+    "item": "vm_menh_van_su",
+    "qty": 2
+   }
+  ],
+  "level_req": 3,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "8000"
+  },
+  "base_success": 87
+ },
+ {
+  "id": "rc_dien_hoa_su_core_dan_duoc_1",
+  "profession": "dien_hoa_su",
+  "output": "core_dan_duoc_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_dan_duoc_0",
+    "qty": 4
+   }
+  ],
+  "level_req": 5,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "2000"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_dien_hoa_su_core_dan_duoc_2",
+  "profession": "dien_hoa_su",
+  "output": "core_dan_duoc_2",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_dan_duoc_1",
+    "qty": 4
+   }
+  ],
+  "level_req": 18,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12000"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_dien_hoa_su_core_linh_thach_1",
+  "profession": "dien_hoa_su",
+  "output": "core_linh_thach_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_linh_thach_0",
+    "qty": 4
+   }
+  ],
+  "level_req": 5,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "2000"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_dien_hoa_su_core_linh_thach_2",
+  "profession": "dien_hoa_su",
+  "output": "core_linh_thach_2",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_linh_thach_1",
+    "qty": 4
+   }
+  ],
+  "level_req": 18,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12000"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_dien_hoa_su_core_cong_phap_1",
+  "profession": "dien_hoa_su",
+  "output": "core_cong_phap_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_cong_phap_0",
+    "qty": 4
+   }
+  ],
+  "level_req": 5,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "2000"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_dien_hoa_su_core_cong_phap_2",
+  "profession": "dien_hoa_su",
+  "output": "core_cong_phap_2",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_cong_phap_1",
+    "qty": 4
+   }
+  ],
+  "level_req": 18,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12000"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_dien_hoa_su_core_tran_phap_1",
+  "profession": "dien_hoa_su",
+  "output": "core_tran_phap_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_tran_phap_0",
+    "qty": 4
+   }
+  ],
+  "level_req": 5,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "2000"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_dien_hoa_su_core_tran_phap_2",
+  "profession": "dien_hoa_su",
+  "output": "core_tran_phap_2",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_tran_phap_1",
+    "qty": 4
+   }
+  ],
+  "level_req": 18,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12000"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_dien_hoa_su_core_linh_mach_1",
+  "profession": "dien_hoa_su",
+  "output": "core_linh_mach_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_linh_mach_0",
+    "qty": 4
+   }
+  ],
+  "level_req": 5,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "2000"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_dien_hoa_su_core_linh_mach_2",
+  "profession": "dien_hoa_su",
+  "output": "core_linh_mach_2",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_linh_mach_1",
+    "qty": 4
+   }
+  ],
+  "level_req": 18,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12000"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_dien_hoa_su_core_co_thu_1",
+  "profession": "dien_hoa_su",
+  "output": "core_co_thu_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_co_thu_0",
+    "qty": 4
+   }
+  ],
+  "level_req": 5,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "2000"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_dien_hoa_su_core_co_thu_2",
+  "profession": "dien_hoa_su",
+  "output": "core_co_thu_2",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_co_thu_1",
+    "qty": 4
+   }
+  ],
+  "level_req": 18,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12000"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_dien_hoa_su_core_son_mach_1",
+  "profession": "dien_hoa_su",
+  "output": "core_son_mach_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_son_mach_0",
+    "qty": 4
+   }
+  ],
+  "level_req": 5,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "2000"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_dien_hoa_su_core_son_mach_2",
+  "profession": "dien_hoa_su",
+  "output": "core_son_mach_2",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_son_mach_1",
+    "qty": 4
+   }
+  ],
+  "level_req": 18,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12000"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_dien_hoa_su_core_bi_canh_1",
+  "profession": "dien_hoa_su",
+  "output": "core_bi_canh_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_bi_canh_0",
+    "qty": 4
+   }
+  ],
+  "level_req": 5,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "2000"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_dien_hoa_su_core_bi_canh_2",
+  "profession": "dien_hoa_su",
+  "output": "core_bi_canh_2",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_bi_canh_1",
+    "qty": 4
+   }
+  ],
+  "level_req": 18,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12000"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_dien_hoa_su_core_tong_mon_1",
+  "profession": "dien_hoa_su",
+  "output": "core_tong_mon_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_tong_mon_0",
+    "qty": 4
+   }
+  ],
+  "level_req": 5,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "2000"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_dien_hoa_su_core_tong_mon_2",
+  "profession": "dien_hoa_su",
+  "output": "core_tong_mon_2",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_tong_mon_1",
+    "qty": 4
+   }
+  ],
+  "level_req": 18,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12000"
+  },
+  "base_success": 72
+ },
+ {
+  "id": "rc_dien_hoa_su_core_noi_canh_1",
+  "profession": "dien_hoa_su",
+  "output": "core_noi_canh_1",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_noi_canh_0",
+    "qty": 4
+   }
+  ],
+  "level_req": 5,
+  "exp": 60,
+  "cost": {
+   "linh_thach": "2000"
+  },
+  "base_success": 85
+ },
+ {
+  "id": "rc_dien_hoa_su_core_noi_canh_2",
+  "profession": "dien_hoa_su",
+  "output": "core_noi_canh_2",
+  "qty": 1,
+  "inputs": [
+   {
+    "item": "core_noi_canh_1",
+    "qty": 4
+   }
+  ],
+  "level_req": 18,
+  "exp": 160,
+  "cost": {
+   "linh_thach": "12000"
+  },
+  "base_success": 72
  }
 ]

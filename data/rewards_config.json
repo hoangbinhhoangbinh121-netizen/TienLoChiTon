@@ -84,6 +84,48 @@
    "min_realm": 0,
    "version": "1.0.0",
    "permanent": true
+  },
+  {
+   "code": "VANVATKHAIDAO",
+   "name": "Vạn Vật Khai Đạo",
+   "kind": "cap_nhat",
+   "description": "Mừng cập nhật V1.1.0.",
+   "rewards": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "500000"
+    },
+    {
+     "type": "currency",
+     "key": "linh_tinh",
+     "amount": "5000"
+    },
+    {
+     "type": "item",
+     "key": "ngo_dao_thach",
+     "qty": 50
+    },
+    {
+     "type": "item",
+     "key": "khai_linh_tinh_hoa",
+     "qty": 20
+    },
+    {
+     "type": "item",
+     "key": "nhan_qua_thach",
+     "qty": 10
+    },
+    {
+     "type": "title",
+     "key": "van_vat_khai_dao"
+    }
+   ],
+   "per_user_limit": 1,
+   "total_limit": 0,
+   "min_realm": 0,
+   "version": "1.1.0",
+   "permanent": true
   }
  ],
  "compensation_templates": [
@@ -188,6 +230,44 @@
      "key": "cultivation_speed",
      "pct": 30,
      "hours": 168
+    }
+   ]
+  },
+  {
+   "id": "cap_nhat_v110",
+   "name": "Gói Đền Bù Cập Nhật V1.1.0",
+   "kind": "cap_nhat",
+   "rewards": [
+    {
+     "type": "currency",
+     "key": "linh_thach",
+     "amount": "300000"
+    },
+    {
+     "type": "currency",
+     "key": "linh_tinh",
+     "amount": "3000"
+    },
+    {
+     "type": "item",
+     "key": "ngo_dao_thach",
+     "qty": 20
+    },
+    {
+     "type": "item",
+     "key": "khai_linh_tinh_hoa",
+     "qty": 10
+    },
+    {
+     "type": "item",
+     "key": "nhan_qua_thach",
+     "qty": 5
+    },
+    {
+     "type": "buff",
+     "key": "cultivation_speed",
+     "pct": 25,
+     "hours": 72
     }
    ]
   }

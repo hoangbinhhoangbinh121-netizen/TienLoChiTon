@@ -632,5 +632,121 @@
    }
   ],
   "hidden": true
+ },
+ {
+  "id": "linh_vat_5",
+  "name": "Vạn linh quy tụ",
+  "event": "SPIRIT_ADOPTED",
+  "count": 5,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "title",
+    "key": "van_linh_chi_huu"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "linh_vat_thanh_dao",
+  "name": "Vạn vật thành đạo",
+  "event": "SPIRIT_EVOLVED",
+  "count": 1,
+  "filter": {
+   "stage": 6
+  },
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "dao_tinh",
+    "amount": "20"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "sang_canh_gioi",
+  "name": "Khai cảnh",
+  "event": "CUSTOM_REALM_RECOGNIZED",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "title",
+    "key": "khai_canh_to_su"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "lap_dao_thong",
+  "name": "Khai tông lập đạo",
+  "event": "DOCTRINE_FOUNDED",
+  "count": 1,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "title",
+    "key": "dao_thong_to_su"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "thoi_khong_10",
+  "name": "Du khách thời không",
+  "event": "TIMELINE_FINISHED",
+  "count": 10,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "title",
+    "key": "du_khach_thoi_khong"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "dao_tang_10",
+  "name": "Tàng kinh chi chủ",
+  "event": "LIBRARY_PUBLISHED",
+  "count": 10,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "title",
+    "key": "tang_kinh_chu"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "nhan_qua_10",
+  "name": "Liễu kết nhân quả",
+  "event": "KARMA_RESOLVED",
+  "count": 10,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "title",
+    "key": "lieu_ket_nhan_qua"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "thien_menh_30",
+  "name": "Thuận thiên mà hành",
+  "event": "DESTINY_COMPLETED",
+  "count": 30,
+  "filter": {},
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "dao_tinh",
+    "amount": "10"
+   }
+  ],
+  "hidden": false
  }
 ]

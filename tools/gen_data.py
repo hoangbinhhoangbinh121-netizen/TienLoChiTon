@@ -8,8 +8,12 @@ from __future__ import annotations
 
 import json
 import random
+import sys
 import unicodedata
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gen_data_v11 as V11  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data"
@@ -778,7 +782,7 @@ def gen_npcs(regions, professions):
 
 
 # ---------------------------------------------------------------- nghề nghiệp
-def gen_professions():
+def gen_professions(v11: bool = True):
     data = [
         ("luyen_dan_su", "Luyện Đan Sư", "Luyện chế đan dược từ linh dược.", ["linh_thuc_su"]),
         ("luyen_khi_su", "Luyện Khí Sư", "Rèn đúc pháp bảo, công cụ.", ["giam_bao_su", "tran_phap_su"]),
@@ -793,6 +797,8 @@ def gen_professions():
         ("dao_van_su", "Đạo Văn Sư", "Khắc đạo văn lên pháp bảo.", ["phu_luc_su", "luyen_khi_su"]),
         ("cong_phap_dien_hoa_su", "Công Pháp Diễn Hóa Sư", "Diễn hóa, sửa khiếm khuyết công pháp.", ["dao_van_su"]),
     ]
+    if v11:
+        data += [p[:4] for p in V11.NEW_PROFS]
     specs = ["Tinh Thông", "Tiết Kiệm", "Kỳ Tài", "Đại Sư"]
     return [{"id": a, "name": b, "desc": c, "synergy": d, "emoji": f"ui.prof_{a}",
              "tools": [f"tool_{a}_{g}" for g in range(3)],
@@ -1101,6 +1107,7 @@ def gen_rewards_config():
                      {"type": "item", "key": "ngo_dao_thach", "qty": 20}, {"type": "item", "key": "linh_duoc_tinh_hoa", "qty": 10},
                      {"type": "item", "key": "phap_bao_khoi_nguyen", "qty": 1}],
          "per_user_limit": 1, "total_limit": 0, "min_realm": 0, "version": "1.0.0", "permanent": True},
+        V11.GIFTCODE,
     ]
     comp_templates = [
         {"id": "bao_tri_lon", "name": "Gói Đền Bù Bảo Trì Lớn", "kind": "bao_tri",
@@ -1115,6 +1122,7 @@ def gen_rewards_config():
                      {"type": "item", "key": "co_co_dan", "qty": 30}, {"type": "item", "key": "ruong_tu_chon_nguyen_lieu", "qty": 10},
                      {"type": "item", "key": "ruong_tu_chon_phap_bao", "qty": 3}, {"type": "title", "key": "bat_diet_chi_nhan"},
                      {"type": "buff", "key": "cultivation_speed", "pct": 30, "hours": 168}]},
+        V11.COMP_TEMPLATE,
     ]
     comp_kinds = {"bao_tri": "Đền bù bảo trì", "mat_ket_noi": "Đền bù mất kết nối", "loi_database": "Đền bù lỗi database",
                   "loi_gameplay": "Đền bù lỗi gameplay", "cap_nhat": "Đền bù cập nhật", "rollback": "Đền bù rollback",
@@ -1152,8 +1160,9 @@ def main():
     roots, bodies, mutations = gen_talents()
     beasts = gen_beasts(regions)
     profs = gen_professions()
-    npcs = gen_npcs(regions, profs)
-    recipes = gen_recipes(profs, idx, items, skills)
+    npcs = gen_npcs(regions, gen_professions(v11=False))  # NPC V1.0 giữ nguyên
+    items.update({i["id"]: i for i in V11.items_v11()})
+    recipes = gen_recipes(profs, idx, items, skills) + V11.recipes_v11(idx["ores"])
     enemies, guardians, bosses, dungeons = gen_enemies(regions)
     for reg in regions:
         reg["resources"] = [idx["herbs"][(reg["idx"] * 3 + k) % 80] for k in range(3)] + \
@@ -1172,7 +1181,7 @@ def main():
         for rw in gc["rewards"]:
             if rw["type"] == "item":
                 assert rw["key"] in items, rw
-    dump("meta", {"version": "1.0.0", "codename": "Kỷ Nguyên Khai Đạo", "grades": GRADES, "grade_colors": GRADE_COLORS,
+    dump("meta", {"version": "1.1.0", "codename": "Vạn Vật Khai Đạo", "grades": GRADES, "grade_colors": GRADE_COLORS,
                   "elements": [{"id": a, "name": b, "emoji": c} for a, b, c in ELEMENTS], "counters": COUNTERS,
                   "generates": GENERATES, "eras": [{"name": a, "desc": b} for a, b in ERAS],
                   "mechanics": [{"id": a, "desc": b} for a, b in MECHANICS], "mastery_names": MASTERY,
@@ -1194,15 +1203,17 @@ def main():
     dump("professions", profs)
     dump("recipes", recipes)
     dump("enemies", {"enemies": enemies, "guardians": guardians, "bosses": bosses, "dungeons": dungeons})
-    dump("quests", gen_quests())
-    dump("achievements", gen_achievements())
-    dump("titles", gen_titles())
+    dump("quests", gen_quests() + V11.quests_v11())
+    dump("achievements", gen_achievements() + V11.achievements_v11())
+    dump("titles", gen_titles() | V11.titles_v11())
     dump("origins", gen_origins())
     dump("orientations", gen_orientations())
     dump("meridians", gen_meridians())
     dump("shop", gen_shops(items, idx))
-    dump("world_events", gen_world_events(regions))
+    dump("world_events", gen_world_events(regions) + [V11.OMEN_EVENT])
     dump("rewards_config", rcfg)
+    for name, table in V11.tables_v11().items():
+        dump(name, table)
     print(f"realms={len(realms)} daos=108 roots={len(roots)} bodies={len(bodies)} mutations={len(mutations)} "
           f"techs={len(techs)} skills={len(skills)} items={len(items)} beasts={len(beasts)} regions={len(regions)} "
           f"npcs={len(npcs)} recipes={len(recipes)} legacies={len(idx['legacies'])}")

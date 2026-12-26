@@ -1,0 +1,767 @@
+[
+ {
+  "id": "mat_phap",
+  "name": "Mạt Pháp Kỷ",
+  "theme": "Linh khí suy kiệt",
+  "realm_req": 1,
+  "resources": [
+   "Tàn Linh Tinh",
+   "Khô Tuyền Thủy",
+   "Mạt Pháp Tro"
+  ],
+  "emoji": "timeline.mat_phap_gate",
+  "nodes": [
+   {
+    "title": "Giếng linh cạn",
+    "npc": "Lão Tàn",
+    "choices": [
+     {
+      "label": "Đào sâu mạch giếng",
+      "axis": "thuan",
+      "stat": "dao_tam",
+      "res": 0
+     },
+     {
+      "label": "Chia nước cho dân",
+      "axis": "nghich",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Phong ấn giếng",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 2
+     }
+    ]
+   },
+   {
+    "title": "Tông môn hoang phế",
+    "npc": "Cố Vô Linh",
+    "choices": [
+     {
+      "label": "Dựng lại sơn môn",
+      "axis": "thuan",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Lục tìm tàng khố",
+      "axis": "nghich",
+      "stat": "khi_van",
+      "res": 2
+     },
+     {
+      "label": "Đọc bia cổ",
+      "axis": "trung",
+      "stat": "than_hon",
+      "res": 0
+     }
+    ]
+   },
+   {
+    "title": "Đoàn người di cư",
+    "npc": "Tiểu Mộc",
+    "choices": [
+     {
+      "label": "Hộ tống đoàn người",
+      "axis": "thuan",
+      "stat": "than_hon",
+      "res": 2
+     },
+     {
+      "label": "Đoạt linh thạch dự trữ",
+      "axis": "nghich",
+      "stat": "linh_luc",
+      "res": 0
+     },
+     {
+      "label": "Chỉ đường rồi rời đi",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 1
+     }
+    ]
+   },
+   {
+    "title": "Trận nhãn cuối cùng",
+    "npc": "Thẩm Khô",
+    "choices": [
+     {
+      "label": "Truyền linh lực giữ trận",
+      "axis": "thuan",
+      "stat": "linh_luc",
+      "res": 0
+     },
+     {
+      "label": "Rút trận lấy linh",
+      "axis": "nghich",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Quan sát trận văn",
+      "axis": "trung",
+      "stat": "than_hon",
+      "res": 2
+     }
+    ]
+   },
+   {
+    "title": "Hơi thở cuối của linh mạch",
+    "npc": "Bạch Cốt Nhân",
+    "choices": [
+     {
+      "label": "Hiến linh cứu mạch",
+      "axis": "thuan",
+      "stat": "dao_tam",
+      "res": 1
+     },
+     {
+      "label": "Luyện hóa linh mạch",
+      "axis": "nghich",
+      "stat": "khi_van",
+      "res": 2
+     },
+     {
+      "label": "Ghi lại đạo vận",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 0
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "thuan": {
+    "name": "Linh Tuyền Tái Sinh",
+    "relic": "relic_mat_phap_0"
+   },
+   "nghich": {
+    "name": "Độc Chiếm Tàn Linh",
+    "relic": "relic_mat_phap_1"
+   },
+   "trung": {
+    "name": "Người Chép Mạt Pháp",
+    "relic": "relic_mat_phap_2"
+   }
+  },
+  "token": "relic_mat_phap_3",
+  "quest": {
+   "res": 0,
+   "qty": 3
+  }
+ },
+ {
+  "id": "van_thu",
+  "name": "Vạn Thú Kỷ",
+  "theme": "Linh thú thống trị",
+  "realm_req": 4,
+  "resources": [
+   "Thú Vương Lân",
+   "Huyết Nguyệt Nha",
+   "Bách Thú Phù"
+  ],
+  "emoji": "timeline.van_thu_gate",
+  "nodes": [
+   {
+    "title": "Trại nhốt nhân tộc",
+    "npc": "Kim Sư Vương",
+    "choices": [
+     {
+      "label": "Đàm phán thả người",
+      "axis": "thuan",
+      "stat": "dao_tam",
+      "res": 0
+     },
+     {
+      "label": "Phá trại trong đêm",
+      "axis": "nghich",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Trà trộn dò xét",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 2
+     }
+    ]
+   },
+   {
+    "title": "Săn hội trăng máu",
+    "npc": "A Lang",
+    "choices": [
+     {
+      "label": "Bảo vệ thú non",
+      "axis": "thuan",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Tranh đoạt thủ khoa",
+      "axis": "nghich",
+      "stat": "khi_van",
+      "res": 2
+     },
+     {
+      "label": "Ghi chép tập tính",
+      "axis": "trung",
+      "stat": "than_hon",
+      "res": 0
+     }
+    ]
+   },
+   {
+    "title": "Hội đồng bách thú",
+    "npc": "Hồ Tam Nương",
+    "choices": [
+     {
+      "label": "Nói lý trước hội đồng",
+      "axis": "thuan",
+      "stat": "than_hon",
+      "res": 2
+     },
+     {
+      "label": "Thách đấu thú tướng",
+      "axis": "nghich",
+      "stat": "linh_luc",
+      "res": 0
+     },
+     {
+      "label": "Lặng nghe tranh luận",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 1
+     }
+    ]
+   },
+   {
+    "title": "Hang thú vương",
+    "npc": "Quy Tướng",
+    "choices": [
+     {
+      "label": "Chữa thương cho vương",
+      "axis": "thuan",
+      "stat": "linh_luc",
+      "res": 0
+     },
+     {
+      "label": "Ám sát thú vương",
+      "axis": "nghich",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Tìm cổ khế ước",
+      "axis": "trung",
+      "stat": "than_hon",
+      "res": 2
+     }
+    ]
+   },
+   {
+    "title": "Đêm đổi ngôi",
+    "npc": "Vũ Hoàng",
+    "choices": [
+     {
+      "label": "Lập minh ước nhân thú",
+      "axis": "thuan",
+      "stat": "dao_tam",
+      "res": 1
+     },
+     {
+      "label": "Đăng ngôi thú chủ",
+      "axis": "nghich",
+      "stat": "khi_van",
+      "res": 2
+     },
+     {
+      "label": "Rời đi trong im lặng",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 0
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "thuan": {
+    "name": "Nhân Thú Đồng Minh",
+    "relic": "relic_van_thu_0"
+   },
+   "nghich": {
+    "name": "Bách Thú Chi Chủ",
+    "relic": "relic_van_thu_1"
+   },
+   "trung": {
+    "name": "Người Ghi Cổ Khế",
+    "relic": "relic_van_thu_2"
+   }
+  },
+  "token": "relic_van_thu_3",
+  "quest": {
+   "res": 1,
+   "qty": 3
+  }
+ },
+ {
+  "id": "that_truyen",
+  "name": "Thất Truyền Kỷ",
+  "theme": "Công pháp thất truyền",
+  "realm_req": 7,
+  "resources": [
+   "Tàn Hiệt Cổ Kinh",
+   "Đạo Âm Thạch",
+   "Vô Tự Trúc Giản"
+  ],
+  "emoji": "timeline.that_truyen_gate",
+  "nodes": [
+   {
+    "title": "Thư các cháy dở",
+    "npc": "Thư Si",
+    "choices": [
+     {
+      "label": "Lao vào cứu thư",
+      "axis": "thuan",
+      "stat": "dao_tam",
+      "res": 0
+     },
+     {
+      "label": "Chiếm bộ kinh quý",
+      "axis": "nghich",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Chép lại tro tàn",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 2
+     }
+    ]
+   },
+   {
+    "title": "Kẻ truyền miệng",
+    "npc": "Mặc Tử Du",
+    "choices": [
+     {
+      "label": "Bái sư học khẩu quyết",
+      "axis": "thuan",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Ép giao khẩu quyết",
+      "axis": "nghich",
+      "stat": "khi_van",
+      "res": 2
+     },
+     {
+      "label": "Đối chiếu dị bản",
+      "axis": "trung",
+      "stat": "than_hon",
+      "res": 0
+     }
+    ]
+   },
+   {
+    "title": "Bia đá vô tự",
+    "npc": "Câm Đạo Nhân",
+    "choices": [
+     {
+      "label": "Khắc lại kinh văn",
+      "axis": "thuan",
+      "stat": "than_hon",
+      "res": 2
+     },
+     {
+      "label": "Đập bia lấy tinh",
+      "axis": "nghich",
+      "stat": "linh_luc",
+      "res": 0
+     },
+     {
+      "label": "Tọa thiền trước bia",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 1
+     }
+    ]
+   },
+   {
+    "title": "Hội đấu kinh",
+    "npc": "Lục Vô Tự",
+    "choices": [
+     {
+      "label": "Công bố kinh tàn",
+      "axis": "thuan",
+      "stat": "linh_luc",
+      "res": 0
+     },
+     {
+      "label": "Bán kinh giá cao",
+      "axis": "nghich",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Sửa lỗi dị bản",
+      "axis": "trung",
+      "stat": "than_hon",
+      "res": 2
+     }
+    ]
+   },
+   {
+    "title": "Trang cuối cùng",
+    "npc": "Ấn Lão",
+    "choices": [
+     {
+      "label": "Truyền cho hậu thế",
+      "axis": "thuan",
+      "stat": "dao_tam",
+      "res": 1
+     },
+     {
+      "label": "Độc tu trang cuối",
+      "axis": "nghich",
+      "stat": "khi_van",
+      "res": 2
+     },
+     {
+      "label": "Để trống trang cuối",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 0
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "thuan": {
+    "name": "Khai Tông Truyền Pháp",
+    "relic": "relic_that_truyen_0"
+   },
+   "nghich": {
+    "name": "Độc Bộ Cổ Kinh",
+    "relic": "relic_that_truyen_1"
+   },
+   "trung": {
+    "name": "Vô Tự Chân Kinh",
+    "relic": "relic_that_truyen_2"
+   }
+  },
+  "token": "relic_that_truyen_3",
+  "quest": {
+   "res": 2,
+   "qty": 3
+  }
+ },
+ {
+  "id": "vo_thien",
+  "name": "Vô Thiên Kỷ",
+  "theme": "Thiên Đạo chưa hình thành",
+  "realm_req": 11,
+  "resources": [
+   "Hỗn Độn Nguyên Khí",
+   "Sơ Khai Đạo Văn",
+   "Vô Luật Kết Tinh"
+  ],
+  "emoji": "timeline.vo_thien_gate",
+  "nodes": [
+   {
+    "title": "Trời đất chưa phân",
+    "npc": "Nguyên Sơ",
+    "choices": [
+     {
+      "label": "Nâng trời mở đất",
+      "axis": "thuan",
+      "stat": "dao_tam",
+      "res": 0
+     },
+     {
+      "label": "Nuốt hỗn độn khí",
+      "axis": "nghich",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Đứng giữa hỗn độn",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 2
+     }
+    ]
+   },
+   {
+    "title": "Sinh linh đầu tiên",
+    "npc": "Hỗn Đồng",
+    "choices": [
+     {
+      "label": "Dạy sinh linh dẫn khí",
+      "axis": "thuan",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Thu làm nô bộc",
+      "axis": "nghich",
+      "stat": "khi_van",
+      "res": 2
+     },
+     {
+      "label": "Đặt tên cho vạn vật",
+      "axis": "trung",
+      "stat": "than_hon",
+      "res": 0
+     }
+    ]
+   },
+   {
+    "title": "Quy luật hỗn loạn",
+    "npc": "Vô Danh Thị",
+    "choices": [
+     {
+      "label": "Đặt ra quy luật",
+      "axis": "thuan",
+      "stat": "than_hon",
+      "res": 2
+     },
+     {
+      "label": "Lợi dụng khe hở",
+      "axis": "nghich",
+      "stat": "linh_luc",
+      "res": 0
+     },
+     {
+      "label": "Đo đạc dao động",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 1
+     }
+    ]
+   },
+   {
+    "title": "Hạt giống Thiên Đạo",
+    "npc": "Khai Nhật",
+    "choices": [
+     {
+      "label": "Gieo hạt giống",
+      "axis": "thuan",
+      "stat": "linh_luc",
+      "res": 0
+     },
+     {
+      "label": "Dung hợp hạt giống",
+      "axis": "nghich",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Canh giữ hạt giống",
+      "axis": "trung",
+      "stat": "than_hon",
+      "res": 2
+     }
+    ]
+   },
+   {
+    "title": "Tiếng gọi đầu tiên",
+    "npc": "Tịch Diệt",
+    "choices": [
+     {
+      "label": "Trao ý chí cho trời",
+      "axis": "thuan",
+      "stat": "dao_tam",
+      "res": 1
+     },
+     {
+      "label": "Thay trời hành đạo",
+      "axis": "nghich",
+      "stat": "khi_van",
+      "res": 2
+     },
+     {
+      "label": "Để trời tự chọn",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 0
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "thuan": {
+    "name": "Khai Thiên Lập Luật",
+    "relic": "relic_vo_thien_0"
+   },
+   "nghich": {
+    "name": "Tự Thân Vi Thiên",
+    "relic": "relic_vo_thien_1"
+   },
+   "trung": {
+    "name": "Thiên Đạo Tự Sinh",
+    "relic": "relic_vo_thien_2"
+   }
+  },
+  "token": "relic_vo_thien_3",
+  "quest": {
+   "res": 0,
+   "qty": 3
+  }
+ },
+ {
+  "id": "tang_dao",
+  "name": "Táng Đạo Kỷ",
+  "theme": "Kỷ nguyên đã biến mất",
+  "realm_req": 16,
+  "resources": [
+   "Táng Đạo Tro Tàn",
+   "Kỷ Nguyên Tàn Ảnh",
+   "Vĩnh Tịch Sa"
+  ],
+  "emoji": "timeline.tang_dao_gate",
+  "nodes": [
+   {
+    "title": "Lăng mộ kỷ nguyên",
+    "npc": "Thủ Mộ Nhân",
+    "choices": [
+     {
+      "label": "Thắp đèn trường minh",
+      "axis": "thuan",
+      "stat": "dao_tam",
+      "res": 0
+     },
+     {
+      "label": "Mở quan tài đế",
+      "axis": "nghich",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Vẽ lại bích họa",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 2
+     }
+    ]
+   },
+   {
+    "title": "Tàn ảnh chúng sinh",
+    "npc": "Di Quang",
+    "choices": [
+     {
+      "label": "Siêu độ tàn ảnh",
+      "axis": "thuan",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Thu tàn ảnh luyện khí",
+      "axis": "nghich",
+      "stat": "khi_van",
+      "res": 2
+     },
+     {
+      "label": "Hỏi chuyện xưa",
+      "axis": "trung",
+      "stat": "than_hon",
+      "res": 0
+     }
+    ]
+   },
+   {
+    "title": "Đồng hồ ngừng trôi",
+    "npc": "Mạt Đế",
+    "choices": [
+     {
+      "label": "Lên dây thời gian",
+      "axis": "thuan",
+      "stat": "than_hon",
+      "res": 2
+     },
+     {
+      "label": "Rút cát thời gian",
+      "axis": "nghich",
+      "stat": "linh_luc",
+      "res": 0
+     },
+     {
+      "label": "Đếm từng hạt cát",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 1
+     }
+    ]
+   },
+   {
+    "title": "Đế vương cuối cùng",
+    "npc": "Ảnh Vô Ngân",
+    "choices": [
+     {
+      "label": "Hoàn nguyện cho đế",
+      "axis": "thuan",
+      "stat": "linh_luc",
+      "res": 0
+     },
+     {
+      "label": "Đoạt đế ấn",
+      "axis": "nghich",
+      "stat": "the_chat",
+      "res": 1
+     },
+     {
+      "label": "Chép đế thư",
+      "axis": "trung",
+      "stat": "than_hon",
+      "res": 2
+     }
+    ]
+   },
+   {
+    "title": "Bụi tàn khép lại",
+    "npc": "Chung Yên",
+    "choices": [
+     {
+      "label": "Mang ký ức trở về",
+      "axis": "thuan",
+      "stat": "dao_tam",
+      "res": 1
+     },
+     {
+      "label": "Mang bảo vật trở về",
+      "axis": "nghich",
+      "stat": "khi_van",
+      "res": 2
+     },
+     {
+      "label": "Khắc tên lên bia",
+      "axis": "trung",
+      "stat": "ngo_tinh",
+      "res": 0
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "thuan": {
+    "name": "Hoàn Nguyện Kỷ Nguyên",
+    "relic": "relic_tang_dao_0"
+   },
+   "nghich": {
+    "name": "Đạo Tặc Thời Gian",
+    "relic": "relic_tang_dao_1"
+   },
+   "trung": {
+    "name": "Bia Ghi Vĩnh Tịch",
+    "relic": "relic_tang_dao_2"
+   }
+  },
+  "token": "relic_tang_dao_3",
+  "quest": {
+   "res": 1,
+   "qty": 3
+  }
+ }
+]

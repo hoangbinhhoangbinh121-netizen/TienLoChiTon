@@ -322,6 +322,12 @@ class AdminCog(GameCog, name="Quản trị"):
         await ctx.send("🔄 Đang khởi động lại bot…", ephemeral=True)
         await ctx.bot.restart()
 
+    @admin.command(name="andaotang", description="Ẩn một ghi chép Đạo Tàng vi phạm")
+    @app_commands.describe(so="Số ghi chép (#)")
+    async def andaotang(self, ctx, so: int):
+        msg = await self.game.library.hide(ctx.author.id, so)
+        await self.send_embed(ctx, embed(self.game, "Đạo Tàng", "status.success", desc=msg), ephemeral=True)
+
     @admin.command(name="audit", description="Nhật ký thao tác quản trị")
     async def audit(self, ctx):
         await self.send_embed(ctx, await ua.audit_embed(self.game), ephemeral=True)

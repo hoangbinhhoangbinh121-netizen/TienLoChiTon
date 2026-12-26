@@ -1,0 +1,21 @@
+{
+ "min_realm": 5,
+ "min_dao_level": 2,
+ "cost": {
+  "linh_thach": "200000",
+  "danh_vong": "10"
+ },
+ "level_base": 100,
+ "max_level": 10,
+ "cultivation_per_level": 0.5,
+ "dao_per_level": 0.5,
+ "capacity_base": 10,
+ "capacity_per_level": 4,
+ "max_techniques": 12,
+ "npc_debates_per_day": 3,
+ "win_prestige": 12,
+ "lose_prestige": 4,
+ "learn_cost": 10,
+ "submit_contribution": 15,
+ "submit_prestige": 15
+}

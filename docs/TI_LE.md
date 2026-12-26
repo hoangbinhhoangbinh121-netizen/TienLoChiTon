@@ -107,6 +107,8 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Công cụ nghề nghiệp | — | — | — | 4.00% | 12% | 6.00% |
 | Túi linh thạch / Hạp | 0.50% | — | 1.00% | 2.00% | 10% | 3.00% |
 | Vật phẩm nhiệm vụ | — | — | 3.00% | — | — | — |
+| Linh tủy / nguyên liệu Vạn Đạo | 8.00% | 8.00% | 8.00% | 20% | 40% | 25% |
+| Khai Linh Tinh Hoa / Nhân Quả Thạch | 1.00% | — | 1.00% | 5.00% | 15% | 8.00% |
 
 ## Boss
 
@@ -118,96 +120,120 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/11) | 25% |
 | Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Đan dược (ngẫu nhiên 1/11) | 30% |
 | Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/4) | 20% |
-| Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/12) | 12% |
+| Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/20) | 12% |
 | Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/1) | 10% |
+| Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/10) | 40% |
+| Hắc Phong Yêu Vương | Khai Mệnh Cảnh | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Huyết Sa Ma Tôn | Chú Đạo Thai | Pháp bảo phẩm Linh (ngẫu nhiên 1/8) | 35% |
 | Huyết Sa Ma Tôn | Chú Đạo Thai | Vạn Tượng Đạo Tinh Thạch | 60% |
 | Huyết Sa Ma Tôn | Chú Đạo Thai | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Huyết Sa Ma Tôn | Chú Đạo Thai | Bí kíp công pháp / thần thông (ngẫu nhiên 1/28) | 25% |
 | Huyết Sa Ma Tôn | Chú Đạo Thai | Đan dược (ngẫu nhiên 1/21) | 30% |
 | Huyết Sa Ma Tôn | Chú Đạo Thai | Nguyên liệu chế tạo (ngẫu nhiên 1/6) | 20% |
-| Huyết Sa Ma Tôn | Chú Đạo Thai | Công cụ nghề nghiệp (ngẫu nhiên 1/12) | 12% |
+| Huyết Sa Ma Tôn | Chú Đạo Thai | Công cụ nghề nghiệp (ngẫu nhiên 1/20) | 12% |
 | Huyết Sa Ma Tôn | Chú Đạo Thai | Túi linh thạch / Hạp (ngẫu nhiên 1/1) | 10% |
+| Huyết Sa Ma Tôn | Chú Đạo Thai | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/18) | 40% |
+| Huyết Sa Ma Tôn | Chú Đạo Thai | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Cửu U Minh Xà | Chiếu Thần Cảnh | Pháp bảo phẩm Huyền (ngẫu nhiên 1/8) | 35% |
 | Cửu U Minh Xà | Chiếu Thần Cảnh | Hư Mệnh Đạo Tinh Thạch | 60% |
 | Cửu U Minh Xà | Chiếu Thần Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Cửu U Minh Xà | Chiếu Thần Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/36) | 25% |
 | Cửu U Minh Xà | Chiếu Thần Cảnh | Đan dược (ngẫu nhiên 1/20) | 30% |
 | Cửu U Minh Xà | Chiếu Thần Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/9) | 20% |
-| Cửu U Minh Xà | Chiếu Thần Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/12) | 12% |
+| Cửu U Minh Xà | Chiếu Thần Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/20) | 12% |
 | Cửu U Minh Xà | Chiếu Thần Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/1) | 10% |
+| Cửu U Minh Xà | Chiếu Thần Cảnh | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/28) | 40% |
+| Cửu U Minh Xà | Chiếu Thần Cảnh | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Pháp bảo phẩm Địa (ngẫu nhiên 1/8) | 35% |
 | Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Bất Hủ Linh Đạo Tinh Thạch | 60% |
 | Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/46) | 25% |
 | Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Đan dược (ngẫu nhiên 1/21) | 30% |
 | Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/8) | 20% |
-| Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/24) | 12% |
+| Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/40) | 12% |
 | Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/1) | 10% |
+| Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/28) | 40% |
+| Vạn Kiếm Tàn Hồn | Thiên Tâm Cảnh | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Pháp bảo phẩm Thiên (ngẫu nhiên 1/9) | 35% |
 | Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Ngự Tắc Đạo Tinh Thạch | 60% |
 | Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/51) | 25% |
 | Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Đan dược (ngẫu nhiên 1/21) | 30% |
 | Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/9) | 20% |
-| Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/24) | 12% |
+| Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/40) | 12% |
 | Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
+| Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/38) | 40% |
+| Luật Pháp Cự Nhân | Kiến Đạo Cảnh | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Pháp bảo phẩm Thánh (ngẫu nhiên 1/8) | 35% |
 | Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Vô Tướng Đạo Chủ Đạo Tinh Thạch | 60% |
 | Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/47) | 25% |
 | Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Đan dược (ngẫu nhiên 1/20) | 30% |
 | Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/21) | 20% |
-| Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/24) | 12% |
+| Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/40) | 12% |
 | Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
+| Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/38) | 40% |
+| Hỗn Độn Cổ Thú | Đạo Vực Cảnh | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Pháp bảo phẩm Tiên (ngẫu nhiên 1/8) | 35% |
 | Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Chưởng Mệnh Đạo Tinh Thạch | 60% |
 | Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/49) | 25% |
 | Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Đan dược (ngẫu nhiên 1/21) | 30% |
 | Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/22) | 20% |
-| Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/60) | 12% |
 | Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
+| Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/38) | 40% |
+| Tinh Hà Thôn Phệ Giả | Khai Thiên Cảnh | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Pháp bảo phẩm Thần (ngẫu nhiên 1/8) | 35% |
 | Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Thái Sơ Đạo Tổ Đạo Tinh Thạch | 60% |
 | Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Bí kíp công pháp / thần thông (ngẫu nhiên 1/44) | 25% |
 | Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Đan dược (ngẫu nhiên 1/21) | 30% |
 | Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Nguyên liệu chế tạo (ngẫu nhiên 1/21) | 20% |
-| Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Công cụ nghề nghiệp (ngẫu nhiên 1/60) | 12% |
 | Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
+| Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/38) | 40% |
+| Kỷ Nguyên Tàn Ảnh | Vạn Giới Chi Chủ | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Pháp bảo phẩm Đạo (ngẫu nhiên 1/9) | 35% |
 | Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Vô Danh Đạo Tinh Thạch | 60% |
 | Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Bí kíp công pháp / thần thông (ngẫu nhiên 1/33) | 25% |
 | Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Đan dược (ngẫu nhiên 1/21) | 30% |
 | Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Nguyên liệu chế tạo (ngẫu nhiên 1/7) | 20% |
-| Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Công cụ nghề nghiệp (ngẫu nhiên 1/60) | 12% |
 | Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
+| Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/38) | 40% |
+| Bỉ Ngạn Hoa Yêu | Ly Nhân Quả | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Pháp bảo phẩm Hỗn Nguyên (ngẫu nhiên 1/8) | 35% |
 | Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Bất Khả Định Đạo Tinh Thạch | 60% |
 | Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/31) | 25% |
 | Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Đan dược (ngẫu nhiên 1/21) | 30% |
 | Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/7) | 20% |
-| Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/60) | 12% |
 | Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
+| Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/38) | 40% |
+| Vô Danh Chi Ảnh | Bỉ Ngạn Cảnh | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Pháp bảo phẩm Thái Sơ (ngẫu nhiên 1/8) | 35% |
 | Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Nguyên Sơ Chi Ngoại Đạo Tinh Thạch | 60% |
 | Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Bí kíp công pháp / thần thông (ngẫu nhiên 1/25) | 25% |
 | Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Đan dược (ngẫu nhiên 1/21) | 30% |
 | Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Nguyên liệu chế tạo (ngẫu nhiên 1/7) | 20% |
-| Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Công cụ nghề nghiệp (ngẫu nhiên 1/60) | 12% |
 | Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
+| Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/38) | 40% |
+| Quy Tịch Ma Thần | Ngoại Đạo Cảnh | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 | Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Pháp bảo phẩm Đạo Ngoại (ngẫu nhiên 1/8) | 35% |
 | Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Nhất Niệm Vĩnh Hằng Đạo Tinh Thạch | 60% |
 | Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Đạo Tinh Thạch đột phá (ngẫu nhiên 1/3) | 20% |
 | Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Bí kíp công pháp / thần thông (ngẫu nhiên 1/24) | 25% |
 | Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Đan dược (ngẫu nhiên 1/21) | 30% |
 | Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Nguyên liệu chế tạo (ngẫu nhiên 1/7) | 20% |
-| Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Công cụ nghề nghiệp (ngẫu nhiên 1/36) | 12% |
+| Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Công cụ nghề nghiệp (ngẫu nhiên 1/60) | 12% |
 | Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Túi linh thạch / Hạp (ngẫu nhiên 1/2) | 10% |
+| Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Linh tủy / nguyên liệu Vạn Đạo (ngẫu nhiên 1/38) | 40% |
+| Nhất Niệm Thiên Ma | Vạn Hữu Quy Tịch | Khai Linh Tinh Hoa / Nhân Quả Thạch (ngẫu nhiên 1/2) | 15% |
 
 ## Mọi vật phẩm rơi ngẫu nhiên
 
@@ -229,6 +255,16 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Huyền Thủy Quyết Bí Kíp | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
 | Huyền Ti | Phàm | Thường | 5.00% | Boss: Hắc Phong Yêu Vương | 71 |
 | Hương Án Cổ | Phàm | Cực hiếm | 0.20% | Khám phá: Thanh Vân Trấn | 72 |
+| Hạ Phẩm Bí Cảnh Linh Tủy | Phàm | Hiếm | 4.00% | Boss: Hắc Phong Yêu Vương | 252 |
+| Hạ Phẩm Công Pháp Linh Tủy | Phàm | Hiếm | 4.00% | Boss: Hắc Phong Yêu Vương | 252 |
+| Hạ Phẩm Cổ Thụ Linh Tủy | Phàm | Hiếm | 4.00% | Boss: Hắc Phong Yêu Vương | 252 |
+| Hạ Phẩm Linh Mạch Linh Tủy | Phàm | Hiếm | 4.00% | Boss: Hắc Phong Yêu Vương | 252 |
+| Hạ Phẩm Linh Thạch Linh Tủy | Phàm | Hiếm | 4.00% | Boss: Hắc Phong Yêu Vương | 252 |
+| Hạ Phẩm Nội Cảnh Linh Tủy | Phàm | Hiếm | 4.00% | Boss: Hắc Phong Yêu Vương | 252 |
+| Hạ Phẩm Sơn Mạch Linh Tủy | Phàm | Hiếm | 4.00% | Boss: Hắc Phong Yêu Vương | 252 |
+| Hạ Phẩm Trận Pháp Linh Tủy | Phàm | Hiếm | 4.00% | Boss: Hắc Phong Yêu Vương | 252 |
+| Hạ Phẩm Tông Môn Linh Tủy | Phàm | Hiếm | 4.00% | Boss: Hắc Phong Yêu Vương | 252 |
+| Hạ Phẩm Đan Dược Linh Tủy | Phàm | Hiếm | 4.00% | Boss: Hắc Phong Yêu Vương | 252 |
 | Hậu Thổ Chưởng Ngọc Giản | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
 | Hậu Thổ Quyết Bí Kíp | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
 | Hắc Thiết | Phàm | Thường | 12.5% | Phó bản: Phó Bản Thanh Vân Trấn | 10 |
@@ -254,18 +290,26 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Phàm Phẩm Yêu Đan | Phàm | Dễ rơi | 28% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 240 |
 | Phá Cảnh Đan | Phàm | Hiếm | 2.73% | Boss: Hắc Phong Yêu Vương | 39 |
 | Phượng Sâm | Phàm | Thường | 12.5% | Phó bản: Phó Bản Thanh Vân Trấn | 12 |
-| Sơ Cấp Diễn Hóa Ngọc Giản | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Giám Bảo Kính | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Khôi Lỗi Đao | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Linh Sừ | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Luyện Khí Chùy | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Ngự Linh Tiêu | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Phù Bút | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Thiên Cơ Bàn | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Trận Bàn | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Tạo Giới Thạch Bút | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Đan Lô | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
-| Sơ Cấp Đạo Văn Khắc Đao | Phàm | Hiếm | 1.00% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Diễn Hóa Ngọc Giản | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Diễn Hóa Đỉnh | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Giám Bảo Kính | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Khôi Lỗi Đao | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Linh Khế Bút | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Linh Sừ | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Luyện Khí Chùy | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Mệnh Bàn | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Ngự Linh Tiêu | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Nhân Quả La Bàn | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Phù Bút | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Sử Đạo Trúc Giản | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Thiên Cơ Bàn | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Thiên Luật Thước | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Thời Không Sa Lậu | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Trận Bàn | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Tạo Giới Thạch Bút | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Đan Lô | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Đạo Thống Ấn Tỷ | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
+| Sơ Cấp Đạo Văn Khắc Đao | Phàm | Cực hiếm | 0.60% | Boss: Hắc Phong Yêu Vương | 108 |
 | Thanh Hoa | Phàm | Thường | 12% | Bí cảnh: Lạc Hà Thôn Bí Cảnh | 9 |
 | Thanh Mộc Chưởng Ngọc Giản | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
 | Thanh Mộc Quyết Bí Kíp | Phàm | Hiếm | 2.27% | Boss: Hắc Phong Yêu Vương | 39 |
@@ -298,9 +342,11 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Canh Kim Kinh Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Canh Kim Kiếm Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Chú Đạo Thai Đạo Tinh Thạch | Linh | Thường | 6.67% | Boss: Huyết Sa Ma Tôn | 10 |
+| Cổ Sử Mặc | Linh | Hiếm | 2.22% | Boss: Huyết Sa Ma Tôn | 223 |
 | Cửu Lôi Chưởng Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Cửu Lôi Quyết Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Cửu U Đao | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
+| Diễn Hóa Dịch | Linh | Hiếm | 2.22% | Boss: Huyết Sa Ma Tôn | 223 |
 | Huyền Băng Trâm | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
 | Huyền Thiết | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Thạch Cốc | 10 |
 | Huyền Thủy Kinh Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
@@ -308,19 +354,24 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Hàn Băng Chưởng Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Hàn Băng Quyết Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Hư Không Quyết Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
+| Hương Hỏa Tinh | Linh | Hiếm | 2.22% | Boss: Huyết Sa Ma Tôn | 223 |
 | Hậu Thổ Kiếm Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Kim Thiết | Linh | Thường | 12.5% | Phó bản: Phó Bản Cửu U Uyên | 10 |
+| Linh Khế Chỉ | Linh | Hiếm | 2.22% | Boss: Huyết Sa Ma Tôn | 223 |
 | Linh Phẩm Linh Vũ | Linh | Thường | 15.8% | Phó bản: Phó Bản Thanh Vân Trấn | 212 |
 | Linh Phẩm Thú Bì | Linh | Thường | 15.8% | Phó bản: Phó Bản Thanh Vân Trấn | 212 |
 | Linh Trúc | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Thạch Cốc | 10 |
 | Linh Tướng Đạo Tinh Thạch | Linh | Thường | 16% | Bí cảnh: Bạch Thủy Hồ Bí Cảnh | 41 |
 | Liệt Hỏa Kiếm Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Lưu Thiết | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Thạch Cốc | 10 |
+| Mệnh Sa | Linh | Hiếm | 2.22% | Boss: Huyết Sa Ma Tôn | 223 |
 | Nguyệt Lan | Linh | Thường | 12.5% | Phó bản: Phó Bản Thái Sơ Thần Thụ | 10 |
 | Ngân Thiết | Linh | Thường | 12.5% | Phó bản: Phó Bản Tinh Hà Nguồn | 10 |
+| Nhân Quả Ti | Linh | Hiếm | 2.22% | Boss: Huyết Sa Ma Tôn | 223 |
 | Thanh Mộc Kinh Bí Kíp | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Thanh Mộc Kiếm Ngọc Giản | Linh | Cực hiếm | 0.89% | Boss: Huyết Sa Ma Tôn | 42 |
 | Thiên Liên | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Thạch Cốc | 12 |
+| Thiên Luật Tiết | Linh | Hiếm | 2.22% | Boss: Huyết Sa Ma Tôn | 223 |
 | Thái Hư Trâm | Linh | Hiếm | 4.38% | Boss: Huyết Sa Ma Tôn | 1 |
 | Thượng Phẩm Cố Cơ Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
 | Thượng Phẩm Dưỡng Hồn Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
@@ -332,6 +383,7 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Thượng Phẩm Tụ Khí Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
 | Thượng Phẩm Tụ Linh Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
 | Thượng Phẩm Định Tâm Đan | Linh | Hiếm | 1.50% | Boss: Cửu U Minh Xà | 42 |
+| Thời Không Trần | Linh | Hiếm | 2.22% | Boss: Huyết Sa Ma Tôn | 223 |
 | Tinh Diệp | Linh | Thường | 12.5% | Phó bản: Phó Bản Thanh Thạch Cốc | 11 |
 | Tinh Sa | Linh | Hiếm | 3.33% | Boss: Huyết Sa Ma Tôn | 52 |
 | Tinh Thiết | Linh | Thường | 12.5% | Phó bản: Phó Bản Tinh Hà Nguồn | 10 |
@@ -394,6 +446,16 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Thanh Đồng | Huyền | Thường | 12.5% | Phó bản: Phó Bản Lưu Sa Than | 10 |
 | Thái Cực Giáp | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
 | Thái Hư Quyết Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
+| Trung Phẩm Bí Cảnh Linh Tủy | Huyền | Hiếm | 1.43% | Boss: Cửu U Minh Xà | 213 |
+| Trung Phẩm Công Pháp Linh Tủy | Huyền | Hiếm | 1.43% | Boss: Cửu U Minh Xà | 213 |
+| Trung Phẩm Cổ Thụ Linh Tủy | Huyền | Hiếm | 1.43% | Boss: Cửu U Minh Xà | 213 |
+| Trung Phẩm Linh Mạch Linh Tủy | Huyền | Hiếm | 1.43% | Boss: Cửu U Minh Xà | 213 |
+| Trung Phẩm Linh Thạch Linh Tủy | Huyền | Hiếm | 1.43% | Boss: Cửu U Minh Xà | 213 |
+| Trung Phẩm Nội Cảnh Linh Tủy | Huyền | Hiếm | 1.43% | Boss: Cửu U Minh Xà | 213 |
+| Trung Phẩm Sơn Mạch Linh Tủy | Huyền | Hiếm | 1.43% | Boss: Cửu U Minh Xà | 213 |
+| Trung Phẩm Trận Pháp Linh Tủy | Huyền | Hiếm | 1.43% | Boss: Cửu U Minh Xà | 213 |
+| Trung Phẩm Tông Môn Linh Tủy | Huyền | Hiếm | 1.43% | Boss: Cửu U Minh Xà | 213 |
+| Trung Phẩm Đan Dược Linh Tủy | Huyền | Hiếm | 1.43% | Boss: Cửu U Minh Xà | 213 |
 | Trường Sinh Quyết Bí Kíp | Huyền | Cực hiếm | 0.69% | Boss: Cửu U Minh Xà | 42 |
 | Trấn Hải Kiếm | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
 | Trấn Hải Trâm | Huyền | Hiếm | 4.38% | Boss: Cửu U Minh Xà | 1 |
@@ -429,6 +491,7 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Hỗn Độn Chưởng Ngọc Giản | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
 | Hỗn Độn Khí | Địa | Hiếm | 2.50% | Boss: Vạn Kiếm Tàn Hồn | 51 |
 | Hỗn Độn Kinh Bí Kíp | Địa | Cực hiếm | 0.54% | Boss: Vạn Kiếm Tàn Hồn | 42 |
+| Khai Linh Tinh Hoa | Địa | Thường | 7.50% | Boss: Hắc Phong Yêu Vương | 252 |
 | Kim Quả | Địa | Thường | 12.5% | Phó bản: Phó Bản Bỉ Ngạn Hoa Điền | 10 |
 | Kim Đồng | Địa | Thường | 12.5% | Phó bản: Phó Bản Thái Sơ Thần Thụ | 10 |
 | Linh Tinh Hạp | Địa | Thường | 10% | Boss: Vạn Kiếm Tàn Hồn | 10 |
@@ -450,18 +513,26 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Thời Gian Sa | Địa | Hiếm | 2.50% | Boss: Vạn Kiếm Tàn Hồn | 51 |
 | Tinh Hà Hoàn | Địa | Hiếm | 4.38% | Boss: Vạn Kiếm Tàn Hồn | 1 |
 | Tinh Đồng | Địa | Thường | 12.5% | Phó bản: Phó Bản Đoạn Kiếm Nhai | 10 |
-| Trung Cấp Diễn Hóa Ngọc Giản | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Giám Bảo Kính | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Khôi Lỗi Đao | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Linh Sừ | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Luyện Khí Chùy | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Ngự Linh Tiêu | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Phù Bút | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Thiên Cơ Bàn | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Trận Bàn | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Tạo Giới Thạch Bút | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Đan Lô | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
-| Trung Cấp Đạo Văn Khắc Đao | Địa | Cực hiếm | 0.50% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Diễn Hóa Ngọc Giản | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Diễn Hóa Đỉnh | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Giám Bảo Kính | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Khôi Lỗi Đao | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Linh Khế Bút | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Linh Sừ | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Luyện Khí Chùy | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Mệnh Bàn | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Ngự Linh Tiêu | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Nhân Quả La Bàn | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Phù Bút | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Sử Đạo Trúc Giản | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Thiên Cơ Bàn | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Thiên Luật Thước | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Thời Không Sa Lậu | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Trận Bàn | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Tạo Giới Thạch Bút | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Đan Lô | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Đạo Thống Ấn Tỷ | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
+| Trung Cấp Đạo Văn Khắc Đao | Địa | Cực hiếm | 0.30% | Boss: Vạn Kiếm Tàn Hồn | 85 |
 | Truyền Thừa Huyền Băng Phái | Địa | Thường | 6.25% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 72 |
 | Truyền Thừa Lôi Đình Tông | Địa | Thường | 6.25% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 72 |
 | Truyền Thừa Thanh Phong Tông | Địa | Thường | 6.25% | Bí cảnh: Thanh Vân Trấn Bí Cảnh | 72 |
@@ -515,6 +586,7 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Linh Quả Tạp | Thiên | Hiếm | 2.22% | Boss: Luật Pháp Cự Nhân | 74 |
 | Liệt Hỏa Vực Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
 | Ngự Tắc Đạo Tinh Thạch | Thiên | Dễ rơi | 60% | Boss: Luật Pháp Cự Nhân | 45 |
+| Nhân Quả Thạch | Thiên | Thường | 7.50% | Boss: Hắc Phong Yêu Vương | 252 |
 | Phá Quân Bào | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Phá Quân Hồ Lô | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Phá Quân Đao | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
@@ -542,6 +614,16 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Thiên Trúc | Thiên | Thường | 12.5% | Phó bản: Phó Bản Đoạn Kiếm Nhai | 12 |
 | Thiên Đằng | Thiên | Thường | 12.5% | Phó bản: Phó Bản Đoạn Kiếm Nhai | 11 |
 | Thái Hư Kiếm Ngọc Giản | Thiên | Cực hiếm | 0.53% | Boss: Hỗn Độn Cổ Thú | 41 |
+| Thượng Phẩm Bí Cảnh Linh Tủy | Thiên | Hiếm | 1.05% | Boss: Luật Pháp Cự Nhân | 171 |
+| Thượng Phẩm Công Pháp Linh Tủy | Thiên | Hiếm | 1.05% | Boss: Luật Pháp Cự Nhân | 171 |
+| Thượng Phẩm Cổ Thụ Linh Tủy | Thiên | Hiếm | 1.05% | Boss: Luật Pháp Cự Nhân | 171 |
+| Thượng Phẩm Linh Mạch Linh Tủy | Thiên | Hiếm | 1.05% | Boss: Luật Pháp Cự Nhân | 171 |
+| Thượng Phẩm Linh Thạch Linh Tủy | Thiên | Hiếm | 1.05% | Boss: Luật Pháp Cự Nhân | 171 |
+| Thượng Phẩm Nội Cảnh Linh Tủy | Thiên | Hiếm | 1.05% | Boss: Luật Pháp Cự Nhân | 171 |
+| Thượng Phẩm Sơn Mạch Linh Tủy | Thiên | Hiếm | 1.05% | Boss: Luật Pháp Cự Nhân | 171 |
+| Thượng Phẩm Trận Pháp Linh Tủy | Thiên | Hiếm | 1.05% | Boss: Luật Pháp Cự Nhân | 171 |
+| Thượng Phẩm Tông Môn Linh Tủy | Thiên | Hiếm | 1.05% | Boss: Luật Pháp Cự Nhân | 171 |
+| Thượng Phẩm Đan Dược Linh Tủy | Thiên | Hiếm | 1.05% | Boss: Luật Pháp Cự Nhân | 171 |
 | Tinh Hà Kiếm | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Tinh Hà Thương | Thiên | Hiếm | 3.89% | Boss: Luật Pháp Cự Nhân | 1 |
 | Truyền Thừa Cửu U Phái | Thiên | Hiếm | 2.08% | Bí cảnh: Hoang Cổ Thảo Nguyên Bí Cảnh | 60 |
@@ -642,18 +724,26 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Bạch Sâm | Tiên | Thường | 12% | Bí cảnh: Vạn Độc Trạch Bí Cảnh | 9 |
 | Canh Kim Chân Giải Bí Kíp | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
 | Canh Kim Diệt Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
-| Cao Cấp Diễn Hóa Ngọc Giản | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Giám Bảo Kính | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Khôi Lỗi Đao | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Linh Sừ | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Luyện Khí Chùy | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Ngự Linh Tiêu | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Phù Bút | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Thiên Cơ Bàn | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Trận Bàn | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Tạo Giới Thạch Bút | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Đan Lô | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
-| Cao Cấp Đạo Văn Khắc Đao | Tiên | Cực hiếm | 0.33% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Diễn Hóa Ngọc Giản | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Diễn Hóa Đỉnh | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Giám Bảo Kính | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Khôi Lỗi Đao | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Linh Khế Bút | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Linh Sừ | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Luyện Khí Chùy | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Mệnh Bàn | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Ngự Linh Tiêu | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Nhân Quả La Bàn | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Phù Bút | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Sử Đạo Trúc Giản | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Thiên Cơ Bàn | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Thiên Luật Thước | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Thời Không Sa Lậu | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Trận Bàn | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Tạo Giới Thạch Bút | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Đan Lô | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Đạo Thống Ấn Tỷ | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
+| Cao Cấp Đạo Văn Khắc Đao | Tiên | Cực hiếm | 0.20% | Boss: Tinh Hà Thôn Phệ Giả | 58 |
 | Chưởng Mệnh Đạo Tinh Thạch | Tiên | Dễ rơi | 60% | Boss: Tinh Hà Thôn Phệ Giả | 46 |
 | Cửu Cúc | Tiên | Thường | 12% | Bí cảnh: Vạn Độc Trạch Bí Cảnh | 9 |
 | Cửu Lôi Hồi Xuân Ngọc Giản | Tiên | Cực hiếm | 0.57% | Boss: Kỷ Nguyên Tàn Ảnh | 43 |
@@ -945,26 +1035,44 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Pháp Bảo Khởi Nguyên | Linh | Giftcode |
 | Thổ Sơ Đạo Văn | Linh | Chế tạo (Phù Lục Sư), Phá hạn |
 | Bánh Chưng Tiên | Huyền | Sự kiện thế giới |
+| Di Vật · Linh Tuyền Tái Sinh | Huyền | Dòng thời gian (Mạt Pháp Kỷ) |
+| Di Vật · Người Chép Mạt Pháp | Huyền | Dòng thời gian (Mạt Pháp Kỷ) |
+| Di Vật · Độc Chiếm Tàn Linh | Huyền | Dòng thời gian (Mạt Pháp Kỷ) |
+| Diễn Hóa Đan | Huyền | Chế tạo (Diễn Hóa Sư) |
 | Hoa Đào Linh | Huyền | Sự kiện thế giới |
 | Huy Chương Luận Đạo | Huyền | Sự kiện thế giới |
 | Hồng Bao Kỷ Nguyên | Huyền | Sự kiện thế giới |
+| Khai Linh Phù | Huyền | Chế tạo (Khai Linh Sư) |
 | Không Gian Sơ Đạo Văn | Huyền | Chế tạo (Đạo Văn Sư), Phá hạn |
 | Kỷ Niệm Bài | Huyền | Sự kiện thế giới |
 | Lồng Đèn Trung Thu | Huyền | Sự kiện thế giới |
+| Mệnh Văn Thạch | Huyền | Chế tạo (Mệnh Văn Sư), Nhiệm vụ |
 | Nguyệt Bính | Huyền | Sự kiện thế giới |
-| Ngộ Đạo Thạch | Huyền | Chế tạo (Giám Bảo Sư), Cửa hàng, Giftcode, Nhiệm vụ, Đền bù |
+| Ngộ Đạo Thạch | Huyền | Chế tạo (Giám Bảo Sư), Cửa hàng, Giftcode, Nhiệm vụ, Đạo Tàng, Đền bù |
 | Pháo Hoa Khai Giới | Huyền | Sự kiện thế giới |
 | Quang Sơ Đạo Văn | Huyền | Chế tạo (Đạo Văn Sư), Phá hạn |
+| Sử Đạo Bút | Huyền | Chế tạo (Sử Đạo Sư) |
+| Thiên Luật Lệnh | Huyền | Chế tạo (Thiên Luật Sư) |
 | Thời Gian Sơ Đạo Văn | Huyền | Chế tạo (Đạo Văn Sư), Phá hạn |
+| Thời Không Toa | Huyền | Chế tạo (Thời Không Sư), Nhiệm vụ, Đạo Tàng |
 | Tuyết Linh Châu | Huyền | Sự kiện thế giới |
 | Ám Sơ Đạo Văn | Huyền | Chế tạo (Đạo Văn Sư), Phá hạn |
+| Đoạn Nhân Quả Đao | Huyền | Chế tạo (Nhân Quả Sư) |
 | Đèn Hoa Đăng | Huyền | Sự kiện thế giới |
+| Đạo Thống Phù Ấn | Huyền | Chế tạo (Đạo Thống Sư), Nhiệm vụ |
+| Di Vật · Bách Thú Chi Chủ | Địa | Dòng thời gian (Vạn Thú Kỷ) |
+| Di Vật · Người Ghi Cổ Khế | Địa | Dòng thời gian (Vạn Thú Kỷ) |
+| Di Vật · Nhân Thú Đồng Minh | Địa | Dòng thời gian (Vạn Thú Kỷ) |
 | Hư Vô Sơ Đạo Văn | Địa | Chế tạo (Đạo Văn Sư), Phá hạn |
 | Hỗn Độn Sơ Đạo Văn | Địa | Chế tạo (Đạo Văn Sư), Phá hạn |
 | Kim Trung Đạo Văn Địa | Địa | Chế tạo (Đạo Văn Sư), Phá hạn |
 | Sinh Mệnh Sơ Đạo Văn | Địa | Chế tạo (Đạo Văn Sư), Phá hạn |
 | Thái Sơ Hỗn Nguyên Công Bí Kíp | Địa | Phá hạn |
+| Tín Vật Mạt Pháp Kỷ | Địa | Dòng thời gian (Mạt Pháp Kỷ) |
 | Cửu Chuyển Huyền Công Bí Kíp | Thiên | Phá hạn |
+| Di Vật · Khai Tông Truyền Pháp | Thiên | Dòng thời gian (Thất Truyền Kỷ) |
+| Di Vật · Vô Tự Chân Kinh | Thiên | Dòng thời gian (Thất Truyền Kỷ) |
+| Di Vật · Độc Bộ Cổ Kinh | Thiên | Dòng thời gian (Thất Truyền Kỷ) |
 | Hỏa Trung Đạo Văn Thiên | Thiên | Chế tạo (Đạo Văn Sư), Phá hạn |
 | Linh Dược Tinh Hoa | Thiên | Chế tạo (Công Pháp Diễn Hóa Sư), Giftcode, Nhiệm vụ |
 | Mộc Trung Đạo Văn Thiên | Thiên | Chế tạo (Đạo Văn Sư), Phá hạn |
@@ -972,19 +1080,36 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Rương Tự Chọn Nguyên Liệu | Thiên | Nhiệm vụ, Sự kiện thế giới, Đền bù |
 | Thổ Trung Đạo Văn Thiên | Thiên | Chế tạo (Đạo Văn Sư), Phá hạn |
 | Thủy Trung Đạo Văn Thiên | Thiên | Chế tạo (Đạo Văn Sư), Phá hạn |
+| Tín Vật Vạn Thú Kỷ | Thiên | Dòng thời gian (Vạn Thú Kỷ) |
 | Vạn Đạo Quy Tông Quyết Bí Kíp | Thiên | Phá hạn |
 | Băng Trung Đạo Văn Thánh | Thánh | Phá hạn |
 | Bất Diệt Kim Thân Quyết Bí Kíp | Thánh | Phá hạn |
+| Di Vật · Khai Thiên Lập Luật | Thánh | Dòng thời gian (Vô Thiên Kỷ) |
+| Di Vật · Thiên Đạo Tự Sinh | Thánh | Dòng thời gian (Vô Thiên Kỷ) |
+| Di Vật · Tự Thân Vi Thiên | Thánh | Dòng thời gian (Vô Thiên Kỷ) |
 | Lôi Trung Đạo Văn Thánh | Thánh | Phá hạn |
 | Phong Trung Đạo Văn Thánh | Thánh | Phá hạn |
 | Quang Trung Đạo Văn Thánh | Thánh | Phá hạn |
 | Rương Tự Chọn Pháp Bảo | Thánh | Nhiệm vụ, Sự kiện thế giới, Đền bù |
 | Thiên Diễn Vô Cực Kinh Bí Kíp | Thánh | Phá hạn |
+| Thiên Mệnh Văn Thạch | Thánh | Chế tạo (Mệnh Văn Sư) |
+| Trảm Nghiệp Đao | Thánh | Chế tạo (Nhân Quả Sư) |
+| Tín Vật Thất Truyền Kỷ | Thánh | Dòng thời gian (Thất Truyền Kỷ) |
+| Tạo Hóa Đan | Thánh | Chế tạo (Diễn Hóa Sư) |
+| Vạn Giới Thời Toa | Thánh | Chế tạo (Thời Không Sư) |
+| Vạn Linh Phù | Thánh | Chế tạo (Khai Linh Sư) |
+| Xuân Thu Bút | Thánh | Chế tạo (Sử Đạo Sư) |
+| Đại Thiên Luật Lệnh | Thánh | Chế tạo (Thiên Luật Sư) |
+| Đạo Thống Kim Ấn | Thánh | Chế tạo (Đạo Thống Sư) |
+| Di Vật · Bia Ghi Vĩnh Tịch | Tiên | Dòng thời gian (Táng Đạo Kỷ) |
+| Di Vật · Hoàn Nguyện Kỷ Nguyên | Tiên | Dòng thời gian (Táng Đạo Kỷ) |
+| Di Vật · Đạo Tặc Thời Gian | Tiên | Dòng thời gian (Táng Đạo Kỷ) |
 | Không Gian Trung Đạo Văn Tiên | Tiên | Phá hạn |
 | Luân Hồi Đạo Điển Bí Kíp | Tiên | Phá hạn |
 | Nhân Quả Thiên Thư Bí Kíp | Tiên | Phá hạn |
 | Sinh Mệnh Trung Đạo Văn Tiên | Tiên | Phá hạn |
 | Thời Gian Trung Đạo Văn Tiên | Tiên | Phá hạn |
+| Tín Vật Vô Thiên Kỷ | Tiên | Dòng thời gian (Vô Thiên Kỷ) |
 | Tẩy Căn Lệnh | Tiên | Cửa hàng, Sự kiện thế giới |
 | Ám Trung Đạo Văn Tiên | Tiên | Phá hạn |
 | Hư Vô Trung Đạo Văn Thần | Thần | Phá hạn |
@@ -992,6 +1117,7 @@ Mỗi bảng quay độc lập sau mỗi trận thắng (hoặc mỗi lần khá
 | Kim Cao Đạo Văn Thần | Thần | Phá hạn |
 | Mộc Cao Đạo Văn Thần | Thần | Phá hạn |
 | Tinh Thần Biến Bí Kíp | Thần | Phá hạn |
+| Tín Vật Táng Đạo Kỷ | Thần | Dòng thời gian (Táng Đạo Kỷ) |
 | Vô Tướng Thần Công Bí Kíp | Thần | Phá hạn |
 | Hỏa Cao Đạo Văn Đạo | Đạo | Phá hạn |
 | Phong Cao Đạo Văn Đạo | Đạo | Phá hạn |

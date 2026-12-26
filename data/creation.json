@@ -1,0 +1,242 @@
+{
+ "min_realm": 8,
+ "min_dao_level": 3,
+ "min_limit_breaks": 1,
+ "min_cam_ngo": 100,
+ "max_per_user": 3,
+ "realm_per_slot": 9,
+ "found_cost": {
+  "linh_thach": "500000",
+  "dao_tinh": "5"
+ },
+ "research_item": "ngo_dao_thach",
+ "research_cam_ngo": 10,
+ "research_cooldown": 1800,
+ "practice_cooldown": 3600,
+ "budget_base": 6.0,
+ "budget_per_realm": 0.3,
+ "max_level": 9,
+ "trial_mult": 1.1,
+ "directions": [
+  {
+   "id": "sat_phat",
+   "name": "Sát Phạt",
+   "weights": {
+    "atk": 0.7,
+    "spd": 0.3
+   }
+  },
+  {
+   "id": "ho_the",
+   "name": "Hộ Thể",
+   "weights": {
+    "def": 0.6,
+    "hp": 0.4
+   }
+  },
+  {
+   "id": "truong_sinh",
+   "name": "Trường Sinh",
+   "weights": {
+    "hp": 0.6,
+    "cultivation_pct": 0.4
+   }
+  },
+  {
+   "id": "than_thong",
+   "name": "Thần Thông",
+   "weights": {
+    "dao_luc": 0.8,
+    "atk": 0.2
+   }
+  },
+  {
+   "id": "tieu_dao",
+   "name": "Tiêu Dao",
+   "weights": {
+    "spd": 0.6,
+    "drop_pct": 0.4
+   }
+  },
+  {
+   "id": "ngo_dao",
+   "name": "Ngộ Đạo",
+   "weights": {
+    "cultivation_pct": 0.6,
+    "dao_luc": 0.4
+   }
+  }
+ ],
+ "rules": [
+  {
+   "id": "can_bang",
+   "name": "Cân bằng",
+   "bonus": {
+    "def": 1
+   }
+  },
+  {
+   "id": "cuong_bao",
+   "name": "Cuồng bạo",
+   "bonus": {
+    "atk": 4,
+    "def": -3
+   }
+  },
+  {
+   "id": "bat_dong",
+   "name": "Bất động",
+   "bonus": {
+    "def": 4,
+    "spd": -3
+   }
+  },
+  {
+   "id": "than_toc",
+   "name": "Thần tốc",
+   "bonus": {
+    "spd": 4,
+    "hp": -3
+   }
+  },
+  {
+   "id": "huyet_te",
+   "name": "Huyết tế",
+   "bonus": {
+    "dao_luc": 4,
+    "hp": -3
+   }
+  },
+  {
+   "id": "tinh_tich",
+   "name": "Tĩnh tịch",
+   "bonus": {
+    "cultivation_pct": 3,
+    "atk": -2
+   }
+  }
+ ],
+ "conditions": [
+  {
+   "id": "khong",
+   "name": "Không điều kiện",
+   "req": null,
+   "bonus": 0.0
+  },
+  {
+   "id": "the_chat",
+   "name": "Thể chất ≥ 100",
+   "req": {
+    "type": "stat_the_chat",
+    "value": 100
+   },
+   "bonus": 0.05
+  },
+  {
+   "id": "than_hon",
+   "name": "Thần hồn ≥ 100",
+   "req": {
+    "type": "stat_than_hon",
+    "value": 100
+   },
+   "bonus": 0.05
+  },
+  {
+   "id": "da_dao",
+   "name": "Lĩnh ngộ ≥ 5 đại đạo",
+   "req": {
+    "type": "daos_count",
+    "value": 5
+   },
+   "bonus": 0.1
+  },
+  {
+   "id": "noi_canh",
+   "name": "Nội cảnh ≥ giai đoạn 3",
+   "req": {
+    "type": "inner_world_stage",
+    "value": 3
+   },
+   "bonus": 0.1
+  },
+  {
+   "id": "nghe",
+   "name": "Cấp nghề ≥ 20",
+   "req": {
+    "type": "profession_level",
+    "value": 20
+   },
+   "bonus": 0.15
+  },
+  {
+   "id": "vo_nghiep",
+   "name": "|Nhân quả| ≤ 5",
+   "req": {
+    "type": "karma_abs_max",
+    "value": 5
+   },
+   "bonus": 0.1
+  },
+  {
+   "id": "tri_ky",
+   "name": "Hảo cảm NPC ≥ 50",
+   "req": {
+    "type": "npc_favor",
+    "value": 50
+   },
+   "bonus": 0.1
+  }
+ ],
+ "symbols": [
+  {
+   "id": "s00",
+   "name": "Nhật",
+   "emoji": "heaven.symbol_00"
+  },
+  {
+   "id": "s01",
+   "name": "Nguyệt",
+   "emoji": "heaven.symbol_01"
+  },
+  {
+   "id": "s02",
+   "name": "Tinh",
+   "emoji": "heaven.symbol_02"
+  },
+  {
+   "id": "s03",
+   "name": "Long",
+   "emoji": "heaven.symbol_03"
+  },
+  {
+   "id": "s04",
+   "name": "Phượng",
+   "emoji": "heaven.symbol_04"
+  },
+  {
+   "id": "s05",
+   "name": "Liên",
+   "emoji": "heaven.symbol_05"
+  },
+  {
+   "id": "s06",
+   "name": "Kiếm",
+   "emoji": "heaven.symbol_06"
+  },
+  {
+   "id": "s07",
+   "name": "Sơn",
+   "emoji": "heaven.symbol_07"
+  },
+  {
+   "id": "s08",
+   "name": "Hải",
+   "emoji": "heaven.symbol_08"
+  },
+  {
+   "id": "s09",
+   "name": "Lôi",
+   "emoji": "heaven.symbol_09"
+  }
+ ]
+}

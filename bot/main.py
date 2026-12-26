@@ -105,7 +105,7 @@ class ThaiSoBot(commands.Bot):
                 self.loop.create_task(self._auto_sync_emoji())
 
     async def _auto_sync_emoji(self) -> None:
-        """Lần đầu chạy: tự tải 648 emoji pixel lên Discord (Application Emoji) để nút/embed hiện hình pixel thay emoji mặc định."""
+        """Lần đầu chạy: tự tải 1013 emoji pixel lên Discord (Application Emoji) để nút/embed hiện hình pixel thay emoji mặc định."""
         em = self.game.emoji
         log.info("bắt đầu đồng bộ emoji pixel: %d/%d đã có trên Discord (chạy nền, có thể mất vài phút)", len(em.ids), len(em.icons))
         try:
@@ -176,6 +176,7 @@ class ThaiSoBot(commands.Bot):
 
     @tasks.loop(minutes=30)
     async def world_loop(self):
+        await self.game.heaven.tick()
         if random.random() < 0.35:
             await self.game.world.maybe_start_event()
         else:

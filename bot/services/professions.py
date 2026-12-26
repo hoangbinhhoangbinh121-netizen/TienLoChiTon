@@ -1,4 +1,4 @@
-"""Profession Service: 12 nghề, cấp độ, chuyên môn, công cụ, chế tạo theo công thức, quan hệ liên nghề."""
+"""Profession Service: 20 nghề, cấp độ, chuyên môn, công cụ, chế tạo theo công thức, quan hệ liên nghề."""
 from __future__ import annotations
 
 import json
@@ -32,6 +32,11 @@ class ProfessionService(Service):
                 raise GameError(f"Cảnh giới hiện tại chỉ kiêm được {limit} nghề.")
             await tx.execute("INSERT INTO player_professions(player_id, profession_id) VALUES (?,?)", (pid, prof_id))
             return f"Bái nhập nghề **{p['name']}**"
+
+    def level(self, ctx, prof_id: str) -> int:
+        """Cấp nghề của người chơi (0 nếu chưa học) — các hệ V1.1.0 dùng để cộng hiệu quả nghề."""
+        p = ctx.professions.get(prof_id)
+        return p["level"] if p else 0
 
     def recipes_for(self, prof_id: str) -> list[dict]:
         return sorted([r for r in self.reg.recipes.values() if r["profession"] == prof_id], key=lambda r: r["level_req"])

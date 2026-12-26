@@ -14,7 +14,8 @@ from .registry import screen
 
 CATEGORY_NAMES = {"linh_thach": "Linh thạch", "linh_duoc": "Linh dược", "dan_duoc": "Đan dược", "khoang_thach": "Khoáng thạch",
                   "nguyen_lieu": "Nguyên liệu", "cong_phap": "Công pháp", "phap_bao": "Pháp bảo", "dao_van": "Đạo văn",
-                  "truyen_thua": "Truyền thừa", "nhiem_vu": "Vật phẩm nhiệm vụ", "su_kien": "Vật phẩm sự kiện", "cong_cu": "Công cụ nghề"}
+                  "truyen_thua": "Truyền thừa", "nhiem_vu": "Vật phẩm nhiệm vụ", "su_kien": "Vật phẩm sự kiện", "cong_cu": "Công cụ nghề",
+                  "linh_vat": "Linh vật", "di_vat": "Di vật", "dao_khi": "Đạo khí"}
 SLOT_NAMES = {"vu_khi": "Vũ khí", "ho_than": "Hộ thân", "bao_vat": "Bảo vật", "phu_tro": "Phụ trợ"}
 
 
@@ -352,18 +353,19 @@ async def linhthu_screen(game, user, guild_id, note=None, selected: int | None =
 async def nghenghiep_screen(game, user, guild_id, prof: str | None = None, note=None) -> Screen:
     ctx = await game.players.load(user.id)
     reg = game.reg
-    e = embed(game, "Nghề Nghiệp", "ui.profession", desc="12 nghề liên kết: Linh Thực Sư cung cấp linh dược cho Luyện Đan Sư, "
+    e = embed(game, "Nghề Nghiệp", "ui.profession", desc="20 nghề liên kết: Linh Thực Sư cung cấp linh dược cho Luyện Đan Sư, "
                                                          "Luyện Khí Sư chế công cụ cho Trận Pháp Sư…")
     note_field(e, note)
     mine = ctx.professions
-    add_field(e, "Nghề đã học", "\n".join(f"{game.emoji.get(reg.professions[k]['emoji'])} **{reg.professions[k]['name']}** Lv.{p['level']} "
+    add_field(e, "Nghề đã học", "\n".join(f"{game.emoji.get('prof.%s_%d' % (k, p['level'] >= 30))} **{reg.professions[k]['name']}** Lv.{p['level']} "
                                           f"({p['exp']}/{exp_to_next(p['level'])}) · chế tạo {p['crafted']}" for k, p in mine.items()) or "Chưa học nghề")
     v = OwnedView(game, user.id, refresh=lambda: nghenghiep_screen(game, user, guild_id, prof))
 
     async def pick(interaction, values):
         await show(interaction, await nghenghiep_screen(game, user, guild_id, values[0]))
 
-    v.select("Xem nghề…", [discord.SelectOption(label=p["name"], value=p["id"], description=p["desc"][:100], default=p["id"] == prof)
+    v.select("Xem nghề…", [discord.SelectOption(label=p["name"], value=p["id"], description=p["desc"][:100], default=p["id"] == prof,
+                                                emoji=game.emoji.partial(p["emoji"]))
                            for p in reg.professions.values()], pick, row=0)
     if prof:
         p = reg.professions[prof]

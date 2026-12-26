@@ -71,13 +71,13 @@ class WorldService(Service):
         return [i for i in self.reg.items.values() if i["category"] == "truyen_thua" and i["grade"] <= cap]
 
     def drop_modifier(self, region_id: str) -> float:
-        return self._effect(region_id, "drop_mult", 1.0)
+        return self._effect(region_id, "drop_mult", 1.0) * self.game.heaven.law("roi_do")
 
     def fragment_modifier(self, region_id: str) -> float:
-        return self._effect(region_id, "fragment_mult", 1.0)
+        return self._effect(region_id, "fragment_mult", 1.0) * self.game.heaven.law("dao_ngo")
 
     def breakthrough_bonus(self, region_id: str) -> int:
-        return int(self._effect(region_id, "breakthrough_bonus", 0))
+        return int(self._effect(region_id, "breakthrough_bonus", 0)) + round((self.game.heaven.law("dot_pha") - 1) * 50)
 
     def shop_discount(self) -> float:
         return min([self.reg.world_events[e["event_key"]]["effect"].get("shop_discount", 1.0) for e in self._events_in("")] or [1.0])
@@ -150,7 +150,7 @@ class WorldService(Service):
             lines = out["lines"]
             if kind == "resource":
                 item = rng.choice(reg["resources"][:ox["common_slots"]])
-                qty = max(1, int(rng.randint(*ox["resource_qty"]) * drop))
+                qty = max(1, int(rng.randint(*ox["resource_qty"]) * drop + 0.5))
                 await self.inv.add(tx, pid, item, qty, origin=f"khám phá {reg['name']}")
                 await tx.emit(ITEM_ACQUIRED, {"player_id": pid, "item": item, "count": qty, "source": "explore"})
                 lines.append(f"{self.em.item(self.reg.items[item])} Thu thập **{self.reg.items[item]['name']}** ×{qty}")

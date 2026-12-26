@@ -660,5 +660,447 @@
    }
   ],
   "max_level": 60
+ },
+ {
+  "id": "khai_linh_su",
+  "name": "Khai Linh Sư",
+  "desc": "Tăng tỉ lệ thức tỉnh linh vật.",
+  "synergy": [
+   "dien_hoa_su",
+   "ngu_linh_su"
+  ],
+  "emoji": "ui.prof_khai_linh_su",
+  "tools": [
+   "tool_khai_linh_su_0",
+   "tool_khai_linh_su_1",
+   "tool_khai_linh_su_2"
+  ],
+  "spec_tree": [
+   {
+    "id": "tinh_thong",
+    "name": "Tinh Thông",
+    "level_req": 5,
+    "effect": "success_pct",
+    "value": 10
+   },
+   {
+    "id": "tiet_kiem",
+    "name": "Tiết Kiệm",
+    "level_req": 15,
+    "effect": "cost_pct",
+    "value": -15
+   },
+   {
+    "id": "ky_tai",
+    "name": "Kỳ Tài",
+    "level_req": 25,
+    "effect": "extra_pct",
+    "value": 10
+   },
+   {
+    "id": "dai_su",
+    "name": "Đại Sư",
+    "level_req": 35,
+    "effect": "quality_pct",
+    "value": 15
+   }
+  ],
+  "titles": [
+   {
+    "level": 10,
+    "title": "Khai Linh Sư Tinh Anh"
+   },
+   {
+    "level": 30,
+    "title": "Khai Linh Sư Tông Sư"
+   }
+  ],
+  "max_level": 60
+ },
+ {
+  "id": "menh_van_su",
+  "name": "Mệnh Văn Sư",
+  "desc": "Tăng thưởng thiên mệnh, khắc mệnh văn.",
+  "synergy": [
+   "thien_co_su",
+   "nhan_qua_su"
+  ],
+  "emoji": "ui.prof_menh_van_su",
+  "tools": [
+   "tool_menh_van_su_0",
+   "tool_menh_van_su_1",
+   "tool_menh_van_su_2"
+  ],
+  "spec_tree": [
+   {
+    "id": "tinh_thong",
+    "name": "Tinh Thông",
+    "level_req": 5,
+    "effect": "success_pct",
+    "value": 10
+   },
+   {
+    "id": "tiet_kiem",
+    "name": "Tiết Kiệm",
+    "level_req": 15,
+    "effect": "cost_pct",
+    "value": -15
+   },
+   {
+    "id": "ky_tai",
+    "name": "Kỳ Tài",
+    "level_req": 25,
+    "effect": "extra_pct",
+    "value": 10
+   },
+   {
+    "id": "dai_su",
+    "name": "Đại Sư",
+    "level_req": 35,
+    "effect": "quality_pct",
+    "value": 15
+   }
+  ],
+  "titles": [
+   {
+    "level": 10,
+    "title": "Mệnh Văn Sư Tinh Anh"
+   },
+   {
+    "level": 30,
+    "title": "Mệnh Văn Sư Tông Sư"
+   }
+  ],
+  "max_level": 60
+ },
+ {
+  "id": "nhan_qua_su",
+  "name": "Nhân Quả Sư",
+  "desc": "Giảm giá phải trả khi cắt nhân quả.",
+  "synergy": [
+   "menh_van_su"
+  ],
+  "emoji": "ui.prof_nhan_qua_su",
+  "tools": [
+   "tool_nhan_qua_su_0",
+   "tool_nhan_qua_su_1",
+   "tool_nhan_qua_su_2"
+  ],
+  "spec_tree": [
+   {
+    "id": "tinh_thong",
+    "name": "Tinh Thông",
+    "level_req": 5,
+    "effect": "success_pct",
+    "value": 10
+   },
+   {
+    "id": "tiet_kiem",
+    "name": "Tiết Kiệm",
+    "level_req": 15,
+    "effect": "cost_pct",
+    "value": -15
+   },
+   {
+    "id": "ky_tai",
+    "name": "Kỳ Tài",
+    "level_req": 25,
+    "effect": "extra_pct",
+    "value": 10
+   },
+   {
+    "id": "dai_su",
+    "name": "Đại Sư",
+    "level_req": 35,
+    "effect": "quality_pct",
+    "value": 15
+   }
+  ],
+  "titles": [
+   {
+    "level": 10,
+    "title": "Nhân Quả Sư Tinh Anh"
+   },
+   {
+    "level": 30,
+    "title": "Nhân Quả Sư Tông Sư"
+   }
+  ],
+  "max_level": 60
+ },
+ {
+  "id": "su_dao_su",
+  "name": "Sử Đạo Sư",
+  "desc": "Tăng điểm tri thức Đạo Tàng.",
+  "synergy": [
+   "dao_thong_su"
+  ],
+  "emoji": "ui.prof_su_dao_su",
+  "tools": [
+   "tool_su_dao_su_0",
+   "tool_su_dao_su_1",
+   "tool_su_dao_su_2"
+  ],
+  "spec_tree": [
+   {
+    "id": "tinh_thong",
+    "name": "Tinh Thông",
+    "level_req": 5,
+    "effect": "success_pct",
+    "value": 10
+   },
+   {
+    "id": "tiet_kiem",
+    "name": "Tiết Kiệm",
+    "level_req": 15,
+    "effect": "cost_pct",
+    "value": -15
+   },
+   {
+    "id": "ky_tai",
+    "name": "Kỳ Tài",
+    "level_req": 25,
+    "effect": "extra_pct",
+    "value": 10
+   },
+   {
+    "id": "dai_su",
+    "name": "Đại Sư",
+    "level_req": 35,
+    "effect": "quality_pct",
+    "value": 15
+   }
+  ],
+  "titles": [
+   {
+    "level": 10,
+    "title": "Sử Đạo Sư Tinh Anh"
+   },
+   {
+    "level": 30,
+    "title": "Sử Đạo Sư Tông Sư"
+   }
+  ],
+  "max_level": 60
+ },
+ {
+  "id": "thoi_khong_su",
+  "name": "Thời Không Sư",
+  "desc": "Tăng ổn định khi vào dòng thời gian.",
+  "synergy": [
+   "tao_gioi_su"
+  ],
+  "emoji": "ui.prof_thoi_khong_su",
+  "tools": [
+   "tool_thoi_khong_su_0",
+   "tool_thoi_khong_su_1",
+   "tool_thoi_khong_su_2"
+  ],
+  "spec_tree": [
+   {
+    "id": "tinh_thong",
+    "name": "Tinh Thông",
+    "level_req": 5,
+    "effect": "success_pct",
+    "value": 10
+   },
+   {
+    "id": "tiet_kiem",
+    "name": "Tiết Kiệm",
+    "level_req": 15,
+    "effect": "cost_pct",
+    "value": -15
+   },
+   {
+    "id": "ky_tai",
+    "name": "Kỳ Tài",
+    "level_req": 25,
+    "effect": "extra_pct",
+    "value": 10
+   },
+   {
+    "id": "dai_su",
+    "name": "Đại Sư",
+    "level_req": 35,
+    "effect": "quality_pct",
+    "value": 15
+   }
+  ],
+  "titles": [
+   {
+    "level": 10,
+    "title": "Thời Không Sư Tinh Anh"
+   },
+   {
+    "level": 30,
+    "title": "Thời Không Sư Tông Sư"
+   }
+  ],
+  "max_level": 60
+ },
+ {
+  "id": "thien_luat_su",
+  "name": "Thiên Luật Sư",
+  "desc": "Tăng công đức, tác động thiên luật.",
+  "synergy": [
+   "dao_van_su"
+  ],
+  "emoji": "ui.prof_thien_luat_su",
+  "tools": [
+   "tool_thien_luat_su_0",
+   "tool_thien_luat_su_1",
+   "tool_thien_luat_su_2"
+  ],
+  "spec_tree": [
+   {
+    "id": "tinh_thong",
+    "name": "Tinh Thông",
+    "level_req": 5,
+    "effect": "success_pct",
+    "value": 10
+   },
+   {
+    "id": "tiet_kiem",
+    "name": "Tiết Kiệm",
+    "level_req": 15,
+    "effect": "cost_pct",
+    "value": -15
+   },
+   {
+    "id": "ky_tai",
+    "name": "Kỳ Tài",
+    "level_req": 25,
+    "effect": "extra_pct",
+    "value": 10
+   },
+   {
+    "id": "dai_su",
+    "name": "Đại Sư",
+    "level_req": 35,
+    "effect": "quality_pct",
+    "value": 15
+   }
+  ],
+  "titles": [
+   {
+    "level": 10,
+    "title": "Thiên Luật Sư Tinh Anh"
+   },
+   {
+    "level": 30,
+    "title": "Thiên Luật Sư Tông Sư"
+   }
+  ],
+  "max_level": 60
+ },
+ {
+  "id": "dao_thong_su",
+  "name": "Đạo Thống Sư",
+  "desc": "Tăng uy vọng đạo thống.",
+  "synergy": [
+   "su_dao_su"
+  ],
+  "emoji": "ui.prof_dao_thong_su",
+  "tools": [
+   "tool_dao_thong_su_0",
+   "tool_dao_thong_su_1",
+   "tool_dao_thong_su_2"
+  ],
+  "spec_tree": [
+   {
+    "id": "tinh_thong",
+    "name": "Tinh Thông",
+    "level_req": 5,
+    "effect": "success_pct",
+    "value": 10
+   },
+   {
+    "id": "tiet_kiem",
+    "name": "Tiết Kiệm",
+    "level_req": 15,
+    "effect": "cost_pct",
+    "value": -15
+   },
+   {
+    "id": "ky_tai",
+    "name": "Kỳ Tài",
+    "level_req": 25,
+    "effect": "extra_pct",
+    "value": 10
+   },
+   {
+    "id": "dai_su",
+    "name": "Đại Sư",
+    "level_req": 35,
+    "effect": "quality_pct",
+    "value": 15
+   }
+  ],
+  "titles": [
+   {
+    "level": 10,
+    "title": "Đạo Thống Sư Tinh Anh"
+   },
+   {
+    "level": 30,
+    "title": "Đạo Thống Sư Tông Sư"
+   }
+  ],
+  "max_level": 60
+ },
+ {
+  "id": "dien_hoa_su",
+  "name": "Diễn Hóa Sư",
+  "desc": "Tăng linh tính khi nuôi linh vật.",
+  "synergy": [
+   "khai_linh_su"
+  ],
+  "emoji": "ui.prof_dien_hoa_su",
+  "tools": [
+   "tool_dien_hoa_su_0",
+   "tool_dien_hoa_su_1",
+   "tool_dien_hoa_su_2"
+  ],
+  "spec_tree": [
+   {
+    "id": "tinh_thong",
+    "name": "Tinh Thông",
+    "level_req": 5,
+    "effect": "success_pct",
+    "value": 10
+   },
+   {
+    "id": "tiet_kiem",
+    "name": "Tiết Kiệm",
+    "level_req": 15,
+    "effect": "cost_pct",
+    "value": -15
+   },
+   {
+    "id": "ky_tai",
+    "name": "Kỳ Tài",
+    "level_req": 25,
+    "effect": "extra_pct",
+    "value": 10
+   },
+   {
+    "id": "dai_su",
+    "name": "Đại Sư",
+    "level_req": 35,
+    "effect": "quality_pct",
+    "value": 15
+   }
+  ],
+  "titles": [
+   {
+    "level": 10,
+    "title": "Diễn Hóa Sư Tinh Anh"
+   },
+   {
+    "level": 30,
+    "title": "Diễn Hóa Sư Tông Sư"
+   }
+  ],
+  "max_level": 60
  }
 ]

@@ -265,6 +265,50 @@
    "chance": {
     "explore_any": 0.03
    }
+  },
+  {
+   "id": "linh_tuy",
+   "name": "Linh tủy / nguyên liệu Vạn Đạo",
+   "filter": {
+    "category": "linh_vat",
+    "exclude_ids": [
+     "khai_linh_tinh_hoa",
+     "nhan_qua_thach"
+    ]
+   },
+   "grade_window": [
+    99,
+    0
+   ],
+   "chance": {
+    "region": 0.08,
+    "explore": 0.08,
+    "explore_any": 0.08,
+    "dungeon": 0.2,
+    "boss": 0.4,
+    "secret_realm": 0.25
+   }
+  },
+  {
+   "id": "khai_linh",
+   "name": "Khai Linh Tinh Hoa / Nhân Quả Thạch",
+   "filter": {
+    "ids": [
+     "khai_linh_tinh_hoa",
+     "nhan_qua_thach"
+    ]
+   },
+   "grade_window": [
+    99,
+    99
+   ],
+   "chance": {
+    "region": 0.01,
+    "explore_any": 0.01,
+    "dungeon": 0.05,
+    "boss": 0.15,
+    "secret_realm": 0.08
+   }
   }
  ],
  "loot_grade_div": 3,

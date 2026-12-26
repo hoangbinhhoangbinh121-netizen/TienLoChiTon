@@ -1,4 +1,4 @@
-# Thái Sơ Đạo Giới — V1.0.0 · Kỷ Nguyên Khai Đạo
+# Thái Sơ Đạo Giới — V1.1.0 · Kỷ Nguyên Khai Đạo
 
 Discord RPG Bot tu tiên viết bằng Python 3.11+ / discord.py 2.x / SQLite WAL (aiosqlite).
 
@@ -30,15 +30,15 @@ bot/
   services/             Service layer — mỗi module sở hữu dữ liệu của mình:
                         player, stats, cultivation, realm, talents, dao, inner_world, techniques, items, professions,
                         beasts, combat, world, npc, sect, economy, quests, giftcode, compensation, mail, welfare,
-                        reincarnation, rewards, audit, repo (Repository: tiền tệ, túi đồ, instance, bộ đếm), game (container)
+                        reincarnation, rewards, audit, spirits, heaven, creation, doctrine, timeline, karma, library, repo (Repository: tiền tệ, túi đồ, instance, bộ đếm), game (container)
   ui/                   Giao diện Discord: common (OwnedView, Paginator, FormModal), screens, cultivation, gear, world,
-                        social, rewards, admin, battle, registry (sổ đăng ký màn hình)
+                        social, vandao, rewards, admin, battle, registry (sổ đăng ký màn hình)
   cogs/                 player.py (lệnh người chơi), admin.py (/admin ...), base.py
   emoji_manager.py      Emoji Manager (manifest, cache, đồng bộ ID thật, fallback Unicode)
 data/                   Data registry JSON
-assets/                 emoji/ (648 emoji pixel 128×128, 36 GIF) · banners/ (128 banner 16:9) · emoji_manifest.json
-migrations/             001_init.sql
-tools/                  gen_data.py · gen_assets.py · pixel_engine.py · emoji_art.py · sync_emoji.py · import_legacy.py · admin_cli.py · gen_docs.py
+assets/                 emoji/ (1013 emoji pixel 128×128, 60 GIF) · banners/ (128 banner 16:9) · emoji_manifest.json
+migrations/             001_init.sql · 002_van_vat_khai_dao.sql
+tools/                  gen_data.py · gen_data_v11.py · vandao_art.py · gen_assets.py · pixel_engine.py · emoji_art.py · sync_emoji.py · import_legacy.py · admin_cli.py · gen_docs.py
 tests/                  pytest (unit + integration + UI smoke + tình huống bắt buộc)
 docs/                   COMMANDS.md · SCHEMA.md · VPS.md · TERMUX.md · legacy_example.json
 ```
@@ -53,10 +53,11 @@ docs/                   COMMANDS.md · SCHEMA.md · VPS.md · TERMUX.md · legac
 | Linh căn / đặc thù | 42 / 12 |
 | Thể chất · nhánh biến dị | 40 · 20 |
 | Công pháp (đặc biệt) · thần thông · truyền thừa | 140 (20) · 100 · 30 |
-| Vật phẩm | 793 (12 phẩm cấp) |
+| Vật phẩm | 893 (12 phẩm cấp) |
 | Linh thú · khu vực (6 tầng) · NPC | 80 · 72 · 100 |
-| Nghề nghiệp · công thức | 12 · 138 |
-| Emoji pixel (gồm 36 GIF) · banner | 648 · 128 |
+| Nghề nghiệp · công thức | 20 · 176 |
+| Emoji pixel (gồm 60 GIF) · banner | 1013 · 128 |
+| Loại linh vật · giai đoạn · dòng thời gian | 10 · 7 · 5 (15 kết cục) |
 
 ## Kiến trúc đồng bộ
 

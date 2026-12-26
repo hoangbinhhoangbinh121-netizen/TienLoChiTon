@@ -1,0 +1,197 @@
+{
+ "epoch_days": 30,
+ "adjust_hours": 6,
+ "law_min": 90,
+ "law_max": 110,
+ "min_events": 10,
+ "laws": {
+  "tu_luyen": {
+   "name": "Tu luyện",
+   "share": 0.4,
+   "events": [
+    "CULTIVATION_COMPLETED",
+    "CLOSED_DOOR_DONE"
+   ]
+  },
+  "roi_do": {
+   "name": "Cơ duyên rơi đồ",
+   "share": 0.35,
+   "events": [
+    "EXPLORE_DONE",
+    "BATTLE_WON",
+    "BOSS_DEFEATED"
+   ]
+  },
+  "dao_ngo": {
+   "name": "Đạo vận",
+   "share": 0.15,
+   "events": [
+    "DAO_FRAGMENTS_COMBINED",
+    "DAO_AWAKENED",
+    "NPC_DEBATED"
+   ]
+  },
+  "dot_pha": {
+   "name": "Đột phá",
+   "share": 0.1,
+   "events": [
+    "REALM_ADVANCED",
+    "LIMIT_BROKEN"
+   ]
+  }
+ },
+ "wills": {
+  "tich_mich": {
+   "name": "Tịch Mịch",
+   "bonus": {}
+  },
+  "tu_luyen": {
+   "name": "Cần Hành",
+   "bonus": {
+    "cultivation_pct": 2
+   }
+  },
+  "roi_do": {
+   "name": "Chinh Phạt",
+   "bonus": {
+    "drop_pct": 2
+   }
+  },
+  "dao_ngo": {
+   "name": "Vấn Đạo",
+   "bonus": {
+    "dao_luc": 2
+   }
+  },
+  "dot_pha": {
+   "name": "Nghịch Thiên",
+   "bonus": {
+    "breakthrough_pct": 1
+   }
+  }
+ },
+ "destinies": [
+  {
+   "id": "khai_nguyen",
+   "name": "Khai nguyên",
+   "law": "tu_luyen",
+   "event": "CULTIVATION_COMPLETED",
+   "count": 8
+  },
+  {
+   "id": "tinh_tu",
+   "name": "Tĩnh tu",
+   "law": "tu_luyen",
+   "event": "CLOSED_DOOR_DONE",
+   "count": 1
+  },
+  {
+   "id": "tuan_thien",
+   "name": "Tuần thiên",
+   "law": "roi_do",
+   "event": "EXPLORE_DONE",
+   "count": 6
+  },
+  {
+   "id": "tru_yeu",
+   "name": "Trừ yêu",
+   "law": "roi_do",
+   "event": "BATTLE_WON",
+   "count": 5
+  },
+  {
+   "id": "hop_dao_ly",
+   "name": "Hợp đạo lý",
+   "law": "dao_ngo",
+   "event": "DAO_FRAGMENT_GAINED",
+   "count": 4
+  },
+  {
+   "id": "van_dao_nhan_the",
+   "name": "Vấn đạo nhân thế",
+   "law": "dao_ngo",
+   "event": "NPC_INTERACTED",
+   "count": 3
+  },
+  {
+   "id": "nghich_canh",
+   "name": "Nghịch cảnh",
+   "law": "dot_pha",
+   "event": "REALM_ADVANCED",
+   "count": 1,
+   "max_realm": 5
+  }
+ ],
+ "destiny_rewards": {
+  "stone_base": 3000,
+  "items": [
+   {
+    "type": "item",
+    "key": "khai_linh_tinh_hoa",
+    "qty": 1
+   }
+  ]
+ },
+ "contribution": {
+  "first_dao": 20,
+  "first_realm": 30,
+  "destiny": 10,
+  "custom_realm": 50,
+  "doctrine": 20,
+  "library": 3,
+  "spirit_dao": 40
+ },
+ "ranking_rewards": [
+  {
+   "top": 1,
+   "rewards": [
+    {
+     "type": "currency",
+     "key": "dao_tinh",
+     "amount": "10"
+    },
+    {
+     "type": "item",
+     "key": "khai_linh_tinh_hoa",
+     "qty": 10
+    },
+    {
+     "type": "title",
+     "key": "thien_menh_chi_nhan"
+    }
+   ]
+  },
+  {
+   "top": 3,
+   "rewards": [
+    {
+     "type": "currency",
+     "key": "dao_tinh",
+     "amount": "6"
+    },
+    {
+     "type": "item",
+     "key": "khai_linh_tinh_hoa",
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "top": 10,
+   "rewards": [
+    {
+     "type": "currency",
+     "key": "dao_tinh",
+     "amount": "3"
+    },
+    {
+     "type": "item",
+     "key": "khai_linh_tinh_hoa",
+     "qty": 3
+    }
+   ]
+  }
+ ],
+ "omen_event": "di_tuong",
+ "omen_gifs": 24
+}

@@ -86,7 +86,8 @@ async def drop_screen(game, user, guild_id, section: str = "tongquan", region: s
             + "\nPhẩm vật phẩm theo cấp quái (cấp càng cao, phẩm càng cao).")
         n_drop = len(o.item_sources())
         add_field(e, "Thống kê", f"**{n_drop}** vật phẩm rơi ngẫu nhiên · **{len(reg.items) - n_drop}** vật phẩm lấy từ cửa hàng / chế tạo / nhiệm vụ / quà")
-        add_field(e, "Ghi chú", "Tỉ lệ là **mỗi lượt**, chưa tính buff rơi đồ (công pháp, linh thú đồng hành) và sự kiện thế giới. "
+        add_field(e, "Ghi chú", f"Thiên Đạo đang chỉnh rơi đồ ×{game.heaven.law('roi_do'):.2f}, mảnh đạo ×{game.heaven.law('dao_ngo'):.2f}. " +
+                  "Tỉ lệ là **mỗi lượt**, chưa tính buff rơi đồ (công pháp, linh thú đồng hành) và sự kiện thế giới. "
                   "Chọn mục bên dưới để xem chi tiết từng khu vực, boss, hoặc tra một vật phẩm.")
     elif section == "khampha":
         add_field(e, f"Kết quả khám phá · {rg['name']}", lines_block([f"{EXPLORE_LABEL[k]}: **{pct(p)}**" for k, p in o.explore_outcomes(region)]))

@@ -12,7 +12,7 @@ async def main():
     await bot.game.start()
     await bot.load_extension("bot.cogs.player")
     await bot.load_extension("bot.cogs.admin")
-    out = ["# Danh sách lệnh — Thái Sơ Đạo Giới v1.0.0", "",
+    out = ["# Danh sách lệnh — Thái Sơ Đạo Giới v1.1.0", "",
            "> Tự sinh từ mã nguồn (`tools/gen_docs.py`). Mọi lệnh người chơi dùng được với tiền tố `?` hoặc `.` (VD `?tuluyen`, `.tuluyen`) và dạng slash `/` khi có.",
            "> Lệnh có giao diện nút/menu: chỉ người mở mới bấm được; tự vô hiệu sau 3 phút không thao tác.", ""]
     for cog_name, cog in bot.cogs.items():

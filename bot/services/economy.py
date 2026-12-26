@@ -129,8 +129,8 @@ class EconomyService(Service):
             if c.rowcount == 0:
                 raise GameError("Đơn hàng vừa được người khác mua.")
             await log_tx(tx, "market_buy", pid, {"listing": listing_id, "price": str(price), "fee": str(fee)}, l["seller_id"])
-            await tx.emit("TRADE_DONE", {"player_id": pid, "kind": "market_buy"})
-            await tx.emit("TRADE_DONE", {"player_id": l["seller_id"], "kind": "market_sell"})
+            await tx.emit("TRADE_DONE", {"player_id": pid, "kind": "market_buy", "partner": l["seller_id"]})
+            await tx.emit("TRADE_DONE", {"player_id": l["seller_id"], "kind": "market_sell", "partner": pid})
             await tx.emit("ITEM_ACQUIRED", {"player_id": pid, "item": l["item_id"], "count": l["qty"], "source": "market"})
             await self.game.daos.record_action(tx, pid, "trade", 2)
             return (f"Mua **{self.reg.items[l['item_id']]['name']}** ×{l['qty']} giá {bignum.fmt(price)} "
@@ -203,8 +203,8 @@ class EconomyService(Service):
                 await self.cur.add(tx, b, offer["currency"], -offer["price"])
                 await self.cur.add(tx, a, offer["currency"], offer["price"] - fee)
             await log_tx(tx, "direct_trade", a, {k: v for k, v in offer.items() if k != "expires"}, b)
-            await tx.emit("TRADE_DONE", {"player_id": a, "kind": "direct"})
-            await tx.emit("TRADE_DONE", {"player_id": b, "kind": "direct"})
+            await tx.emit("TRADE_DONE", {"player_id": a, "kind": "direct", "partner": b})
+            await tx.emit("TRADE_DONE", {"player_id": b, "kind": "direct", "partner": a})
             await self.game.daos.record_action(tx, a, "trade", 2)
             await self.game.daos.record_action(tx, b, "trade", 2)
         return (f"Giao dịch hoàn tất: **{self.reg.items[offer['item']]['name']}** ×{offer['qty']} ↔ "

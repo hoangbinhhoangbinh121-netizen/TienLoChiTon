@@ -61,6 +61,8 @@ class StatService(Service):
         if ctx.sect:
             add("cultivation_pct", 2 * ctx.sect["linh_mach"])
         add("cultivation_pct", min(50, ctx.dao_qua))
+        for k, v in ctx.extra.get("bonus", {}).items():  # linh vật, cảnh giới tự sáng, đạo thống, nhân quả, ý chí Thiên Đạo
+            add(k, v)
         add("atk", ctx.realm["limit_breaks"] * 2)
         add("hp", ctx.realm["limit_breaks"] * 2)
         return out
@@ -185,6 +187,7 @@ class StatService(Service):
         b = self.bonus_pct(ctx)
         f["Bổ trợ & đan dược"] = 1 + (b.get("cultivation_pct", 0) + ctx.buff_pct("cultivation_speed")) / 100
         f["Cơ chế cảnh giới"] = self.mechanic_factor(ctx, rng)
+        f["Thiên Đạo"] = self.game.heaven.law("tu_luyen")
         fat = self.current_fatigue(ctx)
         f["Mệt mỏi"] = max(0.25, 1 - max(0, fat - 40) / 160)
         return f

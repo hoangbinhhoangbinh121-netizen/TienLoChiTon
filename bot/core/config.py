@@ -14,8 +14,8 @@ try:  # python-dotenv là tùy chọn
 except Exception:  # pragma: no cover
     pass
 
-VERSION = "1.0.0"
-CODENAME = "Kỷ Nguyên Khai Đạo"
+VERSION = "1.1.0"
+CODENAME = "Vạn Vật Khai Đạo"
 
 
 def _ids(value: str) -> set[int]:

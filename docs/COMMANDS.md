@@ -1,4 +1,4 @@
-# Danh sách lệnh — Thái Sơ Đạo Giới v1.0.0
+# Danh sách lệnh — Thái Sơ Đạo Giới v1.1.0
 
 > Tự sinh từ mã nguồn (`tools/gen_docs.py`). Mọi lệnh người chơi dùng được với tiền tố `?` hoặc `.` (VD `?tuluyen`, `.tuluyen`) và dạng slash `/` khi có.
 > Lệnh có giao diện nút/menu: chỉ người mở mới bấm được; tự vô hiệu sau 3 phút không thao tác.
@@ -42,7 +42,7 @@
 | `?phapbao` | — | ✔ | Pháp bảo: trang bị, cường hóa, khảm đạo văn, phân giải |
 | `?trangbi [ma]` | — | ✔ | Trang bị pháp bảo theo mã instance (hoặc mở giao diện) |
 | `?linhthu` | — | ✔ | Linh thú |
-| `?nghenghiep` | — | ✔ | 12 nghề nghiệp & chế tạo |
+| `?nghenghiep` | — | ✔ | 20 nghề nghiệp & chế tạo |
 
 ## Thế giới
 
@@ -77,6 +77,22 @@
 | `?luanhoi` | — | ✔ | Luân hồi chuyển thế (có xác nhận) |
 | `?chuyenthe` | — | ✔ | Luân hồi chuyển thế (alias) |
 
+## Vạn Vật Khai Đạo
+
+| Lệnh | Bí danh | Slash | Mô tả |
+|---|---|---|---|
+| `?linhvat` | ?lv | ✔ | Linh vật — vạn vật hữu linh |
+| `?thiendao` | ?td | ✔ | Thiên Đạo: thiên luật, thiên mệnh, công đức |
+| `?sangdao` | — | ✔ | Sáng đạo: cảnh giới tự sáng |
+| `?sangtaocanhgioi` | ?stcg | ✔ | Tự sáng tạo cảnh giới |
+| `?daothong` | ?dt | ✔ | Đạo thống: lập trường phái, học thuyết |
+| `?thoikhong` | ?dongthoigian, ?tk | ✔ | Dòng thời gian song song |
+| `?nhanqua` | ?nq | ✔ | Nhân quả: Nhân Quả Ấn, lời hứa |
+| `?catnhanqua` | ?cnq | ✔ | Cắt đứt nhân quả |
+| `?daotang` | — | ✔ | Đạo Tàng: thư viện tri thức |
+| `?bienniensu` | ?bns | ✔ | Đạo Giới Biên Niên Sử |
+| `?luandao <doi_thu>` | ?daotranh | ✔ | Mời người khác đạo thống luận đạo (cần đồng ý) |
+
 ## Quà & đền bù
 
 | Lệnh | Bí danh | Slash | Mô tả |
@@ -94,12 +110,24 @@
 | Lệnh | Bí danh | Slash | Mô tả |
 |---|---|---|---|
 | `?admin` | — | ✔ | Quản trị Thái Sơ Đạo Giới |
+| `?admin compensation` | — | ✔ | Quản trị đền bù |
+| `?admin compensation expire <goi> [gio]` | — | ✔ | Cho gói đền bù hết hạn (ngay hoặc sau N giờ) |
+| `?admin compensation publish <goi>` | — | ✔ | Phát hành gói đền bù (sau khi xác nhận sự cố) |
+| `?admin compensation map <ma_cu> <phan_thuong>` | — | ✔ | Ánh xạ vật phẩm cũ → phần thưởng mới (admin xác nhận) |
+| `?admin compensation preview <goi>` | — | ✔ | Xem trước gói đền bù |
+| `?admin compensation reopen <goi> [gio_het_han]` | — | ✔ | Mở lại gói đã lưu trữ |
+| `?admin compensation create` | — | ✔ | Tạo gói đền bù (bản nháp) |
+| `?admin compensation import <tep>` | — | ✔ | Nhập dữ liệu đền bù từ bot cũ (JSON đã ký HMAC) |
+| `?admin compensation reconcile [ban_ghi] [hanh_dong]` | — | ✔ | Danh sách cần đối soát / xử lý một bản ghi |
+| `?admin compensation history <goi>` | — | ✔ | Lịch sử nhận của một gói |
+| `?admin compensation archive <goi>` | — | ✔ | Lưu trữ gói (chuyển vào kho đền bù cũ, không xóa) |
+| `?admin compensation list [trang_thai]` | — | ✔ | Danh sách gói đền bù |
 | `?admin backup` | — | ✔ | Sao lưu database ngay |
-| `?admin integrity` | — | ✔ | Kiểm tra toàn vẹn dữ liệu |
+| `?admin audit` | — | ✔ | Nhật ký thao tác quản trị |
 | `?admin emoji` | — | ✔ | Quản lý emoji pixel |
-| `?admin emoji sync [upload] [gioi_han]` | — | ✔ | Đồng bộ emoji với Discord (application emoji, fallback emoji máy chủ) |
 | `?admin emoji report` | — | ✔ | Báo cáo asset/emoji thiếu |
-| `?admin mail` | — | ✔ | Gửi thư cá nhân/toàn máy chủ (có đính kèm) |
+| `?admin emoji sync [upload] [gioi_han]` | — | ✔ | Đồng bộ emoji với Discord (application emoji, fallback emoji máy chủ) |
+| `?admin event` | — | ✔ | Khởi phát một sự kiện thế giới ngẫu nhiên |
 | `?admin code` | — | ✔ | Quản trị giftcode |
 | `?admin code list [trang_thai]` | — | ✔ | Danh sách giftcode |
 | `?admin code edit <ma> <truong> <gia_tri>` | — | ✔ | Sửa thuộc tính giftcode |
@@ -108,20 +136,9 @@
 | `?admin code create [ma]` | — | ✔ | Tạo giftcode (Modal, mặc định bản nháp) |
 | `?admin code stats <ma>` | — | ✔ | Thống kê / xem trước giftcode |
 | `?admin code disable <ma>` | — | ✔ | Vô hiệu hóa giftcode |
-| `?admin audit` | — | ✔ | Nhật ký thao tác quản trị |
-| `?admin event` | — | ✔ | Khởi phát một sự kiện thế giới ngẫu nhiên |
-| `?admin compensation` | — | ✔ | Quản trị đền bù |
-| `?admin compensation publish <goi>` | — | ✔ | Phát hành gói đền bù (sau khi xác nhận sự cố) |
-| `?admin compensation map <ma_cu> <phan_thuong>` | — | ✔ | Ánh xạ vật phẩm cũ → phần thưởng mới (admin xác nhận) |
-| `?admin compensation preview <goi>` | — | ✔ | Xem trước gói đền bù |
-| `?admin compensation reopen <goi> [gio_het_han]` | — | ✔ | Mở lại gói đã lưu trữ |
-| `?admin compensation create` | — | ✔ | Tạo gói đền bù (bản nháp) |
-| `?admin compensation import <tep>` | — | ✔ | Nhập dữ liệu đền bù từ bot cũ (JSON đã ký HMAC) |
-| `?admin compensation history <goi>` | — | ✔ | Lịch sử nhận của một gói |
-| `?admin compensation archive <goi>` | — | ✔ | Lưu trữ gói (chuyển vào kho đền bù cũ, không xóa) |
-| `?admin compensation reconcile [ban_ghi] [hanh_dong]` | — | ✔ | Danh sách cần đối soát / xử lý một bản ghi |
-| `?admin compensation list [trang_thai]` | — | ✔ | Danh sách gói đền bù |
-| `?admin compensation expire <goi> [gio]` | — | ✔ | Cho gói đền bù hết hạn (ngay hoặc sau N giờ) |
+| `?admin mail` | — | ✔ | Gửi thư cá nhân/toàn máy chủ (có đính kèm) |
+| `?admin andaotang <so>` | — | ✔ | Ẩn một ghi chép Đạo Tàng vi phạm |
+| `?admin integrity` | — | ✔ | Kiểm tra toàn vẹn dữ liệu |
 | `?backupdb` | ?bkdb | ✔ | [Admin] Sao lưu database ngay và gửi file cho bạn |
 | `?saoluu` | ?backup, ?bk | ✔ | [Admin] Quản lý sao lưu: tạo, tải về, khôi phục |
 | `?khoiphuc [ten]` | ?restore | ✔ | [Admin] Khôi phục database từ một bản sao lưu |

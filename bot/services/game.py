@@ -14,15 +14,20 @@ from ..emoji_manager import EmojiManager
 from .audit import AuditService
 from .beasts import BeastService
 from .combat import CombatService
+from .creation import CreationService
 from .compensation import CompensationService
 from .cultivation import CultivationService
 from .dao import DaoService
+from .doctrine import DoctrineService
 from .economy import EconomyService
 from .backup import BackupService
 from .odds import OddsService
 from .giftcode import GiftcodeService
+from .heaven import HeavenService
 from .inner_world import InnerWorldService
 from .items import ItemService
+from .karma import KarmaService
+from .library import LibraryService
 from .mail import MailService
 from .npc import NpcService
 from .player import PlayerService
@@ -33,9 +38,11 @@ from .reincarnation import ReincarnationService
 from .repo import CounterRepo, CurrencyRepo, InventoryRepo, WorldStateRepo
 from .rewards import RewardService
 from .sect import SectService
+from .spirits import SpiritService
 from .stats import StatService
 from .talents import TalentService
 from .techniques import TechniqueService
+from .timeline import TimelineService
 from .welfare import WelfareService
 from .world import WorldService
 
@@ -79,6 +86,14 @@ class Game:
         self.welfare = WelfareService(self)
         self.reincarnation = ReincarnationService(self)
         self.audit = AuditService(self)
+        # V1.1.0 Vạn Vật Khai Đạo
+        self.heaven = HeavenService(self)
+        self.spirits = SpiritService(self)
+        self.creation = CreationService(self)
+        self.doctrines = DoctrineService(self)
+        self.timelines = TimelineService(self)
+        self.karma = KarmaService(self)
+        self.library = LibraryService(self)
         self._register_handlers()
 
     def _register_handlers(self) -> None:
@@ -87,6 +102,9 @@ class Game:
         bus.subscribe("*", "quest.progress", self.quests.on_event)
         bus.subscribe("*", "achievement.progress", self.quests.on_achievement_event)
         bus.subscribe("*", "audit.events", self.audit.on_event)
+        bus.subscribe("*", "heaven.observe", self.heaven.on_event)
+        bus.subscribe("*", "karma.seal", self.karma.on_event)
+        bus.subscribe("*", "spirit.goal", self.spirits.on_event)
         # Đột phá: phúc lợi mốc cảnh giới (thư), mở khu vực tầng mới
         bus.subscribe(E.REALM_ADVANCED, "welfare.realm_milestone", self.welfare.on_realm_advanced)
         bus.subscribe(E.REALM_ADVANCED, "world.unlock_layer", self._on_realm_unlock)
@@ -108,6 +126,17 @@ class Game:
     async def _on_world_event(self, tx: Tx, ev: Event) -> None:
         tx.after_commit.append(self.world.refresh_events)
 
+    async def load_extra(self, ctx, q) -> dict:
+        """Chỉ số cộng từ các hệ V1.1.0, nạp một lần cùng PlayerCtx để StatService dùng chung."""
+        luck = await self.karma.luck(q, ctx.pid)
+        realm = await self.creation.active(q, ctx.pid)
+        bonus: dict[str, float] = {}
+        for part in (await self.spirits.bonus(q, ctx.pid), self.creation.bonus_of(realm), await self.doctrines.bonus(q, ctx.pid),
+                     {"drop_pct": luck, "npc_favor_pct": 2 * luck}, self.heaven.will()["bonus"]):
+            for k, v in part.items():
+                bonus[k] = bonus.get(k, 0) + v
+        return {"bonus": bonus, "luck": luck, "custom_realm": realm}
+
     async def start(self) -> None:
         errs = self.reg.validate()
         if errs:
@@ -123,6 +152,7 @@ class Game:
         await self.giftcodes.seed_from_registry()
         await self.techniques.load_custom()
         await self.world.refresh_events()
+        await self.heaven.load_state()
         await self.emoji.load_cache(self.db)
         price = await self.db.fetchval("SELECT value FROM world_state WHERE key='price_index'")
         if price:

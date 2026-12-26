@@ -11,7 +11,7 @@ from .base import Service
 
 CATEGORY_NAMES = {"tan_thu": "Tân thủ", "hang_ngay": "Hằng ngày", "hang_tuan": "Hằng tuần", "hang_thang": "Hằng tháng",
                   "cot_truyen": "Cốt truyện", "nghe_nghiep": "Nghề nghiệp", "tong_mon": "Tông môn", "npc": "NPC",
-                  "dai_dao": "Đại đạo", "noi_canh": "Nội cảnh", "the_gioi": "Thế giới", "an": "Thành tựu ẩn"}
+                  "dai_dao": "Đại đạo", "noi_canh": "Nội cảnh", "the_gioi": "Thế giới", "van_dao": "Vạn đạo", "an": "Thành tựu ẩn"}
 
 
 def match(flt: dict, payload: dict) -> bool:

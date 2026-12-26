@@ -1,4 +1,31 @@
-# IMPLEMENTATION STATUS — Thái Sơ Đạo Giới v1.0.0
+# IMPLEMENTATION STATUS — Thái Sơ Đạo Giới v1.1.0
+
+Cập nhật: 2026-12-26.
+
+## V1.1.0 Vạn Vật Khai Đạo — kết quả kiểm thử (chạy thật)
+
+`python -m pytest -q` → **231 test, 231 pass** trên Python 3.13 và trên Python 3.11 (bản của hosting).
+`tests/test_v11.py` (30 test): từng hệ thống mới, giới hạn ngày, chống nhận hai lần, không thao tác được đồ người khác, luân hồi thật,
+nâng cấp database 1.0 → 1.1 giữ nguyên tiền và lịch sử nhận thưởng, bấm mọi nút 10 màn hình mới với dữ liệu đầy đủ.
+
+| Mục đặc tả V1.1.0 | Trạng thái |
+|---|---|
+| 1 Vạn Vật Hữu Linh · 2 Thiên Đạo · 3 Sáng tạo cảnh giới | Hoàn thành |
+| 4 Đạo thống · 5 Dòng thời gian · 6 Nhân quả · 7 Đạo Tàng | Hoàn thành |
+| 8 Tám nghề mới · 9 324 icon · 10 Giftcode và mẫu đền bù | Hoàn thành |
+| 11 Lộ trình V1.2.0 → V2.0.0 | Chưa làm (đặc tả chỉ nêu lộ trình) |
+
+Giới hạn V1.1.0:
+- Chưa chạy trên Discord thật; giao diện kiểm bằng Interaction giả lập.
+- Cân bằng (thiên luật, sức mạnh cảnh giới tự sáng, thưởng) là ước lượng, chưa có số liệu người chơi thật.
+- Lời thoại linh vật là câu có sẵn theo tính cách; quy luật đặc trưng của cảnh giới tự sáng là chỉ số cộng/trừ, không phải kỹ năng riêng.
+- Mỗi dòng thời gian là một cốt truyện cố định 5 biến cố, NPC chỉ xuất hiện trong biến cố.
+- Đạo thống dùng lại công pháp có sẵn; muốn có công pháp riêng thì tạo bằng chức năng tự sáng tạo công pháp rồi truyền vào kho.
+- Biểu tượng cảnh giới chọn trong 10 mẫu có sẵn.
+
+---
+
+# Trạng thái lúc phát hành V1.0.0 (2026-12-21, giữ để đối chiếu)
 
 Cập nhật: 2026-12-21. Môi trường kiểm thử: Python 3.13, discord.py 2.7.1, aiosqlite 0.22.1, Pillow 13.0, pytest 9.2.
 

@@ -236,5 +236,149 @@
   "bonus": {
    "craft_pct": 8
   }
+ },
+ "khai_linh_su_tinh_anh": {
+  "name": "Khai Linh Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "khai_linh_su_tong_su": {
+  "name": "Khai Linh Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "menh_van_su_tinh_anh": {
+  "name": "Mệnh Văn Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "menh_van_su_tong_su": {
+  "name": "Mệnh Văn Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "nhan_qua_su_tinh_anh": {
+  "name": "Nhân Quả Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "nhan_qua_su_tong_su": {
+  "name": "Nhân Quả Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "su_dao_su_tinh_anh": {
+  "name": "Sử Đạo Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "su_dao_su_tong_su": {
+  "name": "Sử Đạo Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "thoi_khong_su_tinh_anh": {
+  "name": "Thời Không Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "thoi_khong_su_tong_su": {
+  "name": "Thời Không Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "thien_luat_su_tinh_anh": {
+  "name": "Thiên Luật Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "thien_luat_su_tong_su": {
+  "name": "Thiên Luật Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "dao_thong_su_tinh_anh": {
+  "name": "Đạo Thống Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "dao_thong_su_tong_su": {
+  "name": "Đạo Thống Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "dien_hoa_su_tinh_anh": {
+  "name": "Diễn Hóa Sư Tinh Anh",
+  "bonus": {
+   "craft_pct": 3
+  }
+ },
+ "dien_hoa_su_tong_su": {
+  "name": "Diễn Hóa Sư Tông Sư",
+  "bonus": {
+   "craft_pct": 8
+  }
+ },
+ "van_vat_khai_dao": {
+  "name": "Vạn Vật Khai Đạo",
+  "bonus": {
+   "cultivation_pct": 3
+  }
+ },
+ "thien_menh_chi_nhan": {
+  "name": "Thiên Mệnh Chi Nhân",
+  "bonus": {
+   "breakthrough_pct": 2
+  }
+ },
+ "khai_canh_to_su": {
+  "name": "Khai Cảnh Tổ Sư",
+  "bonus": {
+   "dao_luc": 6
+  }
+ },
+ "dao_thong_to_su": {
+  "name": "Đạo Thống Tổ Sư",
+  "bonus": {
+   "cultivation_pct": 4
+  }
+ },
+ "van_linh_chi_huu": {
+  "name": "Vạn Linh Chi Hữu",
+  "bonus": {
+   "drop_pct": 4
+  }
+ },
+ "du_khach_thoi_khong": {
+  "name": "Du Khách Thời Không",
+  "bonus": {
+   "spd": 5
+  }
+ },
+ "tang_kinh_chu": {
+  "name": "Tàng Kinh Chủ",
+  "bonus": {
+   "cultivation_pct": 3
+  }
+ },
+ "lieu_ket_nhan_qua": {
+  "name": "Liễu Kết Nhân Quả",
+  "bonus": {
+   "npc_favor_pct": 10
+  }
  }
 }

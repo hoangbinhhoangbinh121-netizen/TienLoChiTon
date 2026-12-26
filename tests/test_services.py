@@ -33,7 +33,7 @@ def test_registry_counts(game):
     assert len(r.techniques) >= 120 and len(r.skills) >= 100
     assert sum(1 for t in r.techniques.values() if t.get("special")) >= 20
     assert len(r.items) >= 500 and len(r.beasts) >= 80 and len(r.region_list) >= 72 and len(r.npcs) >= 100
-    assert len(r.professions) == 12 and len(r.origins) == 8
+    assert len(r.professions) == 20 and len(r.origins) == 8
     assert len({rr["layer"] for rr in r.region_list}) == 6
     assert r.validate() == []
 

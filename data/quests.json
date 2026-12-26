@@ -1171,6 +1171,222 @@
   "period": null
  },
  {
+  "id": "nghe_khai_linh_su",
+  "category": "nghe_nghiep",
+  "name": "Nhập môn Khai Linh Sư",
+  "objectives": [
+   {
+    "event": "CRAFT_DONE",
+    "count": 3,
+    "filter": {
+     "profession": "khai_linh_su"
+    }
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "tool_khai_linh_su_0",
+    "qty": 1
+   },
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2000"
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "nghe_menh_van_su",
+  "category": "nghe_nghiep",
+  "name": "Nhập môn Mệnh Văn Sư",
+  "objectives": [
+   {
+    "event": "CRAFT_DONE",
+    "count": 3,
+    "filter": {
+     "profession": "menh_van_su"
+    }
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "tool_menh_van_su_0",
+    "qty": 1
+   },
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2000"
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "nghe_nhan_qua_su",
+  "category": "nghe_nghiep",
+  "name": "Nhập môn Nhân Quả Sư",
+  "objectives": [
+   {
+    "event": "CRAFT_DONE",
+    "count": 3,
+    "filter": {
+     "profession": "nhan_qua_su"
+    }
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "tool_nhan_qua_su_0",
+    "qty": 1
+   },
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2000"
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "nghe_su_dao_su",
+  "category": "nghe_nghiep",
+  "name": "Nhập môn Sử Đạo Sư",
+  "objectives": [
+   {
+    "event": "CRAFT_DONE",
+    "count": 3,
+    "filter": {
+     "profession": "su_dao_su"
+    }
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "tool_su_dao_su_0",
+    "qty": 1
+   },
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2000"
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "nghe_thoi_khong_su",
+  "category": "nghe_nghiep",
+  "name": "Nhập môn Thời Không Sư",
+  "objectives": [
+   {
+    "event": "CRAFT_DONE",
+    "count": 3,
+    "filter": {
+     "profession": "thoi_khong_su"
+    }
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "tool_thoi_khong_su_0",
+    "qty": 1
+   },
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2000"
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "nghe_thien_luat_su",
+  "category": "nghe_nghiep",
+  "name": "Nhập môn Thiên Luật Sư",
+  "objectives": [
+   {
+    "event": "CRAFT_DONE",
+    "count": 3,
+    "filter": {
+     "profession": "thien_luat_su"
+    }
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "tool_thien_luat_su_0",
+    "qty": 1
+   },
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2000"
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "nghe_dao_thong_su",
+  "category": "nghe_nghiep",
+  "name": "Nhập môn Đạo Thống Sư",
+  "objectives": [
+   {
+    "event": "CRAFT_DONE",
+    "count": 3,
+    "filter": {
+     "profession": "dao_thong_su"
+    }
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "tool_dao_thong_su_0",
+    "qty": 1
+   },
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2000"
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "nghe_dien_hoa_su",
+  "category": "nghe_nghiep",
+  "name": "Nhập môn Diễn Hóa Sư",
+  "objectives": [
+   {
+    "event": "CRAFT_DONE",
+    "count": 3,
+    "filter": {
+     "profession": "dien_hoa_su"
+    }
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "tool_dien_hoa_su_0",
+    "qty": 1
+   },
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "2000"
+   }
+  ],
+  "period": null
+ },
+ {
   "id": "tm_gia_nhap",
   "category": "tong_mon",
   "name": "Gia nhập tông môn",
@@ -1716,5 +1932,230 @@
   ],
   "period": null,
   "hidden": true
+ },
+ {
+  "id": "vd_nhan_linh_vat",
+  "category": "van_dao",
+  "name": "Nhận một linh vật",
+  "objectives": [
+   {
+    "event": "SPIRIT_ADOPTED",
+    "count": 1,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "khai_linh_tinh_hoa",
+    "qty": 2
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "vd_khai_linh",
+  "category": "van_dao",
+  "name": "Thức tỉnh linh tính đầu tiên",
+  "objectives": [
+   {
+    "event": "SPIRIT_EVOLVED",
+    "count": 1,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "8000"
+   },
+   {
+    "type": "item",
+    "key": "core_linh_thach_1",
+    "qty": 2
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "vd_thien_menh",
+  "category": "van_dao",
+  "name": "Hoàn thành thiên mệnh",
+  "objectives": [
+   {
+    "event": "DESTINY_COMPLETED",
+    "count": 1,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "vp_menh_van_su_0",
+    "qty": 1
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "vd_thoi_khong",
+  "category": "van_dao",
+  "name": "Đi hết một dòng thời gian",
+  "objectives": [
+   {
+    "event": "TIMELINE_FINISHED",
+    "count": 1,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "vp_thoi_khong_su_0",
+    "qty": 1
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "vd_nhan_qua",
+  "category": "van_dao",
+  "name": "Kết một nhân quả",
+  "objectives": [
+   {
+    "event": "KARMA_RESOLVED",
+    "count": 1,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "nhan_qua_thach",
+    "qty": 2
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "vd_dao_tang",
+  "category": "van_dao",
+  "name": "Ghi chép vào Đạo Tàng",
+  "objectives": [
+   {
+    "event": "LIBRARY_PUBLISHED",
+    "count": 1,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_tinh",
+    "amount": "50"
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "vd_dao_thong",
+  "category": "van_dao",
+  "name": "Vào một đạo thống",
+  "objectives": [
+   {
+    "event": "DOCTRINE_JOINED",
+    "count": 1,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "danh_vong",
+    "amount": "10"
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "vd_luan_dao",
+  "category": "van_dao",
+  "name": "Luận đạo cho đạo thống 3 lần",
+  "objectives": [
+   {
+    "event": "DOCTRINE_DEBATED",
+    "count": 3,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "vp_dao_thong_su_0",
+    "qty": 1
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "vd_sang_dao",
+  "category": "van_dao",
+  "name": "Khai sáng một cảnh giới",
+  "objectives": [
+   {
+    "event": "CUSTOM_REALM_RECOGNIZED",
+    "count": 1,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "dao_tinh",
+    "amount": "10"
+   }
+  ],
+  "period": null
+ },
+ {
+  "id": "ngay_linh_vat",
+  "category": "hang_ngay",
+  "name": "Trò chuyện với linh vật",
+  "objectives": [
+   {
+    "event": "SPIRIT_TALKED",
+    "count": 1,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "1000"
+   }
+  ],
+  "period": "day"
+ },
+ {
+  "id": "tuan_thien_menh",
+  "category": "hang_tuan",
+  "name": "Hoàn thành 3 thiên mệnh",
+  "objectives": [
+   {
+    "event": "DESTINY_COMPLETED",
+    "count": 3,
+    "filter": {}
+   }
+  ],
+  "rewards": [
+   {
+    "type": "item",
+    "key": "khai_linh_tinh_hoa",
+    "qty": 3
+   }
+  ],
+  "period": "week"
  }
 ]

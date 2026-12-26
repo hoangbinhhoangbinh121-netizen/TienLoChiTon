@@ -1,0 +1,136 @@
+{
+ "kinds": [
+  {
+   "id": "an_tinh",
+   "name": "Ân Tình",
+   "reward": {
+    "type": "currency",
+    "key": "danh_vong",
+    "amount": "10"
+   }
+  },
+  {
+   "id": "truyen_thua",
+   "name": "Truyền Thừa",
+   "reward": {
+    "type": "currency",
+    "key": "linh_tinh",
+    "amount": "80"
+   }
+  },
+  {
+   "id": "loi_hua",
+   "name": "Lời Hứa",
+   "reward": {
+    "type": "currency",
+    "key": "danh_vong",
+    "amount": "15"
+   }
+  },
+  {
+   "id": "su_do",
+   "name": "Sư Đồ",
+   "reward": {
+    "type": "currency",
+    "key": "linh_tinh",
+    "amount": "100"
+   }
+  },
+  {
+   "id": "giao_dich",
+   "name": "Giao Dịch",
+   "reward": {
+    "type": "currency",
+    "key": "linh_thach",
+    "amount": "20000"
+   }
+  },
+  {
+   "id": "cuu_tro",
+   "name": "Cứu Trợ",
+   "reward": {
+    "type": "currency",
+    "key": "danh_vong",
+    "amount": "15"
+   }
+  },
+  {
+   "id": "khai_sang",
+   "name": "Khai Sáng Đại Đạo",
+   "reward": {
+    "type": "currency",
+    "key": "dao_tinh",
+    "amount": "2"
+   }
+  },
+  {
+   "id": "tong_mon",
+   "name": "Đóng Góp Tông Môn",
+   "reward": {
+    "type": "currency",
+    "key": "cong_hien",
+    "amount": "80"
+   }
+  }
+ ],
+ "levels": [
+  {
+   "min": 0,
+   "name": "Nhạt"
+  },
+  {
+   "min": 20,
+   "name": "Sâu"
+  },
+  {
+   "min": 50,
+   "name": "Khắc cốt"
+  }
+ ],
+ "resolve_min": 20,
+ "max_weight": 100,
+ "cut_item": "nhan_qua_thach",
+ "promise_hours": 72,
+ "promise_max": 3,
+ "promise_keep": 20,
+ "promise_break": -15,
+ "luck_div": 40,
+ "luck_cap": 5,
+ "past_life_mult": 1.5,
+ "events": {
+  "NPC_GIFTED": {
+   "kind": "an_tinh",
+   "weight": 3,
+   "other": "npc"
+  },
+  "SECT_DONATED": {
+   "kind": "tong_mon",
+   "weight": 2,
+   "other": "sect"
+  },
+  "TRADE_DONE": {
+   "kind": "giao_dich",
+   "weight": 1,
+   "other": "player",
+   "field": "partner"
+  },
+  "TECHNIQUE_TAUGHT": {
+   "kind": "su_do",
+   "weight": 8,
+   "other": "player",
+   "field": "student"
+  },
+  "DOCTRINE_JOINED": {
+   "kind": "su_do",
+   "weight": 10,
+   "other": "doctrine",
+   "field": "doctrine"
+  },
+  "LIBRARY_STUDIED": {
+   "kind": "truyen_thua",
+   "weight": 2,
+   "other": "player",
+   "field": "author"
+  }
+ }
+}

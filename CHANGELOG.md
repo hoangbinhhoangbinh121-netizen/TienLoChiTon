@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## [1.1.0] — 2026-12-26 · Vạn Vật Khai Đạo
+
+- **Vạn Vật Hữu Linh** (`?linhvat`): 10 loại linh vật, 7 giai đoạn, 6 tính cách, ký ức, tâm nguyện; tối đa 3 đồng hành cộng chỉ số.
+- **Thiên Đạo sống** (`?thiendao`): tự chỉnh 4 thiên luật trong ±10% (đột phá ±5 điểm) theo hoạt động toàn thế giới, thiên mệnh hằng ngày,
+  công đức, kỷ nguyên 30 ngày, người khai sáng đầu tiên, dị tượng; `?bienniensu`.
+- **Tự sáng tạo cảnh giới** (`?sangdao`, `?sangtaocanhgioi`): nghiên cứu, khảo nghiệm, truyền thừa; sức mạnh theo ngân sách (tổng ≤ 26%).
+- **Đạo thống** (`?daothong`, `?luandao`): học thuyết, kho công pháp, người kế thừa, luận đạo NPC / người chơi (phải đồng ý); còn nguyên sau luân hồi.
+- **Dòng thời gian** (`?thoikhong`): 5 thế giới, 15 kết cục; tài nguyên bản địa không mang ra ngoài được.
+- **Nhân quả** (`?nhanqua`, `?catnhanqua`): 8 loại ấn, lời hứa với NPC, kết/cắt nhân quả, túc duyên qua kiếp.
+- **Đạo Tàng** (`?daotang`): ghi chép, tán thưởng, tham ngộ, đổi điểm, nhận lại công pháp kiếp trước; quản trị ẩn bằng `/admin andaotang`.
+- 8 nghề mới (tổng 20), 38 công thức, 100 vật phẩm, 324 icon (300 PNG + 24 GIF, tổng 1013), 11 nhiệm vụ, 8 thành tựu, 8 danh hiệu.
+- Giftcode `VANVATKHAIDAO`; mẫu đền bù `cap_nhat_v110` (quản trị viên tạo và phát hành).
+- Tu luyện, rơi đồ, mảnh đạo, đột phá dùng chung chỉ số từ các hệ mới; menu, nhiệm vụ, bảng tỉ lệ, túi đồ đồng bộ theo.
+- Hệ số nhỏ của mảnh đạo/tài nguyên làm tròn gần nhất thay vì cắt xuống, để thiên luật ±10% không làm mất hẳn một đơn vị.
+- Migration `002`: chỉ thêm bảng; dữ liệu và lịch sử nhận thưởng V1.0 giữ nguyên.
+
 ## [1.0.1] — 2026-12-21
 
 ### Giao diện

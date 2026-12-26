@@ -3,7 +3,7 @@
 ```bash
 sudo apt update && sudo apt install -y python3 python3-venv python3-pip git sqlite3
 cd /opt && sudo mkdir thaiso && sudo chown $USER thaiso && cd thaiso
-# giải nén thaiso_v1.0.1.zip vào đây
+# giải nén thaiso_v1.1.0.zip vào đây
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 # .env được tự tạo ở lần chạy đầu (bot hỏi token, ID admin)

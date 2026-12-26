@@ -1,0 +1,283 @@
+{
+ "kinds": [
+  {
+   "id": "dan_duoc",
+   "name": "Đan Dược",
+   "stat": "hp",
+   "per_stage": 1.0,
+   "bind": {
+    "type": "item",
+    "category": "dan_duoc",
+    "qty": 5
+   },
+   "unicode": "🧪"
+  },
+  {
+   "id": "linh_thach",
+   "name": "Linh Thạch",
+   "stat": "drop_pct",
+   "per_stage": 0.8,
+   "bind": {
+    "type": "currency",
+    "currency": "linh_thach",
+    "amount": "100000"
+   },
+   "unicode": "💎"
+  },
+  {
+   "id": "cong_phap",
+   "name": "Công Pháp",
+   "stat": "cultivation_pct",
+   "per_stage": 0.8,
+   "bind": {
+    "type": "technique"
+   },
+   "unicode": "📖"
+  },
+  {
+   "id": "tran_phap",
+   "name": "Trận Pháp",
+   "stat": "def",
+   "per_stage": 1.0,
+   "bind": {
+    "type": "item",
+    "ids": [
+     "tu_linh_tran_ky",
+     "huyen_linh_tran_ky",
+     "thien_linh_tran_ky"
+    ],
+    "qty": 2
+   },
+   "unicode": "🔯"
+  },
+  {
+   "id": "linh_mach",
+   "name": "Linh Mạch",
+   "stat": "cultivation_pct",
+   "per_stage": 0.8,
+   "bind": {
+    "type": "region"
+   },
+   "unicode": "🌊"
+  },
+  {
+   "id": "co_thu",
+   "name": "Cổ Thụ",
+   "stat": "fatigue_recovery_pct",
+   "per_stage": 2.0,
+   "bind": {
+    "type": "region",
+    "terrains": [
+     "Rừng",
+     "Thung lũng",
+     "Đảo",
+     "Bình nguyên"
+    ]
+   },
+   "unicode": "🌳"
+  },
+  {
+   "id": "son_mach",
+   "name": "Sơn Mạch",
+   "stat": "def",
+   "per_stage": 1.0,
+   "bind": {
+    "type": "region",
+    "terrains": [
+     "Núi",
+     "Hang động",
+     "Vực sâu",
+     "Băng nguyên"
+    ]
+   },
+   "unicode": "⛰️"
+  },
+  {
+   "id": "bi_canh",
+   "name": "Bí Cảnh",
+   "stat": "drop_pct",
+   "per_stage": 0.8,
+   "bind": {
+    "type": "secret"
+   },
+   "unicode": "🌀"
+  },
+  {
+   "id": "tong_mon",
+   "name": "Tông Môn",
+   "stat": "contribution_pct",
+   "per_stage": 2.0,
+   "bind": {
+    "type": "sect"
+   },
+   "unicode": "🏯"
+  },
+  {
+   "id": "noi_canh",
+   "name": "Nội Cảnh",
+   "stat": "dao_luc",
+   "per_stage": 1.0,
+   "bind": {
+    "type": "inner",
+    "stage": 1
+   },
+   "unicode": "🌌"
+  }
+ ],
+ "stages": [
+  {
+   "name": "Vô Linh"
+  },
+  {
+   "name": "Sơ Sinh Linh Tính",
+   "exp": 50,
+   "realm": 0,
+   "essence": 1,
+   "chance": 90
+  },
+  {
+   "name": "Khai Linh Trí",
+   "exp": 200,
+   "realm": 2,
+   "essence": 2,
+   "chance": 75
+  },
+  {
+   "name": "Ngưng Linh Thể",
+   "exp": 600,
+   "realm": 5,
+   "essence": 3,
+   "chance": 60
+  },
+  {
+   "name": "Tự Thành Ý Chí",
+   "exp": 1500,
+   "realm": 9,
+   "essence": 5,
+   "chance": 50
+  },
+  {
+   "name": "Hóa Sinh Đạo Linh",
+   "exp": 3500,
+   "realm": 14,
+   "essence": 8,
+   "chance": 40
+  },
+  {
+   "name": "Vạn Vật Thành Đạo",
+   "exp": 8000,
+   "realm": 20,
+   "essence": 12,
+   "chance": 30
+  }
+ ],
+ "personalities": {
+  "on_hoa": {
+   "name": "Ôn hòa",
+   "like": "talk",
+   "lines": [
+    "Hôm nay linh khí thật êm.",
+    "Ở bên đạo hữu, ta thấy yên lòng.",
+    "Cứ từ từ, đại đạo còn dài."
+   ]
+  },
+  "ngao_man": {
+   "name": "Ngạo mạn",
+   "like": "feed",
+   "lines": [
+    "Hừ, ngươi đến muộn.",
+    "Ta miễn cưỡng nghe ngươi nói.",
+    "Chút linh khí này mà cũng khoe?"
+   ]
+  },
+  "tinh_nghich": {
+   "name": "Tinh nghịch",
+   "like": "talk",
+   "lines": [
+    "Bắt được ta thì ta cho quà!",
+    "Chơi thêm chút nữa đi!",
+    "Ta vừa giấu một viên linh thạch đấy."
+   ]
+  },
+  "tram_mac": {
+   "name": "Trầm mặc",
+   "like": "feed",
+   "lines": [
+    "…",
+    "Ta nghe.",
+    "Đạo ở trong tĩnh."
+   ]
+  },
+  "hieu_chien": {
+   "name": "Hiếu chiến",
+   "like": "goal",
+   "lines": [
+    "Khi nào lại xuất chiến?",
+    "Máu nóng của ta đang sôi!",
+    "Kẻ địch đâu rồi?"
+   ]
+  },
+  "hieu_ky": {
+   "name": "Hiếu kỳ",
+   "like": "goal",
+   "lines": [
+    "Bên kia núi có gì vậy?",
+    "Kể ta nghe chuyện hôm nay đi.",
+    "Ta muốn nhìn thấy tinh hải."
+   ]
+  }
+ },
+ "goals": [
+  {
+   "id": "tu_hanh",
+   "name": "Cùng tu luyện",
+   "event": "CULTIVATION_COMPLETED",
+   "count": 10,
+   "exp": 60
+  },
+  {
+   "id": "du_ngoan",
+   "name": "Du ngoạn thiên hạ",
+   "event": "EXPLORE_DONE",
+   "count": 8,
+   "exp": 60
+  },
+  {
+   "id": "chinh_chien",
+   "name": "Chinh chiến",
+   "event": "BATTLE_WON",
+   "count": 6,
+   "exp": 70
+  },
+  {
+   "id": "ngo_dao",
+   "name": "Lắng nghe đạo âm",
+   "event": "DAO_FRAGMENT_GAINED",
+   "count": 5,
+   "exp": 60
+  },
+  {
+   "id": "che_tac",
+   "name": "Xem chế tác",
+   "event": "CRAFT_DONE",
+   "count": 6,
+   "exp": 60
+  },
+  {
+   "id": "ket_giao",
+   "name": "Làm quen nhân thế",
+   "event": "NPC_INTERACTED",
+   "count": 4,
+   "exp": 60
+  }
+ ],
+ "max_active": 3,
+ "max_owned": 12,
+ "talk_exp": 15,
+ "bond_max": 100,
+ "match_mult": 1.5,
+ "fail_exp_loss_pct": 10,
+ "fail_bonus": 10,
+ "will_stage": 4,
+ "essence_item": "khai_linh_tinh_hoa"
+}

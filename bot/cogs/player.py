@@ -17,6 +17,7 @@ from ..ui import odds as uo
 from ..ui import rewards as ur
 from ..ui import screens as us
 from ..ui import social as uso
+from ..ui import vandao as uv
 from ..ui import world as uw
 from ..ui.common import embed, lines_block
 from ..core.text import normalize
@@ -182,7 +183,7 @@ class GearCog(GameCog, name="Công pháp & trang bị"):
     async def linhthu(self, ctx):
         await self.show(ctx, ug.linhthu_screen)
 
-    @commands.hybrid_command(name="nghenghiep", description="12 nghề nghiệp & chế tạo")
+    @commands.hybrid_command(name="nghenghiep", description="20 nghề nghiệp & chế tạo")
     async def nghenghiep(self, ctx):
         await self.show(ctx, ug.nghenghiep_screen)
 
@@ -298,6 +299,54 @@ class SocialCog(GameCog, name="Xã hội & kinh tế"):
         await self.show(ctx, uso.luanhoi_screen)
 
 
+class VanDaoCog(GameCog, name="Vạn Vật Khai Đạo"):
+    @commands.hybrid_command(name="linhvat", aliases=["lv"], description="Linh vật — vạn vật hữu linh")
+    async def linhvat(self, ctx):
+        await self.show(ctx, uv.linhvat_screen)
+
+    @commands.hybrid_command(name="thiendao", aliases=["td"], description="Thiên Đạo: thiên luật, thiên mệnh, công đức")
+    async def thiendao(self, ctx):
+        await self.show(ctx, uv.thiendao_screen)
+
+    @commands.hybrid_command(name="sangdao", description="Sáng đạo: cảnh giới tự sáng")
+    async def sangdao(self, ctx):
+        await self.show(ctx, uv.sangdao_screen)
+
+    @commands.hybrid_command(name="sangtaocanhgioi", aliases=["stcg"], description="Tự sáng tạo cảnh giới")
+    async def sangtaocanhgioi(self, ctx):
+        await self.show(ctx, uv.sangtaocanhgioi_screen)
+
+    @commands.hybrid_command(name="daothong", aliases=["dt"], description="Đạo thống: lập trường phái, học thuyết")
+    async def daothong(self, ctx):
+        await self.show(ctx, uv.daothong_screen)
+
+    @commands.hybrid_command(name="thoikhong", aliases=["dongthoigian", "tk"], description="Dòng thời gian song song")
+    async def thoikhong(self, ctx):
+        await self.show(ctx, uv.thoikhong_screen)
+
+    @commands.hybrid_command(name="nhanqua", aliases=["nq"], description="Nhân quả: Nhân Quả Ấn, lời hứa")
+    async def nhanqua(self, ctx):
+        await self.show(ctx, uv.nhanqua_screen)
+
+    @commands.hybrid_command(name="catnhanqua", aliases=["cnq"], description="Cắt đứt nhân quả")
+    async def catnhanqua(self, ctx):
+        await self.show(ctx, uv.catnhanqua_screen)
+
+    @commands.hybrid_command(name="daotang", description="Đạo Tàng: thư viện tri thức")
+    async def daotang(self, ctx):
+        await self.show(ctx, uv.daotang_screen)
+
+    @commands.hybrid_command(name="bienniensu", aliases=["bns"], description="Đạo Giới Biên Niên Sử")
+    async def bienniensu(self, ctx):
+        await self.show(ctx, uv.bienniensu_screen)
+
+    @commands.hybrid_command(name="luandao", aliases=["daotranh"], description="Mời người khác đạo thống luận đạo (cần đồng ý)")
+    @app_commands.describe(doi_thu="Người được mời")
+    async def luandao(self, ctx, doi_thu: discord.User):
+        e, v = await uv.debate_invite(self.game, ctx.author, doi_thu)
+        await self.send_embed(ctx, e, v)
+
+
 class RewardCog(GameCog, name="Quà & đền bù"):
     @commands.hybrid_command(name="giftcode", aliases=["code"], description="Nhập giftcode")
     @app_commands.describe(ma="Mã quà tặng (để trống để mở hộp nhập)")
@@ -339,7 +388,7 @@ class RewardCog(GameCog, name="Quà & đền bù"):
         await self.show(ctx, ur.lichsudenbu_screen)
 
 
-COGS = [CoreCog, CultivationCog, GearCog, WorldCog, SocialCog, RewardCog]
+COGS = [CoreCog, CultivationCog, GearCog, WorldCog, SocialCog, VanDaoCog, RewardCog]
 
 
 async def setup(bot):

@@ -69,7 +69,7 @@ class CultivationService(Service):
             refine_loss_pct = st["impurity"] / 4
             refined = bignum.mul_ratio(circulated, (1 - refine_loss_pct / 100) * factors["Tâm cảnh"] * factors["Nội cảnh"])
             # 5. Tích lũy đạo lực (hệ số còn lại)
-            rest = factors["Bổ trợ & đan dược"] * factors["Cơ chế cảnh giới"] * factors["Mệt mỏi"]
+            rest = factors["Bổ trợ & đan dược"] * factors["Cơ chế cảnh giới"] * factors["Thiên Đạo"] * factors["Mệt mỏi"]
             gain = max(1, bignum.mul_ratio(refined, rest * (1 + st["ngo_tinh"] / 200)))
             dao_luc_gain = max(1, gain // 50)
             # 6. Củng cố căn cơ

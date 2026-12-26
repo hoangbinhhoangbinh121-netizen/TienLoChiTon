@@ -228,8 +228,10 @@ class PlayerService(Service):
         regions = await q.fetchval("SELECT COUNT(*) FROM player_regions WHERE player_id=?", (pid,), 0)
         dao_qua = await q.fetchval("SELECT COALESCE(SUM(dao_qua),0) FROM player_past_lives WHERE user_id=?", (pid,), 0)
         comb = await q.fetchval("SELECT COALESCE(SUM(combined_total),0) FROM player_dao_fragments WHERE player_id=?", (pid,), 0)
-        return PlayerCtx(pid, dict(p), stats, realm, cult, talents, seed, daos, techs, skills, arts, beasts, inner, buildings,
+        ctx = PlayerCtx(pid, dict(p), stats, realm, cult, talents, seed, daos, techs, skills, arts, beasts, inner, buildings,
                          profs, buffs, titles, mer, dict(sect) if sect else None, regions, dao_qua, comb)
+        ctx.extra = await self.game.load_extra(ctx, q)
+        return ctx
 
     async def touch(self, tx: Tx, pid: int) -> None:
         await tx.execute("UPDATE players SET last_active=? WHERE player_id=?", (now(), pid))

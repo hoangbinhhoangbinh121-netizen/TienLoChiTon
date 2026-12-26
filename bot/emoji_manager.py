@@ -23,7 +23,8 @@ DEFAULTS = {
     "beast": "🐾", "dao": "☯️", "ui": "🔸", "status": "✨", "gif": "🌟", "item": "📦",
 }
 CATEGORY_FALLBACK = {"linh_thach": "💎", "linh_duoc": "🌿", "dan_duoc": "💊", "khoang_thach": "🪨", "nguyen_lieu": "🧪", "cong_phap": "📜",
-                     "phap_bao": "🗡️", "dao_van": "🔯", "truyen_thua": "📿", "nhiem_vu": "📌", "su_kien": "🎁", "cong_cu": "🛠️"}
+                     "phap_bao": "🗡️", "dao_van": "🔯", "truyen_thua": "📿", "nhiem_vu": "📌", "su_kien": "🎁", "cong_cu": "🛠️",
+                     "linh_vat": "🔮", "di_vat": "🏺", "dao_khi": "🪄"}
 # Emoji Unicode trên nút → icon pixel tương ứng (nút nào truyền emoji Unicode đều được đổi sang pixel khi đã đồng bộ)
 BUTTON_MAP = {
     "◀️": "btn.prev", "▶️": "btn.next", "✖️": "btn.close", "🔄": "btn.refresh", "🏠": "btn.home", "🔍": "btn.search", "➕": "btn.plus",

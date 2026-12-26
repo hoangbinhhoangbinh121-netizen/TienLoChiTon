@@ -4,6 +4,7 @@
   viền chọn lọc, hào quang linh khí, tinh quang, tường vân; hình vẽ trong tools/emoji_art.py):
   36 đại cảnh giới · 18 tiểu cảnh giới/phá hạn · 60 tài nguyên · 80 công pháp · 100 pháp bảo · 80 linh dược · 60 linh thú ·
   108 đại đạo · 40 giao diện · 30 trạng thái · 36 GIF động (hào quang cảnh giới).
+  + 41 icon nút + 324 icon V1.1.0 (tools/vandao_art.py) = 1013.
 - Banner 16:9 (640×360, vẽ 160×90 rồi phóng 4×): 36 cảnh giới, 8 nội cảnh, 12 boss, 72 bí cảnh.
 - assets/emoji_manifest.json: icons (file, tên Discord, unicode fallback, animated, category) + aliases (khóa nghiệp vụ → icon).
 
@@ -66,6 +67,7 @@ from emoji_art import (draw_artifact, draw_bag, draw_beast, draw_coinstack, draw
                        draw_pill, draw_realm, draw_scroll, draw_status, draw_substage, draw_ui)
 from button_art import GLYPHS, draw_badge  # noqa: E402
 from pixel_engine import save_gif  # noqa: E402
+from vandao_art import draw_all  # noqa: E402
 
 
 # ------------------------------------------------------------------ banner 16:9
@@ -308,6 +310,13 @@ def main() -> int:
         short = r["id"][:-5] if r["id"].endswith("_canh") else None
         if short and f"realm.{short}" not in icons:
             aliases[f"realm.{short}"] = f"realm.{r['id']}"
+
+    # ---------------- 324 icon V1.1.0 (sau cùng: không đụng rng/bảng alias của icon cũ)
+    for key, art, cat, uni, prefix in draw_all(items, profs, J("timelines")):
+        save(key, art, cat, uni, prefix)
+        aliases.pop(key, None)
+    for p in profs:
+        aliases[p["emoji"]] = f"prof.{p['id']}_0"
 
     # ---------------- banners
     BANNER_DIR.mkdir(parents=True, exist_ok=True)

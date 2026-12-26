@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "style": "pixel-art 32px ×4 = 128×128, tiên hiệp phương Đông, viền tối 1px",
  "counts": {
   "realm": 36,
@@ -13,9 +13,17 @@
   "dao": 108,
   "ui": 40,
   "btn": 41,
-  "status": 30
+  "status": 30,
+  "spirit": 40,
+  "heaven": 20,
+  "karma": 30,
+  "prof": 40,
+  "doctrine": 30,
+  "timeline": 40,
+  "item": 100,
+  "omen": 24
  },
- "total": 689,
+ "total": 1013,
  "icons": {
   "realm.khai_menh_canh": {
    "file": "emoji/realm/khai_menh_canh.png",
@@ -4839,6 +4847,2274 @@
    "unicode": "🎆",
    "animated": false,
    "category": "status"
+  },
+  "spirit.dan_duoc_0": {
+   "file": "emoji/spirit/dan_duoc_0.png",
+   "name": "tsl_dan_duoc_0",
+   "unicode": "🧪",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.dan_duoc_1": {
+   "file": "emoji/spirit/dan_duoc_1.png",
+   "name": "tsl_dan_duoc_1",
+   "unicode": "🧪",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.dan_duoc_2": {
+   "file": "emoji/spirit/dan_duoc_2.png",
+   "name": "tsl_dan_duoc_2",
+   "unicode": "🧪",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.dan_duoc_3": {
+   "file": "emoji/spirit/dan_duoc_3.png",
+   "name": "tsl_dan_duoc_3",
+   "unicode": "🧪",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.linh_thach_0": {
+   "file": "emoji/spirit/linh_thach_0.png",
+   "name": "tsl_linh_thach_0",
+   "unicode": "💎",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.linh_thach_1": {
+   "file": "emoji/spirit/linh_thach_1.png",
+   "name": "tsl_linh_thach_1",
+   "unicode": "💎",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.linh_thach_2": {
+   "file": "emoji/spirit/linh_thach_2.png",
+   "name": "tsl_linh_thach_2",
+   "unicode": "💎",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.linh_thach_3": {
+   "file": "emoji/spirit/linh_thach_3.png",
+   "name": "tsl_linh_thach_3",
+   "unicode": "💎",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.cong_phap_0": {
+   "file": "emoji/spirit/cong_phap_0.png",
+   "name": "tsl_cong_phap_0",
+   "unicode": "📖",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.cong_phap_1": {
+   "file": "emoji/spirit/cong_phap_1.png",
+   "name": "tsl_cong_phap_1",
+   "unicode": "📖",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.cong_phap_2": {
+   "file": "emoji/spirit/cong_phap_2.png",
+   "name": "tsl_cong_phap_2",
+   "unicode": "📖",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.cong_phap_3": {
+   "file": "emoji/spirit/cong_phap_3.png",
+   "name": "tsl_cong_phap_3",
+   "unicode": "📖",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.tran_phap_0": {
+   "file": "emoji/spirit/tran_phap_0.png",
+   "name": "tsl_tran_phap_0",
+   "unicode": "🔯",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.tran_phap_1": {
+   "file": "emoji/spirit/tran_phap_1.png",
+   "name": "tsl_tran_phap_1",
+   "unicode": "🔯",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.tran_phap_2": {
+   "file": "emoji/spirit/tran_phap_2.png",
+   "name": "tsl_tran_phap_2",
+   "unicode": "🔯",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.tran_phap_3": {
+   "file": "emoji/spirit/tran_phap_3.png",
+   "name": "tsl_tran_phap_3",
+   "unicode": "🔯",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.linh_mach_0": {
+   "file": "emoji/spirit/linh_mach_0.png",
+   "name": "tsl_linh_mach_0",
+   "unicode": "🌊",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.linh_mach_1": {
+   "file": "emoji/spirit/linh_mach_1.png",
+   "name": "tsl_linh_mach_1",
+   "unicode": "🌊",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.linh_mach_2": {
+   "file": "emoji/spirit/linh_mach_2.png",
+   "name": "tsl_linh_mach_2",
+   "unicode": "🌊",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.linh_mach_3": {
+   "file": "emoji/spirit/linh_mach_3.png",
+   "name": "tsl_linh_mach_3",
+   "unicode": "🌊",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.co_thu_0": {
+   "file": "emoji/spirit/co_thu_0.png",
+   "name": "tsl_co_thu_0",
+   "unicode": "🌳",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.co_thu_1": {
+   "file": "emoji/spirit/co_thu_1.png",
+   "name": "tsl_co_thu_1",
+   "unicode": "🌳",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.co_thu_2": {
+   "file": "emoji/spirit/co_thu_2.png",
+   "name": "tsl_co_thu_2",
+   "unicode": "🌳",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.co_thu_3": {
+   "file": "emoji/spirit/co_thu_3.png",
+   "name": "tsl_co_thu_3",
+   "unicode": "🌳",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.son_mach_0": {
+   "file": "emoji/spirit/son_mach_0.png",
+   "name": "tsl_son_mach_0",
+   "unicode": "⛰️",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.son_mach_1": {
+   "file": "emoji/spirit/son_mach_1.png",
+   "name": "tsl_son_mach_1",
+   "unicode": "⛰️",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.son_mach_2": {
+   "file": "emoji/spirit/son_mach_2.png",
+   "name": "tsl_son_mach_2",
+   "unicode": "⛰️",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.son_mach_3": {
+   "file": "emoji/spirit/son_mach_3.png",
+   "name": "tsl_son_mach_3",
+   "unicode": "⛰️",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.bi_canh_0": {
+   "file": "emoji/spirit/bi_canh_0.png",
+   "name": "tsl_bi_canh_0",
+   "unicode": "🌀",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.bi_canh_1": {
+   "file": "emoji/spirit/bi_canh_1.png",
+   "name": "tsl_bi_canh_1",
+   "unicode": "🌀",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.bi_canh_2": {
+   "file": "emoji/spirit/bi_canh_2.png",
+   "name": "tsl_bi_canh_2",
+   "unicode": "🌀",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.bi_canh_3": {
+   "file": "emoji/spirit/bi_canh_3.png",
+   "name": "tsl_bi_canh_3",
+   "unicode": "🌀",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.tong_mon_0": {
+   "file": "emoji/spirit/tong_mon_0.png",
+   "name": "tsl_tong_mon_0",
+   "unicode": "🏯",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.tong_mon_1": {
+   "file": "emoji/spirit/tong_mon_1.png",
+   "name": "tsl_tong_mon_1",
+   "unicode": "🏯",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.tong_mon_2": {
+   "file": "emoji/spirit/tong_mon_2.png",
+   "name": "tsl_tong_mon_2",
+   "unicode": "🏯",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.tong_mon_3": {
+   "file": "emoji/spirit/tong_mon_3.png",
+   "name": "tsl_tong_mon_3",
+   "unicode": "🏯",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.noi_canh_0": {
+   "file": "emoji/spirit/noi_canh_0.png",
+   "name": "tsl_noi_canh_0",
+   "unicode": "🌌",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.noi_canh_1": {
+   "file": "emoji/spirit/noi_canh_1.png",
+   "name": "tsl_noi_canh_1",
+   "unicode": "🌌",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.noi_canh_2": {
+   "file": "emoji/spirit/noi_canh_2.png",
+   "name": "tsl_noi_canh_2",
+   "unicode": "🌌",
+   "animated": false,
+   "category": "spirit"
+  },
+  "spirit.noi_canh_3": {
+   "file": "emoji/spirit/noi_canh_3.png",
+   "name": "tsl_noi_canh_3",
+   "unicode": "🌌",
+   "animated": false,
+   "category": "spirit"
+  },
+  "heaven.symbol_00": {
+   "file": "emoji/heaven/symbol_00.png",
+   "name": "tst_symbol_00",
+   "unicode": "☀️",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.symbol_01": {
+   "file": "emoji/heaven/symbol_01.png",
+   "name": "tst_symbol_01",
+   "unicode": "🌙",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.symbol_02": {
+   "file": "emoji/heaven/symbol_02.png",
+   "name": "tst_symbol_02",
+   "unicode": "⭐",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.symbol_03": {
+   "file": "emoji/heaven/symbol_03.png",
+   "name": "tst_symbol_03",
+   "unicode": "🐉",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.symbol_04": {
+   "file": "emoji/heaven/symbol_04.png",
+   "name": "tst_symbol_04",
+   "unicode": "🔥",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.symbol_05": {
+   "file": "emoji/heaven/symbol_05.png",
+   "name": "tst_symbol_05",
+   "unicode": "🪷",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.symbol_06": {
+   "file": "emoji/heaven/symbol_06.png",
+   "name": "tst_symbol_06",
+   "unicode": "🗡️",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.symbol_07": {
+   "file": "emoji/heaven/symbol_07.png",
+   "name": "tst_symbol_07",
+   "unicode": "⛰️",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.symbol_08": {
+   "file": "emoji/heaven/symbol_08.png",
+   "name": "tst_symbol_08",
+   "unicode": "🌊",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.symbol_09": {
+   "file": "emoji/heaven/symbol_09.png",
+   "name": "tst_symbol_09",
+   "unicode": "⚡",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.main": {
+   "file": "emoji/heaven/main.png",
+   "name": "tst_main",
+   "unicode": "👁️",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.law_tu_luyen": {
+   "file": "emoji/heaven/law_tu_luyen.png",
+   "name": "tst_law_tu_luyen",
+   "unicode": "🧘",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.law_roi_do": {
+   "file": "emoji/heaven/law_roi_do.png",
+   "name": "tst_law_roi_do",
+   "unicode": "🎁",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.law_dao_ngo": {
+   "file": "emoji/heaven/law_dao_ngo.png",
+   "name": "tst_law_dao_ngo",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.law_dot_pha": {
+   "file": "emoji/heaven/law_dot_pha.png",
+   "name": "tst_law_dot_pha",
+   "unicode": "⚡",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.will_tich_mich": {
+   "file": "emoji/heaven/will_tich_mich.png",
+   "name": "tst_will_tich_mich",
+   "unicode": "🌠",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.will_tu_luyen": {
+   "file": "emoji/heaven/will_tu_luyen.png",
+   "name": "tst_will_tu_luyen",
+   "unicode": "🌠",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.will_roi_do": {
+   "file": "emoji/heaven/will_roi_do.png",
+   "name": "tst_will_roi_do",
+   "unicode": "🌠",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.will_dao_ngo": {
+   "file": "emoji/heaven/will_dao_ngo.png",
+   "name": "tst_will_dao_ngo",
+   "unicode": "🌠",
+   "animated": false,
+   "category": "heaven"
+  },
+  "heaven.will_dot_pha": {
+   "file": "emoji/heaven/will_dot_pha.png",
+   "name": "tst_will_dot_pha",
+   "unicode": "🌠",
+   "animated": false,
+   "category": "heaven"
+  },
+  "karma.an_tinh_0": {
+   "file": "emoji/karma/an_tinh_0.png",
+   "name": "tsk_an_tinh_0",
+   "unicode": "❤️",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.an_tinh_1": {
+   "file": "emoji/karma/an_tinh_1.png",
+   "name": "tsk_an_tinh_1",
+   "unicode": "❤️",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.an_tinh_2": {
+   "file": "emoji/karma/an_tinh_2.png",
+   "name": "tsk_an_tinh_2",
+   "unicode": "❤️",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.truyen_thua_0": {
+   "file": "emoji/karma/truyen_thua_0.png",
+   "name": "tsk_truyen_thua_0",
+   "unicode": "📜",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.truyen_thua_1": {
+   "file": "emoji/karma/truyen_thua_1.png",
+   "name": "tsk_truyen_thua_1",
+   "unicode": "📜",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.truyen_thua_2": {
+   "file": "emoji/karma/truyen_thua_2.png",
+   "name": "tsk_truyen_thua_2",
+   "unicode": "📜",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.loi_hua_0": {
+   "file": "emoji/karma/loi_hua_0.png",
+   "name": "tsk_loi_hua_0",
+   "unicode": "🤝",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.loi_hua_1": {
+   "file": "emoji/karma/loi_hua_1.png",
+   "name": "tsk_loi_hua_1",
+   "unicode": "🤝",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.loi_hua_2": {
+   "file": "emoji/karma/loi_hua_2.png",
+   "name": "tsk_loi_hua_2",
+   "unicode": "🤝",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.su_do_0": {
+   "file": "emoji/karma/su_do_0.png",
+   "name": "tsk_su_do_0",
+   "unicode": "🎓",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.su_do_1": {
+   "file": "emoji/karma/su_do_1.png",
+   "name": "tsk_su_do_1",
+   "unicode": "🎓",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.su_do_2": {
+   "file": "emoji/karma/su_do_2.png",
+   "name": "tsk_su_do_2",
+   "unicode": "🎓",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.giao_dich_0": {
+   "file": "emoji/karma/giao_dich_0.png",
+   "name": "tsk_giao_dich_0",
+   "unicode": "🪙",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.giao_dich_1": {
+   "file": "emoji/karma/giao_dich_1.png",
+   "name": "tsk_giao_dich_1",
+   "unicode": "🪙",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.giao_dich_2": {
+   "file": "emoji/karma/giao_dich_2.png",
+   "name": "tsk_giao_dich_2",
+   "unicode": "🪙",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.cuu_tro_0": {
+   "file": "emoji/karma/cuu_tro_0.png",
+   "name": "tsk_cuu_tro_0",
+   "unicode": "💚",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.cuu_tro_1": {
+   "file": "emoji/karma/cuu_tro_1.png",
+   "name": "tsk_cuu_tro_1",
+   "unicode": "💚",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.cuu_tro_2": {
+   "file": "emoji/karma/cuu_tro_2.png",
+   "name": "tsk_cuu_tro_2",
+   "unicode": "💚",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.khai_sang_0": {
+   "file": "emoji/karma/khai_sang_0.png",
+   "name": "tsk_khai_sang_0",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.khai_sang_1": {
+   "file": "emoji/karma/khai_sang_1.png",
+   "name": "tsk_khai_sang_1",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.khai_sang_2": {
+   "file": "emoji/karma/khai_sang_2.png",
+   "name": "tsk_khai_sang_2",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.tong_mon_0": {
+   "file": "emoji/karma/tong_mon_0.png",
+   "name": "tsk_tong_mon_0",
+   "unicode": "🏯",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.tong_mon_1": {
+   "file": "emoji/karma/tong_mon_1.png",
+   "name": "tsk_tong_mon_1",
+   "unicode": "🏯",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.tong_mon_2": {
+   "file": "emoji/karma/tong_mon_2.png",
+   "name": "tsk_tong_mon_2",
+   "unicode": "🏯",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.main": {
+   "file": "emoji/karma/main.png",
+   "name": "tsk_main",
+   "unicode": "🪢",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.cut": {
+   "file": "emoji/karma/cut.png",
+   "name": "tsk_cut",
+   "unicode": "✂️",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.resolve": {
+   "file": "emoji/karma/resolve.png",
+   "name": "tsk_resolve",
+   "unicode": "🪢",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.promise": {
+   "file": "emoji/karma/promise.png",
+   "name": "tsk_promise",
+   "unicode": "🪢",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.luck": {
+   "file": "emoji/karma/luck.png",
+   "name": "tsk_luck",
+   "unicode": "🪢",
+   "animated": false,
+   "category": "karma"
+  },
+  "karma.past": {
+   "file": "emoji/karma/past.png",
+   "name": "tsk_past",
+   "unicode": "♻️",
+   "animated": false,
+   "category": "karma"
+  },
+  "prof.luyen_dan_su_0": {
+   "file": "emoji/prof/luyen_dan_su_0.png",
+   "name": "tsp_luyen_dan_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.luyen_dan_su_1": {
+   "file": "emoji/prof/luyen_dan_su_1.png",
+   "name": "tsp_luyen_dan_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.luyen_khi_su_0": {
+   "file": "emoji/prof/luyen_khi_su_0.png",
+   "name": "tsp_luyen_khi_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.luyen_khi_su_1": {
+   "file": "emoji/prof/luyen_khi_su_1.png",
+   "name": "tsp_luyen_khi_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.tran_phap_su_0": {
+   "file": "emoji/prof/tran_phap_su_0.png",
+   "name": "tsp_tran_phap_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.tran_phap_su_1": {
+   "file": "emoji/prof/tran_phap_su_1.png",
+   "name": "tsp_tran_phap_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.phu_luc_su_0": {
+   "file": "emoji/prof/phu_luc_su_0.png",
+   "name": "tsp_phu_luc_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.phu_luc_su_1": {
+   "file": "emoji/prof/phu_luc_su_1.png",
+   "name": "tsp_phu_luc_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.linh_thuc_su_0": {
+   "file": "emoji/prof/linh_thuc_su_0.png",
+   "name": "tsp_linh_thuc_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.linh_thuc_su_1": {
+   "file": "emoji/prof/linh_thuc_su_1.png",
+   "name": "tsp_linh_thuc_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.ngu_linh_su_0": {
+   "file": "emoji/prof/ngu_linh_su_0.png",
+   "name": "tsp_ngu_linh_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.ngu_linh_su_1": {
+   "file": "emoji/prof/ngu_linh_su_1.png",
+   "name": "tsp_ngu_linh_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.thien_co_su_0": {
+   "file": "emoji/prof/thien_co_su_0.png",
+   "name": "tsp_thien_co_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.thien_co_su_1": {
+   "file": "emoji/prof/thien_co_su_1.png",
+   "name": "tsp_thien_co_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.khoi_loi_su_0": {
+   "file": "emoji/prof/khoi_loi_su_0.png",
+   "name": "tsp_khoi_loi_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.khoi_loi_su_1": {
+   "file": "emoji/prof/khoi_loi_su_1.png",
+   "name": "tsp_khoi_loi_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.giam_bao_su_0": {
+   "file": "emoji/prof/giam_bao_su_0.png",
+   "name": "tsp_giam_bao_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.giam_bao_su_1": {
+   "file": "emoji/prof/giam_bao_su_1.png",
+   "name": "tsp_giam_bao_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.tao_gioi_su_0": {
+   "file": "emoji/prof/tao_gioi_su_0.png",
+   "name": "tsp_tao_gioi_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.tao_gioi_su_1": {
+   "file": "emoji/prof/tao_gioi_su_1.png",
+   "name": "tsp_tao_gioi_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.dao_van_su_0": {
+   "file": "emoji/prof/dao_van_su_0.png",
+   "name": "tsp_dao_van_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.dao_van_su_1": {
+   "file": "emoji/prof/dao_van_su_1.png",
+   "name": "tsp_dao_van_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.cong_phap_dien_hoa_su_0": {
+   "file": "emoji/prof/cong_phap_dien_hoa_su_0.png",
+   "name": "tsp_cong_phap_dien_hoa_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.cong_phap_dien_hoa_su_1": {
+   "file": "emoji/prof/cong_phap_dien_hoa_su_1.png",
+   "name": "tsp_cong_phap_dien_hoa_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.khai_linh_su_0": {
+   "file": "emoji/prof/khai_linh_su_0.png",
+   "name": "tsp_khai_linh_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.khai_linh_su_1": {
+   "file": "emoji/prof/khai_linh_su_1.png",
+   "name": "tsp_khai_linh_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.menh_van_su_0": {
+   "file": "emoji/prof/menh_van_su_0.png",
+   "name": "tsp_menh_van_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.menh_van_su_1": {
+   "file": "emoji/prof/menh_van_su_1.png",
+   "name": "tsp_menh_van_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.nhan_qua_su_0": {
+   "file": "emoji/prof/nhan_qua_su_0.png",
+   "name": "tsp_nhan_qua_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.nhan_qua_su_1": {
+   "file": "emoji/prof/nhan_qua_su_1.png",
+   "name": "tsp_nhan_qua_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.su_dao_su_0": {
+   "file": "emoji/prof/su_dao_su_0.png",
+   "name": "tsp_su_dao_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.su_dao_su_1": {
+   "file": "emoji/prof/su_dao_su_1.png",
+   "name": "tsp_su_dao_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.thoi_khong_su_0": {
+   "file": "emoji/prof/thoi_khong_su_0.png",
+   "name": "tsp_thoi_khong_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.thoi_khong_su_1": {
+   "file": "emoji/prof/thoi_khong_su_1.png",
+   "name": "tsp_thoi_khong_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.thien_luat_su_0": {
+   "file": "emoji/prof/thien_luat_su_0.png",
+   "name": "tsp_thien_luat_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.thien_luat_su_1": {
+   "file": "emoji/prof/thien_luat_su_1.png",
+   "name": "tsp_thien_luat_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.dao_thong_su_0": {
+   "file": "emoji/prof/dao_thong_su_0.png",
+   "name": "tsp_dao_thong_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.dao_thong_su_1": {
+   "file": "emoji/prof/dao_thong_su_1.png",
+   "name": "tsp_dao_thong_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.dien_hoa_su_0": {
+   "file": "emoji/prof/dien_hoa_su_0.png",
+   "name": "tsp_dien_hoa_su_0",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "prof.dien_hoa_su_1": {
+   "file": "emoji/prof/dien_hoa_su_1.png",
+   "name": "tsp_dien_hoa_su_1",
+   "unicode": "⚒️",
+   "animated": false,
+   "category": "prof"
+  },
+  "doctrine.level_1": {
+   "file": "emoji/doctrine/level_1.png",
+   "name": "tso_level_1",
+   "unicode": "🚩",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.level_2": {
+   "file": "emoji/doctrine/level_2.png",
+   "name": "tso_level_2",
+   "unicode": "🚩",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.level_3": {
+   "file": "emoji/doctrine/level_3.png",
+   "name": "tso_level_3",
+   "unicode": "🚩",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.level_4": {
+   "file": "emoji/doctrine/level_4.png",
+   "name": "tso_level_4",
+   "unicode": "🚩",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.level_5": {
+   "file": "emoji/doctrine/level_5.png",
+   "name": "tso_level_5",
+   "unicode": "🚩",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.level_6": {
+   "file": "emoji/doctrine/level_6.png",
+   "name": "tso_level_6",
+   "unicode": "🚩",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.level_7": {
+   "file": "emoji/doctrine/level_7.png",
+   "name": "tso_level_7",
+   "unicode": "🚩",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.level_8": {
+   "file": "emoji/doctrine/level_8.png",
+   "name": "tso_level_8",
+   "unicode": "🚩",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.level_9": {
+   "file": "emoji/doctrine/level_9.png",
+   "name": "tso_level_9",
+   "unicode": "🚩",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.level_10": {
+   "file": "emoji/doctrine/level_10.png",
+   "name": "tso_level_10",
+   "unicode": "🚩",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.main": {
+   "file": "emoji/doctrine/main.png",
+   "name": "tso_main",
+   "unicode": "🏛️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.debate": {
+   "file": "emoji/doctrine/debate.png",
+   "name": "tso_debate",
+   "unicode": "💬",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.technique": {
+   "file": "emoji/doctrine/technique.png",
+   "name": "tso_technique",
+   "unicode": "📖",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.heir": {
+   "file": "emoji/doctrine/heir.png",
+   "name": "tso_heir",
+   "unicode": "🏛️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.recruit": {
+   "file": "emoji/doctrine/recruit.png",
+   "name": "tso_recruit",
+   "unicode": "🏛️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.role_to_su": {
+   "file": "emoji/doctrine/role_to_su.png",
+   "name": "tso_role_to_su",
+   "unicode": "👑",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.role_ke_thua": {
+   "file": "emoji/doctrine/role_ke_thua.png",
+   "name": "tso_role_ke_thua",
+   "unicode": "🏛️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.role_mon_do": {
+   "file": "emoji/doctrine/role_mon_do.png",
+   "name": "tso_role_mon_do",
+   "unicode": "🏛️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_00": {
+   "file": "emoji/doctrine/group_00.png",
+   "name": "tso_group_00",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_01": {
+   "file": "emoji/doctrine/group_01.png",
+   "name": "tso_group_01",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_02": {
+   "file": "emoji/doctrine/group_02.png",
+   "name": "tso_group_02",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_03": {
+   "file": "emoji/doctrine/group_03.png",
+   "name": "tso_group_03",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_04": {
+   "file": "emoji/doctrine/group_04.png",
+   "name": "tso_group_04",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_05": {
+   "file": "emoji/doctrine/group_05.png",
+   "name": "tso_group_05",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_06": {
+   "file": "emoji/doctrine/group_06.png",
+   "name": "tso_group_06",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_07": {
+   "file": "emoji/doctrine/group_07.png",
+   "name": "tso_group_07",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_08": {
+   "file": "emoji/doctrine/group_08.png",
+   "name": "tso_group_08",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_09": {
+   "file": "emoji/doctrine/group_09.png",
+   "name": "tso_group_09",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_10": {
+   "file": "emoji/doctrine/group_10.png",
+   "name": "tso_group_10",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "doctrine.group_11": {
+   "file": "emoji/doctrine/group_11.png",
+   "name": "tso_group_11",
+   "unicode": "☯️",
+   "animated": false,
+   "category": "doctrine"
+  },
+  "timeline.mat_phap_gate": {
+   "file": "emoji/timeline/mat_phap_gate.png",
+   "name": "tsg_mat_phap_gate",
+   "unicode": "🌀",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.mat_phap_res_0": {
+   "file": "emoji/timeline/mat_phap_res_0.png",
+   "name": "tsg_mat_phap_res_0",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.mat_phap_res_1": {
+   "file": "emoji/timeline/mat_phap_res_1.png",
+   "name": "tsg_mat_phap_res_1",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.mat_phap_res_2": {
+   "file": "emoji/timeline/mat_phap_res_2.png",
+   "name": "tsg_mat_phap_res_2",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.mat_phap_end_thuan": {
+   "file": "emoji/timeline/mat_phap_end_thuan.png",
+   "name": "tsg_mat_phap_end_thuan",
+   "unicode": "🟢",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.mat_phap_end_nghich": {
+   "file": "emoji/timeline/mat_phap_end_nghich.png",
+   "name": "tsg_mat_phap_end_nghich",
+   "unicode": "🔴",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.mat_phap_end_trung": {
+   "file": "emoji/timeline/mat_phap_end_trung.png",
+   "name": "tsg_mat_phap_end_trung",
+   "unicode": "🟣",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.mat_phap_node": {
+   "file": "emoji/timeline/mat_phap_node.png",
+   "name": "tsg_mat_phap_node",
+   "unicode": "📜",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.van_thu_gate": {
+   "file": "emoji/timeline/van_thu_gate.png",
+   "name": "tsg_van_thu_gate",
+   "unicode": "🌀",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.van_thu_res_0": {
+   "file": "emoji/timeline/van_thu_res_0.png",
+   "name": "tsg_van_thu_res_0",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.van_thu_res_1": {
+   "file": "emoji/timeline/van_thu_res_1.png",
+   "name": "tsg_van_thu_res_1",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.van_thu_res_2": {
+   "file": "emoji/timeline/van_thu_res_2.png",
+   "name": "tsg_van_thu_res_2",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.van_thu_end_thuan": {
+   "file": "emoji/timeline/van_thu_end_thuan.png",
+   "name": "tsg_van_thu_end_thuan",
+   "unicode": "🟢",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.van_thu_end_nghich": {
+   "file": "emoji/timeline/van_thu_end_nghich.png",
+   "name": "tsg_van_thu_end_nghich",
+   "unicode": "🔴",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.van_thu_end_trung": {
+   "file": "emoji/timeline/van_thu_end_trung.png",
+   "name": "tsg_van_thu_end_trung",
+   "unicode": "🟣",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.van_thu_node": {
+   "file": "emoji/timeline/van_thu_node.png",
+   "name": "tsg_van_thu_node",
+   "unicode": "📜",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.that_truyen_gate": {
+   "file": "emoji/timeline/that_truyen_gate.png",
+   "name": "tsg_that_truyen_gate",
+   "unicode": "🌀",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.that_truyen_res_0": {
+   "file": "emoji/timeline/that_truyen_res_0.png",
+   "name": "tsg_that_truyen_res_0",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.that_truyen_res_1": {
+   "file": "emoji/timeline/that_truyen_res_1.png",
+   "name": "tsg_that_truyen_res_1",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.that_truyen_res_2": {
+   "file": "emoji/timeline/that_truyen_res_2.png",
+   "name": "tsg_that_truyen_res_2",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.that_truyen_end_thuan": {
+   "file": "emoji/timeline/that_truyen_end_thuan.png",
+   "name": "tsg_that_truyen_end_thuan",
+   "unicode": "🟢",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.that_truyen_end_nghich": {
+   "file": "emoji/timeline/that_truyen_end_nghich.png",
+   "name": "tsg_that_truyen_end_nghich",
+   "unicode": "🔴",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.that_truyen_end_trung": {
+   "file": "emoji/timeline/that_truyen_end_trung.png",
+   "name": "tsg_that_truyen_end_trung",
+   "unicode": "🟣",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.that_truyen_node": {
+   "file": "emoji/timeline/that_truyen_node.png",
+   "name": "tsg_that_truyen_node",
+   "unicode": "📜",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.vo_thien_gate": {
+   "file": "emoji/timeline/vo_thien_gate.png",
+   "name": "tsg_vo_thien_gate",
+   "unicode": "🌀",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.vo_thien_res_0": {
+   "file": "emoji/timeline/vo_thien_res_0.png",
+   "name": "tsg_vo_thien_res_0",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.vo_thien_res_1": {
+   "file": "emoji/timeline/vo_thien_res_1.png",
+   "name": "tsg_vo_thien_res_1",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.vo_thien_res_2": {
+   "file": "emoji/timeline/vo_thien_res_2.png",
+   "name": "tsg_vo_thien_res_2",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.vo_thien_end_thuan": {
+   "file": "emoji/timeline/vo_thien_end_thuan.png",
+   "name": "tsg_vo_thien_end_thuan",
+   "unicode": "🟢",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.vo_thien_end_nghich": {
+   "file": "emoji/timeline/vo_thien_end_nghich.png",
+   "name": "tsg_vo_thien_end_nghich",
+   "unicode": "🔴",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.vo_thien_end_trung": {
+   "file": "emoji/timeline/vo_thien_end_trung.png",
+   "name": "tsg_vo_thien_end_trung",
+   "unicode": "🟣",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.vo_thien_node": {
+   "file": "emoji/timeline/vo_thien_node.png",
+   "name": "tsg_vo_thien_node",
+   "unicode": "📜",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.tang_dao_gate": {
+   "file": "emoji/timeline/tang_dao_gate.png",
+   "name": "tsg_tang_dao_gate",
+   "unicode": "🌀",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.tang_dao_res_0": {
+   "file": "emoji/timeline/tang_dao_res_0.png",
+   "name": "tsg_tang_dao_res_0",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.tang_dao_res_1": {
+   "file": "emoji/timeline/tang_dao_res_1.png",
+   "name": "tsg_tang_dao_res_1",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.tang_dao_res_2": {
+   "file": "emoji/timeline/tang_dao_res_2.png",
+   "name": "tsg_tang_dao_res_2",
+   "unicode": "🔹",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.tang_dao_end_thuan": {
+   "file": "emoji/timeline/tang_dao_end_thuan.png",
+   "name": "tsg_tang_dao_end_thuan",
+   "unicode": "🟢",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.tang_dao_end_nghich": {
+   "file": "emoji/timeline/tang_dao_end_nghich.png",
+   "name": "tsg_tang_dao_end_nghich",
+   "unicode": "🔴",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.tang_dao_end_trung": {
+   "file": "emoji/timeline/tang_dao_end_trung.png",
+   "name": "tsg_tang_dao_end_trung",
+   "unicode": "🟣",
+   "animated": false,
+   "category": "timeline"
+  },
+  "timeline.tang_dao_node": {
+   "file": "emoji/timeline/tang_dao_node.png",
+   "name": "tsg_tang_dao_node",
+   "unicode": "📜",
+   "animated": false,
+   "category": "timeline"
+  },
+  "item.tool_khai_linh_su_0": {
+   "file": "emoji/item/tool_khai_linh_su_0.png",
+   "name": "tsi_tool_khai_linh_su_0",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_khai_linh_su_1": {
+   "file": "emoji/item/tool_khai_linh_su_1.png",
+   "name": "tsi_tool_khai_linh_su_1",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_khai_linh_su_2": {
+   "file": "emoji/item/tool_khai_linh_su_2.png",
+   "name": "tsi_tool_khai_linh_su_2",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_menh_van_su_0": {
+   "file": "emoji/item/tool_menh_van_su_0.png",
+   "name": "tsi_tool_menh_van_su_0",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_menh_van_su_1": {
+   "file": "emoji/item/tool_menh_van_su_1.png",
+   "name": "tsi_tool_menh_van_su_1",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_menh_van_su_2": {
+   "file": "emoji/item/tool_menh_van_su_2.png",
+   "name": "tsi_tool_menh_van_su_2",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_nhan_qua_su_0": {
+   "file": "emoji/item/tool_nhan_qua_su_0.png",
+   "name": "tsi_tool_nhan_qua_su_0",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_nhan_qua_su_1": {
+   "file": "emoji/item/tool_nhan_qua_su_1.png",
+   "name": "tsi_tool_nhan_qua_su_1",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_nhan_qua_su_2": {
+   "file": "emoji/item/tool_nhan_qua_su_2.png",
+   "name": "tsi_tool_nhan_qua_su_2",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_su_dao_su_0": {
+   "file": "emoji/item/tool_su_dao_su_0.png",
+   "name": "tsi_tool_su_dao_su_0",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_su_dao_su_1": {
+   "file": "emoji/item/tool_su_dao_su_1.png",
+   "name": "tsi_tool_su_dao_su_1",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_su_dao_su_2": {
+   "file": "emoji/item/tool_su_dao_su_2.png",
+   "name": "tsi_tool_su_dao_su_2",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_thoi_khong_su_0": {
+   "file": "emoji/item/tool_thoi_khong_su_0.png",
+   "name": "tsi_tool_thoi_khong_su_0",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_thoi_khong_su_1": {
+   "file": "emoji/item/tool_thoi_khong_su_1.png",
+   "name": "tsi_tool_thoi_khong_su_1",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_thoi_khong_su_2": {
+   "file": "emoji/item/tool_thoi_khong_su_2.png",
+   "name": "tsi_tool_thoi_khong_su_2",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_thien_luat_su_0": {
+   "file": "emoji/item/tool_thien_luat_su_0.png",
+   "name": "tsi_tool_thien_luat_su_0",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_thien_luat_su_1": {
+   "file": "emoji/item/tool_thien_luat_su_1.png",
+   "name": "tsi_tool_thien_luat_su_1",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_thien_luat_su_2": {
+   "file": "emoji/item/tool_thien_luat_su_2.png",
+   "name": "tsi_tool_thien_luat_su_2",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_dao_thong_su_0": {
+   "file": "emoji/item/tool_dao_thong_su_0.png",
+   "name": "tsi_tool_dao_thong_su_0",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_dao_thong_su_1": {
+   "file": "emoji/item/tool_dao_thong_su_1.png",
+   "name": "tsi_tool_dao_thong_su_1",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_dao_thong_su_2": {
+   "file": "emoji/item/tool_dao_thong_su_2.png",
+   "name": "tsi_tool_dao_thong_su_2",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_dien_hoa_su_0": {
+   "file": "emoji/item/tool_dien_hoa_su_0.png",
+   "name": "tsi_tool_dien_hoa_su_0",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_dien_hoa_su_1": {
+   "file": "emoji/item/tool_dien_hoa_su_1.png",
+   "name": "tsi_tool_dien_hoa_su_1",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.tool_dien_hoa_su_2": {
+   "file": "emoji/item/tool_dien_hoa_su_2.png",
+   "name": "tsi_tool_dien_hoa_su_2",
+   "unicode": "🛠️",
+   "animated": false,
+   "category": "item"
+  },
+  "item.khai_linh_tinh_hoa": {
+   "file": "emoji/item/khai_linh_tinh_hoa.png",
+   "name": "tsi_khai_linh_tinh_hoa",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.nhan_qua_thach": {
+   "file": "emoji/item/nhan_qua_thach.png",
+   "name": "tsi_nhan_qua_thach",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_dan_duoc_0": {
+   "file": "emoji/item/core_dan_duoc_0.png",
+   "name": "tsi_core_dan_duoc_0",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_dan_duoc_1": {
+   "file": "emoji/item/core_dan_duoc_1.png",
+   "name": "tsi_core_dan_duoc_1",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_dan_duoc_2": {
+   "file": "emoji/item/core_dan_duoc_2.png",
+   "name": "tsi_core_dan_duoc_2",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_linh_thach_0": {
+   "file": "emoji/item/core_linh_thach_0.png",
+   "name": "tsi_core_linh_thach_0",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_linh_thach_1": {
+   "file": "emoji/item/core_linh_thach_1.png",
+   "name": "tsi_core_linh_thach_1",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_linh_thach_2": {
+   "file": "emoji/item/core_linh_thach_2.png",
+   "name": "tsi_core_linh_thach_2",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_cong_phap_0": {
+   "file": "emoji/item/core_cong_phap_0.png",
+   "name": "tsi_core_cong_phap_0",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_cong_phap_1": {
+   "file": "emoji/item/core_cong_phap_1.png",
+   "name": "tsi_core_cong_phap_1",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_cong_phap_2": {
+   "file": "emoji/item/core_cong_phap_2.png",
+   "name": "tsi_core_cong_phap_2",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_tran_phap_0": {
+   "file": "emoji/item/core_tran_phap_0.png",
+   "name": "tsi_core_tran_phap_0",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_tran_phap_1": {
+   "file": "emoji/item/core_tran_phap_1.png",
+   "name": "tsi_core_tran_phap_1",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_tran_phap_2": {
+   "file": "emoji/item/core_tran_phap_2.png",
+   "name": "tsi_core_tran_phap_2",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_linh_mach_0": {
+   "file": "emoji/item/core_linh_mach_0.png",
+   "name": "tsi_core_linh_mach_0",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_linh_mach_1": {
+   "file": "emoji/item/core_linh_mach_1.png",
+   "name": "tsi_core_linh_mach_1",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_linh_mach_2": {
+   "file": "emoji/item/core_linh_mach_2.png",
+   "name": "tsi_core_linh_mach_2",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_co_thu_0": {
+   "file": "emoji/item/core_co_thu_0.png",
+   "name": "tsi_core_co_thu_0",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_co_thu_1": {
+   "file": "emoji/item/core_co_thu_1.png",
+   "name": "tsi_core_co_thu_1",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_co_thu_2": {
+   "file": "emoji/item/core_co_thu_2.png",
+   "name": "tsi_core_co_thu_2",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_son_mach_0": {
+   "file": "emoji/item/core_son_mach_0.png",
+   "name": "tsi_core_son_mach_0",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_son_mach_1": {
+   "file": "emoji/item/core_son_mach_1.png",
+   "name": "tsi_core_son_mach_1",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_son_mach_2": {
+   "file": "emoji/item/core_son_mach_2.png",
+   "name": "tsi_core_son_mach_2",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_bi_canh_0": {
+   "file": "emoji/item/core_bi_canh_0.png",
+   "name": "tsi_core_bi_canh_0",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_bi_canh_1": {
+   "file": "emoji/item/core_bi_canh_1.png",
+   "name": "tsi_core_bi_canh_1",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_bi_canh_2": {
+   "file": "emoji/item/core_bi_canh_2.png",
+   "name": "tsi_core_bi_canh_2",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_tong_mon_0": {
+   "file": "emoji/item/core_tong_mon_0.png",
+   "name": "tsi_core_tong_mon_0",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_tong_mon_1": {
+   "file": "emoji/item/core_tong_mon_1.png",
+   "name": "tsi_core_tong_mon_1",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_tong_mon_2": {
+   "file": "emoji/item/core_tong_mon_2.png",
+   "name": "tsi_core_tong_mon_2",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_noi_canh_0": {
+   "file": "emoji/item/core_noi_canh_0.png",
+   "name": "tsi_core_noi_canh_0",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_noi_canh_1": {
+   "file": "emoji/item/core_noi_canh_1.png",
+   "name": "tsi_core_noi_canh_1",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.core_noi_canh_2": {
+   "file": "emoji/item/core_noi_canh_2.png",
+   "name": "tsi_core_noi_canh_2",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_mat_phap_0": {
+   "file": "emoji/item/relic_mat_phap_0.png",
+   "name": "tsi_relic_mat_phap_0",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_mat_phap_1": {
+   "file": "emoji/item/relic_mat_phap_1.png",
+   "name": "tsi_relic_mat_phap_1",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_mat_phap_2": {
+   "file": "emoji/item/relic_mat_phap_2.png",
+   "name": "tsi_relic_mat_phap_2",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_mat_phap_3": {
+   "file": "emoji/item/relic_mat_phap_3.png",
+   "name": "tsi_relic_mat_phap_3",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_van_thu_0": {
+   "file": "emoji/item/relic_van_thu_0.png",
+   "name": "tsi_relic_van_thu_0",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_van_thu_1": {
+   "file": "emoji/item/relic_van_thu_1.png",
+   "name": "tsi_relic_van_thu_1",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_van_thu_2": {
+   "file": "emoji/item/relic_van_thu_2.png",
+   "name": "tsi_relic_van_thu_2",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_van_thu_3": {
+   "file": "emoji/item/relic_van_thu_3.png",
+   "name": "tsi_relic_van_thu_3",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_that_truyen_0": {
+   "file": "emoji/item/relic_that_truyen_0.png",
+   "name": "tsi_relic_that_truyen_0",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_that_truyen_1": {
+   "file": "emoji/item/relic_that_truyen_1.png",
+   "name": "tsi_relic_that_truyen_1",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_that_truyen_2": {
+   "file": "emoji/item/relic_that_truyen_2.png",
+   "name": "tsi_relic_that_truyen_2",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_that_truyen_3": {
+   "file": "emoji/item/relic_that_truyen_3.png",
+   "name": "tsi_relic_that_truyen_3",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_vo_thien_0": {
+   "file": "emoji/item/relic_vo_thien_0.png",
+   "name": "tsi_relic_vo_thien_0",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_vo_thien_1": {
+   "file": "emoji/item/relic_vo_thien_1.png",
+   "name": "tsi_relic_vo_thien_1",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_vo_thien_2": {
+   "file": "emoji/item/relic_vo_thien_2.png",
+   "name": "tsi_relic_vo_thien_2",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_vo_thien_3": {
+   "file": "emoji/item/relic_vo_thien_3.png",
+   "name": "tsi_relic_vo_thien_3",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_tang_dao_0": {
+   "file": "emoji/item/relic_tang_dao_0.png",
+   "name": "tsi_relic_tang_dao_0",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_tang_dao_1": {
+   "file": "emoji/item/relic_tang_dao_1.png",
+   "name": "tsi_relic_tang_dao_1",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_tang_dao_2": {
+   "file": "emoji/item/relic_tang_dao_2.png",
+   "name": "tsi_relic_tang_dao_2",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.relic_tang_dao_3": {
+   "file": "emoji/item/relic_tang_dao_3.png",
+   "name": "tsi_relic_tang_dao_3",
+   "unicode": "🏺",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vm_khai_linh_su": {
+   "file": "emoji/item/vm_khai_linh_su.png",
+   "name": "tsi_vm_khai_linh_su",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vm_menh_van_su": {
+   "file": "emoji/item/vm_menh_van_su.png",
+   "name": "tsi_vm_menh_van_su",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vm_nhan_qua_su": {
+   "file": "emoji/item/vm_nhan_qua_su.png",
+   "name": "tsi_vm_nhan_qua_su",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vm_su_dao_su": {
+   "file": "emoji/item/vm_su_dao_su.png",
+   "name": "tsi_vm_su_dao_su",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vm_thoi_khong_su": {
+   "file": "emoji/item/vm_thoi_khong_su.png",
+   "name": "tsi_vm_thoi_khong_su",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vm_thien_luat_su": {
+   "file": "emoji/item/vm_thien_luat_su.png",
+   "name": "tsi_vm_thien_luat_su",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vm_dao_thong_su": {
+   "file": "emoji/item/vm_dao_thong_su.png",
+   "name": "tsi_vm_dao_thong_su",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vm_dien_hoa_su": {
+   "file": "emoji/item/vm_dien_hoa_su.png",
+   "name": "tsi_vm_dien_hoa_su",
+   "unicode": "🔮",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_khai_linh_su_0": {
+   "file": "emoji/item/vp_khai_linh_su_0.png",
+   "name": "tsi_vp_khai_linh_su_0",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_khai_linh_su_1": {
+   "file": "emoji/item/vp_khai_linh_su_1.png",
+   "name": "tsi_vp_khai_linh_su_1",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_menh_van_su_0": {
+   "file": "emoji/item/vp_menh_van_su_0.png",
+   "name": "tsi_vp_menh_van_su_0",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_menh_van_su_1": {
+   "file": "emoji/item/vp_menh_van_su_1.png",
+   "name": "tsi_vp_menh_van_su_1",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_nhan_qua_su_0": {
+   "file": "emoji/item/vp_nhan_qua_su_0.png",
+   "name": "tsi_vp_nhan_qua_su_0",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_nhan_qua_su_1": {
+   "file": "emoji/item/vp_nhan_qua_su_1.png",
+   "name": "tsi_vp_nhan_qua_su_1",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_su_dao_su_0": {
+   "file": "emoji/item/vp_su_dao_su_0.png",
+   "name": "tsi_vp_su_dao_su_0",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_su_dao_su_1": {
+   "file": "emoji/item/vp_su_dao_su_1.png",
+   "name": "tsi_vp_su_dao_su_1",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_thoi_khong_su_0": {
+   "file": "emoji/item/vp_thoi_khong_su_0.png",
+   "name": "tsi_vp_thoi_khong_su_0",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_thoi_khong_su_1": {
+   "file": "emoji/item/vp_thoi_khong_su_1.png",
+   "name": "tsi_vp_thoi_khong_su_1",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_thien_luat_su_0": {
+   "file": "emoji/item/vp_thien_luat_su_0.png",
+   "name": "tsi_vp_thien_luat_su_0",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_thien_luat_su_1": {
+   "file": "emoji/item/vp_thien_luat_su_1.png",
+   "name": "tsi_vp_thien_luat_su_1",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_dao_thong_su_0": {
+   "file": "emoji/item/vp_dao_thong_su_0.png",
+   "name": "tsi_vp_dao_thong_su_0",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_dao_thong_su_1": {
+   "file": "emoji/item/vp_dao_thong_su_1.png",
+   "name": "tsi_vp_dao_thong_su_1",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_dien_hoa_su_0": {
+   "file": "emoji/item/vp_dien_hoa_su_0.png",
+   "name": "tsi_vp_dien_hoa_su_0",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "item.vp_dien_hoa_su_1": {
+   "file": "emoji/item/vp_dien_hoa_su_1.png",
+   "name": "tsi_vp_dien_hoa_su_1",
+   "unicode": "🪄",
+   "animated": false,
+   "category": "item"
+  },
+  "omen.00": {
+   "file": "emoji/omen/00.gif",
+   "name": "tsz_00",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.01": {
+   "file": "emoji/omen/01.gif",
+   "name": "tsz_01",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.02": {
+   "file": "emoji/omen/02.gif",
+   "name": "tsz_02",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.03": {
+   "file": "emoji/omen/03.gif",
+   "name": "tsz_03",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.04": {
+   "file": "emoji/omen/04.gif",
+   "name": "tsz_04",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.05": {
+   "file": "emoji/omen/05.gif",
+   "name": "tsz_05",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.06": {
+   "file": "emoji/omen/06.gif",
+   "name": "tsz_06",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.07": {
+   "file": "emoji/omen/07.gif",
+   "name": "tsz_07",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.08": {
+   "file": "emoji/omen/08.gif",
+   "name": "tsz_08",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.09": {
+   "file": "emoji/omen/09.gif",
+   "name": "tsz_09",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.10": {
+   "file": "emoji/omen/10.gif",
+   "name": "tsz_10",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.11": {
+   "file": "emoji/omen/11.gif",
+   "name": "tsz_11",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.12": {
+   "file": "emoji/omen/12.gif",
+   "name": "tsz_12",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.13": {
+   "file": "emoji/omen/13.gif",
+   "name": "tsz_13",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.14": {
+   "file": "emoji/omen/14.gif",
+   "name": "tsz_14",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.15": {
+   "file": "emoji/omen/15.gif",
+   "name": "tsz_15",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.16": {
+   "file": "emoji/omen/16.gif",
+   "name": "tsz_16",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.17": {
+   "file": "emoji/omen/17.gif",
+   "name": "tsz_17",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.18": {
+   "file": "emoji/omen/18.gif",
+   "name": "tsz_18",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.19": {
+   "file": "emoji/omen/19.gif",
+   "name": "tsz_19",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.20": {
+   "file": "emoji/omen/20.gif",
+   "name": "tsz_20",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.21": {
+   "file": "emoji/omen/21.gif",
+   "name": "tsz_21",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.22": {
+   "file": "emoji/omen/22.gif",
+   "name": "tsz_22",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
+  },
+  "omen.23": {
+   "file": "emoji/omen/23.gif",
+   "name": "tsz_23",
+   "unicode": "🎆",
+   "animated": true,
+   "category": "omen"
   }
  },
  "aliases": {
@@ -4850,18 +7126,26 @@
   "currency.reputation": "resource.danh_vong",
   "currency.era_seal": "resource.ky_nguyen_an",
   "ui.enter": "ui.menu",
-  "ui.prof_luyen_dan_su": "ui.profession",
-  "ui.prof_luyen_khi_su": "ui.profession",
-  "ui.prof_tran_phap_su": "ui.profession",
-  "ui.prof_phu_luc_su": "ui.profession",
-  "ui.prof_linh_thuc_su": "ui.profession",
-  "ui.prof_ngu_linh_su": "ui.profession",
-  "ui.prof_thien_co_su": "ui.profession",
-  "ui.prof_khoi_loi_su": "ui.profession",
-  "ui.prof_giam_bao_su": "ui.profession",
-  "ui.prof_tao_gioi_su": "ui.profession",
-  "ui.prof_dao_van_su": "ui.profession",
-  "ui.prof_cong_phap_dien_hoa_su": "ui.profession",
+  "ui.prof_luyen_dan_su": "prof.luyen_dan_su_0",
+  "ui.prof_luyen_khi_su": "prof.luyen_khi_su_0",
+  "ui.prof_tran_phap_su": "prof.tran_phap_su_0",
+  "ui.prof_phu_luc_su": "prof.phu_luc_su_0",
+  "ui.prof_linh_thuc_su": "prof.linh_thuc_su_0",
+  "ui.prof_ngu_linh_su": "prof.ngu_linh_su_0",
+  "ui.prof_thien_co_su": "prof.thien_co_su_0",
+  "ui.prof_khoi_loi_su": "prof.khoi_loi_su_0",
+  "ui.prof_giam_bao_su": "prof.giam_bao_su_0",
+  "ui.prof_tao_gioi_su": "prof.tao_gioi_su_0",
+  "ui.prof_dao_van_su": "prof.dao_van_su_0",
+  "ui.prof_cong_phap_dien_hoa_su": "prof.cong_phap_dien_hoa_su_0",
+  "ui.prof_khai_linh_su": "prof.khai_linh_su_0",
+  "ui.prof_menh_van_su": "prof.menh_van_su_0",
+  "ui.prof_nhan_qua_su": "prof.nhan_qua_su_0",
+  "ui.prof_su_dao_su": "prof.su_dao_su_0",
+  "ui.prof_thoi_khong_su": "prof.thoi_khong_su_0",
+  "ui.prof_thien_luat_su": "prof.thien_luat_su_0",
+  "ui.prof_dao_thong_su": "prof.dao_thong_su_0",
+  "ui.prof_dien_hoa_su": "prof.dien_hoa_su_0",
   "item.tieu_linh_thach_tui": "resource.tieu_linh_thach_tui",
   "item.trung_linh_thach_tui": "resource.trung_linh_thach_tui",
   "item.dai_linh_thach_tui": "resource.dai_linh_thach_tui",

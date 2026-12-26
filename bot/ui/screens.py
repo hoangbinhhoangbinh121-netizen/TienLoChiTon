@@ -23,7 +23,7 @@ MENU = [
     ("congphap", "Công pháp", "ui.technique", "Công pháp & thần thông"),
     ("phapbao", "Pháp bảo", "ui.artifact", "Trang bị pháp bảo"),
     ("linhthu", "Linh thú", "ui.beast", "Linh thú đồng hành"),
-    ("nghenghiep", "Nghề nghiệp", "ui.profession", "12 nghề, chế tạo"),
+    ("nghenghiep", "Nghề nghiệp", "ui.profession", "20 nghề, chế tạo"),
     ("thegioi", "Thế giới", "ui.world", "Bản đồ, khám phá, sự kiện"),
     ("tongmon", "Tông môn", "ui.sect", "Tông môn & bảo khố"),
     ("tuido", "Túi đồ", "ui.inventory", "Vật phẩm, sử dụng"),
@@ -34,6 +34,18 @@ MENU = [
     ("denbucu", "Đền bù cũ", "ui.legacy_reward", "Kho đền bù phiên bản trước"),
     ("hethan", "Hết hạn", "btn.hourglass", "Mục đã / sắp hết hạn"),
     ("caidat", "Cài đặt", "ui.settings", "Tùy chỉnh giao diện"),
+]
+MENU_VANDAO = [
+    ("linhvat", "Linh vật", "spirit.linh_mach_3", "Vạn vật hữu linh"),
+    ("thiendao", "Thiên Đạo", "heaven.main", "Thiên luật, thiên mệnh, công đức"),
+    ("sangdao", "Sáng đạo", "heaven.symbol_00", "Cảnh giới tự sáng"),
+    ("sangtaocanhgioi", "Sáng tạo cảnh giới", "heaven.symbol_05", "Nghiên cứu cảnh giới riêng"),
+    ("daothong", "Đạo thống", "doctrine.main", "Trường phái, học thuyết, luận đạo"),
+    ("thoikhong", "Dòng thời gian", "timeline.mat_phap_gate", "5 thế giới song song"),
+    ("nhanqua", "Nhân quả", "karma.main", "Nhân Quả Ấn, lời hứa"),
+    ("catnhanqua", "Cắt nhân quả", "karma.cut", "Dùng Nhân Quả Thạch"),
+    ("daotang", "Đạo Tàng", "btn.books", "Thư viện tri thức"),
+    ("bienniensu", "Biên niên sử", "btn.scroll", "Lịch sử thế giới"),
 ]
 
 
@@ -74,6 +86,8 @@ async def main_menu(game, user, guild_id) -> Screen:
         await open_screen(game, interaction, values[0])
 
     v.select("Chọn hạng mục…", opts, pick, row=0)
+    v.select("Vạn Vật Khai Đạo…", [discord.SelectOption(label=label, value=key, description=desc, emoji=game.emoji.partial(ek))
+                                    for key, label, ek, desc in MENU_VANDAO], pick, row=2)
 
     async def quick(key):
         async def cb(interaction):
@@ -317,10 +331,11 @@ COMMAND_GROUPS = [
     ("Công pháp & trang bị", "congphap, thanthong, tuido, dung, khoa, phapbao, trangbi, linhthu, nghenghiep"),
     ("Thế giới & chiến đấu", "thegioi, bando, didi, khampha, bicanh, npc, daohuu, thach dau, phoban, boss"),
     ("Xã hội & kinh tế", "tongmon, cuahang, cho, giaodich, luanhoi/chuyenthe"),
+    ("Vạn Vật Khai Đạo", "linhvat, thiendao, sangdao, sangtaocanhgioi, daothong, luandao @người, thoikhong, nhanqua, catnhanqua, daotang, bienniensu"),
     ("Phúc lợi & quà", "nhiemvu, thanhtuu, phucloi, diemdanh, thu, code/giftcode, denbu, denbucu, lichsudenbu, hethan"),
     ("Bảng tỉ lệ", "tilerot (tỉ lệ rơi mọi vật phẩm), tuchat (tư chất linh căn / thể chất)"),
     ("Quản trị (slash)", "/admin code create|edit|disable|list|stats|export · /admin compensation create|publish|archive|"
-                         "reopen|expire|import|history|preview|map|reconcile · /admin emoji sync|report · /admin audit"),
+                         "reopen|expire|import|history|preview|map|reconcile · /admin emoji sync|report · /admin andaotang · /admin audit"),
     ("Sao lưu & cài file (admin)", "backupdb, dungbackup (dùng file backupdb), saoluu, khoiphuc, caifile (Google Drive / link / đính kèm), khoidonglai"),
 ]
 

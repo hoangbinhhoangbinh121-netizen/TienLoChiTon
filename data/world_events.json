@@ -53,5 +53,14 @@
   },
   "hours": 12,
   "weight": 5
+ },
+ {
+  "id": "di_tuong",
+  "name": "Thiên Địa Dị Tượng",
+  "effect": {
+   "spirit_qi_mult": 1.1
+  },
+  "hours": 2,
+  "weight": 0
  }
 ]

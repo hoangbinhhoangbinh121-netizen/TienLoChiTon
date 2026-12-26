@@ -212,6 +212,11 @@ class OddsService(Service):
         out["phao_hoa_khai_gioi"].append("Sự kiện thế giới")
         for it in self.game.world.event_item_pool():
             out[it["id"]].append("Sự kiện thế giới")
+        for t in self.reg.timelines.values():
+            for i in [t["token"]] + [e["relic"] for e in t["endings"].values()]:
+                out[i].append(f"Dòng thời gian ({t['name']})")
+        for x in self.reg.library["exchange"]:
+            out[x["id"]].append("Đạo Tàng")
         for it in self.reg.items.values():
             use = it.get("use") or {}
             if use.get("type") == "choice":

@@ -5,7 +5,7 @@ pkg update && pkg upgrade
 pkg install python git sqlite libjpeg-turbo libpng freetype zlib termux-api
 termux-setup-storage                      # nếu cần đọc file zip trong bộ nhớ máy
 mkdir -p ~/thaiso && cd ~/thaiso
-unzip /sdcard/Download/thaiso_v1.0.1.zip -d .
+unzip /sdcard/Download/thaiso_v1.1.0.zip -d .
 python -m venv .venv && . .venv/bin/activate
 pip install --upgrade pip wheel
 pip install -r requirements.txt           # Pillow có thể mất vài phút để build

@@ -130,6 +130,19 @@ class ItemService(Service):
             await self.inv.add(tx, pid, choice, qn, origin=f"rương {it['name']}")
             await tx.emit("ITEM_ACQUIRED", {"player_id": pid, "item": choice, "count": qn, "source": it["id"]})
             return [f"Chọn nhận {self.em.item(self.reg.items[choice])} **{self.reg.items[choice]['name']}** ×{qn}"]
+        if t in ("spirit_exp", "spirit_evolve"):
+            return await self.game.spirits.apply_item(tx, ctx, use, qty)
+        if t == "karma_purge":
+            return [await self.game.karma.purge(tx, ctx, use["value"] * qty)]
+        if t == "knowledge":
+            return [await self.game.library.add_points(tx, pid, use["value"] * qty)]
+        if t == "timeline_ticket":
+            return [await self.game.timelines.add_tickets(tx, pid, use["value"] * qty)]
+        if t == "heaven_contrib":
+            pts = await self.game.heaven.contribute(tx, ctx, use["value"] * qty)
+            return [f"Công đức Thiên Đạo +{pts}"]
+        if t == "doctrine_prestige":
+            return [await self.game.doctrines.add_prestige_for(tx, ctx, use["value"] * qty)]
         raise GameError("Hiệu ứng vật phẩm chưa được hỗ trợ.")
 
     def choice_pool(self, it: dict, realm_idx: int) -> list[str]:
