@@ -7,6 +7,9 @@
   (687 emoji). Mọi nút Discord dùng emoji Unicode được tự đổi sang icon pixel tương ứng khi đã đồng bộ (`EmojiManager.button`).
 - Đồng bộ emoji tự thay ảnh trên Discord khi icon được vẽ lại (so mã băm file); bot tự đồng bộ khi khởi động nếu có emoji thiếu/đổi.
 
+### Dùng file sao lưu
+- `?dungbackup` (`?napdb`, `/dungbackup`): đính kèm file nhận từ `?backupdb` (hoặc link Drive) để nạp lại database, có bước xác nhận.
+
 ### Nguồn rơi cho mọi vật phẩm
 - Bảng rơi thêm (`loot_tables` trong `data/odds.json`): Đạo Tinh Thạch đột phá, bí kíp công pháp/thần thông, đan dược,
   nguyên liệu chế tạo, công cụ nghề, túi linh thạch/hạp, vật phẩm nhiệm vụ — rơi từ chiến đấu, khám phá, phó bản, boss, bí cảnh;

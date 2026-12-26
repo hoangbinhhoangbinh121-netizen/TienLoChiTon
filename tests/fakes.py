@@ -56,6 +56,9 @@ class FakeMessage:
         self.edits.append(kw)
         return self
 
+    async def delete(self):
+        self.deleted = True
+
 
 class FakeFollowup:
     def __init__(self, inter):

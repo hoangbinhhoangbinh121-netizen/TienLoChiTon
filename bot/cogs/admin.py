@@ -255,7 +255,8 @@ class AdminCog(GameCog, name="Quản trị"):
         target = ctx.interaction if ctx.interaction else ctx.author
         msg = await ub.send_backup_file(self.game, target, p, ctx.guild)
         e = embed(self.game, "Sao lưu hoàn tất", "status.success",
-                  desc=f"`{p.name}` · {ub.fmt_size(p.stat().st_size)}\n{msg}\nXem / khôi phục: `?saoluu`.")
+                  desc=f"`{p.name}` · {ub.fmt_size(p.stat().st_size)}\n{msg}\nXem / khôi phục: `?saoluu`.\n"
+                       "**Dùng lại file này** (máy khác / hosting mới): gõ `?dungbackup` và đính kèm file, hoặc `?dungbackup <link Drive>`.")
         if ctx.interaction:
             await ctx.interaction.followup.send(embed=e, ephemeral=True)
         else:
@@ -274,6 +275,13 @@ class AdminCog(GameCog, name="Quản trị"):
         ua.require_super(self.game, ctx.author.id)
         scr = await (ub.backup_detail_screen(self.game, ctx.author, ten) if ten else ub.backup_screen(self.game, ctx.author))
         await self._private(ctx, scr)
+
+    @commands.hybrid_command(name="dungbackup", aliases=["napdb", "nhapdb", "loaddb", "usebackup"],
+                             description="[Admin] Dùng file từ ?backupdb: đính kèm file hoặc dán link Drive để nạp lại database")
+    @app_commands.default_permissions(administrator=True)
+    @app_commands.describe(tep="File .zip / .db nhận từ ?backupdb", link="Hoặc link Google Drive / Dropbox / link tải trực tiếp")
+    async def dungbackup(self, ctx, tep: discord.Attachment | None = None, link: str | None = None):
+        await self.caifile(ctx, "db", link, tep)
 
     @commands.hybrid_command(name="caifile", aliases=["taive", "install"],
                              description="[Admin] Tải file từ Google Drive / link / đính kèm để ghi đè dữ liệu")

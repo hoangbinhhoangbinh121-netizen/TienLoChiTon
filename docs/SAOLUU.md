@@ -44,6 +44,14 @@ Lưu ý:
 
 ## Ví dụ
 - Họa sĩ vẽ xong emoji: nén thư mục `assets/` → Drive → `?caifile assets <link>` → **Xác nhận ghi đè** → **Khởi động lại bot**.
-- Chuyển bot sang máy khác: máy cũ `?backupdb` (nhận file zip) → máy mới `?caifile db` kèm file zip đó.
+- Chuyển bot sang máy khác: máy cũ `?backupdb` (nhận file zip) → máy mới `?dungbackup` kèm file zip đó (hoặc `?caifile db`).
 - Cập nhật bản mới: tải `thaiso_v….zip` lên Drive → `?caifile update <link>` → **Khởi động lại bot**.
 - Lỡ tay cài sai database: `?saoluu` → chọn bản `thaiso_pre_restore_…` → **Khôi phục bản này**.
+
+## Dùng lại file `?backupdb` — `?dungbackup`
+
+1. Gõ `?backupdb` → bot gửi file `.zip` vào tin nhắn riêng. Tải file về máy.
+2. Ở bot mới / hosting mới: gõ **`?dungbackup`** và **đính kèm file .zip** đó (hoặc `?dungbackup <link Google Drive>`; slash: `/dungbackup`).
+3. Bot kiểm tra file, hiện số người chơi / dung lượng → bấm **Xác nhận**. Database hiện tại được sao lưu tự động trước khi thay.
+
+Tên khác: `?napdb`, `?nhapdb`, `?loaddb`. Giống hệt `?caifile db`.

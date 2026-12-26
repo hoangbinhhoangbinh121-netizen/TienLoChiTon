@@ -95,7 +95,7 @@ async def test_result_restart_button(game):
 
 
 async def test_commands_registered_and_admin_only(bot, caplog):  # noqa: F811
-    for name in ("backupdb", "saoluu", "khoiphuc", "caifile", "khoidonglai"):
+    for name in ("backupdb", "saoluu", "khoiphuc", "caifile", "dungbackup", "khoidonglai"):
         assert bot.get_command(name) is not None, name
         slash = bot.tree.get_command(name)
         assert slash is not None and slash.default_permissions.administrator, name
@@ -139,3 +139,36 @@ async def test_caifile_without_args_shows_help(bot, caplog):  # noqa: F811
     labels = [c.label for c in dms[0]["view"].children]
     assert "Nhập link" in labels
     assert not [r for r in caplog.records if r.levelno >= logging.ERROR]
+
+
+async def test_dungbackup_uses_backupdb_file(bot, caplog):  # noqa: F811
+    """File nhận từ ?backupdb → ?dungbackup kèm file → màn hình xác nhận khôi phục; xác nhận → dữ liệu trở lại."""
+    from .test_backup import FakeAttachment
+    caplog.set_level(logging.ERROR)
+    game = bot.game
+    await new_player(game, 1)
+    p = await game.backups.create("manual", ADMIN)                     # chính file ?backupdb gửi cho admin
+    await new_player(game, 2, name="Bach Van")                        # dữ liệu phát sinh sau khi sao lưu
+    ctx = FakeCtx(bot, user_id=ADMIN)
+    dms = []
+
+    async def send(content=None, **kw):
+        dms.append({"content": content, **kw})
+        from .fakes import FakeMessage
+        return FakeMessage()
+    ctx.author.send = send
+    cmd = bot.get_command("dungbackup")
+    assert {"napdb", "loaddb"} <= set(cmd.aliases)
+    await cmd.callback(cmd.cog, ctx, FakeAttachment(p))
+    e, v = dms[-1]["embed"], dms[-1]["view"]
+    assert "Database" in e.title or "database" in (e.description or "").lower() or e.fields
+    ok = next(c for c in v.children if "Xác nhận" in (c.label or ""))
+    from .fakes import FakeInteraction
+    i = FakeInteraction(game, user_id=ADMIN)
+    await ok.callback(i)
+    assert await game.db.fetchval("SELECT COUNT(*) FROM players WHERE player_id=2", (), 0) == 0
+    assert await game.db.fetchval("SELECT COUNT(*) FROM players WHERE player_id=1", (), 0) == 1
+    assert not [r for r in caplog.records if r.levelno >= logging.ERROR]
+    # không có file → hiện hướng dẫn
+    await cmd.callback(cmd.cog, ctx)
+    assert "Google Drive" in dms[-1]["embed"].description

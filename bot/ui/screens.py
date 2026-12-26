@@ -321,7 +321,7 @@ COMMAND_GROUPS = [
     ("Bảng tỉ lệ", "tilerot (tỉ lệ rơi mọi vật phẩm), tuchat (tư chất linh căn / thể chất)"),
     ("Quản trị (slash)", "/admin code create|edit|disable|list|stats|export · /admin compensation create|publish|archive|"
                          "reopen|expire|import|history|preview|map|reconcile · /admin emoji sync|report · /admin audit"),
-    ("Sao lưu & cài file (admin)", "backupdb, saoluu, khoiphuc, caifile (Google Drive / link / đính kèm), khoidonglai"),
+    ("Sao lưu & cài file (admin)", "backupdb, dungbackup (dùng file backupdb), saoluu, khoiphuc, caifile (Google Drive / link / đính kèm), khoidonglai"),
 ]
 
 

@@ -94,24 +94,26 @@
 | Lệnh | Bí danh | Slash | Mô tả |
 |---|---|---|---|
 | `?admin` | — | ✔ | Quản trị Thái Sơ Đạo Giới |
+| `?admin backup` | — | ✔ | Sao lưu database ngay |
+| `?admin integrity` | — | ✔ | Kiểm tra toàn vẹn dữ liệu |
 | `?admin emoji` | — | ✔ | Quản lý emoji pixel |
-| `?admin emoji report` | — | ✔ | Báo cáo asset/emoji thiếu |
 | `?admin emoji sync [upload] [gioi_han]` | — | ✔ | Đồng bộ emoji với Discord (application emoji, fallback emoji máy chủ) |
+| `?admin emoji report` | — | ✔ | Báo cáo asset/emoji thiếu |
+| `?admin mail` | — | ✔ | Gửi thư cá nhân/toàn máy chủ (có đính kèm) |
 | `?admin code` | — | ✔ | Quản trị giftcode |
+| `?admin code list [trang_thai]` | — | ✔ | Danh sách giftcode |
 | `?admin code edit <ma> <truong> <gia_tri>` | — | ✔ | Sửa thuộc tính giftcode |
 | `?admin code export <ma>` | — | ✔ | Xuất báo cáo CSV lượt nhận giftcode |
 | `?admin code expire <ma> [gio]` | — | ✔ | Cho giftcode hết hạn (ngay hoặc sau N giờ) |
 | `?admin code create [ma]` | — | ✔ | Tạo giftcode (Modal, mặc định bản nháp) |
 | `?admin code stats <ma>` | — | ✔ | Thống kê / xem trước giftcode |
 | `?admin code disable <ma>` | — | ✔ | Vô hiệu hóa giftcode |
-| `?admin code list [trang_thai]` | — | ✔ | Danh sách giftcode |
-| `?admin mail` | — | ✔ | Gửi thư cá nhân/toàn máy chủ (có đính kèm) |
-| `?admin integrity` | — | ✔ | Kiểm tra toàn vẹn dữ liệu |
-| `?admin event` | — | ✔ | Khởi phát một sự kiện thế giới ngẫu nhiên |
 | `?admin audit` | — | ✔ | Nhật ký thao tác quản trị |
+| `?admin event` | — | ✔ | Khởi phát một sự kiện thế giới ngẫu nhiên |
 | `?admin compensation` | — | ✔ | Quản trị đền bù |
-| `?admin compensation preview <goi>` | — | ✔ | Xem trước gói đền bù |
+| `?admin compensation publish <goi>` | — | ✔ | Phát hành gói đền bù (sau khi xác nhận sự cố) |
 | `?admin compensation map <ma_cu> <phan_thuong>` | — | ✔ | Ánh xạ vật phẩm cũ → phần thưởng mới (admin xác nhận) |
+| `?admin compensation preview <goi>` | — | ✔ | Xem trước gói đền bù |
 | `?admin compensation reopen <goi> [gio_het_han]` | — | ✔ | Mở lại gói đã lưu trữ |
 | `?admin compensation create` | — | ✔ | Tạo gói đền bù (bản nháp) |
 | `?admin compensation import <tep>` | — | ✔ | Nhập dữ liệu đền bù từ bot cũ (JSON đã ký HMAC) |
@@ -120,10 +122,9 @@
 | `?admin compensation reconcile [ban_ghi] [hanh_dong]` | — | ✔ | Danh sách cần đối soát / xử lý một bản ghi |
 | `?admin compensation list [trang_thai]` | — | ✔ | Danh sách gói đền bù |
 | `?admin compensation expire <goi> [gio]` | — | ✔ | Cho gói đền bù hết hạn (ngay hoặc sau N giờ) |
-| `?admin compensation publish <goi>` | — | ✔ | Phát hành gói đền bù (sau khi xác nhận sự cố) |
-| `?admin backup` | — | ✔ | Sao lưu database ngay |
 | `?backupdb` | ?bkdb | ✔ | [Admin] Sao lưu database ngay và gửi file cho bạn |
 | `?saoluu` | ?backup, ?bk | ✔ | [Admin] Quản lý sao lưu: tạo, tải về, khôi phục |
 | `?khoiphuc [ten]` | ?restore | ✔ | [Admin] Khôi phục database từ một bản sao lưu |
+| `?dungbackup [tep] [link]` | ?napdb, ?nhapdb, ?loaddb, ?usebackup | ✔ | [Admin] Dùng file từ ?backupdb: đính kèm file hoặc dán link Drive để nạp lại database |
 | `?caifile [loai] [link] [tep]` | ?taive, ?install | ✔ | [Admin] Tải file từ Google Drive / link / đính kèm để ghi đè dữ liệu |
 | `?khoidonglai` | ?restart | ✔ | [Admin] Khởi động lại bot (áp dụng code / dữ liệu mới) |
